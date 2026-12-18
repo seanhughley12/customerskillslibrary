@@ -1,0 +1,198 @@
+{
+  "id": "SX-OPS-02",
+  "slug": "process-improvement-advisor",
+  "name": "Process Improvement Advisor",
+  "collection_id": "OPS",
+  "collection": "Operations",
+  "order_in_collection": 2,
+  "description": "Maps a process from notes or data, finds the waste, bottlenecks and failure points, and ranks improvements by impact and effort with a future-state design.",
+  "business_outcome": "Process owners get a fact-based diagnosis of where time and cost are lost, the root constraints, a ranked improvement backlog with expected impact and a future-state process with controls and owners. Improvement work starts on the changes that matter.",
+  "audience": "Process owners and continuous-improvement teams",
+  "roles": [
+    "Process owners",
+    "operations managers",
+    "continuous-improvement leads",
+    "shared-services managers"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Operations",
+    "Shared services",
+    "Quality"
+  ],
+  "keywords": [
+    "process improvement",
+    "lean",
+    "waste",
+    "bottleneck",
+    "cycle time",
+    "value stream",
+    "SOP",
+    "future state"
+  ],
+  "example_invocations": [
+    "Find the waste in our order-to-ship process from these notes",
+    "Where is the bottleneck in this ticket data?",
+    "How do we cut invoice approval time in half?"
+  ],
+  "min_information": [
+    "Process description or workshop notes (pasted), or the sample"
+  ],
+  "optional_enrichment": [
+    "Event log or timestamps export",
+    "volumes",
+    "current SOP",
+    "cost rates"
+  ],
+  "expected_outputs": [
+    "Current-state map with handoffs",
+    "waste and failure-point table",
+    "cycle-time and value-add analysis",
+    "ranked improvement backlog (impact, effort, risk)",
+    "future-state design",
+    "RACI and controls"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run when a process is reviewed",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python analyzer (standard library) for cycle times, rework loops, the bottleneck and future-state scenarios from event logs; full manual method otherwise",
+    "scheduling": null
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Cycle times need start and end timestamps; notes-only answers are labelled qualitative",
+    "Future-state lead times are scenario estimates; queue effects are not modelled",
+    "Controls are kept unless their owner signs off a change",
+    "Not for one-off incident root cause, daily exception management or workforce scheduling",
+    "Recommends only; never changes systems, approvals or procedures"
+  ],
+  "wave": "RC",
+  "priority_score": 78,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 4 cases (sample, notes only, kickoff pack follow-up, should-not-trigger); 0.9.1 fixes backlog sort order, claim checks and the worked example"
+  },
+  "input_types": [
+    "description",
+    "notes"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/process-improvement-advisor.zip",
+    "file": "process-improvement-advisor.zip",
+    "bytes": 51854,
+    "sha256": "70e85dd2c4660beb888fd273a3c5c51d0bcbeab4c6894698c08ac53ff3cfa12d",
+    "files": [
+      "SKILL.md",
+      "assets/sample-current-sop.md",
+      "assets/sample-return-events.csv",
+      "assets/sample-workshop-notes.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/process_analyzer.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-current-sop.md",
+        "url": "samples/process-improvement-advisor/sample-current-sop.md",
+        "bytes": 1202
+      },
+      {
+        "name": "sample-return-events.csv",
+        "url": "samples/process-improvement-advisor/sample-return-events.csv",
+        "bytes": 46563
+      },
+      {
+        "name": "sample-workshop-notes.md",
+        "url": "samples/process-improvement-advisor/sample-workshop-notes.md",
+        "bytes": 2541
+      }
+    ],
+    "zip": {
+      "url": "samples/process-improvement-advisor-samples.zip",
+      "file": "process-improvement-advisor-samples.zip",
+      "bytes": 9099,
+      "sha256": "38f2e9fdf6dc18d51b9f1613134b8f55b353c9771d453d366b87a009bd95a8e3"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/process-improvement-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/process-improvement-advisor/time-by-step.png"
+    ],
+    "bottom_line": "A refund takes a median 17.1 days from request and 10.2 days after the item arrives — not the 3 days the team believes — and the largest block (41.9%) is waiting for the twice-weekly refund approval, where 17 refunds sit now. Approve refunds daily first (−6.4 days per case); with portal RMA checks and the hold-shelf loop closed, median lead time halves to about 8.5 days (Scenario).",
+    "next_best_actions": [
+      "Build the kickoff pack: slides + Teams post + Excel improvement tracker",
+      "Show the impact if approvals drop to one step",
+      "Turn the backlog into a 4-slide improvement plan"
+    ],
+    "sample_invocation": "Run the process improvement advisor on the sample — where are we losing time in returns and what should we fix first?",
+    "scheduled_invocation": null
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/process-improvement-advisor/quick-start.md",
+    "what_it_does": "shows where one business process loses time and money, which constraint drives most of it, and what to fix first — a current-state map with handoffs, waste and failure points, cycle-time and value-add analysis, the bottleneck, a scored improvement backlog, and a future state with owners, a RACI and the controls to keep.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same waste taxonomy, bottleneck rule and scoring formula every time."
+      },
+      {
+        "title": "",
+        "text": "Tests what people said (\"refunds take 3 days\") against the data, showing both numbers."
+      },
+      {
+        "title": "",
+        "text": "Finds what nobody mentioned: rework loops, approvals that never reject, skipped controls, batching."
+      },
+      {
+        "title": "",
+        "text": "Exact numbers from a bundled script when Python is available; manual fallback otherwise."
+      },
+      {
+        "title": "",
+        "text": "Never invents a cycle time; routes control and role changes to a named sign-off."
+      }
+    ]
+  },
+  "sample_invocation": "Run the process improvement advisor on the sample — where are we losing time in returns and what should we fix first?",
+  "first_run": "Run the process improvement advisor on the sample — where are we losing time in returns?"
+}

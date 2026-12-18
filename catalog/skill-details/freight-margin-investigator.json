@@ -1,0 +1,206 @@
+{
+  "id": "SX-FRT-05",
+  "slug": "freight-margin-investigator",
+  "name": "Freight Margin Investigator",
+  "collection_id": "FRT",
+  "collection": "Freight Brokerage & 3PL",
+  "order_in_collection": 5,
+  "description": "Explains freight margin changes by lane, customer and carrier, and finds leakage such as unbilled accessorials, rate mismatches and spot exposure.",
+  "business_outcome": "Brokerage leaders see why margin moved and where money leaks: a bridge by rate, cost, mix and volume, plus load-level leakage findings with the value at stake, so recovery and pricing actions target the real causes.",
+  "audience": "Brokerage and 3PL finance and operations leaders",
+  "roles": [
+    "Branch managers",
+    "pricing managers",
+    "finance analysts",
+    "operations leaders"
+  ],
+  "industries": [
+    "Freight brokerage",
+    "3PL",
+    "Logistics"
+  ],
+  "functions": [
+    "Finance",
+    "Operations",
+    "Pricing"
+  ],
+  "keywords": [
+    "freight margin",
+    "gross margin",
+    "margin leakage",
+    "accessorials",
+    "detention",
+    "spot vs contract",
+    "lane profitability"
+  ],
+  "example_invocations": [
+    "Explain why margin fell this month on our top lanes",
+    "Find unbilled accessorials in last week's loads",
+    "Where are we losing margin?"
+  ],
+  "min_information": [
+    "Delivered loads with revenue and carrier cost (uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Customer rate agreements",
+    "accessorial tariff",
+    "prior period loads"
+  ],
+  "expected_outputs": [
+    "Margin bridge (rate, cost, mix, volume)",
+    "lane, customer and carrier margin tables",
+    "leakage findings with value",
+    "recovery and pricing actions"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Weekly + Monthly: Monday 08:00 leakage check on last week's loads; monthly margin bridge",
+    "data_source": "Delivered-loads export in a named finance or operations folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for per-load expected vs actual gross profit, leak categories, tie-outs and an optional bridge chart; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Expected profit is only as good as the agreed rates, targets, terms and fuel tables supplied",
+    "Proof of detention is not checked; billing confirms it before rebilling",
+    "Policy-change amounts are money at stake, not a recovery forecast",
+    "Without Python, large sets are computed exactly only for the most exposed slice",
+    "Does not fetch market rates or fuel prices",
+    "Scheduled runs can use only sources Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 80,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample investigation, follow-up pack, typed loads, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/freight-margin-investigator.zip",
+    "file": "freight-margin-investigator.zip",
+    "bytes": 85792,
+    "sha256": "3597b16d9681b0faf12bd971e9fe0c5c6da1f9ecb90a4eb4781ba49db8dfabbf",
+    "files": [
+      "SKILL.md",
+      "assets/sample-billing-notes.txt",
+      "assets/sample-customer-terms.csv",
+      "assets/sample-delivered-loads.csv",
+      "assets/sample-fuel-table.csv",
+      "assets/sample-lane-plan.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/margin_leak.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-billing-notes.txt",
+        "url": "samples/freight-margin-investigator/sample-billing-notes.txt",
+        "bytes": 766
+      },
+      {
+        "name": "sample-customer-terms.csv",
+        "url": "samples/freight-margin-investigator/sample-customer-terms.csv",
+        "bytes": 971
+      },
+      {
+        "name": "sample-delivered-loads.csv",
+        "url": "samples/freight-margin-investigator/sample-delivered-loads.csv",
+        "bytes": 423839
+      },
+      {
+        "name": "sample-fuel-table.csv",
+        "url": "samples/freight-margin-investigator/sample-fuel-table.csv",
+        "bytes": 851
+      },
+      {
+        "name": "sample-lane-plan.csv",
+        "url": "samples/freight-margin-investigator/sample-lane-plan.csv",
+        "bytes": 1073
+      }
+    ],
+    "zip": {
+      "url": "samples/freight-margin-investigator-samples.zip",
+      "file": "freight-margin-investigator-samples.zip",
+      "bytes": 40129,
+      "sha256": "40d274343186b16df594a99068b7fd80d6f75903480f0538246289ac98e21bef"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/freight-margin-investigator/expected-output.md",
+    "scheduled": "assets/previews/freight-margin-investigator/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/freight-margin-investigator/margin-bridge.png"
+    ],
+    "bottom_line": "January's 1,994 delivered loads earned $280.9K GP, $70.0K (19.9%) below the $350.9K they should have earned; spot buys (−$48.8K, $33.7K of it on Ontario → Phoenix and Savannah → Nashville) and fuel billed on the superseded 2026 table (−$22.3K) explain most of it. $27.9K is billable now — the billing lead should start today with Northwind Traders, whose 21-day rebill window is already closing (Needs your OK).",
+    "next_best_actions": [
+      "Draft the accessorial rebill request to the billing team",
+      "Build the margin pack: leakage workbook + leadership email + pricing review invite",
+      "What if Savannah → Nashville spot share fell to 17%?"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": "Run Freight Margin Investigator in scheduled mode on the sample. Give me the weekly margin leak digest for last week."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/freight-margin-investigator/quick-start.md",
+    "what_it_does": "shows where gross margin leaked on loads you have already delivered — a margin bridge from expected to actual GP whose drivers add up to the gap, leakage findings (unbilled detention, fuel surcharge billed off the agreed table, spot buys on contract lanes, negative customers and lanes), a recovery estimate split into billable now and policy change, and actions with owner roles.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "One fixed bridge — six drivers with formulas that always add up to the gap — plus volume and mix against your lane plan."
+      },
+      {
+        "title": "",
+        "text": "Mechanical tests: fuel recomputed from miles and your table for the pickup week (and matched to the table actually used), detention recomputed from hours and terms, spot-heavy lanes by a stated threshold."
+      },
+      {
+        "title": "",
+        "text": "Billable now, past the rebill window and policy change are kept apart, with deadlines first."
+      },
+      {
+        "title": "",
+        "text": "Duplicates removed with disclosure; billing notes tested against the data; a weekly digest of what changed."
+      }
+    ]
+  },
+  "sample_invocation": "Run Freight Margin Investigator on the sample data.",
+  "first_run": "Run Freight Margin Investigator on the sample data."
+}

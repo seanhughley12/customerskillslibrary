@@ -1,0 +1,32 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Quote request email to the Fabrikam Ocean Line export sales desk (Oakland)
+As of: Tue 12 Jan 2027 08:30 Pacific (sample clock)
+Received: Mon 11 Jan 2027 16:42 Pacific
+From: Marisol, Export Logistics Coordinator, Coho Winery (Sonoma, California)
+To: Fabrikam Ocean Line export sales desk
+Subject: Rate request - 6 x 40HC wine to the Netherlands
+Customer reference: CW-RFQ-2701-049
+
+Hello,
+
+Please quote six 40' high cube containers of bottled wine (red and white, 750 ml bottles,
+12 bottles per case, 13.5-14.5% alcohol) from our winery in Sonoma, California, via Oakland
+to our customer Northwind Traders Benelux B.V. in the Netherlands.
+
+Terms with the buyer are CIF Rotterdam, but they have asked us to get the containers to their
+warehouse in Tilburg (postcode area 5048), so please quote accordingly.
+
+Four containers will be ready for pickup on Monday 18 January. The last two follow on
+Monday 8 February, after the second bottling run.
+
+Each container will be about 19,600 kg gross (1,120 cases on 20 pallets).
+
+No reefer needed - we ship in standard boxes with thermal liners, as on our last order.
+
+The commodity code will come from our customs broker; we don't have it yet.
+
+Could you send rates and free time by Wednesday? We would like to confirm with the buyer this week.
+
+Thanks,
+Marisol
+Export Logistics Coordinator, Coho Winery

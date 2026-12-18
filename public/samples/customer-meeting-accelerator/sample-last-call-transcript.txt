@@ -1,0 +1,23 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-last-call-transcript.txt · Transcript excerpt · Customer Meeting Accelerator sample
+Meeting: Contoso × Litware — discovery call · Thu 17 Dec 2026, 10:00–10:45 · Microsoft Teams
+Attended: Daniel (VP Operations, Contoso), Priya (Supply Chain Planning Manager, Contoso), Tomas (IT Director, Contoso), Maya (Account Executive, Litware), Ravi (Solutions Engineer, Litware)
+Excerpt: lines relevant to the follow-up; small talk removed.
+
+[10:02] Maya: Thanks for making time. Our goal today is to understand how orders reach you and where it hurts.
+[10:04] Daniel: Our number one priority this year is on-time delivery. We're at 88% and the board wants 95.
+[10:06] Priya: Most of our orders still arrive by email. My planners spend about six hours a week each re-keying them into the ERP.
+[10:07] Maya: How many planners is that?
+[10:07] Priya: Fourteen, across the North and South sites. And that's pretty much all year — call it 46 working weeks.
+[10:09] Priya: About a third of our late shipments trace back to a keying mistake somewhere.
+[10:12] Tomas: Whatever we do can't add another integration my team has to babysit.
+[10:14] Tomas: We've also had a demo from Trey Research. Their connector plugs straight into our ERP.
+[10:16] Ravi: Understood. I'll put together a rough pilot scope for one site before our next call.
+[10:18] Priya: I'll pull last quarter's order volumes by channel and send them over in the first full week of January.
+[10:21] Tomas: I'll need to check whether API access is in our current ERP licence. I'll find out after the holidays.
+[10:24] Daniel: On budget: I can sign off anything under $100,000 a year. Above that it goes to our CFO.
+[10:27] Priya: If this works at North, I'd want it at South straight away.
+[10:31] Tomas: And we'll need your security and data-handling documentation before anything touches our order data.
+[10:32] Maya: Of course. I'll send you our security and data-handling pack by the end of this week.
+[10:35] Maya: I'll also see whether one of our customers in distribution can do a reference call with you.
+[10:40] Daniel: Good. Let's pick this up in January.

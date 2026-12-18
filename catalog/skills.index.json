@@ -1,0 +1,3520 @@
+{
+  "generated": "2026-12-18",
+  "count": 55,
+  "skills": [
+    {
+      "id": "SX-EXEC-01",
+      "slug": "intelligence-to-action",
+      "name": "Intelligence to Action",
+      "collection_id": "EXEC",
+      "collection": "Executive & Leadership",
+      "order_in_collection": 1,
+      "description": "Turns meetings, notes and threads into decisions, owned commitments, risks and follow-ups, and tracks what changed since last time.",
+      "business_outcome": "Leaders and teams leave every meeting with confirmed decisions, commitments that have an owner and a date, open risks and ready-to-send follow-up drafts. Before the next meeting with the same people, it shows which commitments are due, late or done, so nothing agreed is lost between meetings.",
+      "roles": [
+        "Executives",
+        "chiefs of staff",
+        "program managers",
+        "sales and account leads",
+        "operations managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Executive office",
+        "Program management",
+        "Sales",
+        "Operations"
+      ],
+      "keywords": [
+        "meeting notes",
+        "action items",
+        "decisions",
+        "commitments",
+        "follow-up",
+        "recap",
+        "transcript",
+        "pre-meeting readiness"
+      ],
+      "example_invocations": [
+        "Turn this transcript into decisions, owners and follow-ups",
+        "What did we commit to the Contoso team last week and what is overdue?",
+        "Tell me what I promised people this week and what I still owe them."
+      ],
+      "expected_outputs": [
+        "Decision log",
+        "commitments ledger (owner, date, status)",
+        "risks and open questions",
+        "follow-up drafts",
+        "change since last meeting"
+      ],
+      "min_information": [
+        "Pasted notes, a transcript or a thread (or the bundled sample)"
+      ],
+      "input_types": [
+        "notes"
+      ],
+      "availability": "pilot",
+      "priority_score": 94,
+      "version": "0.9.1",
+      "first_run": "Run Intelligence to Action on the sample meeting. We meet again Friday.",
+      "sample_invocation": "Run Intelligence to Action on the sample meeting. We meet again Friday. What did we commit to, what's still open, and where's the bigger opportunity?",
+      "download": {
+        "url": "skills/intelligence-to-action.zip",
+        "file": "intelligence-to-action.zip",
+        "bytes": 42374,
+        "sha256": "d346024fa8be985084c1a777a5bbef9e5c6998eb37670885c9b2c8fc4c74faaa"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "The 5 Jan start for Lines 2 and 5 can't happen: Ken's review starts after 4 Jan and gates a firewall change that waits for 12 Jan. The bigger prize, a four-plant program worth roughly $0.8M–$2.0M a year, needs a case in the FY27 submission by 29 Jan, so use Friday to re-plan the start and get a finance owner named.",
+      "preview_prompt": "Run Intelligence to Action on the sample meeting. We meet again Friday. What did we commit to, what's still open, and where's the bigger opportunity?"
+    },
+    {
+      "id": "SX-EXEC-02",
+      "slug": "daily-chief-of-staff",
+      "name": "Daily Chief of Staff",
+      "collection_id": "EXEC",
+      "collection": "Executive & Leadership",
+      "order_in_collection": 2,
+      "description": "A morning brief that ranks what needs you today, forces the decisions that are due and cuts meetings that do not earn their time.",
+      "business_outcome": "Leaders start the day knowing the few decisions and actions that matter, which meetings to keep, delegate or skip, which commitments are at risk and what to stop doing. Drafts for agendas, delegate notes and follow-ups are ready to review, so the day runs on priorities rather than on the inbox.",
+      "roles": [
+        "Executives",
+        "general managers",
+        "chiefs of staff",
+        "executive assistants",
+        "sales leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Executive office",
+        "Leadership"
+      ],
+      "keywords": [
+        "daily brief",
+        "priorities",
+        "inbox",
+        "calendar",
+        "decisions due",
+        "meeting triage",
+        "chief of staff",
+        "morning brief"
+      ],
+      "example_invocations": [
+        "Run my daily chief of staff on the sample",
+        "Which of today's meetings should I skip or delegate?",
+        "What do I need to decide today and what can wait?"
+      ],
+      "expected_outputs": [
+        "Top 3 moves",
+        "decisions due with A/B options and a recommendation",
+        "meeting ROI (keep/delegate/skip) with ready text",
+        "commitments at risk",
+        "stop-doing list"
+      ],
+      "min_information": [
+        "Today's meetings and top threads pasted or described (or the sample)"
+      ],
+      "input_types": [
+        "description",
+        "notes"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 82,
+      "version": "0.9.1",
+      "first_run": "Run my daily chief of staff on the sample.",
+      "sample_invocation": "Run my daily chief of staff on the sample.",
+      "download": {
+        "url": "skills/daily-chief-of-staff.zip",
+        "file": "daily-chief-of-staff.zip",
+        "bytes": 42768,
+        "sha256": "778fe3bd502a7de2798358d3325d8ae6fd6868d1d440b44f710b9898f6f8af13"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "Sign off Sam's recovery plan and send it to Olu before the 10:00 Northwind review; it is your commitment and 4 days overdue. Then settle Tuesday's clash: Lin builds Hana's board pre-read first and Malik gets his scenarios at 16:00, still 17 hours before his committee.",
+      "preview_prompt": "Run my daily chief of staff on the sample."
+    },
+    {
+      "id": "SX-EXEC-03",
+      "slug": "investment-decision-advisor",
+      "name": "Investment Decision Advisor",
+      "collection_id": "EXEC",
+      "collection": "Executive & Leadership",
+      "order_in_collection": 3,
+      "description": "Stress-tests an investment proposal or compares options and returns a go, no-go or conditional decision with the evidence behind it.",
+      "business_outcome": "Decision makers get an independent challenge of a proposed investment: assumptions tested, downside quantified, options compared on the same basis and the conditions under which to proceed. Weak cases are caught before approval and strong ones move faster.",
+      "roles": [
+        "Executives",
+        "CFOs",
+        "finance business partners",
+        "investment committee members",
+        "strategy leads"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Executive office",
+        "Finance",
+        "Strategy"
+      ],
+      "keywords": [
+        "investment decision",
+        "capex approval",
+        "go no-go",
+        "business case review",
+        "NPV",
+        "payback",
+        "sensitivity",
+        "options comparison"
+      ],
+      "example_invocations": [
+        "Challenge this capex proposal and tell me whether to approve it",
+        "Compare these two automation options on NPV and risk",
+        "Should we fund the new line or not?"
+      ],
+      "expected_outputs": [
+        "Decision recommendation (go / no-go / conditional)",
+        "assumption challenge table",
+        "NPV, IRR, payback with sensitivity and break-even",
+        "conditions and kill criteria"
+      ],
+      "min_information": [
+        "Proposal or options with cost, benefit and timing figures (typed or pasted)"
+      ],
+      "input_types": [
+        "description",
+        "figures",
+        "documents"
+      ],
+      "availability": "planned",
+      "priority_score": 78,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-EXEC-04",
+      "slug": "strategic-business-review",
+      "name": "Strategic Business Review",
+      "collection_id": "EXEC",
+      "collection": "Executive & Leadership",
+      "order_in_collection": 4,
+      "description": "Builds a monthly or quarterly business review: KPIs against plan, the drivers behind the gaps, risks and the decisions leaders must take.",
+      "business_outcome": "Leadership teams get a review pack that leads with the few gaps that matter, explains why they happened, shows the trend and names the decisions and owners needed. Review meetings spend time on decisions, not on reconciling numbers.",
+      "roles": [
+        "CEOs",
+        "general managers",
+        "chiefs of staff",
+        "strategy and planning leads",
+        "finance business partners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Executive office",
+        "Strategy",
+        "Finance"
+      ],
+      "keywords": [
+        "business review",
+        "MBR",
+        "QBR",
+        "KPI scorecard",
+        "strategy execution",
+        "board pre-read",
+        "initiatives",
+        "decisions"
+      ],
+      "example_invocations": [
+        "Build our quarterly business review from this KPI file",
+        "Which strategic initiatives are off track and why?",
+        "Give me the three things the leadership team needs to decide this month."
+      ],
+      "expected_outputs": [
+        "Scorecard with status",
+        "gap drivers",
+        "initiative progress",
+        "risks",
+        "decisions with owners",
+        "pre-read narrative"
+      ],
+      "min_information": [
+        "KPI actuals and targets for the period (typed, pasted or uploaded)"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-EXEC-05",
+      "slug": "executive-meeting-advisor",
+      "name": "Executive Meeting Advisor",
+      "collection_id": "EXEC",
+      "collection": "Executive & Leadership",
+      "order_in_collection": 5,
+      "description": "Prepares a leader for a high-stakes meeting: objective, positions, likely questions ranked by risk, talk track and the decisions to secure.",
+      "business_outcome": "Leaders walk into board, executive and partner meetings with a clear objective, the questions most likely to come up and strong answers, the commitments outstanding from last time and a decision-forcing agenda. Fewer meetings end without a decision.",
+      "roles": [
+        "Executives",
+        "chiefs of staff",
+        "executive assistants",
+        "corporate development leads"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Executive office"
+      ],
+      "keywords": [
+        "meeting prep",
+        "board meeting",
+        "executive briefing",
+        "talking points",
+        "anticipated questions",
+        "agenda",
+        "stakeholder"
+      ],
+      "example_invocations": [
+        "Prepare me for Thursday's board finance committee",
+        "What will the Woodgrove CEO push back on and how do I answer?",
+        "Get me ready for my meeting with the plant leadership team tomorrow."
+      ],
+      "expected_outputs": [
+        "One-page brief",
+        "decision-forcing agenda",
+        "top questions ranked by likelihood x stakes with answers",
+        "outstanding commitments",
+        "watch-fors"
+      ],
+      "min_information": [
+        "Meeting purpose and attendees (typed) plus any pre-read"
+      ],
+      "input_types": [
+        "description",
+        "documents"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-SALES-01",
+      "slug": "opportunity-strategist",
+      "name": "Opportunity Strategist",
+      "collection_id": "SALES",
+      "collection": "Sales",
+      "order_in_collection": 1,
+      "description": "Diagnoses one deal: health, stall causes, buying-group gaps, competitive position and the next three moves to win or to walk away.",
+      "business_outcome": "Sellers and managers get an evidence-based view of a single opportunity: whether it is really progressing, what is blocking it, who is missing from the conversation and what to do next. Deals that should be rescued get a plan; deals that should be dropped get a clear reason.",
+      "roles": [
+        "Account executives",
+        "sales managers",
+        "solution specialists",
+        "sales leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Sales"
+      ],
+      "keywords": [
+        "deal strategy",
+        "opportunity review",
+        "stalled deal",
+        "buying committee",
+        "competitive",
+        "close plan",
+        "deal health",
+        "next steps"
+      ],
+      "example_invocations": [
+        "Review this opportunity and tell me why it has stalled",
+        "Map the buying group for the Fabrikam deal and show the gaps",
+        "Is the Proseware deal still real and what should I do this week?"
+      ],
+      "expected_outputs": [
+        "Deal verdict",
+        "dated timeline",
+        "ranked stall hypotheses with counter-evidence",
+        "stakeholder map with gaps",
+        "competitive position",
+        "next three moves",
+        "stop conditions"
+      ],
+      "min_information": [
+        "Deal description: stage, value, close date, people involved, recent events"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 90,
+      "version": "0.9.1",
+      "first_run": "Is the Proseware deal still real and what should I do this week? Use the sample.",
+      "sample_invocation": "Is the Proseware deal still real and what should I do this week? Use the sample.",
+      "download": {
+        "url": "skills/opportunity-strategist.zip",
+        "file": "opportunity-strategist.zip",
+        "bytes": 54019,
+        "sha256": "dc609241224809b300fbe4e5d84b12101a1a404a6dcaa1e2d07029907c0b3d93"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "Proseware is still talking — on Fri 8 Jan Tomas said his finance team scored our demo highest — but the deal is stuck behind our security pack, 38 days overdue, and a CFO silent for 42 days. Send Ravi the pack today, then reach Helen through Tomas before the committee pack closes on Fri 15 Jan.",
+      "preview_prompt": "Is the Proseware deal still real and what should I do this week? Use the sample."
+    },
+    {
+      "id": "SX-SALES-02",
+      "slug": "deal-economics",
+      "name": "Deal Economics",
+      "collection_id": "SALES",
+      "collection": "Sales",
+      "order_in_collection": 2,
+      "description": "Models a deal's price, discount, margin and term options so you can see what each concession costs and which structure to propose.",
+      "business_outcome": "Sellers and deal desks see the economics of a deal before they commit: margin by option, the cost of each discount or term change, approval thresholds crossed and a recommended structure. Fewer margin-eroding concessions and faster approvals.",
+      "roles": [
+        "Account executives",
+        "deal desk analysts",
+        "pricing managers",
+        "sales finance"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Sales",
+        "Finance",
+        "Pricing"
+      ],
+      "keywords": [
+        "deal pricing",
+        "discount",
+        "margin",
+        "deal desk",
+        "concession",
+        "payment terms",
+        "multi-year",
+        "approval thresholds"
+      ],
+      "example_invocations": [
+        "Model three pricing options for this renewal",
+        "What does a 12% discount plus net-60 cost us in margin?",
+        "Tell me the best deal structure I can offer without going to the VP."
+      ],
+      "expected_outputs": [
+        "Option comparison (revenue, margin, TCV)",
+        "concession cost table",
+        "approval thresholds crossed",
+        "recommended structure",
+        "give-get list"
+      ],
+      "min_information": [
+        "Products or services, quantities, list prices and the discount or terms on the table"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 84,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-SALES-03",
+      "slug": "account-growth-advisor",
+      "name": "Account Growth Advisor",
+      "collection_id": "SALES",
+      "collection": "Sales",
+      "order_in_collection": 3,
+      "description": "Finds and ranks growth opportunities in an account from signals, usage and white space, and builds the plan and outreach to pursue them.",
+      "business_outcome": "Account teams see where the next revenue is likely to come from in each account, why now, who to engage and what to propose, with renewal and churn risks flagged. A weekly signal brief keeps the plan current without manual research.",
+      "roles": [
+        "Account managers",
+        "key account managers",
+        "customer success managers",
+        "sales leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Sales",
+        "Customer success"
+      ],
+      "keywords": [
+        "account planning",
+        "expansion",
+        "upsell",
+        "cross-sell",
+        "white space",
+        "renewal risk",
+        "account signals",
+        "QBR"
+      ],
+      "example_invocations": [
+        "Find the top expansion opportunities in the Contoso account",
+        "What changed in my key accounts last week?",
+        "Which of my accounts should I focus on this quarter and why?"
+      ],
+      "expected_outputs": [
+        "Ranked opportunity list with why-now and evidence",
+        "white-space map",
+        "renewal and churn risks",
+        "stakeholder plan",
+        "outreach drafts"
+      ],
+      "min_information": [
+        "Account name and what they buy today (typed or pasted)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 70,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-SALES-04",
+      "slug": "customer-meeting-accelerator",
+      "name": "Customer Meeting Accelerator",
+      "collection_id": "SALES",
+      "collection": "Sales",
+      "order_in_collection": 4,
+      "description": "Prepares a customer meeting in minutes: objective, people and roles, open commitments, agenda, questions, objections and the follow-up draft.",
+      "business_outcome": "Sellers arrive at every customer meeting knowing the goal, who matters in the room, what was promised last time, the questions to ask and how to handle likely objections. Preparation time drops and meetings end with a clear next step.",
+      "roles": [
+        "Account executives",
+        "account managers",
+        "solution engineers",
+        "customer success managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Sales",
+        "Customer success"
+      ],
+      "keywords": [
+        "customer meeting",
+        "meeting prep",
+        "call prep",
+        "agenda",
+        "objections",
+        "discovery questions",
+        "follow-up"
+      ],
+      "example_invocations": [
+        "Prep me for my call with Fabrikam at 2 pm",
+        "What objections will Contoso raise about price and how do I answer?",
+        "Get me ready for tomorrow's customer meeting."
+      ],
+      "expected_outputs": [
+        "One-page brief",
+        "participant map with roles",
+        "commitment check",
+        "agenda",
+        "discovery questions",
+        "objection cards",
+        "follow-up draft"
+      ],
+      "min_information": [
+        "Customer, meeting purpose and attendees (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 80,
+      "version": "0.9.1",
+      "first_run": "Prep me for the Contoso meeting using the sample.",
+      "sample_invocation": "Prep me for the Contoso meeting using the sample.",
+      "download": {
+        "url": "skills/customer-meeting-accelerator.zip",
+        "file": "customer-meeting-accelerator.zip",
+        "bytes": 39651,
+        "sha256": "070af118712634ccc41627bafc37d949cf6a9f250d5083ae7a392911c8590085"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "Ask Daniel to book a pilot-scoping workshop with Priya and Tomas before Fri 22 Jan, built around his new test: payback inside 12 months. Open by owning the security pack we promised for Fri 18 Dec, now 25 days overdue and still with legal, because Tomas made it a condition and procurement joins for the first time.",
+      "preview_prompt": "Prep me for the Contoso meeting using the sample."
+    },
+    {
+      "id": "SX-SALES-05",
+      "slug": "strategic-outreach-builder",
+      "name": "Strategic Outreach Builder",
+      "collection_id": "SALES",
+      "collection": "Sales",
+      "order_in_collection": 5,
+      "description": "Builds a signal-based outreach plan for a target list: who to contact, why now, the message for each and a multi-touch sequence with contact checks.",
+      "business_outcome": "Sellers reach the right people with a relevant reason to talk, in a planned sequence, with contact-policy checks applied before anything is drafted. Outreach is targeted and measurable rather than generic.",
+      "roles": [
+        "Account executives",
+        "business development reps",
+        "sales leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Sales",
+        "Business development"
+      ],
+      "keywords": [
+        "outreach",
+        "prospecting",
+        "re-engagement",
+        "email sequence",
+        "personalization",
+        "contact policy",
+        "cadence"
+      ],
+      "example_invocations": [
+        "Build a re-engagement plan for these 20 quiet accounts",
+        "Draft a three-touch sequence for the new CFO at Woodgrove",
+        "Who should I reach out to this week and what should I say?"
+      ],
+      "expected_outputs": [
+        "Prioritized target list with why-now",
+        "message per contact with cited signal",
+        "multi-touch sequence",
+        "skip/hold reasons"
+      ],
+      "min_information": [
+        "Target accounts or contacts and the offer or reason to reach out"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 72,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FIN-01",
+      "slug": "financial-variance-analyst",
+      "name": "Financial Variance Analyst",
+      "collection_id": "FIN",
+      "collection": "Finance",
+      "order_in_collection": 1,
+      "description": "Explains actual vs budget or forecast: ranks material variances, splits them into price, volume, mix and cost drivers, and drafts the commentary.",
+      "business_outcome": "Finance teams produce a variance pack that ties to the ledger, explains each material movement by driver with evidence and owner, and tells leaders what to do about it. Close commentary takes hours instead of days.",
+      "roles": [
+        "FP&A analysts",
+        "finance managers",
+        "controllers",
+        "finance business partners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Finance"
+      ],
+      "keywords": [
+        "variance analysis",
+        "budget vs actual",
+        "P&L bridge",
+        "price volume mix",
+        "commentary",
+        "month-end",
+        "flash"
+      ],
+      "example_invocations": [
+        "Explain this month's variances against budget",
+        "Build a bridge from budget to actual operating profit",
+        "Tell me why we missed margin this month."
+      ],
+      "expected_outputs": [
+        "Materiality-ranked variance table",
+        "driver bridge that ties",
+        "commentary per line",
+        "owners and actions",
+        "forecast implications"
+      ],
+      "min_information": [
+        "Actual and comparison figures by line (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "pilot",
+      "priority_score": 90,
+      "version": "0.9.1",
+      "first_run": "Run Financial Variance Analyst on the sample — explain October vs budget.",
+      "sample_invocation": "Run Financial Variance Analyst on the sample data — explain October vs budget and what it means for the full year.",
+      "download": {
+        "url": "skills/financial-variance-analyst.zip",
+        "file": "financial-variance-analyst.zip",
+        "bytes": 51730,
+        "sha256": "7a76c633e980fc2013903dcca213b68dc3880e551bd462f8e533cc409b08b0cb"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "October operating income was $655.4K, $120.7K (15.6%) below budget. Timing and one-time items net to +$41.4K — mainly the $248.8K marketing campaign moved to November and the $185.4K software true-up — so the underlying gap is −$162.1K a month, driven by the West customer loss, freight rates and Premium material costs, partly offset by price.",
+      "preview_prompt": "Run Financial Variance Analyst on the sample data — explain October vs budget and what it means for the full year."
+    },
+    {
+      "id": "SX-FIN-02",
+      "slug": "business-case-builder",
+      "name": "Business Case Builder",
+      "collection_id": "FIN",
+      "collection": "Finance",
+      "order_in_collection": 2,
+      "description": "Builds an investment or initiative business case: baseline, cost of inaction, benefits, costs, NPV, payback and sensitivity, with every input sourced.",
+      "business_outcome": "Teams produce a business case that a finance reviewer can trust: every number traced to a source or labelled as an assumption, benefits and costs kept separate, returns calculated the same way every time and the key sensitivities shown. Approval cycles shorten because the challenge questions are already answered.",
+      "roles": [
+        "Project leads",
+        "operations and IT managers",
+        "finance business partners",
+        "sellers building customer value cases"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Finance",
+        "Strategy",
+        "Operations",
+        "IT",
+        "Sales"
+      ],
+      "keywords": [
+        "business case",
+        "ROI",
+        "NPV",
+        "payback",
+        "cost of inaction",
+        "investment proposal",
+        "value case",
+        "sensitivity"
+      ],
+      "example_invocations": [
+        "Build a business case for automating invoice processing",
+        "What is the payback on a new warehouse scanner fleet?",
+        "Help me justify the new MES project to finance."
+      ],
+      "expected_outputs": [
+        "Business case narrative",
+        "benefit and cost ledgers",
+        "NPV, IRR, payback",
+        "sensitivity and break-even",
+        "missing-input table",
+        "next steps"
+      ],
+      "min_information": [
+        "The initiative and at least one problem or cost figure (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 84,
+      "version": "0.9.1",
+      "first_run": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
+      "sample_invocation": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
+      "download": {
+        "url": "skills/business-case-builder.zip",
+        "file": "business-case-builder.zip",
+        "bytes": 48635,
+        "sha256": "e53e14b8e841f31cdcdcc9399c16c7e11400e282e6662a54b789313bbc58ca50"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "On hard savings only, changeover automation returns NPV +$84.8K at 10% over 3 years (IRR 29.5%) and pays back in 22.7 months — inside the 24-month hurdle, against the vendor's claimed 7.7 months. 🟠 Submit with conditions: if adoption ramps like the 2025 bag-filler, payback slips to 27.5 months (CFO route), and below 60.8% adoption NPV turns negative — so ask the 20 Jan committee for $220.0K plus $19.4K a year, conditional on a maintenance price and an R1 checkpoint.",
+      "preview_prompt": "Run Business Case Builder on the sample — build the case for automating roaster changeovers."
+    },
+    {
+      "id": "SX-FIN-03",
+      "slug": "cost-optimization-advisor",
+      "name": "Cost Optimization Advisor",
+      "collection_id": "FIN",
+      "collection": "Finance",
+      "order_in_collection": 3,
+      "description": "Finds and sizes cost-reduction levers across a cost base, ranks them by savings, effort and risk, and builds the roadmap to deliver them.",
+      "business_outcome": "Finance and operations leaders get a ranked, sized list of savings levers with ranges, owners, risks and timing, separated into quick wins and structural moves. Cost programmes start from evidence rather than across-the-board cuts.",
+      "roles": [
+        "CFOs",
+        "controllers",
+        "FP&A",
+        "operations leaders",
+        "procurement leads"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Finance",
+        "Operations"
+      ],
+      "keywords": [
+        "cost reduction",
+        "cost optimization",
+        "savings",
+        "opex",
+        "levers",
+        "zero-based",
+        "cost takeout",
+        "roadmap"
+      ],
+      "example_invocations": [
+        "Find savings in this cost center report",
+        "Where can we cut 8% of opex without hurting service?",
+        "Tell me the three biggest cost-saving moves we can make this year."
+      ],
+      "expected_outputs": [
+        "Cost baseline and Pareto",
+        "lever list with savings range, effort, risk, owner",
+        "quick wins vs structural",
+        "savings roadmap",
+        "tracking KPIs"
+      ],
+      "min_information": [
+        "Cost base by category or cost center for a period (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FIN-04",
+      "slug": "forecast-scenario-planner",
+      "name": "Forecast Scenario Planner",
+      "collection_id": "FIN",
+      "collection": "Finance",
+      "order_in_collection": 4,
+      "description": "Builds a driver-based forecast with base, upside and downside scenarios, shows what moves the outcome and what would trigger a change of plan.",
+      "business_outcome": "Finance and planning teams get a forecast they can explain: a baseline from history, scenarios built from named drivers, the range of likely outcomes and the trigger points that should change decisions. Leaders plan for ranges rather than a single number.",
+      "roles": [
+        "FP&A analysts",
+        "finance managers",
+        "demand planners",
+        "business unit leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Finance",
+        "Planning"
+      ],
+      "keywords": [
+        "forecast",
+        "scenarios",
+        "driver-based",
+        "upside",
+        "downside",
+        "sensitivity",
+        "rolling forecast",
+        "what-if"
+      ],
+      "example_invocations": [
+        "Build base, upside and downside cases from this sales history",
+        "What happens to cash if volumes drop 10% and prices rise 3%?",
+        "Give me a forecast range for next quarter and what could break it."
+      ],
+      "expected_outputs": [
+        "Baseline method and fit",
+        "scenario table with driver assumptions",
+        "range and probabilities (optional simulation)",
+        "triggers and leading indicators",
+        "forecast accuracy vs prior"
+      ],
+      "min_information": [
+        "Historical actuals for the measure (pasted or uploaded) and the horizon"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 78,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FIN-05",
+      "slug": "financial-performance-review",
+      "name": "Financial Performance Review",
+      "collection_id": "FIN",
+      "collection": "Finance",
+      "order_in_collection": 5,
+      "description": "Reviews financial performance over time: P&L, margins, cash and working capital trends, ratios against targets and the actions they call for.",
+      "business_outcome": "Finance leaders get a performance review that goes beyond one month's variance: trends, ratio health, cash conversion and the few issues that need action, ready for a leadership or board discussion.",
+      "roles": [
+        "CFOs",
+        "controllers",
+        "finance business partners",
+        "general managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Finance"
+      ],
+      "keywords": [
+        "financial performance",
+        "ratios",
+        "margin trend",
+        "cash conversion",
+        "working capital",
+        "DSO",
+        "DPO",
+        "MBR"
+      ],
+      "example_invocations": [
+        "Review our last 12 months of financial performance",
+        "Is our cash conversion getting worse and why?",
+        "Give me the financial health check for the board pack."
+      ],
+      "expected_outputs": [
+        "Trend scorecard",
+        "ratio table vs target",
+        "cash and working-capital view",
+        "issues ranked by materiality",
+        "actions and owners"
+      ],
+      "min_information": [
+        "Income statement figures for at least two periods (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 78,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-HR-01",
+      "slug": "employee-onboarding-planner",
+      "name": "Employee Onboarding Planner",
+      "collection_id": "HR",
+      "collection": "Human Resources",
+      "order_in_collection": 1,
+      "description": "Plans and tracks onboarding for new hires: role-based tasks with lead times, day-one readiness checks and cohort status with overdue items.",
+      "business_outcome": "HR and hiring managers know, for every new starter, whether access, equipment, training and introductions will be ready on day one and what is late. New hires become productive sooner and fewer start without tools.",
+      "roles": [
+        "HR business partners",
+        "HR coordinators",
+        "hiring managers",
+        "IT service coordinators"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Human resources"
+      ],
+      "keywords": [
+        "onboarding",
+        "new hire",
+        "30-60-90",
+        "day one readiness",
+        "access provisioning",
+        "orientation",
+        "cohort"
+      ],
+      "example_invocations": [
+        "Build an onboarding plan for a new maintenance planner starting 6 January",
+        "Which new starters this month are at risk of not being ready on day one?",
+        "What still needs to happen before Maria starts on Monday?"
+      ],
+      "expected_outputs": [
+        "Role-based plan by week with owners",
+        "lead-time back-schedule",
+        "day-one readiness check",
+        "cohort status with overdue tasks"
+      ],
+      "min_information": [
+        "Role, start date and location (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 66,
+      "version": "0.9.1",
+      "first_run": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?",
+      "sample_invocation": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?",
+      "download": {
+        "url": "skills/employee-onboarding-planner.zip",
+        "file": "employee-onboarding-planner.zip",
+        "bytes": 45868,
+        "sha256": "03b665b3923033596861093cff75861af719ee1dfa37df1bf9c8324ef2cb4059"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "2 of 6 hires are not ready for day one: Elif's laptop was never ordered (latest start Wed 30 Dec, 5 days late) and Ben's background check finishes Thu 14 Jan, 3 days after Ben's Mon 11 Jan start. Order Elif's laptop today, let HR decide Ben's next step under its policy, and ask Noor to name a week-1 cover for Dev — each Needs your OK.",
+      "preview_prompt": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?"
+    },
+    {
+      "id": "SX-HR-02",
+      "slug": "workforce-capacity-planner",
+      "name": "Workforce Capacity Planner",
+      "collection_id": "HR",
+      "collection": "Human Resources",
+      "order_in_collection": 2,
+      "description": "Compares workload demand with people capacity by role, skill and period, shows the gaps and tests hiring, overtime, contractor and cross-training options.",
+      "business_outcome": "Managers and HR see where people capacity will fall short or sit idle, by role and skill, early enough to act, with the cost and lead time of each option. Hiring and overtime decisions are based on numbers rather than escalations.",
+      "roles": [
+        "Workforce planners",
+        "HR business partners",
+        "operations managers",
+        "service managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Human resources",
+        "Operations"
+      ],
+      "keywords": [
+        "workforce planning",
+        "capacity",
+        "headcount",
+        "skills gap",
+        "overtime",
+        "staffing",
+        "hiring plan",
+        "utilization"
+      ],
+      "example_invocations": [
+        "Show where we are short of certified technicians over the next 12 weeks",
+        "Compare hiring two people with overtime for Q1",
+        "Do we have enough people for the spring peak?"
+      ],
+      "expected_outputs": [
+        "Demand vs capacity by role and period",
+        "utilization status",
+        "gap table",
+        "option comparison (cost, lead time, risk)",
+        "recommended mix"
+      ],
+      "min_information": [
+        "Demand by period (hours or volume) and headcount by role (typed or pasted)"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 64,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-HR-03",
+      "slug": "policy-impact-analyst",
+      "name": "Policy Impact Analyst",
+      "collection_id": "HR",
+      "collection": "Human Resources",
+      "order_in_collection": 3,
+      "description": "Analyses a new or changed policy or regulation: who is affected, what must change, gaps against current practice and the implementation plan.",
+      "business_outcome": "HR, compliance and operations teams understand quickly what a policy or regulatory change means for their people and processes, where current practice falls short and what must be done by when. Fewer surprises at the effective date.",
+      "roles": [
+        "HR policy leads",
+        "compliance managers",
+        "HR business partners",
+        "operations managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Human resources",
+        "Compliance",
+        "Legal operations"
+      ],
+      "keywords": [
+        "policy change",
+        "regulatory change",
+        "impact assessment",
+        "gap analysis",
+        "compliance",
+        "implementation plan"
+      ],
+      "example_invocations": [
+        "What does this new overtime policy change for our plant teams?",
+        "Compare the new travel policy with how we work today and list the gaps",
+        "Tell me who is affected by this regulation and what we must do by July."
+      ],
+      "expected_outputs": [
+        "Change summary (old vs new)",
+        "impacted groups",
+        "gap table vs current practice",
+        "implementation actions with dates and owners",
+        "communication draft"
+      ],
+      "min_information": [
+        "The new or changed policy text (pasted or uploaded)"
+      ],
+      "input_types": [
+        "documents"
+      ],
+      "availability": "planned",
+      "priority_score": 66,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-HR-04",
+      "slug": "learning-and-development-planner",
+      "name": "Learning & Development Planner",
+      "collection_id": "HR",
+      "collection": "Human Resources",
+      "order_in_collection": 4,
+      "description": "Turns a skills-gap picture into a prioritized learning plan by role and cohort, with timing, cost and how impact will be measured.",
+      "business_outcome": "L&D and managers invest training budget where the skills gap is largest and most urgent, with a plan by role and cohort and a way to measure whether it worked.",
+      "roles": [
+        "L&D managers",
+        "HR business partners",
+        "team leads"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Human resources",
+        "Learning"
+      ],
+      "keywords": [
+        "learning plan",
+        "training",
+        "skills gap",
+        "development",
+        "curriculum",
+        "reskilling"
+      ],
+      "example_invocations": [
+        "Build a training plan from this skills matrix",
+        "Which skills gaps should we close first on the maintenance team?",
+        "What training should my team do this quarter?"
+      ],
+      "expected_outputs": [
+        "Gap heatmap",
+        "prioritized learning actions",
+        "cohort plan with timing and cost",
+        "measures"
+      ],
+      "min_information": [
+        "Roles and required skills, current proficiency (typed or uploaded)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 52,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-HR-05",
+      "slug": "organizational-change-readiness",
+      "name": "Organizational Change Readiness",
+      "collection_id": "HR",
+      "collection": "Human Resources",
+      "order_in_collection": 5,
+      "description": "Assesses whether groups are ready for a change, scores readiness by group and dimension, names the risks and the actions to close the gaps.",
+      "business_outcome": "Change leaders see which groups are not ready, why (awareness, capability, capacity, sponsorship) and what to do before go-live, with a readiness trend across checkpoints. Changes land with less resistance and fewer reversals.",
+      "roles": [
+        "Change managers",
+        "HR business partners",
+        "program managers",
+        "sponsors"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Human resources",
+        "Transformation",
+        "Program management"
+      ],
+      "keywords": [
+        "change readiness",
+        "change management",
+        "stakeholder impact",
+        "adoption",
+        "resistance",
+        "go-live readiness"
+      ],
+      "example_invocations": [
+        "Assess readiness for the new shift pattern from this survey",
+        "Which teams are least ready for the ERP go-live?",
+        "Are we ready to launch the reorganisation next month?"
+      ],
+      "expected_outputs": [
+        "Readiness score by group and dimension",
+        "heatmap",
+        "top risks",
+        "interventions with owners",
+        "go/hold recommendation",
+        "trend vs last checkpoint"
+      ],
+      "min_information": [
+        "The change and affected groups (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 68,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-OPS-01",
+      "slug": "operational-control-tower",
+      "name": "Operational Control Tower",
+      "collection_id": "OPS",
+      "collection": "Operations",
+      "order_in_collection": 1,
+      "description": "Shows what is off track today and what will go off track in the next 24-72 hours, why, and which interventions protect the most commitments.",
+      "business_outcome": "Operations leaders start each day with a ranked view of at-risk orders, shipments, work orders or tickets, the few causes behind most of the risk and the interventions that protect the most customer commitments and value, with clear escalations and a stand-up brief.",
+      "roles": [
+        "Plant, DC and site managers",
+        "supply-chain and logistics control-tower teams",
+        "service-operations managers",
+        "COO staff"
+      ],
+      "industries": [
+        "Cross-industry",
+        "Manufacturing",
+        "Distribution",
+        "Logistics",
+        "Field service"
+      ],
+      "functions": [
+        "Operations",
+        "Supply chain"
+      ],
+      "keywords": [
+        "control tower",
+        "at-risk orders",
+        "exceptions",
+        "OTIF",
+        "daily ops",
+        "escalation",
+        "stand-up",
+        "recovery"
+      ],
+      "example_invocations": [
+        "Run the control tower on today's export",
+        "Which orders are at risk this week and why?",
+        "What needs my attention in operations today?"
+      ],
+      "expected_outputs": [
+        "Risk-ranked exceptions",
+        "cause clusters (Pareto)",
+        "interventions with value protected",
+        "escalations",
+        "stand-up brief",
+        "change since yesterday"
+      ],
+      "min_information": [
+        "Open work items with due dates and status (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "pilot",
+      "priority_score": 96,
+      "version": "0.9.1",
+      "first_run": "Run the control tower on the sample — what needs my attention in the next 72 hours?",
+      "sample_invocation": "Run the operational control tower on the sample data — what needs my attention in the next 72 hours?",
+      "download": {
+        "url": "skills/operational-control-tower.zip",
+        "file": "operational-control-tower.zip",
+        "bytes": 54388,
+        "sha256": "5f94832031c329e1cf928f6f077703862903a07585da9190ef9e39b2c406721b"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "$858.5K across 70 orders (14 Tier A) is past due or will miss its promise in the next 72 h; Line 3's bearing failure ($409.9K) and Contoso Express's missed pickups at DC East ($184.6K) are 69.2% of it. Approve two moves by 10:00 — Line 3's AX-100 work to Lines 1–2 and Northwind Freight's extra trucks — to put $217.6K back on time; quality rules on lot 4471 (7 orders, $95.8K) at 10:00.",
+      "preview_prompt": "Run the operational control tower on the sample data — what needs my attention in the next 72 hours?"
+    },
+    {
+      "id": "SX-OPS-02",
+      "slug": "process-improvement-advisor",
+      "name": "Process Improvement Advisor",
+      "collection_id": "OPS",
+      "collection": "Operations",
+      "order_in_collection": 2,
+      "description": "Maps a process from notes or data, finds the waste, bottlenecks and failure points, and ranks improvements by impact and effort with a future-state design.",
+      "business_outcome": "Process owners get a fact-based diagnosis of where time and cost are lost, the root constraints, a ranked improvement backlog with expected impact and a future-state process with controls and owners. Improvement work starts on the changes that matter.",
+      "roles": [
+        "Process owners",
+        "operations managers",
+        "continuous-improvement leads",
+        "shared-services managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Operations",
+        "Shared services",
+        "Quality"
+      ],
+      "keywords": [
+        "process improvement",
+        "lean",
+        "waste",
+        "bottleneck",
+        "cycle time",
+        "value stream",
+        "SOP",
+        "future state"
+      ],
+      "example_invocations": [
+        "Find the waste in our order-to-ship process from these notes",
+        "Where is the bottleneck in this ticket data?",
+        "How do we cut invoice approval time in half?"
+      ],
+      "expected_outputs": [
+        "Current-state map with handoffs",
+        "waste and failure-point table",
+        "cycle-time and value-add analysis",
+        "ranked improvement backlog (impact, effort, risk)",
+        "future-state design",
+        "RACI and controls"
+      ],
+      "min_information": [
+        "Process description or workshop notes (pasted), or the sample"
+      ],
+      "input_types": [
+        "description",
+        "notes"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 78,
+      "version": "0.9.1",
+      "first_run": "Run the process improvement advisor on the sample — where are we losing time in returns?",
+      "sample_invocation": "Run the process improvement advisor on the sample — where are we losing time in returns and what should we fix first?",
+      "download": {
+        "url": "skills/process-improvement-advisor.zip",
+        "file": "process-improvement-advisor.zip",
+        "bytes": 51854,
+        "sha256": "70e85dd2c4660beb888fd273a3c5c51d0bcbeab4c6894698c08ac53ff3cfa12d"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "A refund takes a median 17.1 days from request and 10.2 days after the item arrives — not the 3 days the team believes — and the largest block (41.9%) is waiting for the twice-weekly refund approval, where 17 refunds sit now. Approve refunds daily first (−6.4 days per case); with portal RMA checks and the hold-shelf loop closed, median lead time halves to about 8.5 days (Scenario).",
+      "preview_prompt": "Run the process improvement advisor on the sample — where are we losing time in returns and what should we fix first?"
+    },
+    {
+      "id": "SX-OPS-03",
+      "slug": "root-cause-investigator",
+      "name": "Root Cause Investigator",
+      "collection_id": "OPS",
+      "collection": "Operations",
+      "order_in_collection": 3,
+      "description": "Investigates a recurring problem or incident: stratifies the data, tests cause hypotheses against evidence and separates root cause from contributing factors.",
+      "business_outcome": "Teams reach a defensible root cause faster, with the evidence chain, the hypotheses ruled out and corrective and preventive actions ordered by what actually fixes the problem. Recurrence drops because fixes target causes rather than symptoms.",
+      "roles": [
+        "Operations managers",
+        "quality engineers",
+        "service leads",
+        "reliability engineers",
+        "problem managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Operations",
+        "Quality",
+        "Service",
+        "IT"
+      ],
+      "keywords": [
+        "root cause",
+        "RCA",
+        "5 whys",
+        "fishbone",
+        "incident",
+        "recurring problem",
+        "corrective action",
+        "CAPA"
+      ],
+      "example_invocations": [
+        "Find the root cause of the late deliveries in this log",
+        "Why do these service tickets keep reopening?",
+        "Tell me what is really causing the missed shipments."
+      ],
+      "expected_outputs": [
+        "Problem statement",
+        "stratification and Pareto",
+        "hypothesis table (supported, refuted, untested)",
+        "root cause vs contributing factors",
+        "corrective and preventive actions",
+        "verification plan"
+      ],
+      "min_information": [
+        "Problem statement and what was observed (typed), or the sample"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 84,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-OPS-04",
+      "slug": "capacity-and-resource-planner",
+      "name": "Capacity & Resource Planner",
+      "collection_id": "OPS",
+      "collection": "Operations",
+      "order_in_collection": 4,
+      "description": "Balances demand against capacity for lines, teams, docks or equipment by period, flags overloads and tests options to close the gap.",
+      "business_outcome": "Planners see where capacity will be overloaded or idle in the coming weeks, which constraint binds, and the cost and feasibility of options such as overtime, shifts, outsourcing or re-sequencing, before service suffers.",
+      "roles": [
+        "Production planners",
+        "operations managers",
+        "DC managers",
+        "service planners"
+      ],
+      "industries": [
+        "Cross-industry",
+        "Manufacturing",
+        "Distribution",
+        "Field service"
+      ],
+      "functions": [
+        "Operations",
+        "Planning"
+      ],
+      "keywords": [
+        "capacity planning",
+        "resource planning",
+        "load vs capacity",
+        "bottleneck",
+        "utilization",
+        "overtime",
+        "scheduling"
+      ],
+      "example_invocations": [
+        "Compare next month's demand with line capacity",
+        "Where will we be overloaded in the next eight weeks?",
+        "Do we need a second shift in March?"
+      ],
+      "expected_outputs": [
+        "Load vs capacity by resource and period",
+        "overload and idle flags",
+        "binding constraint",
+        "option comparison",
+        "recommended plan"
+      ],
+      "min_information": [
+        "Demand by period and resource capacity (typed or pasted)"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-OPS-05",
+      "slug": "operational-performance-review",
+      "name": "Operational Performance Review",
+      "collection_id": "OPS",
+      "collection": "Operations",
+      "order_in_collection": 5,
+      "description": "Runs the weekly or monthly operations review: KPIs vs target, trends, the drivers of misses, what changed and the actions and owners.",
+      "business_outcome": "Operations leaders get a consistent review that shows which KPIs are off target, why, what changed since last period and which actions are overdue, so the review meeting is about decisions and follow-through.",
+      "roles": [
+        "Operations directors",
+        "plant and DC managers",
+        "service-operations managers",
+        "continuous-improvement leads"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Operations"
+      ],
+      "keywords": [
+        "operations review",
+        "KPI",
+        "OTIF",
+        "productivity",
+        "weekly review",
+        "scorecard",
+        "action tracking"
+      ],
+      "example_invocations": [
+        "Run our weekly operations review from this KPI file",
+        "Which KPIs got worse this month and why?",
+        "Give me the three things to fix in operations this week."
+      ],
+      "expected_outputs": [
+        "Scorecard with status and trend",
+        "driver explanation for misses",
+        "change since last period (new, resolved, worse)",
+        "action tracker",
+        "decisions"
+      ],
+      "min_information": [
+        "KPI actuals and targets for two or more periods (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 84,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-IT-01",
+      "slug": "it-incident-commander",
+      "name": "IT Incident Commander",
+      "collection_id": "IT",
+      "collection": "IT",
+      "order_in_collection": 1,
+      "description": "Runs the command side of a major IT incident: impact and severity, timeline, roles, decision log, stakeholder updates on a cadence and the post-incident review.",
+      "business_outcome": "Incident leads keep a major incident under control: severity and business impact assessed consistently, a clean timeline and decision log, updates drafted for each audience on schedule, and a post-incident review with root cause and actions ready when service is restored.",
+      "roles": [
+        "Incident managers",
+        "IT operations leads",
+        "service desk managers",
+        "CIO staff"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "IT operations",
+        "Service management"
+      ],
+      "keywords": [
+        "major incident",
+        "incident command",
+        "severity",
+        "outage",
+        "status update",
+        "timeline",
+        "post-incident review",
+        "war room"
+      ],
+      "example_invocations": [
+        "Run incident command for this outage from the bridge notes",
+        "Draft the 30-minute executive update for the payment outage",
+        "Tell me what we know, what we don't and what to decide next on this outage."
+      ],
+      "expected_outputs": [
+        "Severity and impact assessment",
+        "timeline",
+        "hypotheses and decision log",
+        "role assignments",
+        "audience-specific updates",
+        "post-incident review draft"
+      ],
+      "min_information": [
+        "What is failing, since when and who is affected (typed or pasted)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 80,
+      "version": "0.9.1",
+      "first_run": "Run incident command on the sample.",
+      "sample_invocation": "Run incident command on the sample.",
+      "download": {
+        "url": "skills/it-incident-commander.zip",
+        "file": "it-incident-commander.zip",
+        "bytes": 54581,
+        "sha256": "3a7477abde26b1615947227d361e45a7b8d2ed933b95f13b4c98fa1f97deb195"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "Proposed: approve the rollback of CHG-4471 to v2.13.2 now — it completed at 09:05 UTC, 40 min before the first alert, it explains the us-west-only pool exhaustion, and the tested 15-minute rollback is staged. Raise it to Sev1, send the three overdue updates, and give the CHG-4473 hold an owner before it starts at 11:00 UTC.",
+      "preview_prompt": "Run incident command on the sample."
+    },
+    {
+      "id": "SX-IT-02",
+      "slug": "technology-decision-advisor",
+      "name": "Technology Decision Advisor",
+      "collection_id": "IT",
+      "collection": "IT",
+      "order_in_collection": 2,
+      "description": "Compares technology options against weighted requirements, total cost and risk, and recommends one with the conditions and trade-offs made explicit.",
+      "business_outcome": "IT and business leaders make technology choices they can defend: requirements weighted before vendors are scored, total cost over the life of the decision, risks and reversibility, and a clear recommendation with what would change it.",
+      "roles": [
+        "CIOs",
+        "enterprise architects",
+        "IT managers",
+        "product owners",
+        "procurement partners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "IT",
+        "Architecture",
+        "Procurement"
+      ],
+      "keywords": [
+        "technology selection",
+        "vendor comparison",
+        "build vs buy",
+        "TCO",
+        "requirements",
+        "architecture decision",
+        "evaluation matrix"
+      ],
+      "example_invocations": [
+        "Compare these three WMS options against our requirements",
+        "Build or buy for our quoting tool?",
+        "Which platform should we choose and what is the risk if we are wrong?"
+      ],
+      "expected_outputs": [
+        "Weighted criteria",
+        "option scores with evidence",
+        "TCO comparison",
+        "risk and reversibility",
+        "weight-sensitivity check",
+        "recommendation and conditions"
+      ],
+      "min_information": [
+        "Options and the decision criteria (typed)"
+      ],
+      "input_types": [
+        "description",
+        "documents"
+      ],
+      "availability": "planned",
+      "priority_score": 72,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-IT-03",
+      "slug": "ai-governance-advisor",
+      "name": "AI Governance Advisor",
+      "collection_id": "IT",
+      "collection": "IT",
+      "order_in_collection": 3,
+      "description": "Assesses an AI use case before approval: risk tier, data sensitivity, human oversight, harms and controls, and gives an approve, conditions or stop call.",
+      "business_outcome": "IT, risk and business owners review AI use cases consistently: each one gets a risk tier, the controls it needs, the residual risk and a clear recommendation, with an intake queue that does not stall innovation.",
+      "roles": [
+        "AI governance leads",
+        "CISOs and security architects",
+        "risk and compliance managers",
+        "IT leaders"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "IT",
+        "Risk",
+        "Compliance"
+      ],
+      "keywords": [
+        "AI governance",
+        "responsible AI",
+        "risk assessment",
+        "AI use case",
+        "controls",
+        "data protection",
+        "human oversight",
+        "approval"
+      ],
+      "example_invocations": [
+        "Assess this AI use case for approval",
+        "What controls does an agent that drafts customer emails need?",
+        "Is this AI idea safe to approve and under what conditions?"
+      ],
+      "expected_outputs": [
+        "Risk tier with reasons",
+        "data and action-authority assessment",
+        "harm scenarios",
+        "required controls",
+        "residual risk",
+        "recommendation",
+        "queue view"
+      ],
+      "min_information": [
+        "Use case description: purpose, users, data used, actions the AI can take (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 78,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-IT-04",
+      "slug": "it-investment-prioritizer",
+      "name": "IT Investment Prioritizer",
+      "collection_id": "IT",
+      "collection": "IT",
+      "order_in_collection": 4,
+      "description": "Ranks a portfolio of IT projects and demands by value, risk, cost and dependencies within budget and capacity limits, and shows what to fund, defer or stop.",
+      "business_outcome": "IT leaders and business partners agree a funded portfolio based on transparent scoring, budget and team capacity, and dependencies, with a clear list of what is deferred or stopped and why.",
+      "roles": [
+        "CIOs",
+        "IT portfolio managers",
+        "PMO leads",
+        "business relationship managers",
+        "finance partners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "IT",
+        "PMO",
+        "Finance"
+      ],
+      "keywords": [
+        "IT portfolio",
+        "project prioritization",
+        "demand management",
+        "budget",
+        "capacity",
+        "scoring",
+        "roadmap"
+      ],
+      "example_invocations": [
+        "Rank these 25 IT requests within a 4 million budget",
+        "Which projects should we stop to fund the ERP upgrade?",
+        "What should IT fund next year?"
+      ],
+      "expected_outputs": [
+        "Scored and ranked portfolio",
+        "funded/deferred/stop lines within budget and capacity",
+        "dependency checks",
+        "scenario comparison"
+      ],
+      "min_information": [
+        "List of projects with estimated cost and benefit or value (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 68,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-IT-05",
+      "slug": "technology-change-readiness",
+      "name": "Technology Change Readiness",
+      "collection_id": "IT",
+      "collection": "IT",
+      "order_in_collection": 5,
+      "description": "Checks whether a system change or rollout is ready to go live: people, process, technical and support readiness, with a go, hold or conditional call.",
+      "business_outcome": "Release and rollout leads make go-live decisions on evidence: readiness scored across users, training, data, testing, cutover and support, open risks with owners, and a trend across checkpoints so problems surface weeks before cutover.",
+      "roles": [
+        "Program managers",
+        "release managers",
+        "change managers",
+        "IT service owners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "IT",
+        "Program management",
+        "Change management"
+      ],
+      "keywords": [
+        "go-live readiness",
+        "cutover",
+        "release readiness",
+        "rollout",
+        "adoption",
+        "training",
+        "hypercare"
+      ],
+      "example_invocations": [
+        "Are we ready for the CRM go-live on the 12th?",
+        "Score readiness for the new MES rollout from these trackers",
+        "Should we go live next week or hold?"
+      ],
+      "expected_outputs": [
+        "Readiness score by dimension and group",
+        "go/hold/conditional recommendation",
+        "blocking criteria",
+        "risk and action list",
+        "trend vs last checkpoint"
+      ],
+      "min_information": [
+        "The change, go-live date and readiness status by area (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRONT-01",
+      "slug": "shift-handover",
+      "name": "Shift Handover",
+      "collection_id": "FRONT",
+      "collection": "Frontline",
+      "order_in_collection": 1,
+      "description": "Turns shift notes and logs into a structured handover: safety, quality and equipment status, open issues carried over and the next shift's priorities.",
+      "business_outcome": "Incoming shifts start with a complete, consistent handover: what happened, what is still open, what is unsafe or on hold and what must happen first, so issues are not lost between shifts.",
+      "roles": [
+        "Shift supervisors",
+        "team leads",
+        "control-room operators",
+        "maintenance leads"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Distribution",
+        "Utilities",
+        "Healthcare operations",
+        "Hospitality"
+      ],
+      "functions": [
+        "Operations",
+        "Frontline"
+      ],
+      "keywords": [
+        "shift handover",
+        "shift report",
+        "handoff",
+        "open issues",
+        "equipment status",
+        "safety",
+        "carry-over"
+      ],
+      "example_invocations": [
+        "Write the handover from tonight's shift notes",
+        "What is still open from the last three shifts?",
+        "Give me the handover for the morning shift."
+      ],
+      "expected_outputs": [
+        "Structured handover (safety, quality, equipment, people, production)",
+        "carried-over items with age",
+        "priorities for next shift",
+        "escalations"
+      ],
+      "min_information": [
+        "Shift notes or log entries (pasted), or the sample"
+      ],
+      "input_types": [
+        "notes"
+      ],
+      "availability": "planned",
+      "priority_score": 76,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRONT-02",
+      "slug": "work-instruction-assistant",
+      "name": "Work Instruction Assistant",
+      "collection_id": "FRONT",
+      "collection": "Frontline",
+      "order_in_collection": 2,
+      "description": "Turns SOPs and manuals into clear step-by-step work instructions, checks them for missing safety and quality steps, and answers how-to questions with citations.",
+      "business_outcome": "Frontline teams get instructions they can follow first time: steps in order, tools, PPE, critical-to-quality checks and the source revision cited, and gaps in the source procedure are flagged to the owner.",
+      "roles": [
+        "Process engineers",
+        "supervisors",
+        "technicians",
+        "trainers",
+        "quality technicians"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Maintenance",
+        "Field service",
+        "Retail operations"
+      ],
+      "functions": [
+        "Operations",
+        "Quality",
+        "Training"
+      ],
+      "keywords": [
+        "work instructions",
+        "SOP",
+        "standard work",
+        "how-to",
+        "one-point lesson",
+        "procedure",
+        "PPE",
+        "changeover"
+      ],
+      "example_invocations": [
+        "Turn this SOP into a one-page work instruction",
+        "What are the steps for a line 3 changeover according to the manual?",
+        "How do I reset the labeller safely?"
+      ],
+      "expected_outputs": [
+        "Step-by-step instruction with checks and PPE",
+        "gap list (missing safety, quality or tool steps",
+        "ambiguous steps)",
+        "cited answers to questions",
+        "revision notes"
+      ],
+      "min_information": [
+        "The SOP, manual extract or procedure notes (pasted or uploaded)"
+      ],
+      "input_types": [
+        "notes",
+        "documents"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRONT-03",
+      "slug": "quality-issue-investigator",
+      "name": "Quality Issue Investigator",
+      "collection_id": "FRONT",
+      "collection": "Frontline",
+      "order_in_collection": 3,
+      "description": "At the point a quality problem is found: captures the facts, sets containment, checks for repeat issues and decides who to escalate to and how fast.",
+      "business_outcome": "Supervisors and quality technicians respond to a quality issue in minutes: the right facts captured, suspect product contained, repeat issues spotted and the escalation made to the right owner, so problems do not spread to the next shift or the customer.",
+      "roles": [
+        "Shift supervisors",
+        "quality technicians",
+        "line leads"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Food and beverage",
+        "Distribution"
+      ],
+      "functions": [
+        "Quality",
+        "Operations",
+        "Frontline"
+      ],
+      "keywords": [
+        "quality issue",
+        "defect",
+        "containment",
+        "escalation",
+        "nonconformance",
+        "hold",
+        "first response"
+      ],
+      "example_invocations": [
+        "We found cracked housings on line 2 - help me contain and escalate",
+        "Has this defect happened before this month?",
+        "What should I do right now about this quality issue?"
+      ],
+      "expected_outputs": [
+        "Fact capture (what, where, when, how many)",
+        "containment actions",
+        "repeat-issue check",
+        "severity and escalation route",
+        "first hypotheses to test"
+      ],
+      "min_information": [
+        "What was found, where and how many (typed or a photo description)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 80,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRONT-04",
+      "slug": "daily-operations-brief",
+      "name": "Daily Operations Brief",
+      "collection_id": "FRONT",
+      "collection": "Frontline",
+      "order_in_collection": 4,
+      "description": "Prepares the daily tier meeting brief: yesterday's safety, quality, delivery and cost results against target, today's risks and the actions due.",
+      "business_outcome": "Site and team leads run a short, consistent daily meeting: results against target in one view, the issues that need help, overdue actions and today's priorities, so problems are escalated the same day.",
+      "roles": [
+        "Site managers",
+        "area managers",
+        "team leads",
+        "shift supervisors"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Distribution",
+        "Retail operations",
+        "Field service"
+      ],
+      "functions": [
+        "Operations",
+        "Frontline"
+      ],
+      "keywords": [
+        "daily brief",
+        "tier meeting",
+        "SQDC",
+        "huddle",
+        "daily management",
+        "KPI board",
+        "stand-up"
+      ],
+      "example_invocations": [
+        "Prepare today's tier 2 meeting brief",
+        "What were yesterday's safety, quality and delivery results?",
+        "Give me the daily brief for the warehouse."
+      ],
+      "expected_outputs": [
+        "SQDC board (status and trend)",
+        "issues needing help",
+        "overdue actions",
+        "today's priorities",
+        "escalations"
+      ],
+      "min_information": [
+        "Yesterday's KPI results and targets (typed or pasted), or the sample"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 86,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRONT-05",
+      "slug": "safety-observation-and-escalation",
+      "name": "Safety Observation & Escalation",
+      "collection_id": "FRONT",
+      "collection": "Frontline",
+      "order_in_collection": 5,
+      "description": "Classifies safety observations and near misses by potential severity, routes urgent ones for escalation and shows leading-indicator trends.",
+      "business_outcome": "Safety teams and supervisors make sure every observation is classified the same way, high-potential items are escalated the same day and recurring hazards are visible early in leading indicators, so action happens before an injury.",
+      "roles": [
+        "EHS managers",
+        "safety coordinators",
+        "supervisors",
+        "site managers"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Construction",
+        "Distribution",
+        "Utilities"
+      ],
+      "functions": [
+        "EHS",
+        "Operations"
+      ],
+      "keywords": [
+        "safety observation",
+        "near miss",
+        "hazard",
+        "escalation",
+        "leading indicators",
+        "EHS",
+        "unsafe condition"
+      ],
+      "example_invocations": [
+        "Classify this week's safety observations and flag what needs escalation",
+        "Which hazards keep coming up in area B?",
+        "Is this near miss serious enough to escalate today?"
+      ],
+      "expected_outputs": [
+        "Classification (act/condition, potential severity)",
+        "escalation list with route and timing",
+        "trend and hotspot view",
+        "corrective action proposals",
+        "draft alert"
+      ],
+      "min_information": [
+        "Observation descriptions (pasted), or the sample"
+      ],
+      "input_types": [
+        "notes"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 86,
+      "version": "0.9.1",
+      "first_run": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?",
+      "sample_invocation": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?",
+      "download": {
+        "url": "skills/safety-observation-and-escalation.zip",
+        "file": "safety-observation-and-escalation.zip",
+        "bytes": 51968,
+        "sha256": "72c21e2f1cc24be818c72f131c5d8534a69102ad94dee9383e1d6a16e484830d"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "Three items need same-shift escalation, led by OBS-4216, a press near miss logged Low that has serious-injury potential (P1), and forklift–pedestrian observations at Aisle 7 on 2nd shift are rising (2 → 4 a week) while their barrier is 14 days overdue. The EHS manager and the Production area manager act first on OBS-4216, and we are asking the warehouse area manager for a firm barrier date before tonight's 2nd shift (Needs your OK).",
+      "preview_prompt": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?"
+    },
+    {
+      "id": "SX-PROC-01",
+      "slug": "supplier-negotiation-advisor",
+      "name": "Supplier Negotiation Advisor",
+      "collection_id": "PROC",
+      "collection": "Procurement",
+      "order_in_collection": 1,
+      "description": "Prepares a supplier negotiation: should-cost and price history, walk-away and target, the trade packages to offer and a script for the conversation.",
+      "business_outcome": "Buyers go into negotiations with a fact base, a clear target and walk-away, priced trade-offs and a plan for the supplier's likely arguments, so outcomes improve and concessions are deliberate.",
+      "roles": [
+        "Buyers",
+        "category managers",
+        "procurement leads",
+        "commodity managers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Procurement"
+      ],
+      "keywords": [
+        "negotiation",
+        "supplier price increase",
+        "should-cost",
+        "BATNA",
+        "target price",
+        "concessions",
+        "trade-offs",
+        "renewal"
+      ],
+      "example_invocations": [
+        "Prepare me to negotiate this 9% price increase",
+        "Build trade packages for the packaging supplier renewal",
+        "How should I handle tomorrow's call with the resin supplier?"
+      ],
+      "expected_outputs": [
+        "Fact base",
+        "should-cost vs quote",
+        "walk-away, target and opening",
+        "priced trade packages",
+        "supplier argument and response cards",
+        "script",
+        "approval thresholds"
+      ],
+      "min_information": [
+        "Supplier, item and the price or terms on the table (typed)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 84,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-PROC-02",
+      "slug": "supplier-risk-review",
+      "name": "Supplier Risk Review",
+      "collection_id": "PROC",
+      "collection": "Procurement",
+      "order_in_collection": 2,
+      "description": "Rates supplier risk across delivery, quality, financial, concentration, geographic and contract factors, and sets mitigation and monitoring.",
+      "business_outcome": "Procurement and supply-chain teams know which suppliers could disrupt supply or cost, why, and what to do about it, with a risk register that is refreshed on a cadence instead of after a failure.",
+      "roles": [
+        "Category managers",
+        "supplier quality engineers",
+        "supply-chain risk managers",
+        "buyers"
+      ],
+      "industries": [
+        "Cross-industry",
+        "Manufacturing"
+      ],
+      "functions": [
+        "Procurement",
+        "Supply chain",
+        "Risk"
+      ],
+      "keywords": [
+        "supplier risk",
+        "supply risk",
+        "single source",
+        "supplier scorecard",
+        "disruption",
+        "resilience",
+        "risk register"
+      ],
+      "example_invocations": [
+        "Rate the risk of our top 30 suppliers from this scorecard",
+        "Which single-source suppliers should worry us most?",
+        "Are any of our key suppliers in trouble?"
+      ],
+      "expected_outputs": [
+        "Risk score by factor",
+        "risk tiers",
+        "concentration and single-source view",
+        "mitigation plan",
+        "watchlist",
+        "change since last review"
+      ],
+      "min_information": [
+        "Supplier list with spend and the parts or services they supply (pasted or uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 70,
+      "version": null,
+      "download": null,
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-PROC-03",
+      "slug": "quote-comparison",
+      "name": "Quote Comparison",
+      "collection_id": "PROC",
+      "collection": "Procurement",
+      "order_in_collection": 3,
+      "description": "Levels supplier quotes line by line: normalizes units, scope and terms, finds gaps and exceptions, and shows the true like-for-like total.",
+      "business_outcome": "Buyers compare quotes on a like-for-like basis in minutes: missing items, hidden charges, different units and terms all surfaced, with clarification questions ready for suppliers, so awards are based on true cost.",
+      "roles": [
+        "Buyers",
+        "category managers",
+        "project engineers",
+        "estimators"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Procurement"
+      ],
+      "keywords": [
+        "quote comparison",
+        "bid leveling",
+        "RFQ",
+        "tender evaluation",
+        "normalization",
+        "landed cost",
+        "clarifications"
+      ],
+      "example_invocations": [
+        "Level these three quotes for the conveyor upgrade",
+        "Which supplier is really cheapest once freight and terms are included?",
+        "Compare these quotes and tell me what's missing."
+      ],
+      "expected_outputs": [
+        "Normalized line-by-line comparison",
+        "scope gaps and exceptions",
+        "like-for-like total and landed cost",
+        "clarification questions per supplier",
+        "recommendation inputs"
+      ],
+      "min_information": [
+        "Two or more quotes (pasted text or uploaded files)"
+      ],
+      "input_types": [
+        "documents"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 88,
+      "version": "0.9.1",
+      "first_run": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier.",
+      "sample_invocation": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier.",
+      "download": {
+        "url": "skills/quote-comparison.zip",
+        "file": "quote-comparison.zip",
+        "bytes": 53248,
+        "sha256": "86b1bf513a1940b78ee87ed4e9dad9a77b10029e979f27fb180b9b79683f917d"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🟠 Recommend Contoso with conditions at USD 361.6K–368.6K over 5 years — Proseware's cheapest headline (USD 262.5K) loses once its excluded installation, ex-works freight, second-year warranty and higher running costs are added. Before award, Contoso must extend its quote (it expires Wed 10 Feb, two days before the decision) and confirm the UL 508A panel; Fabrikam is the fallback if it can meet the need date — Needs your OK.",
+      "preview_prompt": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier."
+    },
+    {
+      "id": "SX-PROC-04",
+      "slug": "spend-opportunity-analyzer",
+      "name": "Spend Opportunity Analyzer",
+      "collection_id": "PROC",
+      "collection": "Procurement",
+      "order_in_collection": 4,
+      "description": "Analyses a spend export to find savings: supplier fragmentation, price variance, off-contract and tail spend, sized and ranked by ease.",
+      "business_outcome": "Procurement teams get a sized pipeline of sourcing opportunities from their own spend data, with the evidence behind each and the order to pursue them, so savings targets rest on facts.",
+      "roles": [
+        "CPOs",
+        "category managers",
+        "procurement analysts",
+        "finance partners"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Procurement",
+        "Finance"
+      ],
+      "keywords": [
+        "spend analysis",
+        "spend cube",
+        "tail spend",
+        "price variance",
+        "off-contract",
+        "supplier consolidation",
+        "savings pipeline"
+      ],
+      "example_invocations": [
+        "Find savings opportunities in this 12-month spend file",
+        "Where are we paying different prices for the same item?",
+        "Where could we save the most on spend next year?"
+      ],
+      "expected_outputs": [
+        "Spend Pareto by category and supplier",
+        "fragmentation and tail view",
+        "price-variance findings",
+        "off-contract spend",
+        "sized and ranked opportunity list"
+      ],
+      "min_information": [
+        "Spend or invoice lines with supplier, category and amount (uploaded)"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "planned",
+      "priority_score": 74,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-PROC-05",
+      "slug": "sourcing-decision-advisor",
+      "name": "Sourcing Decision Advisor",
+      "collection_id": "PROC",
+      "collection": "Procurement",
+      "order_in_collection": 5,
+      "description": "Recommends a supplier award: hard requirements first, then weighted cost, quality, delivery and risk, total cost of ownership and single vs dual source.",
+      "business_outcome": "Sourcing teams make award decisions that hold up to challenge: requirements screened first, suppliers scored on agreed weights, total cost and risk compared and the award split justified.",
+      "roles": [
+        "Category managers",
+        "sourcing leads",
+        "buyers",
+        "supplier quality engineers"
+      ],
+      "industries": [
+        "Cross-industry"
+      ],
+      "functions": [
+        "Procurement"
+      ],
+      "keywords": [
+        "supplier selection",
+        "sourcing decision",
+        "award",
+        "TCO",
+        "weighted scoring",
+        "dual sourcing",
+        "RFQ evaluation"
+      ],
+      "example_invocations": [
+        "Recommend which supplier to award the bracket business to",
+        "Should we dual-source this part and in what split?",
+        "Which supplier should we pick?"
+      ],
+      "expected_outputs": [
+        "Requirement screen",
+        "weighted scores with evidence",
+        "TCO",
+        "risk comparison",
+        "weight-sensitivity check",
+        "award recommendation and split",
+        "conditions"
+      ],
+      "min_information": [
+        "Candidate suppliers and decision criteria with some evidence (typed or pasted)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "planned",
+      "priority_score": 78,
+      "version": null,
+      "download": null,
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": null,
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRT-01",
+      "slug": "profitable-load-prioritization",
+      "name": "Profitable Load Prioritization",
+      "collection_id": "FRT",
+      "collection": "Freight Brokerage & 3PL",
+      "order_in_collection": 1,
+      "description": "Ranks open loads and lanes by expected gross profit, service risk and capacity, so the team covers the loads that matter most first.",
+      "business_outcome": "Brokerage teams cover the right loads first: open loads ranked by expected margin, pickup urgency, customer priority and carrier capacity, with the few lanes to push today and the loads at risk of failing service.",
+      "roles": [
+        "Carrier sales reps",
+        "customer reps",
+        "operations managers",
+        "branch managers"
+      ],
+      "industries": [
+        "Freight brokerage",
+        "3PL",
+        "Logistics"
+      ],
+      "functions": [
+        "Operations",
+        "Sales"
+      ],
+      "keywords": [
+        "load prioritization",
+        "lanes",
+        "gross profit",
+        "margin per load",
+        "capacity",
+        "load board",
+        "coverage",
+        "win probability"
+      ],
+      "example_invocations": [
+        "Rank today's open loads by profit and risk",
+        "Which three lanes should we push today?",
+        "Which loads should we cover first this morning?"
+      ],
+      "expected_outputs": [
+        "Ranked load list with expected GP and why-now",
+        "at-risk service loads",
+        "top lanes with owners",
+        "change since last run",
+        "outreach drafts"
+      ],
+      "min_information": [
+        "Open loads or lanes with expected margin and pickup time (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 88,
+      "version": "0.9.1",
+      "first_run": "Rank today's open loads by profit and risk — use the sample.",
+      "sample_invocation": "Rank today's open loads by profit and risk — use the sample.",
+      "download": {
+        "url": "skills/profitable-load-prioritization.zip",
+        "file": "profitable-load-prioritization.zip",
+        "bytes": 48716,
+        "sha256": "b667ae88ffea5aa8aba6f11452abdd12b141defb19fc0f0596f8edaa9d8562ec"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "Cover LW-50417 first — Northwind Traders' Fresno → Seattle reefer picks up at 10:00 with no carrier and carries the board's best GP ($1,150, 28.9%) — then push Fresno → Seattle, Chicago → Atlanta and Salinas → Denver, which hold $6.3K of the $11.7K expected GP still to cover. Laredo → Chicago is a capacity problem, not a push lane — 1 truck for 5 loads, with Fabrikam's Tier A load picking up at 15:00 — so the South desk carrier sales manager must source trucks by 11:00 and the customer sales rep should update Fabrikam now.",
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRT-02",
+      "slug": "freight-quote-accelerator",
+      "name": "Freight Quote Accelerator",
+      "collection_id": "FRT",
+      "collection": "Freight Brokerage & 3PL",
+      "order_in_collection": 2,
+      "description": "Turns a shipper's quote request into a quote-ready intake: missing details flagged, cost build-up, margin check and the reply drafted.",
+      "business_outcome": "Brokerage and 3PL pricing teams respond to quote requests faster and more consistently: every request checked for missing details, special requirements flagged, carrier cost and margin calculated and a reply drafted, so fewer quotes are lost to slow turnaround or mispricing.",
+      "roles": [
+        "Pricing analysts",
+        "customer reps",
+        "sales reps"
+      ],
+      "industries": [
+        "Freight brokerage",
+        "3PL",
+        "Logistics"
+      ],
+      "functions": [
+        "Sales",
+        "Pricing"
+      ],
+      "keywords": [
+        "freight quote",
+        "spot quote",
+        "rate request",
+        "RFQ",
+        "buy rate",
+        "sell rate",
+        "margin",
+        "turnaround"
+      ],
+      "example_invocations": [
+        "Turn this rate-request email into a quote",
+        "What's missing from this quote request?",
+        "Price this load from Chicago to Atlanta for tomorrow."
+      ],
+      "expected_outputs": [
+        "Quote readiness (ready / conditional / not ready)",
+        "missing-detail questions",
+        "special-handling flags",
+        "buy-rate basis and sell price with margin",
+        "reply draft"
+      ],
+      "min_information": [
+        "The quote request (pasted email or text)"
+      ],
+      "input_types": [
+        "notes",
+        "documents"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 96,
+      "version": "0.9.1",
+      "first_run": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies.",
+      "sample_invocation": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies.",
+      "download": {
+        "url": "skills/freight-quote-accelerator.zip",
+        "file": "freight-quote-accelerator.zip",
+        "bytes": 49690,
+        "sha256": "04277e273dd06f766191ad8f17cbded051f2410b06fa5e94d3afee092428de12"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "1 of 5 is ready to quote: WWI-RQ-105 Atlanta → Columbus, OH at the customer's $2,150 all-in (16.0%: below the 17% target, above the 12% floor; Needs your OK). Two need answers from Wide World Importers (pickup date; dry van or reefer), two need review before pricing (Class 8 hazmat; 52,801 lb overweight), and Savannah → Charlotte has no rate source.",
+      "preview_prompt": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies."
+    },
+    {
+      "id": "SX-FRT-03",
+      "slug": "carrier-selection-advisor",
+      "name": "Carrier Selection Advisor",
+      "collection_id": "FRT",
+      "collection": "Freight Brokerage & 3PL",
+      "order_in_collection": 3,
+      "description": "Recommends the carrier for a load or lane: compliance and equipment checks first, then cost, on-time and acceptance history, with a backup.",
+      "business_outcome": "Carrier reps pick carriers that are compliant, available and reliable at the right cost, with a backup ready, so fewer loads fall off and service failures drop.",
+      "roles": [
+        "Carrier reps",
+        "carrier procurement managers",
+        "operations managers"
+      ],
+      "industries": [
+        "Freight brokerage",
+        "3PL",
+        "Shippers with private fleets"
+      ],
+      "functions": [
+        "Operations",
+        "Procurement"
+      ],
+      "keywords": [
+        "carrier selection",
+        "carrier scorecard",
+        "on-time",
+        "tender acceptance",
+        "compliance",
+        "capacity",
+        "backup carrier"
+      ],
+      "example_invocations": [
+        "Which carrier should take this load to Dallas?",
+        "Rank our carriers on the Atlanta-Memphis lane",
+        "Who should I give this load to?"
+      ],
+      "expected_outputs": [
+        "Compliance screen",
+        "weighted carrier ranking with evidence",
+        "recommended and backup carrier",
+        "risk notes"
+      ],
+      "min_information": [
+        "Load or lane details and candidate carriers with rates (typed or pasted)"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 82,
+      "version": "0.9.1",
+      "first_run": "Run Carrier Selection Advisor on the sample data.",
+      "sample_invocation": "Run Carrier Selection Advisor on the sample data.",
+      "download": {
+        "url": "skills/carrier-selection-advisor.zip",
+        "file": "carrier-selection-advisor.zip",
+        "bytes": 39470,
+        "sha256": "d8fcf48e53fb1a3251bc6b29c4cfdbeb794c5ff73d6a215d659e2adb0fe9a874"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "Tender LW-60218 to Fabrikam Freight Lines at its $2,470 quote (score 79.6, 26 loads — High), with Contoso Cold Chain as backup — the two tie at 79.6 and Fabrikam's higher on-time (95.5 vs 93.5) decides. Northwind Reefer scores highest (91.0) but its cargo insurance expired Fri 8 Jan per your carrier file, so it is excluded; the tender needs your OK by Tue 15:00.",
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-FRT-04",
+      "slug": "shipment-exception-control-tower",
+      "name": "Shipment Exception Control Tower",
+      "collection_id": "FRT",
+      "collection": "Freight Brokerage & 3PL",
+      "order_in_collection": 4,
+      "description": "Ranks in-transit shipment exceptions by customer impact and time to promise, groups causes and recommends recoveries and customer updates.",
+      "business_outcome": "Brokerage and 3PL teams act on the shipments that will miss a customer promise first, see the causes behind most exceptions and send consistent customer updates, protecting service and margin.",
+      "roles": [
+        "Track-and-trace teams",
+        "customer reps",
+        "operations managers"
+      ],
+      "industries": [
+        "Freight brokerage",
+        "3PL",
+        "Logistics"
+      ],
+      "functions": [
+        "Operations",
+        "Customer service"
+      ],
+      "keywords": [
+        "shipment exceptions",
+        "track and trace",
+        "late delivery",
+        "ETA",
+        "customer updates",
+        "recovery",
+        "OTIF"
+      ],
+      "example_invocations": [
+        "Run the exception tower on today's in-transit export",
+        "Which shipments will miss their delivery appointment?",
+        "What shipments need my attention right now?"
+      ],
+      "expected_outputs": [
+        "Risk-ranked exceptions",
+        "cause clusters",
+        "recovery options",
+        "customer update drafts",
+        "escalations",
+        "change since last run"
+      ],
+      "min_information": [
+        "In-transit shipments with status and promise dates (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 88,
+      "version": "0.9.1",
+      "first_run": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates.",
+      "sample_invocation": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates.",
+      "download": {
+        "url": "skills/shipment-exception-control-tower.zip",
+        "file": "shipment-exception-control-tower.zip",
+        "bytes": 54824,
+        "sha256": "678b022de16a8a00c0863403c1ab55ad8afdc893c59a6496ef8b3dfbd93ba8b1"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "14 of 120 loads are late (6 Act now); Contoso's Atlanta load WWI-24031 (Tier A) ranks first at 58.5 after a tractor breakdown. Decide the $1,450 re-power plus 21:00 ET slot by 16:00 CT and Lamna's 20:00 MT slot by 15:00 CT; Lamna's WWI-24076 looks on time but tracking is 7.2 h old.",
+      "preview_prompt": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates."
+    },
+    {
+      "id": "SX-FRT-05",
+      "slug": "freight-margin-investigator",
+      "name": "Freight Margin Investigator",
+      "collection_id": "FRT",
+      "collection": "Freight Brokerage & 3PL",
+      "order_in_collection": 5,
+      "description": "Explains freight margin changes by lane, customer and carrier, and finds leakage such as unbilled accessorials, rate mismatches and spot exposure.",
+      "business_outcome": "Brokerage leaders see why margin moved and where money leaks: a bridge by rate, cost, mix and volume, plus load-level leakage findings with the value at stake, so recovery and pricing actions target the real causes.",
+      "roles": [
+        "Branch managers",
+        "pricing managers",
+        "finance analysts",
+        "operations leaders"
+      ],
+      "industries": [
+        "Freight brokerage",
+        "3PL",
+        "Logistics"
+      ],
+      "functions": [
+        "Finance",
+        "Operations",
+        "Pricing"
+      ],
+      "keywords": [
+        "freight margin",
+        "gross margin",
+        "margin leakage",
+        "accessorials",
+        "detention",
+        "spot vs contract",
+        "lane profitability"
+      ],
+      "example_invocations": [
+        "Explain why margin fell this month on our top lanes",
+        "Find unbilled accessorials in last week's loads",
+        "Where are we losing margin?"
+      ],
+      "expected_outputs": [
+        "Margin bridge (rate, cost, mix, volume)",
+        "lane, customer and carrier margin tables",
+        "leakage findings with value",
+        "recovery and pricing actions"
+      ],
+      "min_information": [
+        "Delivered loads with revenue and carrier cost (uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 80,
+      "version": "0.9.1",
+      "first_run": "Run Freight Margin Investigator on the sample data.",
+      "sample_invocation": "Run Freight Margin Investigator on the sample data.",
+      "download": {
+        "url": "skills/freight-margin-investigator.zip",
+        "file": "freight-margin-investigator.zip",
+        "bytes": 85792,
+        "sha256": "3597b16d9681b0faf12bd971e9fe0c5c6da1f9ecb90a4eb4781ba49db8dfabbf"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "January's 1,994 delivered loads earned $280.9K GP, $70.0K (19.9%) below the $350.9K they should have earned; spot buys (−$48.8K, $33.7K of it on Ontario → Phoenix and Savannah → Nashville) and fuel billed on the superseded 2026 table (−$22.3K) explain most of it. $27.9K is billable now — the billing lead should start today with Northwind Traders, whose 21-day rebill window is already closing (Needs your OK).",
+      "preview_prompt": null
+    },
+    {
+      "id": "SX-MFG-01",
+      "slug": "value-engineering-advisor",
+      "name": "Value Engineering Advisor",
+      "collection_id": "MFG",
+      "collection": "Manufacturing & Engineering",
+      "order_in_collection": 1,
+      "description": "Ranks cost-reduction ideas on a product by NPV, payback and cost of delay, checks where-used and give-back, and builds the execution queue.",
+      "business_outcome": "Engineering and commercial teams pursue the value-engineering ideas that return the most, soonest: each idea costed, checked across where-used programs and customer give-back, ranked by weekly cost of delay and queued for validation, so savings reach the P&L faster.",
+      "roles": [
+        "Value engineers",
+        "product engineers",
+        "cost engineers",
+        "commercial managers",
+        "program managers"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Automotive",
+        "Industrial equipment"
+      ],
+      "functions": [
+        "Engineering",
+        "Finance",
+        "Commercial"
+      ],
+      "keywords": [
+        "value engineering",
+        "cost reduction",
+        "VAVE",
+        "BOM",
+        "should-cost",
+        "NPV",
+        "payback",
+        "cost of delay"
+      ],
+      "example_invocations": [
+        "Rank these 12 cost-reduction ideas by NPV and payback",
+        "Which VE ideas are we losing the most money by delaying?",
+        "What should engineering work on first to cut product cost?"
+      ],
+      "expected_outputs": [
+        "Idea ranking with NPV, payback and weekly cost of delay",
+        "Proceed/Review/Stop verdicts",
+        "where-used impact",
+        "give-back options",
+        "execution queue",
+        "data gaps"
+      ],
+      "min_information": [
+        "VE ideas with savings per unit, one-time cost and volume (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 76,
+      "version": "0.9.1",
+      "first_run": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay.",
+      "sample_invocation": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay, and tell me what engineering should work on first.",
+      "download": {
+        "url": "skills/value-engineering-advisor.zip",
+        "file": "value-engineering-advisor.zip",
+        "bytes": 49515,
+        "sha256": "8b2dc6c8861c5c6eeb2e56209bb03330a555f4a25f54abfb00e58c5e62cd38a8"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "Proceed with 8 of 12 ideas — $537.8K a year net of customer give-back, NPV $740.8K — and start VE-01's 30-week housing validation on Monday 11 January: it carries $5.1K of the $10.3K a week the Proceed list loses while it waits. Hold three for review (the VE-09 die quote is the biggest unlock — up to $300.8K of NPV at $2.1K a week) and stop VE-10, which can cost at most $46.3K to break even against its $105.0K.",
+      "preview_prompt": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay, and tell me what engineering should work on first."
+    },
+    {
+      "id": "SX-MFG-02",
+      "slug": "engineering-design-review",
+      "name": "Engineering Design Review",
+      "collection_id": "MFG",
+      "collection": "Manufacturing & Engineering",
+      "order_in_collection": 2,
+      "description": "Prepares a design gate review: requirement-to-evidence matrix, test results checked against limits, revision conflicts and a hold or ready call.",
+      "business_outcome": "Engineering leads walk into design reviews with a traceable evidence package: every requirement mapped to tests and results, revision conflicts and missing evidence flagged, failures quantified and a readiness recommendation for the human gate decision.",
+      "roles": [
+        "Program engineering managers",
+        "design engineers",
+        "validation engineers",
+        "quality engineers"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Automotive",
+        "Aerospace",
+        "Industrial equipment",
+        "Medical devices"
+      ],
+      "functions": [
+        "Engineering",
+        "Quality"
+      ],
+      "keywords": [
+        "design review",
+        "gate review",
+        "requirements traceability",
+        "validation",
+        "test evidence",
+        "DVP&R",
+        "readiness"
+      ],
+      "example_invocations": [
+        "Prepare the gate review for this bracket design from these reports",
+        "Which requirements have no valid test evidence?",
+        "Are we ready for next week's design review?"
+      ],
+      "expected_outputs": [
+        "Requirement-to-evidence matrix (PASS, FAIL, CONFLICT, NOT TESTED, NOT VERIFIED)",
+        "quantified failures",
+        "revision conflicts",
+        "risk and action register",
+        "HOLD / CONDITIONAL / READY recommendation"
+      ],
+      "min_information": [
+        "Requirements and test evidence (uploaded or pasted), or the sample"
+      ],
+      "input_types": [
+        "documents"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 80,
+      "version": "0.9.1",
+      "first_run": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda.",
+      "sample_invocation": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda.",
+      "download": {
+        "url": "skills/engineering-design-review.zip",
+        "file": "engineering-design-review.zip",
+        "bytes": 47293,
+        "sha256": "e5147ab0c47f854534191c4b47a5f1572f59d93f753dee412a864979b5ba3f5a"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🔴 Hold — 2 of 6 requirements are Not met (Z-axis vibration 4.62 g at 250 Hz vs ≤ 4.0 g; flatness 0.08 mm vs ≤ 0.05 mm) and 2 are Not verified (thermal test run at 23.0 °C, not 40 ± 2 °C; no corrosion evidence), and draft Rev C loosens flatness to ≤ 0.10 mm without declaring it. Use DR-3 to choose fix paths and retests, not to sign off; engineering sign-off stays with the review board (Needs your OK).",
+      "preview_prompt": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda."
+    },
+    {
+      "id": "SX-MFG-03",
+      "slug": "engineering-change-impact",
+      "name": "Engineering Change Impact",
+      "collection_id": "MFG",
+      "collection": "Manufacturing & Engineering",
+      "order_in_collection": 3,
+      "description": "Assesses an engineering change: affected parts, programs, suppliers, inventory, documents and validation, with cost, timing and a recommendation.",
+      "business_outcome": "Change boards approve or reject changes knowing their full impact: where-used parts and programs, inventory to scrap or use up, supplier and tooling effects, re-validation needed, cost and the effective-date options.",
+      "roles": [
+        "Change coordinators",
+        "design engineers",
+        "manufacturing engineers",
+        "supply-chain planners",
+        "quality engineers"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Automotive",
+        "Industrial equipment",
+        "Electronics"
+      ],
+      "functions": [
+        "Engineering",
+        "Supply chain",
+        "Quality"
+      ],
+      "keywords": [
+        "engineering change",
+        "ECR",
+        "ECO",
+        "change impact",
+        "where-used",
+        "effectivity",
+        "obsolescence",
+        "validation"
+      ],
+      "example_invocations": [
+        "Assess the impact of this ECR on parts, inventory and suppliers",
+        "What do we need to re-validate if we change this material?",
+        "Should we approve this change?"
+      ],
+      "expected_outputs": [
+        "Impact matrix (parts, programs, suppliers, inventory, documents, validation)",
+        "cost and timing",
+        "effectivity options",
+        "risks",
+        "recommendation"
+      ],
+      "min_information": [
+        "Change description and affected part numbers (typed or pasted)"
+      ],
+      "input_types": [
+        "description"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 80,
+      "version": "0.9.1",
+      "first_run": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide.",
+      "sample_invocation": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide.",
+      "download": {
+        "url": "skills/engineering-change-impact.zip",
+        "file": "engineering-change-impact.zip",
+        "bytes": 49257,
+        "sha256": "d4d6b4a0b8251bb23d0142b268b359270dae7b1fe28b74e89ccba97517ec3d0e"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🟠 Ready with conditions — the screw also sits in the MB-410 motor mount bracket, two levels down inside the DU-400 drive unit and missing from the ECR, and 24 Feb is not feasible because Litware Precision Components is ready only on 17 Mar, Fabrikam's 500/wk cannot cover 660/wk alone and validation ends 26 Feb. Recommend a serial cut-in effective Wed 17 Mar 2027 (TR-500 from serial 4771, CT-300 from 8366) with MB-410 added and the surplus old-screw orders cut; board decision: Needs your OK.",
+      "preview_prompt": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide."
+    },
+    {
+      "id": "SX-MFG-04",
+      "slug": "production-quality-investigator",
+      "name": "Production Quality Investigator",
+      "collection_id": "MFG",
+      "collection": "Manufacturing & Engineering",
+      "order_in_collection": 4,
+      "description": "Investigates a production quality problem with 8D discipline: defect stratification, capability, scrap and rework cost, root cause and verified actions.",
+      "business_outcome": "Quality engineers close quality problems faster and for good: defects stratified, process capability checked, cost of poor quality quantified, root cause proven against data and corrective actions verified, ready for customer 8D reporting.",
+      "roles": [
+        "Quality engineers",
+        "manufacturing engineers",
+        "supplier quality engineers",
+        "plant quality managers"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Automotive",
+        "Electronics",
+        "Food and beverage"
+      ],
+      "functions": [
+        "Quality",
+        "Engineering"
+      ],
+      "keywords": [
+        "8D",
+        "quality investigation",
+        "scrap",
+        "rework",
+        "defect Pareto",
+        "Cpk",
+        "CAPA",
+        "nonconformance"
+      ],
+      "example_invocations": [
+        "Run an 8D on this scrap spike from the defect export",
+        "What is driving rework on line 4?",
+        "Why has scrap doubled this month?"
+      ],
+      "expected_outputs": [
+        "8D structure",
+        "defect Pareto and stratification",
+        "capability (Cp, Cpk) where data allows",
+        "cost of poor quality",
+        "root cause vs contributing",
+        "actions and verification"
+      ],
+      "min_information": [
+        "Defect description and counts (typed or pasted), or the sample"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 86,
+      "version": "0.9.1",
+      "first_run": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter.",
+      "sample_invocation": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter.",
+      "download": {
+        "url": "skills/production-quality-investigator.zip",
+        "file": "production-quality-investigator.zip",
+        "bytes": 55815,
+        "sha256": "10ba0be2f3070136e8edadb2e72a1bcd2161916d347c3b5f16783ff3178ad2ca"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🔴 Out of control — contain now: bore-oversize scrap hit 46 parts last week (baseline 1.7/week) and fixture F-07 has drifted oversize since Wed 27 Jan shift A, right after maintenance WO-5523 (top hypothesis; a locator re-check and 10-part run will confirm). Run Op 30 on F-08 only and quarantine F-07 stock today (Needs your OK); the quality manager decides on the 2,882 F-07 parts made since the onset, including three Friday shipments to Litware.",
+      "preview_prompt": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter."
+    },
+    {
+      "id": "SX-MFG-05",
+      "slug": "production-performance-optimizer",
+      "name": "Production Performance Optimizer",
+      "collection_id": "MFG",
+      "collection": "Manufacturing & Engineering",
+      "order_in_collection": 5,
+      "description": "Breaks down OEE and throughput losses by line and cause, finds the bottleneck and ranks improvement actions by recovered output and cost.",
+      "business_outcome": "Plant leaders know where output is lost (availability, speed, quality), which constraint limits throughput and which actions recover the most units for the least effort, with daily loss tracking to confirm the gains.",
+      "roles": [
+        "Plant managers",
+        "production managers",
+        "manufacturing engineers",
+        "continuous-improvement leads"
+      ],
+      "industries": [
+        "Manufacturing",
+        "Food and beverage",
+        "Packaging",
+        "Automotive"
+      ],
+      "functions": [
+        "Operations",
+        "Engineering"
+      ],
+      "keywords": [
+        "OEE",
+        "throughput",
+        "bottleneck",
+        "downtime",
+        "speed loss",
+        "scrap",
+        "loss tree",
+        "productivity"
+      ],
+      "example_invocations": [
+        "Break down last week's OEE losses for lines 1 to 4",
+        "Where is our bottleneck and what is it costing us?",
+        "How do we get more output from the plant?"
+      ],
+      "expected_outputs": [
+        "OEE and loss tree by line",
+        "top losses Pareto",
+        "bottleneck identification",
+        "improvement actions ranked by recovered units and cost",
+        "change since last period"
+      ],
+      "min_information": [
+        "Run time, downtime, output and good units by line (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 86,
+      "version": "0.9.1",
+      "first_run": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?",
+      "sample_invocation": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?",
+      "download": {
+        "url": "skills/production-performance-optimizer.zip",
+        "file": "production-performance-optimizer.zip",
+        "bytes": 60369,
+        "sha256": "21798581e64afe941100a186ebcade2992745ed390f84dfce49d9fb4df1d034d"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "Plant OEE is 80.5%: L1 is best at 86.1% but its largest loss is rejects (575 min, 230,086 bottles, quality 95.0%), L3 is lowest at 72.4% because of changeovers (2,791 min), and L2's 'Other' code hides capper stops. Start with a SMED event on L3 changeovers (about 95,641 units a week, Scenario), then L1 rejects and the L2 capper.",
+      "preview_prompt": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?"
+    },
+    {
+      "id": "SX-OCEAN-01",
+      "slug": "bill-of-lading-review",
+      "name": "Bill of Lading Review",
+      "collection_id": "OCEAN",
+      "collection": "Ocean Shipping & Maritime",
+      "order_in_collection": 1,
+      "description": "Checks a draft bill of lading against the booking, shipping instructions and commercial documents, flags discrepancies by severity and drafts the amendments.",
+      "business_outcome": "Documentation teams catch bill of lading errors before issue: parties, ports, container and seal numbers, weights, packages, cargo description and clauses checked against source documents, with severity and amendment requests ready, avoiding amendment fees, delays and disputes.",
+      "roles": [
+        "Documentation clerks",
+        "customer service agents",
+        "freight forwarder operators",
+        "shippers' logistics coordinators"
+      ],
+      "industries": [
+        "Ocean shipping",
+        "Freight forwarding",
+        "Exporters"
+      ],
+      "functions": [
+        "Documentation",
+        "Customer service",
+        "Operations"
+      ],
+      "keywords": [
+        "bill of lading",
+        "BL check",
+        "shipping instructions",
+        "discrepancies",
+        "container number",
+        "VGM",
+        "letter of credit",
+        "amendments"
+      ],
+      "example_invocations": [
+        "Check this draft BL against the shipping instructions",
+        "Are the weights and container numbers on this BL consistent?",
+        "Is this bill of lading ready to issue?"
+      ],
+      "expected_outputs": [
+        "Field-by-field discrepancy matrix with severity",
+        "container check-digit and weight/package tie-outs",
+        "amendment request draft",
+        "ready / not ready call"
+      ],
+      "min_information": [
+        "Draft BL and the shipping instructions (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "documents"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 94,
+      "version": "0.9.1",
+      "first_run": "Run Bill of Lading Review on the sample. Identify discrepancies and give me a prioritized correction plan.",
+      "sample_invocation": "Run Bill of Lading Review on the sample. Identify discrepancies, explain the potential downstream impact and give me a prioritized correction plan.",
+      "download": {
+        "url": "skills/bill-of-lading-review.zip",
+        "file": "bill-of-lading-review.zip",
+        "bytes": 51156,
+        "sha256": "1e22d89c03a20742adbf8b7e41832b49abe285bfda9d6528bebab41785d61d5b"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🔴 Not ready — 5 Critical and 1 Major findings, all on the carrier's draft: a container number that fails its check digit, a wrong seal, the wrong notify party, a missing letter-of-credit phrase, an unreadable originals count and a total weight 450 kg too high. Your SI, invoice and packing list agree, so send one amendment request to Wide World Importers Line today (Needs your OK) and approve only a corrected draft, after LC desk sign-off, before Fri 8 Jan 12:00 Pacific.",
+      "preview_prompt": "Run Bill of Lading Review on the sample. Identify discrepancies, explain the potential downstream impact and give me a prioritized correction plan."
+    },
+    {
+      "id": "SX-OCEAN-02",
+      "slug": "shipping-quote-accelerator",
+      "name": "Shipping Quote Accelerator",
+      "collection_id": "OCEAN",
+      "collection": "Ocean Shipping & Maritime",
+      "order_in_collection": 2,
+      "description": "Turns an ocean quote request into a quote-ready intake: missing details, special cargo flags, rate build-up and the customer reply.",
+      "business_outcome": "Ocean commercial teams answer quote requests faster and with fewer errors: every request checked against a quote schema, dangerous, reefer and out-of-gauge cargo flagged, rate components assembled and clarification questions and the reply drafted for a human pricing decision.",
+      "roles": [
+        "Commercial reps",
+        "pricing analysts",
+        "customer service agents"
+      ],
+      "industries": [
+        "Ocean shipping",
+        "Freight forwarding",
+        "NVOCC"
+      ],
+      "functions": [
+        "Sales",
+        "Pricing",
+        "Customer service"
+      ],
+      "keywords": [
+        "ocean quote",
+        "rate request",
+        "spot quote",
+        "POL",
+        "POD",
+        "container",
+        "surcharges",
+        "quote turnaround"
+      ],
+      "example_invocations": [
+        "Turn this customer email into a quote-ready request",
+        "What's missing from this reefer quote request?",
+        "Get this quote ready for pricing."
+      ],
+      "expected_outputs": [
+        "Readiness call (ready / conditional / not ready)",
+        "extracted quote fields with evidence",
+        "clarification questions",
+        "special-cargo flags",
+        "rate build-up",
+        "reply draft"
+      ],
+      "min_information": [
+        "The quote request (pasted email or text), or the sample"
+      ],
+      "input_types": [
+        "notes",
+        "documents"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 96,
+      "version": "0.9.1",
+      "first_run": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer.",
+      "sample_invocation": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer.",
+      "download": {
+        "url": "skills/shipping-quote-accelerator.zip",
+        "file": "shipping-quote-accelerator.zip",
+        "bytes": 43835,
+        "sha256": "cf1a5f20545c28bb005b91d0c827c52cde209af573119accbeebc8a429cb96b4"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "🔴 Needs review — 1 review trigger and 3 info gaps: the two containers ready 8 Feb fall after the tariff expires on 31 Jan, the term mixes CIF Rotterdam with delivery to Tilburg, the HS code is missing and the weight is 98.0% of the haulage limit. Lot 1 (4 × 40HC) is quotable now at USD 19,995 (CIF Rotterdam) or USD 23,995 (DAP Tilburg): send the reply with three questions and ask pricing for February rates (Needs your OK).",
+      "preview_prompt": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer."
+    },
+    {
+      "id": "SX-OCEAN-03",
+      "slug": "booking-exception-management",
+      "name": "Booking Exception Management",
+      "collection_id": "OCEAN",
+      "collection": "Ocean Shipping & Maritime",
+      "order_in_collection": 3,
+      "description": "Ranks booking exceptions such as rollovers, missing documents and cut-off risks by customer impact and deadline, and drafts the recovery and customer updates.",
+      "business_outcome": "Ocean customer service teams resolve the booking exceptions that will miss a cut-off or a customer promise first, see the causes behind most exceptions and send consistent updates, protecting service and avoiding charges.",
+      "roles": [
+        "Customer service agents",
+        "booking desk",
+        "operations managers"
+      ],
+      "industries": [
+        "Ocean shipping",
+        "Freight forwarding"
+      ],
+      "functions": [
+        "Customer service",
+        "Operations"
+      ],
+      "keywords": [
+        "booking exceptions",
+        "rollover",
+        "cut-off",
+        "VGM",
+        "SI missing",
+        "equipment shortage",
+        "customer updates"
+      ],
+      "example_invocations": [
+        "Run the booking exception tower on today's export",
+        "Which bookings will miss the documentation cut-off?",
+        "What bookings need action before noon?"
+      ],
+      "expected_outputs": [
+        "Risk-ranked exceptions by deadline",
+        "cause clusters",
+        "recovery actions",
+        "customer update drafts",
+        "escalations",
+        "change since last run"
+      ],
+      "min_information": [
+        "Open bookings with status and cut-off dates (pasted or uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 82,
+      "version": "0.9.1",
+      "first_run": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?",
+      "sample_invocation": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?",
+      "download": {
+        "url": "skills/booking-exception-management.zip",
+        "file": "booking-exception-management.zip",
+        "bytes": 47923,
+        "sha256": "c15ba852ada8a6b39c083903908082b3bf39063668e178e44a233db20e8ada61"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "30 exceptions on 29 of 80 bookings, 10 Act now; Tailspin Toys' SI cut-off on SILVER TIDE 203E passed Tue 17:00 ET, and seven more Act now items fall due between 13:00 and 16:00 ET today. Choose sailings for the six rolled BLUE HERON 512E bookings before Woodgrove's 17:00 ET reply-by (Needs your OK).",
+      "preview_prompt": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?"
+    },
+    {
+      "id": "SX-OCEAN-04",
+      "slug": "demurrage-and-detention-analysis",
+      "name": "Demurrage & Detention Analysis",
+      "collection_id": "OCEAN",
+      "collection": "Ocean Shipping & Maritime",
+      "order_in_collection": 4,
+      "description": "Calculates free time and demurrage and detention exposure per container, flags containers about to incur charges and finds the causes and disputes.",
+      "business_outcome": "Logistics and finance teams stop paying avoidable demurrage and detention: free time tracked per container, charges forecast before they start, invoices checked against tariff and the recurring causes addressed.",
+      "roles": [
+        "Logistics coordinators",
+        "import/export managers",
+        "freight audit analysts",
+        "customer service agents"
+      ],
+      "industries": [
+        "Ocean shipping",
+        "Freight forwarding",
+        "Importers and exporters"
+      ],
+      "functions": [
+        "Logistics",
+        "Finance",
+        "Operations"
+      ],
+      "keywords": [
+        "demurrage",
+        "detention",
+        "free time",
+        "per diem",
+        "D&D",
+        "container charges",
+        "invoice dispute"
+      ],
+      "example_invocations": [
+        "Which containers will start incurring demurrage this week?",
+        "Check these D&D invoices against our free-time terms",
+        "How much are we paying in demurrage and why?"
+      ],
+      "expected_outputs": [
+        "Free-time clock per container",
+        "charges accrued and forecast",
+        "containers at risk in the next days",
+        "invoice check",
+        "cause analysis",
+        "dispute drafts"
+      ],
+      "min_information": [
+        "Container milestones (discharge, gate-out, return dates) and free-time terms (uploaded), or the sample"
+      ],
+      "input_types": [
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 86,
+      "version": "0.9.1",
+      "first_run": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first.",
+      "sample_invocation": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first.",
+      "download": {
+        "url": "skills/demurrage-and-detention-analysis.zip",
+        "file": "demurrage-and-detention-analysis.zip",
+        "bytes": 46999,
+        "sha256": "5335db5faeebfd59aa76c141cb614c1123ae9cefefb2229f3634cab610fd05fe"
+      },
+      "schedulable": true,
+      "connectors": "None",
+      "bottom_line": "Exposure is $11,580 today and running clocks grow from $5,750 to $11,120 by Fri 15 Jan if nothing moves; return LTWU5710050 and pick up LTWU3258357 and LTWU9885375 first ($2,180 avoided over 3 days), then move the three containers whose free time ends by Wed 13 Jan. Dispute $860 on LL-DD-27-0102 and LL-DD-27-0103 by Fri 5 Feb 2027, while $980 of hold-window charges ($320 billed, $660 on the open hold) and $910 that cannot be verified go to a reviewer.",
+      "preview_prompt": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first."
+    },
+    {
+      "id": "SX-OCEAN-05",
+      "slug": "shipment-disruption-brief",
+      "name": "Shipment Disruption Brief",
+      "collection_id": "OCEAN",
+      "collection": "Ocean Shipping & Maritime",
+      "order_in_collection": 5,
+      "description": "Turns a disruption (port congestion, weather, strike, route closure) into a brief: affected shipments, delay and cost exposure, options and customer messages.",
+      "business_outcome": "Operations and customer teams respond to disruptions in hours rather than days: affected shipments identified, delay and cost exposure estimated, options compared and consistent customer messages drafted.",
+      "roles": [
+        "Operations managers",
+        "logistics planners",
+        "customer service leads",
+        "account managers"
+      ],
+      "industries": [
+        "Ocean shipping",
+        "Freight forwarding",
+        "Importers and exporters"
+      ],
+      "functions": [
+        "Operations",
+        "Customer service",
+        "Supply chain"
+      ],
+      "keywords": [
+        "disruption",
+        "port congestion",
+        "strike",
+        "weather",
+        "route closure",
+        "reroute",
+        "delay exposure",
+        "customer advisory"
+      ],
+      "example_invocations": [
+        "Brief me on how the port strike affects our open shipments",
+        "Which customers are exposed to the canal closure?",
+        "What do we do about this port congestion?"
+      ],
+      "expected_outputs": [
+        "Disruption summary",
+        "affected shipment list with delay and cost exposure",
+        "options (wait, reroute, transship) compared",
+        "customer advisory drafts",
+        "watch triggers"
+      ],
+      "min_information": [
+        "Description of the disruption and a list of open shipments (pasted or uploaded)"
+      ],
+      "input_types": [
+        "description",
+        "figures"
+      ],
+      "availability": "release-candidate",
+      "priority_score": 70,
+      "version": "0.9.1",
+      "first_run": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?",
+      "sample_invocation": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?",
+      "download": {
+        "url": "skills/shipment-disruption-brief.zip",
+        "file": "shipment-disruption-brief.zip",
+        "bytes": 48402,
+        "sha256": "679198349e844917d2f40904b6bfc8c308e25c773ea0417ab2dda9bfc5a3fc8a"
+      },
+      "schedulable": false,
+      "connectors": "None",
+      "bottom_line": "22 of 70 open shipments (33 containers, $4.9M) are exposed: 8 miss need-by if Savannah reopens Wed 20 Jan as announced, 18 if it slips to Sun 24 Jan, led by Contoso's production-critical SH-1012 (stock runs out Thu 21 Jan). Approve the Contoso air replacement ($11,520) before 17:00 today and make Tier 1 calls by noon; an official estimate later than Thu 21 Jan turns more shipments late.",
+      "preview_prompt": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?"
+    }
+  ]
+}

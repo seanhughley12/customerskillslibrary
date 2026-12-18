@@ -1,0 +1,16 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Litware Logistics — month-end margin notes, January 2027 deliveries
+Export as of: Mon 1 Feb 2027 07:00 · Period: loads delivered Mon 4 Jan to Sun 31 Jan 2027
+Names are invented first names with roles; companies are fictional.
+
+[Fri 29 Jan · Dana, finance analyst]
+All January invoices went out on the 2027 fuel table — we switched before the first invoice run.
+
+[Fri 29 Jan · Omar, branch manager]
+Ontario → Phoenix runs about 20% spot; the contract carriers are holding.
+
+[Fri 29 Jan · Mei, pricing lead]
+Lumpers are passed through at cost wherever the agreement allows it.
+
+[Sat 30 Jan · Lars, account manager]
+Wingtip Toys' agreement does not cover detention, so we absorb it on their loads.

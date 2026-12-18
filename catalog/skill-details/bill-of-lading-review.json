@@ -1,0 +1,207 @@
+{
+  "id": "SX-OCEAN-01",
+  "slug": "bill-of-lading-review",
+  "name": "Bill of Lading Review",
+  "collection_id": "OCEAN",
+  "collection": "Ocean Shipping & Maritime",
+  "order_in_collection": 1,
+  "description": "Checks a draft bill of lading against the booking, shipping instructions and commercial documents, flags discrepancies by severity and drafts the amendments.",
+  "business_outcome": "Documentation teams catch bill of lading errors before issue: parties, ports, container and seal numbers, weights, packages, cargo description and clauses checked against source documents, with severity and amendment requests ready, avoiding amendment fees, delays and disputes.",
+  "audience": "Ocean documentation and customer service teams",
+  "roles": [
+    "Documentation clerks",
+    "customer service agents",
+    "freight forwarder operators",
+    "shippers' logistics coordinators"
+  ],
+  "industries": [
+    "Ocean shipping",
+    "Freight forwarding",
+    "Exporters"
+  ],
+  "functions": [
+    "Documentation",
+    "Customer service",
+    "Operations"
+  ],
+  "keywords": [
+    "bill of lading",
+    "BL check",
+    "shipping instructions",
+    "discrepancies",
+    "container number",
+    "VGM",
+    "letter of credit",
+    "amendments"
+  ],
+  "example_invocations": [
+    "Check this draft BL against the shipping instructions",
+    "Are the weights and container numbers on this BL consistent?",
+    "Is this bill of lading ready to issue?"
+  ],
+  "min_information": [
+    "Draft BL and the shipping instructions (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Booking confirmation",
+    "commercial invoice",
+    "packing list",
+    "letter of credit terms"
+  ],
+  "expected_outputs": [
+    "Field-by-field discrepancy matrix with severity",
+    "container check-digit and weight/package tie-outs",
+    "amendment request draft",
+    "ready / not ready call"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 08:00 pending-draft queue check before cut-off",
+    "data_source": "Shared folder of draft BLs and shipping instructions in SharePoint",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python checker (standard library) for ISO 6346 check digits, weight/package/measure tie-outs and the field checklist; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the draft BL and source documents it is given or can reach; text must be legible",
+    "Check digits and tie-outs are exact; wording and letter-of-credit calls are for human review",
+    "Never issues, releases or amends a bill of lading; amendment requests are drafts",
+    "Not a sanctions, customs or dangerous-goods compliance check",
+    "Tolerances (0.5% weight, 1% measurement, 5% VGM) are defaults you can change",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "RC",
+  "priority_score": 94,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (sample review, typed values, scheduled source unreachable, should-not-trigger); 0.9.1 fixes the failed follow-up (a file was claimed that did not exist)"
+  },
+  "input_types": [
+    "documents"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/bill-of-lading-review.zip",
+    "file": "bill-of-lading-review.zip",
+    "bytes": 51156,
+    "sha256": "1e22d89c03a20742adbf8b7e41832b49abe285bfda9d6528bebab41785d61d5b",
+    "files": [
+      "SKILL.md",
+      "assets/sample-commercial-invoice.txt",
+      "assets/sample-draft-bl.txt",
+      "assets/sample-packing-list.csv",
+      "assets/sample-shipping-instructions.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/bl_check.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-commercial-invoice.txt",
+        "url": "samples/bill-of-lading-review/sample-commercial-invoice.txt",
+        "bytes": 1012
+      },
+      {
+        "name": "sample-draft-bl.txt",
+        "url": "samples/bill-of-lading-review/sample-draft-bl.txt",
+        "bytes": 1687
+      },
+      {
+        "name": "sample-packing-list.csv",
+        "url": "samples/bill-of-lading-review/sample-packing-list.csv",
+        "bytes": 517
+      },
+      {
+        "name": "sample-shipping-instructions.txt",
+        "url": "samples/bill-of-lading-review/sample-shipping-instructions.txt",
+        "bytes": 1960
+      }
+    ],
+    "zip": {
+      "url": "samples/bill-of-lading-review-samples.zip",
+      "file": "bill-of-lading-review-samples.zip",
+      "bytes": 3721,
+      "sha256": "96f709f18912fbd157aa598f30178b25dc6891a3b44f56a80286fae2e179049d"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/bill-of-lading-review/expected-output.md",
+    "scheduled": "assets/previews/bill-of-lading-review/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "🔴 Not ready — 5 Critical and 1 Major findings, all on the carrier's draft: a container number that fails its check digit, a wrong seal, the wrong notify party, a missing letter-of-credit phrase, an unreadable originals count and a total weight 450 kg too high. Your SI, invoice and packing list agree, so send one amendment request to Wide World Importers Line today (Needs your OK) and approve only a corrected draft, after LC desk sign-off, before Fri 8 Jan 12:00 Pacific.",
+    "next_best_actions": [
+      "Build the correction pack: amendment email + discrepancy workbook + customer update",
+      "Post the hold notice to the docs team in Teams",
+      "List the LC clauses the LC desk must confirm"
+    ],
+    "sample_invocation": "Run Bill of Lading Review on the sample. Identify discrepancies, explain the potential downstream impact and give me a prioritized correction plan.",
+    "scheduled_invocation": "Run Bill of Lading Review in scheduled mode on the sample. Pending-draft queue: which drafts are not ready, what changed since last run, and what must happen before cut-off."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/bill-of-lading-review/quick-start.md",
+    "what_it_does": "Checks a draft bill of lading against your shipping instructions and commercial documents before issue. You get a ready / not ready call, a discrepancy matrix (severity, downstream impact, fix), container check digits, weight, package and measurement tie-outs, letter-of-credit items for your LC desk, and an amendment request drafted to the party that must fix each item.",
+    "when_to_use": "Draft BL approval, final pre-issue checks, LC shipments. Not for issuing or releasing BLs, customs filings, sanctions screening or freight rating.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same checklist, tolerances (0.5% weight by default) and severity rules every time."
+      },
+      {
+        "title": "",
+        "text": "Validates every container number with the ISO 6346 check digit and spots transposed digits."
+      },
+      {
+        "title": "",
+        "text": "Ties container rows to BL totals and to each document, showing the arithmetic."
+      },
+      {
+        "title": "",
+        "text": "Lists unreadable fields instead of guessing; flags when your own documents disagree."
+      },
+      {
+        "title": "",
+        "text": "Routes LC compliance and dangerous goods to qualified people; never issues or sends."
+      },
+      {
+        "title": "",
+        "text": "Runs as a weekday morning queue check before cut-off."
+      }
+    ]
+  },
+  "sample_invocation": "Run Bill of Lading Review on the sample. Identify discrepancies, explain the potential downstream impact and give me a prioritized correction plan.",
+  "first_run": "Run Bill of Lading Review on the sample. Identify discrepancies and give me a prioritized correction plan."
+}

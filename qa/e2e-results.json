@@ -1,0 +1,267 @@
+{
+  "when": "2026-12-18T20:01:15.668Z",
+  "base": "/customerskillslibrary/",
+  "results": [
+    {
+      "name": "deep link /",
+      "pass": true,
+      "detail": "Less prompting. @ /customerskillslibrary/"
+    },
+    {
+      "name": "deep link /skills",
+      "pass": true,
+      "detail": "Explore skills @ /customerskillslibrary/skills"
+    },
+    {
+      "name": "deep link /skills/intelligence-to-action",
+      "pass": true,
+      "detail": "Intelligence to Action @ /customerskillslibrary/skills/intelligence-to-action"
+    },
+    {
+      "name": "deep link /skills/bill-of-lading-review",
+      "pass": true,
+      "detail": "Bill of Lading Review @ /customerskillslibrary/skills/bill-of-lading-review"
+    },
+    {
+      "name": "deep link /skills/root-cause-investigator",
+      "pass": true,
+      "detail": "Root Cause Investigator @ /customerskillslibrary/skills/root-cause-investigator"
+    },
+    {
+      "name": "deep link /collections/finance",
+      "pass": true,
+      "detail": "Finance @ /customerskillslibrary/collections/finance"
+    },
+    {
+      "name": "deep link /functions/hr",
+      "pass": true,
+      "detail": "HR @ /customerskillslibrary/roles/hr"
+    },
+    {
+      "name": "deep link /functions/supply-chain-logistics",
+      "pass": true,
+      "detail": "Supply Chain & Logistics @ /customerskillslibrary/roles/supply-chain-logistics"
+    },
+    {
+      "name": "deep link /roles",
+      "pass": true,
+      "detail": "Roles @ /customerskillslibrary/roles"
+    },
+    {
+      "name": "deep link /roles/sales",
+      "pass": true,
+      "detail": "Sales @ /customerskillslibrary/roles/sales"
+    },
+    {
+      "name": "deep link /industries",
+      "pass": true,
+      "detail": "Industries @ /customerskillslibrary/industries"
+    },
+    {
+      "name": "deep link /industries/freight",
+      "pass": true,
+      "detail": "Protect margin on every load. @ /customerskillslibrary/industries/freight"
+    },
+    {
+      "name": "deep link /industries/manufacturing",
+      "pass": true,
+      "detail": "Cut cost. Ship quality. Keep lines moving. @ /customerskillslibrary/industries/manufacturing"
+    },
+    {
+      "name": "deep link /industries/ocean",
+      "pass": true,
+      "detail": "Cleaner documents. Fewer charges. Calmer disruptions. @ /customerskillslibrary/industries/ocean"
+    },
+    {
+      "name": "deep link /for-it",
+      "pass": true,
+      "detail": "Equip every team with AI. @ /customerskillslibrary/for-it"
+    },
+    {
+      "name": "deep link /how-it-works",
+      "pass": true,
+      "detail": "Ask for the outcome. The skill does the work. @ /customerskillslibrary/how-it-works"
+    },
+    {
+      "name": "deep link /quick-start",
+      "pass": true,
+      "detail": "Your first skill in about two minutes. @ /customerskillslibrary/quick-start"
+    },
+    {
+      "name": "unknown route shows the not-found page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "refresh on a client-side route keeps the page",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "every download link on every available skill page resolves",
+      "pass": true,
+      "detail": "134 links"
+    },
+    {
+      "name": "Download all skills resolves to the prebuilt ZIP",
+      "pass": true,
+      "detail": "1378881 bytes"
+    },
+    {
+      "name": "Download all appears on For IT only",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "copy share link",
+      "pass": true,
+      "detail": "https://seanhughley12.github.io/customerskillslibrary/industries/freight"
+    },
+    {
+      "name": "copy one-line message",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "copy industry page link (points at the live site)",
+      "pass": true,
+      "detail": "https://seanhughley12.github.io/customerskillslibrary/industries/ocean"
+    },
+    {
+      "name": "copy button confirms with \"Copied\"",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "search ranks Financial Variance Analyst first",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "availability filter shows only downloadable skills",
+      "pass": true,
+      "detail": "27"
+    },
+    {
+      "name": "industry filter (Ocean, ready)",
+      "pass": true,
+      "detail": "Operational Control Tower, Shipping Quote Accelerator, Intelligence to Action, Bill of Lading Review, Financial Variance Analyst, Demurrage & Detention Analysis, Booking Exception Management, Shipment Disruption Brief"
+    },
+    {
+      "name": "filter \"Finance\"",
+      "pass": true,
+      "detail": "5 skills"
+    },
+    {
+      "name": "filter \"Figures or exports\"",
+      "pass": true,
+      "detail": "25 skills"
+    },
+    {
+      "name": "filter \"Runs on a schedule\"",
+      "pass": true,
+      "detail": "17 skills"
+    },
+    {
+      "name": "empty state with suggestions",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "control tower: cause filter works",
+      "pass": true,
+      "detail": "1 of 10 orders · $16,800 · Clear filters"
+    },
+    {
+      "name": "variance: downside scenario = $8.74M (as in the validated output)",
+      "pass": true,
+      "detail": "$8.74M"
+    },
+    {
+      "name": "tracker: P1 toggle shows 3 items",
+      "pass": true,
+      "detail": "3 items shown · 0 of 8 ticked off"
+    },
+    {
+      "name": "full answer tab renders the example output with the illustrative label",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "nav at 1024px: 7 items in order on one line, Home active on /",
+      "pass": true,
+      "detail": "{\"labels\":[\"Home\",\"Explore Skills\",\"Roles\",\"Industries\",\"For IT\",\"How It Works\",\"Quick Start\"],\"tops\":1,\"heights\":[44,44,44,44,44,44,44],\"active\":[\"Home\"],\"overflow\":false}"
+    },
+    {
+      "name": "nav at 1280px: 7 items in order on one line, Home active on /",
+      "pass": true,
+      "detail": "{\"labels\":[\"Home\",\"Explore Skills\",\"Roles\",\"Industries\",\"For IT\",\"How It Works\",\"Quick Start\"],\"tops\":1,\"heights\":[44,44,44,44,44,44,44],\"active\":[\"Home\"],\"overflow\":false}"
+    },
+    {
+      "name": "Roles tab opens /roles with all 12 role cards; only Roles is active",
+      "pass": true,
+      "detail": "[\"Roles\"]"
+    },
+    {
+      "name": "role cards show name and \"N ready · M planned\" from the catalog",
+      "pass": true,
+      "detail": "[[\"Executive\",\"3 ready · 3 planned\"],[\"Sales\",\"8 ready · 3 planned\"],[\"Finance\",\"5 ready · 8 planned\"]]"
+    },
+    {
+      "name": "role page (Sales): ready skills first with Download buttons, then planned",
+      "pass": true,
+      "detail": "{\"n\":11,\"sections\":[\"Ready to download · 8\",\"Planned · 3\"],\"active\":[\"Roles\"]}"
+    },
+    {
+      "name": "Home tab returns to /",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "home: \"Start from your role\" follows the How strip with 12 roles and \"See all roles\"",
+      "pass": true,
+      "detail": "{\"next\":\"functions-title\",\"tiles\":12,\"seeAll\":\"/customerskillslibrary/roles\"}"
+    },
+    {
+      "name": "search \"Customer Service\" finds every skill in that role",
+      "pass": true,
+      "detail": "31 results"
+    },
+    {
+      "name": "pre-launch on: robots meta in index.html and 404.html, robots.txt Disallow: /",
+      "pass": true,
+      "detail": "User-agent: * Disallow: /"
+    },
+    {
+      "name": "mobile menu lists Home and Roles in order",
+      "pass": true,
+      "detail": "Home, Explore Skills, Roles, Industries, For IT, How It Works, Quick Start"
+    },
+    {
+      "name": "mobile menu opens, navigates and closes",
+      "pass": true,
+      "detail": "{\"navOpen\":true,\"navigated\":true,\"closed\":true}"
+    },
+    {
+      "name": "no horizontal scroll at 320px on any route",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "controls are at least 36px (44px for primary)",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "first Tab reaches \"Skip to content\" with a visible outline",
+      "pass": true,
+      "detail": "{\"text\":\"Skip to content\",\"outline\":\"solid 2px\"}"
+    },
+    {
+      "name": "no console errors",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "errors": []
+}

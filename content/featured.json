@@ -1,0 +1,18 @@
+{
+  "_note": "Featured workflows on the home page, in display order. Skills without a built package are shown as Planned automatically.",
+  "featured": [
+    "intelligence-to-action",
+    "financial-variance-analyst",
+    "operational-control-tower",
+    "profitable-load-prioritization",
+    "bill-of-lading-review"
+  ],
+  "example_searches": [
+    "Improve freight margin",
+    "Explain budget variance",
+    "Review a bill of lading",
+    "Prepare for an executive meeting",
+    "Reduce supplier costs",
+    "Investigate production defects"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "SX-FRT-04",
+  "slug": "shipment-exception-control-tower",
+  "name": "Shipment Exception Control Tower",
+  "collection_id": "FRT",
+  "collection": "Freight Brokerage & 3PL",
+  "order_in_collection": 4,
+  "description": "Ranks in-transit shipment exceptions by customer impact and time to promise, groups causes and recommends recoveries and customer updates.",
+  "business_outcome": "Brokerage and 3PL teams act on the shipments that will miss a customer promise first, see the causes behind most exceptions and send consistent customer updates, protecting service and margin.",
+  "audience": "Freight brokerage and 3PL operations teams",
+  "roles": [
+    "Track-and-trace teams",
+    "customer reps",
+    "operations managers"
+  ],
+  "industries": [
+    "Freight brokerage",
+    "3PL",
+    "Logistics"
+  ],
+  "functions": [
+    "Operations",
+    "Customer service"
+  ],
+  "keywords": [
+    "shipment exceptions",
+    "track and trace",
+    "late delivery",
+    "ETA",
+    "customer updates",
+    "recovery",
+    "OTIF"
+  ],
+  "example_invocations": [
+    "Run the exception tower on today's in-transit export",
+    "Which shipments will miss their delivery appointment?",
+    "What shipments need my attention right now?"
+  ],
+  "min_information": [
+    "In-transit shipments with status and promise dates (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Carrier updates",
+    "tracking events",
+    "customer tiers",
+    "yesterday's export"
+  ],
+  "expected_outputs": [
+    "Risk-ranked exceptions",
+    "cause clusters",
+    "recovery options",
+    "customer update drafts",
+    "escalations",
+    "change since last run"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: weekday 06:30 and 14:00 exception check",
+    "data_source": "TMS or visibility export in a named OneDrive or SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for lateness projections, root-cause clusters, priority scores and change since the last export (chart optional); full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Lateness is only as good as the ETAs; stale or optimistic ETAs can hide a late load",
+    "Projected arrivals use an average speed and ignore hours-of-service rules unless notes say otherwise",
+    "Root causes come from note wording; unusual phrasing can land a load in Data gap",
+    "One sweep is a snapshot; carrier patterns need several sweeps",
+    "Does not rate, re-tender or book loads, update the TMS or adjudicate claims",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 88,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample sweep, follow-up pack, typed loads, should-not-trigger, scheduled source unreachable); 0.9.1 tightens rules from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/shipment-exception-control-tower.zip",
+    "file": "shipment-exception-control-tower.zip",
+    "bytes": 54824,
+    "sha256": "678b022de16a8a00c0863403c1ab55ad8afdc893c59a6496ef8b3dfbd93ba8b1",
+    "files": [
+      "SKILL.md",
+      "assets/sample-check-call-notes.txt",
+      "assets/sample-in-transit-loads-previous.csv",
+      "assets/sample-in-transit-loads.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/exception_tower.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-check-call-notes.txt",
+        "url": "samples/shipment-exception-control-tower/sample-check-call-notes.txt",
+        "bytes": 5123
+      },
+      {
+        "name": "sample-in-transit-loads-previous.csv",
+        "url": "samples/shipment-exception-control-tower/sample-in-transit-loads-previous.csv",
+        "bytes": 28398
+      },
+      {
+        "name": "sample-in-transit-loads.csv",
+        "url": "samples/shipment-exception-control-tower/sample-in-transit-loads.csv",
+        "bytes": 29080
+      }
+    ],
+    "zip": {
+      "url": "samples/shipment-exception-control-tower-samples.zip",
+      "file": "shipment-exception-control-tower-samples.zip",
+      "bytes": 12207,
+      "sha256": "6c93a6bf0fdd9092eb2e0f07982d4f3de08d59ed55d86564e96d4545b934fac6"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/shipment-exception-control-tower/expected-output.md",
+    "scheduled": "assets/previews/shipment-exception-control-tower/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/shipment-exception-control-tower/carrier-pattern.png"
+    ],
+    "bottom_line": "14 of 120 loads are late (6 Act now); Contoso's Atlanta load WWI-24031 (Tier A) ranks first at 58.5 after a tractor breakdown. Decide the $1,450 re-power plus 21:00 ET slot by 16:00 CT and Lamna's 20:00 MT slot by 15:00 CT; Lamna's WWI-24076 looks on time but tracking is 7.2 h old.",
+    "next_best_actions": [
+      "Send the delay updates to affected customers as drafts",
+      "Build the carrier review pack: scorecard workbook + carrier email + review meeting invite",
+      "Re-rank if the WWI-24031 re-power is approved"
+    ],
+    "sample_invocation": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates.",
+    "scheduled_invocation": "Run Shipment Exception Control Tower in scheduled mode on the sample. 13:00 exception sweep: what changed since the last run and what needs a decision before the next sweep."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/shipment-exception-control-tower/quick-start.md",
+    "what_it_does": "Turns your in-transit load list and check-call notes into one exception view: a queue ranked by customer impact × hours late vs appointment × value, the root cause of every late load, which carriers carry more than their share of delays (and whether those delays are really theirs), loads with stale tracking, recovery options with cost, and a delay update drafted for every affected customer.",
+    "when_to_use": "Exception sweeps, customer delay calls, carrier delay reviews. Not for rating loads, carrier onboarding or compliance, or claims.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Ranks with a stated formula and tie-break, so everyone gets the same queue."
+      },
+      {
+        "title": "",
+        "text": "Converts time zones before comparing ETAs with appointments, and names any load where that changes the answer."
+      },
+      {
+        "title": "",
+        "text": "Never counts a load with stale tracking as on time; projects where it probably is."
+      },
+      {
+        "title": "",
+        "text": "Reads the check-call notes for causes and shows where they contradict the exception codes."
+      },
+      {
+        "title": "",
+        "text": "Checks whether a carrier's delays are really the carrier's, before anyone builds a scorecard."
+      },
+      {
+        "title": "",
+        "text": "Prices recovery and detention only from your data; never sends anything."
+      }
+    ]
+  },
+  "sample_invocation": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates.",
+  "first_run": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates."
+}

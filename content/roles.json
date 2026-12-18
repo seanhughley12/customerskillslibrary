@@ -1,0 +1,17 @@
+{
+  "_note": "Roles for the Roles tab, /roles pages and the home-page role grid. App-authored content. A skill belongs to a role when its collection_id matches the role's collection_id, OR any of its catalog `functions` tags matches one of the role's `tags` (case-insensitive, whole tag). A skill can be in several roles. Membership is computed from the catalog at build time, so new skills land automatically after `npm run sync`.",
+  "roles": [
+    { "slug": "executive", "label": "Executive", "collection_id": "EXEC", "tags": ["executive office", "strategy"], "icon": "compass", "line": "Decisions, commitments and follow-through.", "audience": "Leaders, chiefs of staff and strategy teams." },
+    { "slug": "sales", "label": "Sales", "collection_id": "SALES", "tags": ["sales", "pricing", "business development"], "icon": "trending-up", "line": "Deal strategy, economics and customer meetings.", "audience": "Account teams, sales leaders, pricing and business development." },
+    { "slug": "finance", "label": "Finance", "collection_id": "FIN", "tags": ["finance"], "icon": "landmark", "line": "Variances, business cases and scenarios.", "audience": "FP&A, controllers and finance business partners." },
+    { "slug": "hr", "label": "HR", "collection_id": "HR", "tags": ["human resources", "learning", "training"], "icon": "users", "line": "Onboarding, capacity, policy and change.", "audience": "HR business partners, people leaders and learning teams." },
+    { "slug": "operations", "label": "Operations", "collection_id": "OPS", "tags": ["operations"], "icon": "gauge", "line": "What's off track, why, and what to do.", "audience": "Operations managers, planners and process owners." },
+    { "slug": "it", "label": "IT", "collection_id": "IT", "tags": ["it", "it operations", "service management", "architecture"], "icon": "server", "line": "Incidents, technology decisions and governance.", "audience": "IT operations, service management and architects." },
+    { "slug": "frontline", "label": "Frontline", "collection_id": "FRONT", "tags": ["frontline"], "icon": "hard-hat", "line": "Handovers, instructions, quality and safety.", "audience": "Supervisors, shift leads and frontline teams." },
+    { "slug": "procurement", "label": "Procurement", "collection_id": "PROC", "tags": ["procurement"], "icon": "scale", "line": "Quotes, suppliers and negotiations.", "audience": "Buyers, category managers and sourcing teams." },
+    { "slug": "engineering", "label": "Engineering", "collection_id": null, "tags": ["engineering"], "icon": "wrench", "line": "Design changes, cost-out and technical reviews.", "audience": "Product, process and manufacturing engineers." },
+    { "slug": "quality", "label": "Quality", "collection_id": null, "tags": ["quality"], "icon": "badge-check", "line": "Defects, root causes and corrective actions.", "audience": "Quality engineers, inspectors and continuous-improvement leads." },
+    { "slug": "supply-chain-logistics", "label": "Supply Chain & Logistics", "collection_id": null, "tags": ["supply chain", "logistics", "planning"], "icon": "truck", "line": "Shipments, exceptions, capacity and plans.", "audience": "Supply chain planners, logistics and transport teams." },
+    { "slug": "customer-service", "label": "Customer Service", "collection_id": null, "tags": ["customer service", "service", "customer success"], "icon": "headset", "line": "Cases, escalations and customer follow-up.", "audience": "Service agents, team leads and customer success managers." }
+  ]
+}

@@ -1,0 +1,295 @@
+data_label,period,cost_center,account,account_name,pl_line,actual,budget,forecast,prior_year
+SYNTHETIC,2026-01,Sales-East,4100,Revenue - East,Revenue,4091715,4058760,4091715,3838992
+SYNTHETIC,2026-01,Sales-West,4200,Revenue - West,Revenue,3156076,3176240,3156076,3045451
+SYNTHETIC,2026-01,Sales-Central,4300,Revenue - Central,Revenue,3353638,3352300,3353638,3209405
+SYNTHETIC,2026-01,Operations,5100,Materials,Cost of sales,7130424,7133146,7130424,6769576
+SYNTHETIC,2026-01,Logistics,5200,Freight-out,Cost of sales,460404,450000,460404,430560
+SYNTHETIC,2026-01,Warehouse,5300,Warehouse labor,Cost of sales,417970,425700,417970,407834
+SYNTHETIC,2026-01,"Finance & Admin",6100,"Salaries & wages",Operating expenses,139800,140000,139800,132238
+SYNTHETIC,2026-01,HR,6100,"Salaries & wages",Operating expenses,83880,84000,83880,78754
+SYNTHETIC,2026-01,IT,6100,"Salaries & wages",Operating expenses,181740,182000,181740,171730
+SYNTHETIC,2026-01,Logistics,6100,"Salaries & wages",Operating expenses,111840,112000,111840,104897
+SYNTHETIC,2026-01,Marketing,6100,"Salaries & wages",Operating expenses,97860,98000,97860,91786
+SYNTHETIC,2026-01,Operations,6100,"Salaries & wages",Operating expenses,223680,224000,223680,211991
+SYNTHETIC,2026-01,Sales-Central,6100,"Salaries & wages",Operating expenses,167760,168000,167760,158919
+SYNTHETIC,2026-01,Sales-East,6100,"Salaries & wages",Operating expenses,195720,196000,195720,185278
+SYNTHETIC,2026-01,Sales-West,6100,"Salaries & wages",Operating expenses,167760,168000,167760,157273
+SYNTHETIC,2026-01,IT,6150,Contractors,Operating expenses,40700,44000,40700,39645
+SYNTHETIC,2026-01,Marketing,6200,Marketing programs,Operating expenses,148808,150000,148808,145623
+SYNTHETIC,2026-01,IT,6300,"Software & licenses",Operating expenses,125892,125000,125892,117838
+SYNTHETIC,2026-01,Sales-Central,6400,"Travel & entertainment",Operating expenses,23000,23000,23000,21675
+SYNTHETIC,2026-01,Sales-East,6400,"Travel & entertainment",Operating expenses,28262,28000,28262,25716
+SYNTHETIC,2026-01,Sales-West,6400,"Travel & entertainment",Operating expenses,24274,24000,24274,21663
+SYNTHETIC,2026-01,Operations,6500,Facilities,Operating expenses,166372,165000,166372,158522
+SYNTHETIC,2026-01,Sales-West,6500,Facilities,Operating expenses,21239,21000,21239,20444
+SYNTHETIC,2026-01,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-02,Sales-East,4100,Revenue - East,Revenue,4136580,4148770,4136580,3999732
+SYNTHETIC,2026-02,Sales-West,4200,Revenue - West,Revenue,3262450,3246490,3262450,3104734
+SYNTHETIC,2026-02,Sales-Central,4300,Revenue - Central,Revenue,3441794,3426840,3441794,3278941
+SYNTHETIC,2026-02,Operations,5100,Materials,Cost of sales,7268706,7291344,7268706,6908572
+SYNTHETIC,2026-02,Logistics,5200,Freight-out,Cost of sales,456875,460000,456875,434522
+SYNTHETIC,2026-02,Warehouse,5300,Warehouse labor,Cost of sales,421695,426560,421695,412430
+SYNTHETIC,2026-02,"Finance & Admin",6100,"Salaries & wages",Operating expenses,139800,140000,139800,131653
+SYNTHETIC,2026-02,HR,6100,"Salaries & wages",Operating expenses,83880,84000,83880,78376
+SYNTHETIC,2026-02,IT,6100,"Salaries & wages",Operating expenses,181740,182000,181740,171071
+SYNTHETIC,2026-02,Logistics,6100,"Salaries & wages",Operating expenses,111840,112000,111840,106214
+SYNTHETIC,2026-02,Marketing,6100,"Salaries & wages",Operating expenses,97860,98000,97860,91313
+SYNTHETIC,2026-02,Operations,6100,"Salaries & wages",Operating expenses,223680,224000,223680,211309
+SYNTHETIC,2026-02,Sales-Central,6100,"Salaries & wages",Operating expenses,167760,168000,167760,156537
+SYNTHETIC,2026-02,Sales-East,6100,"Salaries & wages",Operating expenses,195720,196000,195720,184694
+SYNTHETIC,2026-02,Sales-West,6100,"Salaries & wages",Operating expenses,167760,168000,167760,157429
+SYNTHETIC,2026-02,IT,6150,Contractors,Operating expenses,47300,44000,47300,39284
+SYNTHETIC,2026-02,Marketing,6200,Marketing programs,Operating expenses,151547,150000,151547,143204
+SYNTHETIC,2026-02,IT,6300,"Software & licenses",Operating expenses,124026,125000,124026,117556
+SYNTHETIC,2026-02,Sales-Central,6400,"Travel & entertainment",Operating expenses,22661,23000,22661,21320
+SYNTHETIC,2026-02,Sales-East,6400,"Travel & entertainment",Operating expenses,27368,28000,27368,26471
+SYNTHETIC,2026-02,Sales-West,6400,"Travel & entertainment",Operating expenses,23672,24000,23672,22575
+SYNTHETIC,2026-02,Operations,6500,Facilities,Operating expenses,164851,165000,164851,160035
+SYNTHETIC,2026-02,Sales-West,6500,Facilities,Operating expenses,21217,21000,21217,20465
+SYNTHETIC,2026-02,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-03,Sales-East,4100,Revenue - East,Revenue,4500220,4509400,4500220,4315031
+SYNTHETIC,2026-03,Sales-West,4200,Revenue - West,Revenue,3534616,3528950,3534616,3355418
+SYNTHETIC,2026-03,Sales-Central,4300,Revenue - Central,Revenue,3699543,3724850,3699543,3564788
+SYNTHETIC,2026-03,Operations,5100,Materials,Cost of sales,7912787,7925405,7912787,7570433
+SYNTHETIC,2026-03,Logistics,5200,Freight-out,Cost of sales,497000,500000,497000,468160
+SYNTHETIC,2026-03,Warehouse,5300,Warehouse labor,Cost of sales,426213,430000,426213,415781
+SYNTHETIC,2026-03,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140000,140000,140000,132476
+SYNTHETIC,2026-03,HR,6100,"Salaries & wages",Operating expenses,84000,84000,84000,78620
+SYNTHETIC,2026-03,IT,6100,"Salaries & wages",Operating expenses,182000,182000,182000,169582
+SYNTHETIC,2026-03,Logistics,6100,"Salaries & wages",Operating expenses,112000,112000,112000,104434
+SYNTHETIC,2026-03,Marketing,6100,"Salaries & wages",Operating expenses,98000,98000,98000,92477
+SYNTHETIC,2026-03,Operations,6100,"Salaries & wages",Operating expenses,224000,224000,224000,209325
+SYNTHETIC,2026-03,Sales-Central,6100,"Salaries & wages",Operating expenses,168000,168000,168000,158253
+SYNTHETIC,2026-03,Sales-East,6100,"Salaries & wages",Operating expenses,196000,196000,196000,183704
+SYNTHETIC,2026-03,Sales-West,6100,"Salaries & wages",Operating expenses,168000,168000,168000,158940
+SYNTHETIC,2026-03,IT,6150,Contractors,Operating expenses,44000,44000,44000,38519
+SYNTHETIC,2026-03,Marketing,6200,Marketing programs,Operating expenses,285905,280000,285905,271814
+SYNTHETIC,2026-03,IT,6300,"Software & licenses",Operating expenses,125732,125000,125732,118136
+SYNTHETIC,2026-03,Sales-Central,6400,"Travel & entertainment",Operating expenses,23649,23000,23649,21732
+SYNTHETIC,2026-03,Sales-East,6400,"Travel & entertainment",Operating expenses,27676,28000,27676,26494
+SYNTHETIC,2026-03,Sales-West,6400,"Travel & entertainment",Operating expenses,24357,24000,24357,22413
+SYNTHETIC,2026-03,Operations,6500,Facilities,Operating expenses,166010,165000,166010,159722
+SYNTHETIC,2026-03,Sales-West,6500,Facilities,Operating expenses,21153,21000,21153,20218
+SYNTHETIC,2026-03,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-04,Sales-East,4100,Revenue - East,Revenue,4490511,4509400,4490511,4277564
+SYNTHETIC,2026-04,Sales-West,4200,Revenue - West,Revenue,3522870,3528950,3522870,3343929
+SYNTHETIC,2026-04,Sales-Central,4300,Revenue - Central,Revenue,3709072,3724850,3709072,3548558
+SYNTHETIC,2026-04,Operations,5100,Materials,Cost of sales,7884679,7925405,7884679,7473706
+SYNTHETIC,2026-04,Logistics,5200,Freight-out,Cost of sales,503874,500000,503874,474358
+SYNTHETIC,2026-04,Warehouse,5300,Warehouse labor,Cost of sales,436477,430000,436477,405929
+SYNTHETIC,2026-04,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140600,140000,140600,130797
+SYNTHETIC,2026-04,HR,6100,"Salaries & wages",Operating expenses,84360,84000,84360,79214
+SYNTHETIC,2026-04,IT,6100,"Salaries & wages",Operating expenses,182780,182000,182780,169391
+SYNTHETIC,2026-04,Logistics,6100,"Salaries & wages",Operating expenses,112480,112000,112480,104275
+SYNTHETIC,2026-04,Marketing,6100,"Salaries & wages",Operating expenses,98420,98000,98420,92821
+SYNTHETIC,2026-04,Operations,6100,"Salaries & wages",Operating expenses,224960,224000,224960,211644
+SYNTHETIC,2026-04,Sales-Central,6100,"Salaries & wages",Operating expenses,168720,168000,168720,156536
+SYNTHETIC,2026-04,Sales-East,6100,"Salaries & wages",Operating expenses,196840,196000,196840,184854
+SYNTHETIC,2026-04,Sales-West,6100,"Salaries & wages",Operating expenses,168720,168000,168720,158843
+SYNTHETIC,2026-04,IT,6150,Contractors,Operating expenses,45100,44000,45100,36673
+SYNTHETIC,2026-04,Marketing,6200,Marketing programs,Operating expenses,149390,150000,149390,139081
+SYNTHETIC,2026-04,IT,6300,"Software & licenses",Operating expenses,124122,125000,124122,118726
+SYNTHETIC,2026-04,Sales-Central,6400,"Travel & entertainment",Operating expenses,22452,23000,22452,21497
+SYNTHETIC,2026-04,Sales-East,6400,"Travel & entertainment",Operating expenses,27973,28000,27973,26560
+SYNTHETIC,2026-04,Sales-West,6400,"Travel & entertainment",Operating expenses,24123,24000,24123,22799
+SYNTHETIC,2026-04,Operations,6500,Facilities,Operating expenses,165899,165000,165899,160163
+SYNTHETIC,2026-04,Sales-West,6500,Facilities,Operating expenses,20722,21000,20722,20382
+SYNTHETIC,2026-04,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-05,Sales-East,4100,Revenue - East,Revenue,4649626,4644350,4649626,4392762
+SYNTHETIC,2026-05,Sales-West,4200,Revenue - West,Revenue,3610733,3634870,3610733,3492285
+SYNTHETIC,2026-05,Sales-Central,4300,Revenue - Central,Revenue,3847910,3836770,3847910,3696118
+SYNTHETIC,2026-05,Operations,5100,Materials,Cost of sales,8153658,8163097,8153658,7808420
+SYNTHETIC,2026-05,Logistics,5200,Freight-out,Cost of sales,526050,515000,526050,485726
+SYNTHETIC,2026-05,Warehouse,5300,Warehouse labor,Cost of sales,428998,431290,428998,413054
+SYNTHETIC,2026-05,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140600,140000,140600,132735
+SYNTHETIC,2026-05,HR,6100,"Salaries & wages",Operating expenses,84360,84000,84360,78965
+SYNTHETIC,2026-05,IT,6100,"Salaries & wages",Operating expenses,182780,182000,182780,170944
+SYNTHETIC,2026-05,Logistics,6100,"Salaries & wages",Operating expenses,112480,112000,112480,104664
+SYNTHETIC,2026-05,Marketing,6100,"Salaries & wages",Operating expenses,98420,98000,98420,91593
+SYNTHETIC,2026-05,Operations,6100,"Salaries & wages",Operating expenses,224960,224000,224960,211747
+SYNTHETIC,2026-05,Sales-Central,6100,"Salaries & wages",Operating expenses,168720,168000,168720,158227
+SYNTHETIC,2026-05,Sales-East,6100,"Salaries & wages",Operating expenses,196840,196000,196840,185469
+SYNTHETIC,2026-05,Sales-West,6100,"Salaries & wages",Operating expenses,168720,168000,168720,159193
+SYNTHETIC,2026-05,IT,6150,Contractors,Operating expenses,42900,44000,42900,38693
+SYNTHETIC,2026-05,Marketing,6200,Marketing programs,Operating expenses,151156,150000,151156,138594
+SYNTHETIC,2026-05,IT,6300,"Software & licenses",Operating expenses,124304,125000,124304,118698
+SYNTHETIC,2026-05,Sales-Central,6400,"Travel & entertainment",Operating expenses,22646,23000,22646,21114
+SYNTHETIC,2026-05,Sales-East,6400,"Travel & entertainment",Operating expenses,27973,28000,27973,26449
+SYNTHETIC,2026-05,Sales-West,6400,"Travel & entertainment",Operating expenses,23645,24000,23645,21807
+SYNTHETIC,2026-05,Operations,6500,Facilities,Operating expenses,163589,165000,163589,161369
+SYNTHETIC,2026-05,Sales-West,6500,Facilities,Operating expenses,20717,21000,20717,20434
+SYNTHETIC,2026-05,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-06,Sales-East,4100,Revenue - East,Revenue,4587770,4599410,4587770,4388929
+SYNTHETIC,2026-06,Sales-West,4200,Revenue - West,Revenue,3609399,3599320,3609399,3438291
+SYNTHETIC,2026-06,Sales-Central,4300,Revenue - Central,Revenue,3783432,3799140,3783432,3639354
+SYNTHETIC,2026-06,Operations,5100,Materials,Cost of sales,8046472,8083519,8046472,7754981
+SYNTHETIC,2026-06,Logistics,5200,Freight-out,Cost of sales,597624,510000,597624,483227
+SYNTHETIC,2026-06,Warehouse,5300,Warehouse labor,Cost of sales,425059,430860,425059,421261
+SYNTHETIC,2026-06,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140000,140000,140000,131284
+SYNTHETIC,2026-06,HR,6100,"Salaries & wages",Operating expenses,84000,84000,84000,79577
+SYNTHETIC,2026-06,IT,6100,"Salaries & wages",Operating expenses,182000,182000,182000,172331
+SYNTHETIC,2026-06,Logistics,6100,"Salaries & wages",Operating expenses,112000,112000,112000,105550
+SYNTHETIC,2026-06,Marketing,6100,"Salaries & wages",Operating expenses,98000,98000,98000,92025
+SYNTHETIC,2026-06,Operations,6100,"Salaries & wages",Operating expenses,224000,224000,224000,212491
+SYNTHETIC,2026-06,Sales-Central,6100,"Salaries & wages",Operating expenses,168000,168000,168000,157415
+SYNTHETIC,2026-06,Sales-East,6100,"Salaries & wages",Operating expenses,196000,196000,196000,185529
+SYNTHETIC,2026-06,Sales-West,6100,"Salaries & wages",Operating expenses,168000,168000,168000,156436
+SYNTHETIC,2026-06,IT,6150,Contractors,Operating expenses,41800,44000,41800,37518
+SYNTHETIC,2026-06,Marketing,6200,Marketing programs,Operating expenses,148004,150000,148004,145793
+SYNTHETIC,2026-06,IT,6300,"Software & licenses",Operating expenses,125185,125000,125185,119151
+SYNTHETIC,2026-06,Sales-Central,6400,"Travel & entertainment",Operating expenses,22675,23000,22675,21252
+SYNTHETIC,2026-06,Sales-East,6400,"Travel & entertainment",Operating expenses,27233,28000,27233,26117
+SYNTHETIC,2026-06,Sales-West,6400,"Travel & entertainment",Operating expenses,24123,24000,24123,22257
+SYNTHETIC,2026-06,Operations,6500,Facilities,Operating expenses,165314,165000,165314,160963
+SYNTHETIC,2026-06,Sales-West,6500,Facilities,Operating expenses,21229,21000,21229,20284
+SYNTHETIC,2026-06,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-07,Sales-East,4100,Revenue - East,Revenue,4508149,4458769,4508149,4234121
+SYNTHETIC,2026-07,Sales-West,4200,Revenue - West,Revenue,3577953,3488955,3577953,3358574
+SYNTHETIC,2026-07,Sales-Central,4300,Revenue - Central,Revenue,3760303,3682335,3760303,3511530
+SYNTHETIC,2026-07,Operations,5100,Materials,Cost of sales,7675980,7687713,7675980,7277894
+SYNTHETIC,2026-07,Logistics,5200,Freight-out,Cost of sales,582528,485000,582528,461839
+SYNTHETIC,2026-07,Warehouse,5300,Warehouse labor,Cost of sales,422081,428710,422081,416845
+SYNTHETIC,2026-07,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140100,140000,140100,132381
+SYNTHETIC,2026-07,HR,6100,"Salaries & wages",Operating expenses,84060,84000,84060,79027
+SYNTHETIC,2026-07,IT,6100,"Salaries & wages",Operating expenses,182130,182000,182130,169715
+SYNTHETIC,2026-07,Logistics,6100,"Salaries & wages",Operating expenses,112080,112000,112080,105496
+SYNTHETIC,2026-07,Marketing,6100,"Salaries & wages",Operating expenses,98070,98000,98070,91788
+SYNTHETIC,2026-07,Operations,6100,"Salaries & wages",Operating expenses,224160,224000,224160,212150
+SYNTHETIC,2026-07,Sales-Central,6100,"Salaries & wages",Operating expenses,168120,168000,168120,158406
+SYNTHETIC,2026-07,Sales-East,6100,"Salaries & wages",Operating expenses,196140,196000,196140,183312
+SYNTHETIC,2026-07,Sales-West,6100,"Salaries & wages",Operating expenses,168120,168000,168120,158055
+SYNTHETIC,2026-07,IT,6150,Contractors,Operating expenses,44000,44000,44000,39197
+SYNTHETIC,2026-07,Marketing,6200,Marketing programs,Operating expenses,145849,150000,145849,139279
+SYNTHETIC,2026-07,IT,6300,"Software & licenses",Operating expenses,125677,125000,125677,117124
+SYNTHETIC,2026-07,Sales-Central,6400,"Travel & entertainment",Operating expenses,23105,23000,23105,21468
+SYNTHETIC,2026-07,Sales-East,6400,"Travel & entertainment",Operating expenses,28218,28000,28218,26729
+SYNTHETIC,2026-07,Sales-West,6400,"Travel & entertainment",Operating expenses,23976,24000,23976,22852
+SYNTHETIC,2026-07,Operations,6500,Facilities,Operating expenses,165288,165000,165288,158728
+SYNTHETIC,2026-07,Sales-West,6500,Facilities,Operating expenses,21018,21000,21018,20374
+SYNTHETIC,2026-07,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-08,Sales-East,4100,Revenue - East,Revenue,4636774,4550514,4636774,4341088
+SYNTHETIC,2026-08,Sales-West,4200,Revenue - West,Revenue,3384374,3560680,3384374,3370294
+SYNTHETIC,2026-08,Sales-Central,4300,Revenue - Central,Revenue,3794667,3758052,3794667,3586905
+SYNTHETIC,2026-08,Operations,5100,Materials,Cost of sales,7739028,7845827,7739028,7435512
+SYNTHETIC,2026-08,Logistics,5200,Freight-out,Cost of sales,603692,495000,603692,473947
+SYNTHETIC,2026-08,Warehouse,5300,Warehouse labor,Cost of sales,435038,429570,435038,411884
+SYNTHETIC,2026-08,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140600,140000,140600,132248
+SYNTHETIC,2026-08,HR,6100,"Salaries & wages",Operating expenses,84360,84000,84360,79738
+SYNTHETIC,2026-08,IT,6100,"Salaries & wages",Operating expenses,168720,182000,168720,170065
+SYNTHETIC,2026-08,Logistics,6100,"Salaries & wages",Operating expenses,112480,112000,112480,105807
+SYNTHETIC,2026-08,Marketing,6100,"Salaries & wages",Operating expenses,98420,98000,98420,91609
+SYNTHETIC,2026-08,Operations,6100,"Salaries & wages",Operating expenses,210900,224000,210900,209310
+SYNTHETIC,2026-08,Sales-Central,6100,"Salaries & wages",Operating expenses,168720,168000,168720,157893
+SYNTHETIC,2026-08,Sales-East,6100,"Salaries & wages",Operating expenses,196840,196000,196840,184804
+SYNTHETIC,2026-08,Sales-West,6100,"Salaries & wages",Operating expenses,168720,168000,168720,158466
+SYNTHETIC,2026-08,IT,6150,Contractors,Operating expenses,40700,44000,40700,39873
+SYNTHETIC,2026-08,Marketing,6200,Marketing programs,Operating expenses,151195,150000,151195,143656
+SYNTHETIC,2026-08,IT,6300,"Software & licenses",Operating expenses,125638,125000,125638,118753
+SYNTHETIC,2026-08,IT,6310,Cloud hosting,Operating expenses,35200,0,35200,0
+SYNTHETIC,2026-08,Sales-Central,6400,"Travel & entertainment",Operating expenses,23349,23000,23349,21223
+SYNTHETIC,2026-08,Sales-East,6400,"Travel & entertainment",Operating expenses,28745,28000,28745,26092
+SYNTHETIC,2026-08,Sales-West,6400,"Travel & entertainment",Operating expenses,24257,24000,24257,22828
+SYNTHETIC,2026-08,Operations,6500,Facilities,Operating expenses,165076,165000,165076,160945
+SYNTHETIC,2026-08,Sales-West,6500,Facilities,Operating expenses,20931,21000,20931,20344
+SYNTHETIC,2026-08,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-09,Sales-East,4100,Revenue - East,Revenue,4721807,4688065,4736391,4504616
+SYNTHETIC,2026-09,Sales-West,4200,Revenue - West,Revenue,3234612,3668640,3446955,3530275
+SYNTHETIC,2026-09,Sales-Central,4300,Revenue - Central,Revenue,3907618,3872122,3912012,3686299
+SYNTHETIC,2026-09,Operations,5100,Materials,Cost of sales,7772606,8083519,8005077,7768030
+SYNTHETIC,2026-09,Logistics,5200,Freight-out,Cost of sales,622636,510000,587520,471304
+SYNTHETIC,2026-09,Warehouse,5300,Warehouse labor,Cost of sales,408860,430860,430860,420004
+SYNTHETIC,2026-09,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140000,140000,140000,132142
+SYNTHETIC,2026-09,HR,6100,"Salaries & wages",Operating expenses,84000,84000,84000,79012
+SYNTHETIC,2026-09,IT,6100,"Salaries & wages",Operating expenses,154000,182000,154000,170482
+SYNTHETIC,2026-09,Logistics,6100,"Salaries & wages",Operating expenses,112000,112000,112000,106198
+SYNTHETIC,2026-09,Marketing,6100,"Salaries & wages",Operating expenses,84000,98000,84000,92588
+SYNTHETIC,2026-09,Operations,6100,"Salaries & wages",Operating expenses,210000,224000,210000,210361
+SYNTHETIC,2026-09,Sales-Central,6100,"Salaries & wages",Operating expenses,168000,168000,168000,158645
+SYNTHETIC,2026-09,Sales-East,6100,"Salaries & wages",Operating expenses,196000,196000,196000,184149
+SYNTHETIC,2026-09,Sales-West,6100,"Salaries & wages",Operating expenses,168000,168000,168000,157144
+SYNTHETIC,2026-09,IT,6150,Contractors,Operating expenses,80640,44000,80640,38533
+SYNTHETIC,2026-09,Marketing,6200,Marketing programs,Operating expenses,148300,150000,150000,144140
+SYNTHETIC,2026-09,IT,6300,"Software & licenses",Operating expenses,124601,125000,125000,118258
+SYNTHETIC,2026-09,IT,6310,Cloud hosting,Operating expenses,38900,0,38000,0
+SYNTHETIC,2026-09,Sales-Central,6400,"Travel & entertainment",Operating expenses,23167,23000,23000,21503
+SYNTHETIC,2026-09,Sales-East,6400,"Travel & entertainment",Operating expenses,28248,28000,28000,26508
+SYNTHETIC,2026-09,Sales-West,6400,"Travel & entertainment",Operating expenses,24287,24000,24000,22057
+SYNTHETIC,2026-09,Operations,6500,Facilities,Operating expenses,163457,165000,165000,161601
+SYNTHETIC,2026-09,Sales-West,6500,Facilities,Operating expenses,20900,21000,21000,20400
+SYNTHETIC,2026-09,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-09,Sales-Central,6400,"Travel & entertainment",Operating expenses,23167,23000,23000,21503
+SYNTHETIC,2026-10,Sales-East,4100,Revenue - East,Revenue,4643090,4596320,4643700,4368752
+SYNTHETIC,2026-10,Sales-West,4200,Revenue - West,Revenue,3140553,3596915,3379896,3416547
+SYNTHETIC,2026-10,Sales-Central,4300,Revenue - Central,Revenue,3815980,3796405,3835515,3595857
+SYNTHETIC,2026-10,Operations,5100,Materials,Cost of sales,7600143,7925405,7848722,7604842
+SYNTHETIC,2026-10,Logistics,5200,Freight-out,Cost of sales,609760,500000,576000,463243
+SYNTHETIC,2026-10,Warehouse,5300,Warehouse labor,Cost of sales,452000,430000,430000,419593
+SYNTHETIC,2026-10,"Finance & Admin",6100,"Salaries & wages",Operating expenses,140100,144200,144200,134760
+SYNTHETIC,2026-10,HR,6100,"Salaries & wages",Operating expenses,84060,86520,86520,81951
+SYNTHETIC,2026-10,IT,6100,"Salaries & wages",Operating expenses,140100,187460,158620,175276
+SYNTHETIC,2026-10,Logistics,6100,"Salaries & wages",Operating expenses,112080,115360,115360,108515
+SYNTHETIC,2026-10,Marketing,6100,"Salaries & wages",Operating expenses,84060,100940,86520,95348
+SYNTHETIC,2026-10,Operations,6100,"Salaries & wages",Operating expenses,196140,230720,216300,215328
+SYNTHETIC,2026-10,Sales-Central,6100,"Salaries & wages",Operating expenses,168120,173040,173040,162844
+SYNTHETIC,2026-10,Sales-East,6100,"Salaries & wages",Operating expenses,196140,201880,201880,187960
+SYNTHETIC,2026-10,Sales-West,6100,"Salaries & wages",Operating expenses,168120,173040,173040,161716
+SYNTHETIC,2026-10,IT,6150,Contractors,Operating expenses,114000,44000,80640,39685
+SYNTHETIC,2026-10,Marketing,6200,Marketing programs,Operating expenses,151200,400000,400000,380000
+SYNTHETIC,2026-10,IT,6300,"Software & licenses",Operating expenses,310400,125000,125000,278000
+SYNTHETIC,2026-10,IT,6310,Cloud hosting,Operating expenses,41800,0,40000,0
+SYNTHETIC,2026-10,Sales-Central,6400,"Travel & entertainment",Operating expenses,22655,23000,23000,21112
+SYNTHETIC,2026-10,Sales-East,6400,"Travel & entertainment",Operating expenses,27440,28000,28000,25974
+SYNTHETIC,2026-10,Sales-West,6400,"Travel & entertainment",Operating expenses,24240,24000,24000,21915
+SYNTHETIC,2026-10,Operations,6500,Facilities,Operating expenses,73400,165000,165000,161132
+SYNTHETIC,2026-10,Sales-West,6500,Facilities,Operating expenses,113300,21000,21000,20278
+SYNTHETIC,2026-10,Operations,6600,Depreciation,Operating expenses,115000,115000,115000,108000
+SYNTHETIC,2026-11,Sales-East,4100,Revenue - East,Revenue,,4504575,4551009,4309766
+SYNTHETIC,2026-11,Sales-West,4200,Revenue - West,Revenue,,3525190,3312714,3338209
+SYNTHETIC,2026-11,Sales-Central,4300,Revenue - Central,Revenue,,3720688,3759018,3541969
+SYNTHETIC,2026-11,Operations,5100,Materials,Cost of sales,,7767291,7692283,7344735
+SYNTHETIC,2026-11,Logistics,5200,Freight-out,Cost of sales,,490000,564480,457351
+SYNTHETIC,2026-11,Warehouse,5300,Warehouse labor,Cost of sales,,429140,429140,409720
+SYNTHETIC,2026-11,"Finance & Admin",6100,"Salaries & wages",Operating expenses,,144200,144200,135670
+SYNTHETIC,2026-11,HR,6100,"Salaries & wages",Operating expenses,,86520,86520,81959
+SYNTHETIC,2026-11,IT,6100,"Salaries & wages",Operating expenses,,187460,158620,175580
+SYNTHETIC,2026-11,Logistics,6100,"Salaries & wages",Operating expenses,,115360,115360,107559
+SYNTHETIC,2026-11,Marketing,6100,"Salaries & wages",Operating expenses,,100940,86520,94868
+SYNTHETIC,2026-11,Operations,6100,"Salaries & wages",Operating expenses,,230720,216300,216583
+SYNTHETIC,2026-11,Sales-Central,6100,"Salaries & wages",Operating expenses,,173040,173040,162793
+SYNTHETIC,2026-11,Sales-East,6100,"Salaries & wages",Operating expenses,,201880,201880,188351
+SYNTHETIC,2026-11,Sales-West,6100,"Salaries & wages",Operating expenses,,173040,173040,163805
+SYNTHETIC,2026-11,IT,6150,Contractors,Operating expenses,,44000,80640,37926
+SYNTHETIC,2026-11,Marketing,6200,Marketing programs,Operating expenses,,150000,150000,142147
+SYNTHETIC,2026-11,IT,6300,"Software & licenses",Operating expenses,,125000,125000,117320
+SYNTHETIC,2026-11,IT,6310,Cloud hosting,Operating expenses,,0,40000,0
+SYNTHETIC,2026-11,Sales-Central,6400,"Travel & entertainment",Operating expenses,,23000,23000,21426
+SYNTHETIC,2026-11,Sales-East,6400,"Travel & entertainment",Operating expenses,,28000,28000,25352
+SYNTHETIC,2026-11,Sales-West,6400,"Travel & entertainment",Operating expenses,,24000,24000,22377
+SYNTHETIC,2026-11,Operations,6500,Facilities,Operating expenses,,165000,165000,159005
+SYNTHETIC,2026-11,Sales-West,6500,Facilities,Operating expenses,,21000,21000,20245
+SYNTHETIC,2026-11,Operations,6600,Depreciation,Operating expenses,,115000,115000,108000
+SYNTHETIC,2026-12,Sales-East,4100,Revenue - East,Revenue,,4044637,4086330,3854272
+SYNTHETIC,2026-12,Sales-West,4200,Revenue - West,Revenue,,3165432,2973906,3028703
+SYNTHETIC,2026-12,Sales-Central,4300,Revenue - Central,Revenue,,3340859,3375276,3195894
+SYNTHETIC,2026-12,Operations,5100,Materials,Cost of sales,,6974385,6906542,6589708
+SYNTHETIC,2026-12,Logistics,5200,Freight-out,Cost of sales,,440000,506880,420952
+SYNTHETIC,2026-12,Warehouse,5300,Warehouse labor,Cost of sales,,424840,424840,406424
+SYNTHETIC,2026-12,"Finance & Admin",6100,"Salaries & wages",Operating expenses,,144200,144200,134477
+SYNTHETIC,2026-12,HR,6100,"Salaries & wages",Operating expenses,,86520,86520,81541
+SYNTHETIC,2026-12,IT,6100,"Salaries & wages",Operating expenses,,187460,158620,176232
+SYNTHETIC,2026-12,Logistics,6100,"Salaries & wages",Operating expenses,,115360,115360,108731
+SYNTHETIC,2026-12,Marketing,6100,"Salaries & wages",Operating expenses,,100940,86520,95741
+SYNTHETIC,2026-12,Operations,6100,"Salaries & wages",Operating expenses,,230720,216300,216501
+SYNTHETIC,2026-12,Sales-Central,6100,"Salaries & wages",Operating expenses,,173040,173040,163207
+SYNTHETIC,2026-12,Sales-East,6100,"Salaries & wages",Operating expenses,,201880,201880,190068
+SYNTHETIC,2026-12,Sales-West,6100,"Salaries & wages",Operating expenses,,173040,173040,163448
+SYNTHETIC,2026-12,IT,6150,Contractors,Operating expenses,,44000,80640,37378
+SYNTHETIC,2026-12,Marketing,6200,Marketing programs,Operating expenses,,120000,120000,112780
+SYNTHETIC,2026-12,IT,6300,"Software & licenses",Operating expenses,,125000,125000,117303
+SYNTHETIC,2026-12,IT,6310,Cloud hosting,Operating expenses,,0,40000,0
+SYNTHETIC,2026-12,Sales-Central,6400,"Travel & entertainment",Operating expenses,,23000,23000,21910
+SYNTHETIC,2026-12,Sales-East,6400,"Travel & entertainment",Operating expenses,,28000,28000,26308
+SYNTHETIC,2026-12,Sales-West,6400,"Travel & entertainment",Operating expenses,,24000,24000,22452
+SYNTHETIC,2026-12,Operations,6500,Facilities,Operating expenses,,165000,165000,159110
+SYNTHETIC,2026-12,Sales-West,6500,Facilities,Operating expenses,,21000,21000,20363
+SYNTHETIC,2026-12,Operations,6600,Depreciation,Operating expenses,,115000,115000,108000

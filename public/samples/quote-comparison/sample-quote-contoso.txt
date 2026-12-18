@@ -1,0 +1,29 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Quotation from Contoso Automation, Inc. to Litware, Inc. (text extracted from PDF)
+As of: Mon 1 Feb 2027 (sample clock)
+Quote reference: CA-2701-213
+Quote date: Mon 11 Jan 2027
+RFQ: LIT-RFQ-27-078
+Valid until: Wed 10 Feb 2027
+Currency: USD
+Incoterms: DAP Litware plant (Incoterms 2020)
+
+Line | Description | Amount (USD)
+1 | Flow-wrapper CX-120 servo, 120 packs/min, incl. 2 format change-part sets | 266,400.00
+2 | Installation, commissioning, FAT and SAT | 18,500.00
+3 | Operator and maintenance training, 3 days on site | included
+Total | Total | 284,900.00
+
+Recurring costs
+Spares and wear parts: USD 1,700.00 per quarter
+Preventive maintenance: USD 3,400.00 per year (1 visit)
+Remote support: included, 24-hour response
+Sealing jaws and cutting knives: OEM supply only
+
+Technical
+Average power draw: 8.0 kW
+Electrical: control panel built to NFPA 79
+
+Warranty: 24 months, parts and labour
+Lead time: 12 weeks after order, delivered to site
+Payment terms: 20% with order; 80% net 30 days after delivery

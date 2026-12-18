@@ -1,0 +1,14 @@
+import path from 'node:path';
+import { startPagesServer } from './static-server.mjs';
+import { launch } from './browser.mjs';
+const [root = 'dist', base = '/customerskillslibrary/', route = ''] = process.argv.slice(2);
+const srv = await startPagesServer(path.resolve(root), base);
+const b = await launch();
+b.on('Runtime.exceptionThrown', (p) => console.log('EXC', p.exceptionDetails.exception?.description ?? p.exceptionDetails.text));
+b.on('Runtime.consoleAPICalled', (p) => console.log('CONSOLE', p.type, p.args.map((a) => a.value ?? a.description).join(' ')));
+await b.send('Log.enable');
+b.on('Log.entryAdded', (p) => console.log('LOG', p.entry.level, p.entry.text, p.entry.url ?? ''));
+await b.goto(`http://127.0.0.1:${srv.port}${base}${route}`, 1500);
+console.log('URL', await b.eval('location.href'));
+console.log('MAIN', (await b.eval(`document.body.innerText.slice(0, 300)`)));
+await b.close(); await srv.close();

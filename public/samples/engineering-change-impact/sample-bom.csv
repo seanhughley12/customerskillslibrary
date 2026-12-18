@@ -1,0 +1,29 @@
+data_label,as_of,parent_part,parent_description,component_part,component_description,qty_per,component_material,parent_drawing,parent_drawing_rev
+SYNTHETIC,2027-01-13,DU-400,Drive unit assembly,CB-402,Motor controller,1,,DWG-DU-400,E
+SYNTHETIC,2027-01-13,DU-400,Drive unit assembly,MB-410,Motor mount bracket assembly,1,,DWG-DU-400,E
+SYNTHETIC,2027-01-13,DU-400,Drive unit assembly,MT-401,Hub motor 250 W,1,,DWG-DU-400,E
+SYNTHETIC,2027-01-13,CT-300,City e-bike,FA-120,Fender assembly,1,,DWG-CT-300,D
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,WH-700,"Wheel set, touring",1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,MB-410,Motor mount bracket assembly,FST-M6-12-ZN,"Screw, socket head, M6 x 12, steel 8.8, zinc plated",3,Steel 8.8 zinc plated,DWG-MB-410,A
+SYNTHETIC,2027-01-13,FR-100,"Frame assembly, touring",FT-101,"Main frame, touring",1,Aluminium 6061,DWG-FR-100,G
+SYNTHETIC,2027-01-13,FR-110,"Frame assembly, city",FT-111,"Main frame, city",1,Aluminium 6061,DWG-FR-110,C
+SYNTHETIC,2027-01-13,FR-100,"Frame assembly, touring",FST-M8-16-ZN,"Screw, M8 x 16, steel 8.8, zinc plated",6,Steel 8.8 zinc plated,DWG-FR-100,G
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,RA-210,Rear rack assembly,1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,RA-210,Rear rack assembly,RP-212,Rack top plate,1,Aluminium 6061,DWG-RA-210,B
+SYNTHETIC,2027-01-13,CT-300,City e-bike,BT-300,Battery pack 300 Wh,1,,DWG-CT-300,D
+SYNTHETIC,2027-01-13,CT-300,City e-bike,FR-110,"Frame assembly, city",1,,DWG-CT-300,D
+SYNTHETIC,2027-01-13,FA-120,Fender assembly,FST-M6-12-ZN,"Screw, socket head, M6 x 12, steel 8.8, zinc plated",2,Steel 8.8 zinc plated,DWG-FA-120,D
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,BT-500,Battery pack 500 Wh,1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,FR-100,"Frame assembly, touring",1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,WH-710,"Wheel set, city",RM-711,Rim 26 in,2,Aluminium,DWG-WH-710,A
+SYNTHETIC,2027-01-13,CT-300,City e-bike,DU-400,Drive unit assembly,1,,DWG-CT-300,D
+SYNTHETIC,2027-01-13,FA-120,Fender assembly,FS-122,Fender stay,2,"Steel, painted",DWG-FA-120,D
+SYNTHETIC,2027-01-13,RA-210,Rear rack assembly,FST-M6-12-ZN,"Screw, socket head, M6 x 12, steel 8.8, zinc plated",4,Steel 8.8 zinc plated,DWG-RA-210,B
+SYNTHETIC,2027-01-13,DU-400,Drive unit assembly,FST-M5-10-ZN,"Screw, M5 x 10, steel 8.8, zinc plated",4,Steel 8.8 zinc plated,DWG-DU-400,E
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,FA-120,Fender assembly,1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,WH-700,"Wheel set, touring",RM-701,Rim 28 in,2,Aluminium,DWG-WH-700,B
+SYNTHETIC,2027-01-13,CT-300,City e-bike,WH-710,"Wheel set, city",1,,DWG-CT-300,D
+SYNTHETIC,2027-01-13,FA-120,Fender assembly,FB-121,Fender blade,2,Polymer PP,DWG-FA-120,D
+SYNTHETIC,2027-01-13,MB-410,Motor mount bracket assembly,MB-411,Motor bracket,1,Aluminium 6082,DWG-MB-410,A
+SYNTHETIC,2027-01-13,TR-500,Touring e-bike,DU-400,Drive unit assembly,1,,DWG-TR-500,F
+SYNTHETIC,2027-01-13,RA-210,Rear rack assembly,RT-211,Rack tube,2,Aluminium 6061,DWG-RA-210,B

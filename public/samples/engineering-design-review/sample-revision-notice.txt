@@ -1,0 +1,22 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Revision notice RN-0412 — DS-FB220 Rev B → Rev C (draft)
+Company: Fabrikam, Inc. — Sensor Products (fictional)
+Raised: 6 Jan 2027 by the design engineer
+Status: Submitted for DR-3 (not approved)
+As of: Mon 11 Jan 2027 09:00 (sample clock)
+Reason for change: DR-2 actions — stiffen the bracket against Z-axis resonance and improve washdown resistance.
+
+Changes in this revision:
+Change 1: Clause 3.2 Rib thickness: 2.0 mm ±0.10 → 2.5 mm ±0.10. Reason: raise the Z-axis first resonance above 300 Hz (FEA predicts 340 Hz).
+Change 2: Clause 3.6 Surface finish: Anodize Type II, black → Anodize Type III hardcoat, black. Reason: daily washdown exposure (DR-2 action A2).
+Change 3: Clause 5.1 Mass: ≤ 85 g → ≤ 90 g. Reason: the thicker rib adds about 4 g (estimate).
+No other changes.
+
+Prototypes P-07 to P-09 were built to the Rev C geometry for validation.
+
+Actions from DR-2 (10 Dec 2026):
+| Action | Description | Owner | Status claimed in this notice |
+|---|---|---|---|
+| A1 | Raise the Z-axis first resonance above 300 Hz | Design engineer | Closed — Change 1 |
+| A2 | Choose a finish for daily washdown | Design engineer | Closed — Change 2 |
+| A3 | Run the steady-state thermal test at 40 °C ambient | Validation engineer | Closed — report VR-220-03 |

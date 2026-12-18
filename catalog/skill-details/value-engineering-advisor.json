@@ -1,0 +1,209 @@
+{
+  "id": "SX-MFG-01",
+  "slug": "value-engineering-advisor",
+  "name": "Value Engineering Advisor",
+  "collection_id": "MFG",
+  "collection": "Manufacturing & Engineering",
+  "order_in_collection": 1,
+  "description": "Ranks cost-reduction ideas on a product by NPV, payback and cost of delay, checks where-used and give-back, and builds the execution queue.",
+  "business_outcome": "Engineering and commercial teams pursue the value-engineering ideas that return the most, soonest: each idea costed, checked across where-used programs and customer give-back, ranked by weekly cost of delay and queued for validation, so savings reach the P&L faster.",
+  "audience": "Engineering, cost and commercial teams in manufacturing",
+  "roles": [
+    "Value engineers",
+    "product engineers",
+    "cost engineers",
+    "commercial managers",
+    "program managers"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Automotive",
+    "Industrial equipment"
+  ],
+  "functions": [
+    "Engineering",
+    "Finance",
+    "Commercial"
+  ],
+  "keywords": [
+    "value engineering",
+    "cost reduction",
+    "VAVE",
+    "BOM",
+    "should-cost",
+    "NPV",
+    "payback",
+    "cost of delay"
+  ],
+  "example_invocations": [
+    "Rank these 12 cost-reduction ideas by NPV and payback",
+    "Which VE ideas are we losing the most money by delaying?",
+    "What should engineering work on first to cut product cost?"
+  ],
+  "min_information": [
+    "VE ideas with savings per unit, one-time cost and volume (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "BOM and where-used export",
+    "should-cost build-up",
+    "customer give-back terms",
+    "commodity indices"
+  ],
+  "expected_outputs": [
+    "Idea ranking with NPV, payback and weekly cost of delay",
+    "Proceed/Review/Stop verdicts",
+    "where-used impact",
+    "give-back options",
+    "execution queue",
+    "data gaps"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Friday 10:00 VE pipeline review",
+    "data_source": "VE idea tracker in a named SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python engine (standard library) for NPV, payback, cost of delay, customer give-back and the validation queue; chart optional; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the VE tracker, where-used data and notes it is given or can reach",
+    "NPV and payback use the stated rate and remaining life; defaults are labelled Assumption",
+    "Customer give-back is netted as stated in the terms; unresolved terms default to 50% (Assumption)",
+    "Ranks and recommends; does not approve designs, PPAP or validation, or negotiate prices",
+    "Scheduled runs need a tracker Copilot can reach unattended"
+  ],
+  "wave": "RC",
+  "priority_score": 76,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (sample ranking, typed ideas, scheduled source unreachable, should-not-trigger); 0.9.1 fixes the failed item (defaults not labelled as assumptions)"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/value-engineering-advisor.zip",
+    "file": "value-engineering-advisor.zip",
+    "bytes": 49515,
+    "sha256": "8b2dc6c8861c5c6eeb2e56209bb03330a555f4a25f54abfb00e58c5e62cd38a8",
+    "files": [
+      "SKILL.md",
+      "assets/sample-bom-where-used.csv",
+      "assets/sample-give-back-terms.csv",
+      "assets/sample-programs.csv",
+      "assets/sample-ve-ideas.csv",
+      "assets/sample-ve-notes.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/ve_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-bom-where-used.csv",
+        "url": "samples/value-engineering-advisor/sample-bom-where-used.csv",
+        "bytes": 2878
+      },
+      {
+        "name": "sample-give-back-terms.csv",
+        "url": "samples/value-engineering-advisor/sample-give-back-terms.csv",
+        "bytes": 482
+      },
+      {
+        "name": "sample-programs.csv",
+        "url": "samples/value-engineering-advisor/sample-programs.csv",
+        "bytes": 427
+      },
+      {
+        "name": "sample-ve-ideas.csv",
+        "url": "samples/value-engineering-advisor/sample-ve-ideas.csv",
+        "bytes": 2782
+      },
+      {
+        "name": "sample-ve-notes.md",
+        "url": "samples/value-engineering-advisor/sample-ve-notes.md",
+        "bytes": 2036
+      }
+    ],
+    "zip": {
+      "url": "samples/value-engineering-advisor-samples.zip",
+      "file": "value-engineering-advisor-samples.zip",
+      "bytes": 4370,
+      "sha256": "59d316debb2aab4b1f63634e83c0d91a8bdb774c7746902c3c138427dc5d4011"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/value-engineering-advisor/expected-output.md",
+    "scheduled": "assets/previews/value-engineering-advisor/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/value-engineering-advisor/cost-of-delay-chart.png"
+    ],
+    "bottom_line": "Proceed with 8 of 12 ideas — $537.8K a year net of customer give-back, NPV $740.8K — and start VE-01's 30-week housing validation on Monday 11 January: it carries $5.1K of the $10.3K a week the Proceed list loses while it waits. Hold three for review (the VE-09 die quote is the biggest unlock — up to $300.8K of NPV at $2.1K a week) and stop VE-10, which can cost at most $46.3K to break even against its $105.0K.",
+    "next_best_actions": [
+      "Build the steering pack: deck + Excel execution tracker + engineering Teams post",
+      "Draft the give-back proposal email to the customer team",
+      "Add a third validation lane — what changes?"
+    ],
+    "sample_invocation": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay, and tell me what engineering should work on first.",
+    "scheduled_invocation": "Run Value Engineering Advisor in scheduled mode on the sample. Friday VE pipeline review: what changed since last week, what the VE board must decide, and what starts in the lab next."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/value-engineering-advisor/quick-start.md",
+    "what_it_does": "Ranks value-engineering (VE) ideas by what they return and what each week of delay costs. It checks every program that uses the changed part, takes off the customer's share, and gives each idea NPV, payback, weekly cost of delay and a Proceed / Review / Stop verdict — then queues validations to fit lab capacity. Use it for VE boards and deciding what engineering starts next. Not for design approval, PPAP or validation sign-off, or customer price negotiations.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same formulas every time: net savings after give-back, NPV to each program's end of production, payback, cost of delay, WSJF queue."
+      },
+      {
+        "title": "",
+        "text": "Finds every program that uses a part — one used twice per vehicle elsewhere can double an idea's value — and adds the validation scope."
+      },
+      {
+        "title": "",
+        "text": "Treats a blank tooling cost as a gap with a break-even, never zero; tests owner notes against the data."
+      },
+      {
+        "title": "",
+        "text": "A bundled script with a manual fallback, so totals tie; decisions routed to roles."
+      }
+    ]
+  },
+  "sample_invocation": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay, and tell me what engineering should work on first.",
+  "first_run": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay."
+}

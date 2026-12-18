@@ -1,0 +1,225 @@
+{
+  "id": "SX-MFG-04",
+  "slug": "production-quality-investigator",
+  "name": "Production Quality Investigator",
+  "collection_id": "MFG",
+  "collection": "Manufacturing & Engineering",
+  "order_in_collection": 4,
+  "description": "Investigates a production quality problem with 8D discipline: defect stratification, capability, scrap and rework cost, root cause and verified actions.",
+  "business_outcome": "Quality engineers close quality problems faster and for good: defects stratified, process capability checked, cost of poor quality quantified, root cause proven against data and corrective actions verified, ready for customer 8D reporting.",
+  "audience": "Quality and manufacturing engineers",
+  "roles": [
+    "Quality engineers",
+    "manufacturing engineers",
+    "supplier quality engineers",
+    "plant quality managers"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Automotive",
+    "Electronics",
+    "Food and beverage"
+  ],
+  "functions": [
+    "Quality",
+    "Engineering"
+  ],
+  "keywords": [
+    "8D",
+    "quality investigation",
+    "scrap",
+    "rework",
+    "defect Pareto",
+    "Cpk",
+    "CAPA",
+    "nonconformance"
+  ],
+  "example_invocations": [
+    "Run an 8D on this scrap spike from the defect export",
+    "What is driving rework on line 4?",
+    "Why has scrap doubled this month?"
+  ],
+  "min_information": [
+    "Defect description and counts (typed or pasted), or the sample"
+  ],
+  "optional_enrichment": [
+    "Defect and inspection exports",
+    "measurement data",
+    "process changes",
+    "scrap cost rates"
+  ],
+  "expected_outputs": [
+    "8D structure",
+    "defect Pareto and stratification",
+    "capability (Cp, Cpk) where data allows",
+    "cost of poor quality",
+    "root cause vs contributing",
+    "actions and verification"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Monday 09:00 defect Pareto and recurrence check",
+    "data_source": "QMS or MES defect export in a named SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for Paretos, cost of poor quality, control limits and run rules, onset and drift, capability indices and before/after tests; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Analyses the data it is given; confirming tests are for people on the floor",
+    "Capability needs at least 30 values in time order and a stable process",
+    "Only two run rules by default; more rules mean more false alarms",
+    "Cost of poor quality covers internal failure at the cost rates provided",
+    "Does not design full experiments, certify parts, decide release or recall, or prepare regulatory submissions",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 86,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the 8D-pack follow-up failed); 0.9.1 fixes passed a round 2 re-check of the sample case and the follow-up"
+  },
+  "input_types": [
+    "description",
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/production-quality-investigator.zip",
+    "file": "production-quality-investigator.zip",
+    "bytes": 55815,
+    "sha256": "10ba0be2f3070136e8edadb2e72a1bcd2161916d347c3b5f16783ff3178ad2ca",
+    "files": [
+      "SKILL.md",
+      "assets/sample-change-log.csv",
+      "assets/sample-cost-rates.csv",
+      "assets/sample-defect-log.csv",
+      "assets/sample-measurements.csv",
+      "assets/sample-problem-notes.md",
+      "assets/sample-production.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/pq_analyze.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-change-log.csv",
+        "url": "samples/production-quality-investigator/sample-change-log.csv",
+        "bytes": 903
+      },
+      {
+        "name": "sample-cost-rates.csv",
+        "url": "samples/production-quality-investigator/sample-cost-rates.csv",
+        "bytes": 678
+      },
+      {
+        "name": "sample-defect-log.csv",
+        "url": "samples/production-quality-investigator/sample-defect-log.csv",
+        "bytes": 27538
+      },
+      {
+        "name": "sample-measurements.csv",
+        "url": "samples/production-quality-investigator/sample-measurements.csv",
+        "bytes": 45130
+      },
+      {
+        "name": "sample-problem-notes.md",
+        "url": "samples/production-quality-investigator/sample-problem-notes.md",
+        "bytes": 2246
+      },
+      {
+        "name": "sample-production.csv",
+        "url": "samples/production-quality-investigator/sample-production.csv",
+        "bytes": 7621
+      }
+    ],
+    "zip": {
+      "url": "samples/production-quality-investigator-samples.zip",
+      "file": "production-quality-investigator-samples.zip",
+      "bytes": 10180,
+      "sha256": "869e95365e6ab6433758ecd2c476e0f2b225589374ab79af0be13f8454d3bad9"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/production-quality-investigator/expected-output.md",
+    "scheduled": "assets/previews/production-quality-investigator/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/production-quality-investigator/control-chart.png"
+    ],
+    "bottom_line": "🔴 Out of control — contain now: bore-oversize scrap hit 46 parts last week (baseline 1.7/week) and fixture F-07 has drifted oversize since Wed 27 Jan shift A, right after maintenance WO-5523 (top hypothesis; a locator re-check and 10-part run will confirm). Run Op 30 on F-08 only and quarantine F-07 stock today (Needs your OK); the quality manager decides on the 2,882 F-07 parts made since the onset, including three Friday shipments to Litware.",
+    "next_best_actions": [
+      "Post the containment alert to the Cell 3 Teams channel",
+      "Plan the confirmation tests for the top two hypotheses",
+      "Build the 8D pack: investigation doc + data workbook + review invite"
+    ],
+    "sample_invocation": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter.",
+    "scheduled_invocation": "Run Production Quality Investigator in scheduled mode on the sample. Monday quality pulse: what changed last week, new or continuing signals, and what needs action this week."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/production-quality-investigator/quick-start.md",
+    "what_it_does": "Turns your defect log, measurement data and change log into an investigation you can defend in an 8D review: status call, is / is not problem statement, Pareto by count and by cost of poor quality, control charts by fixture with the onset dated, Cp/Cpk with sample-size caveats, every logged change scored as a hypothesis with its confirming test, containment apart from permanent fixes, a suspect-parts count and an 8D starter.",
+    "when_to_use": "Scrap or rework has jumped, a dimension is drifting, a complaint needs an 8D, or you want a Monday quality pulse. Not for full experiment design, certifying parts, regulatory submissions or first response at the line.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Dates the **onset** (first point of the run), not just the alarm, so a change made between the two is not blamed."
+      },
+      {
+        "title": "",
+        "text": "Scores every change on timing, is / is not fit and mechanism, tested against a sister fixture that did not move."
+      },
+      {
+        "title": "",
+        "text": "Applies fixed formulas and rules: Cp, Cpk, Pp, Ppk, no Cpk under 30 values, Ppk when the process is moving."
+      },
+      {
+        "title": "",
+        "text": "Checks the data first (duplicates, entry errors, missing cost rates) and tests claims in your notes against the numbers."
+      },
+      {
+        "title": "",
+        "text": "Never blames a person; release, hold, notification and recall stay with your quality manager."
+      },
+      {
+        "title": "",
+        "text": "A bundled script makes the numbers exact; a manual method covers chats without Python."
+      }
+    ]
+  },
+  "sample_invocation": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter.",
+  "first_run": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter."
+}

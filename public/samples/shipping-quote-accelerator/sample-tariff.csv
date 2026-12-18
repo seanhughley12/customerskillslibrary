@@ -1,0 +1,21 @@
+data_label,as_of,tariff_id,line_id,charge_code,description,leg,basis,equipment,commodity,currency,rate,valid_from,valid_to,notes
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,1,O-INL,Carrier haulage Sonoma County CA to Oakland terminal,Origin inland,per container,40HC,FAK,USD,925,2027-01-01,2027-01-31,Standard chassis
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,2,O-INL,Carrier haulage Sonoma County CA to Oakland terminal,Origin inland,per container,20GP,FAK,USD,760,2027-01-01,2027-01-31,Standard chassis
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,3,OWS,"Overweight surcharge - tri-axle chassis, origin haulage",Origin inland,per container,40HC,FAK,USD,275,2027-01-01,2027-01-31,Applies when cargo weight exceeds WLIM-OINL
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,4,O-THC,Terminal handling Oakland (export),Origin terminal,per container,40HC,FAK,USD,495,2027-01-01,2027-01-31,
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,5,O-THC,Terminal handling Oakland (export),Origin terminal,per container,20GP,FAK,USD,390,2027-01-01,2027-01-31,
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,6,DOC,Export bill of lading fee,Documentation,per BL,ALL,FAK,USD,75,2027-01-01,2027-01-31,One BL per booking
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,7,OFR,Ocean freight Oakland to Rotterdam,Ocean,per container,40HC,FAK,USD,3150,2027-01-01,2027-01-31,Freight all kinds
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,8,OFR,Ocean freight Oakland to Rotterdam - commodity rate,Ocean,per container,40HC,HS 2204,USD,2850,2027-01-01,2027-01-31,Wine of fresh grapes; HS code must be shown on the booking
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,9,OFR,Ocean freight Oakland to Rotterdam,Ocean,per container,20GP,FAK,USD,2300,2027-01-01,2027-01-31,Freight all kinds
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,10,BAF,Bunker adjustment factor,Ocean,per container,40HC,FAK,USD,385,2026-12-01,2026-12-31,December level
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,11,BAF,Bunker adjustment factor,Ocean,per container,40HC,FAK,USD,410,2027-01-01,2027-01-31,January level
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,12,BAF,Bunker adjustment factor,Ocean,per container,20GP,FAK,USD,205,2027-01-01,2027-01-31,January level
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,13,D-THC,Terminal handling Rotterdam (import),Destination terminal,per container,40HC,FAK,USD,360,2027-01-01,2027-01-31,Collect from consignee unless prepaid
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,14,D-THC,Terminal handling Rotterdam (import),Destination terminal,per container,20GP,FAK,USD,275,2027-01-01,2027-01-31,Collect from consignee unless prepaid
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,15,D-INL,Carrier haulage Rotterdam terminal to Tilburg (postcode area 50),Destination inland,per container,40HC,FAK,USD,640,2027-01-01,2027-01-31,Delivery to door; unloading not included
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,16,D-INL,Carrier haulage Rotterdam terminal to Tilburg (postcode area 50),Destination inland,per container,20GP,FAK,USD,560,2027-01-01,2027-01-31,Delivery to door; unloading not included
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,17,WLIM-OINL,Max cargo weight per container - origin haulage on standard chassis,Term,kg,ALL,FAK,USD,20000,2027-01-01,2027-01-31,"Above this, OWS applies and the booking desk confirms a tri-axle chassis"
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,18,PAYLOAD-40HC,Max cargo weight accepted by carrier - 40HC,Term,kg,40HC,FAK,USD,26500,2027-01-01,2027-01-31,
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,19,FREE-OTERM,Origin terminal storage free time,Term,days,ALL,FAK,USD,5,2027-01-01,2027-01-31,Calendar days before vessel cut-off
+SYNTHETIC,2027-01-12,FOL-SPOT-USOAK-NLRTM-2701,20,FREE-DEST,Destination combined demurrage and detention free time (dry),Term,days,ALL,FAK,USD,7,2027-01-01,2027-01-31,Calendar days from discharge

@@ -1,0 +1,22 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-invite.txt · Meeting invite export · Customer Meeting Accelerator sample
+User: Maya, Account Executive, Litware
+Sample as-of: Tue 12 Jan 2027, 08:15 (use this as "now"; never today's date)
+Meeting: Tue 12 Jan 2027, 14:00–14:30 (30 minutes)
+
+Subject: Contoso × Litware — discovery follow-up: order intake
+When: Tue 12 Jan 2027, 14:00–14:30
+Where: Microsoft Teams meeting
+Organizer: Maya (Account Executive, Litware)
+Created: Mon 21 Dec 2026, 11:05 · Last updated: Fri 8 Jan 2027, 17:20 (Elena added)
+
+Attendees (response):
+- Daniel — VP Operations, Contoso — Accepted
+- Priya — Supply Chain Planning Manager, Contoso — Accepted
+- Tomas — IT Director, Contoso — No response
+- Elena — Procurement Lead, Contoso — Tentative
+- Ravi — Solutions Engineer, Litware — Accepted
+- Maya — Account Executive, Litware — Organizer
+
+Invite notes:
+Follow-up to our 17 Dec discovery call. Proposed topics: the one-site pilot scope Ravi sent on 7 Jan, the order-volume data Priya shared, and next steps.

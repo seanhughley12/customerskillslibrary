@@ -1,0 +1,193 @@
+{
+  "id": "SX-OCEAN-02",
+  "slug": "shipping-quote-accelerator",
+  "name": "Shipping Quote Accelerator",
+  "collection_id": "OCEAN",
+  "collection": "Ocean Shipping & Maritime",
+  "order_in_collection": 2,
+  "description": "Turns an ocean quote request into a quote-ready intake: missing details, special cargo flags, rate build-up and the customer reply.",
+  "business_outcome": "Ocean commercial teams answer quote requests faster and with fewer errors: every request checked against a quote schema, dangerous, reefer and out-of-gauge cargo flagged, rate components assembled and clarification questions and the reply drafted for a human pricing decision.",
+  "audience": "Ocean carrier and forwarder commercial teams",
+  "roles": [
+    "Commercial reps",
+    "pricing analysts",
+    "customer service agents"
+  ],
+  "industries": [
+    "Ocean shipping",
+    "Freight forwarding",
+    "NVOCC"
+  ],
+  "functions": [
+    "Sales",
+    "Pricing",
+    "Customer service"
+  ],
+  "keywords": [
+    "ocean quote",
+    "rate request",
+    "spot quote",
+    "POL",
+    "POD",
+    "container",
+    "surcharges",
+    "quote turnaround"
+  ],
+  "example_invocations": [
+    "Turn this customer email into a quote-ready request",
+    "What's missing from this reefer quote request?",
+    "Get this quote ready for pricing."
+  ],
+  "min_information": [
+    "The quote request (pasted email or text), or the sample"
+  ],
+  "optional_enrichment": [
+    "Tariff or rate sheet",
+    "surcharge list",
+    "contract terms",
+    "shared quote mailbox"
+  ],
+  "expected_outputs": [
+    "Readiness call (ready / conditional / not ready)",
+    "extracted quote fields with evidence",
+    "clarification questions",
+    "special-cargo flags",
+    "rate build-up",
+    "reply draft"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 08:00 quote-request backlog triage (drafts only)",
+    "data_source": "Shared quote mailbox folder Copilot can reach",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for valid tariff lines per ready date, every rate × quantity line and the shipment total; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Prices only from the tariff or rates you give; no market rates, schedules or space availability",
+    "Does not add margin, discounts or markups",
+    "Incoterm splits follow common Incoterms 2020 practice; check your contract when it matters",
+    "Flags dangerous goods, reefer and out-of-gauge cargo; does not accept or plan them",
+    "Does not assign HS codes, screen sanctions, file customs data or make bookings",
+    "Scheduled runs need a folder and tariff Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 96,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample request, follow-up pack, typed request, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "notes",
+    "documents"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/shipping-quote-accelerator.zip",
+    "file": "shipping-quote-accelerator.zip",
+    "bytes": 43835,
+    "sha256": "cf1a5f20545c28bb005b91d0c827c52cde209af573119accbeebc8a429cb96b4",
+    "files": [
+      "SKILL.md",
+      "assets/sample-quote-request.txt",
+      "assets/sample-tariff.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/quote_build.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-quote-request.txt",
+        "url": "samples/shipping-quote-accelerator/sample-quote-request.txt",
+        "bytes": 1413
+      },
+      {
+        "name": "sample-tariff.csv",
+        "url": "samples/shipping-quote-accelerator/sample-tariff.csv",
+        "bytes": 3887
+      }
+    ],
+    "zip": {
+      "url": "samples/shipping-quote-accelerator-samples.zip",
+      "file": "shipping-quote-accelerator-samples.zip",
+      "bytes": 2220,
+      "sha256": "8d8a055255718e63284a5eccb792c94e98edb1d739d2790c0a48be73bcdcd6fe"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/shipping-quote-accelerator/expected-output.md",
+    "scheduled": "assets/previews/shipping-quote-accelerator/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "🔴 Needs review — 1 review trigger and 3 info gaps: the two containers ready 8 Feb fall after the tariff expires on 31 Jan, the term mixes CIF Rotterdam with delivery to Tilburg, the HS code is missing and the weight is 98.0% of the haulage limit. Lot 1 (4 × 40HC) is quotable now at USD 19,995 (CIF Rotterdam) or USD 23,995 (DAP Tilburg): send the reply with three questions and ask pricing for February rates (Needs your OK).",
+    "next_best_actions": [
+      "Draft the pricing request for lot 2 February rates",
+      "Re-price lot 1 at the HS 2204 commodity rate",
+      "Build the quote pack: charge workbook + customer email + booking-desk Teams note"
+    ],
+    "sample_invocation": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer.",
+    "scheduled_invocation": "Run Shipping Quote Accelerator in scheduled mode on the sample. Sweep new quote requests: which need review or information, what changed since last run, and what must happen today."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/shipping-quote-accelerator/quick-start.md",
+    "what_it_does": "Turns an ocean quote request into a quote-ready record: every field with its evidence, a Ready / Needs info / Needs review call, who pays which leg under the Incoterm, charges from your own tariff with totals per container and per shipment, validity, free time and a customer reply with the questions that unblock the price.",
+    "when_to_use": "FCL quote requests; checking what is missing before pricing; working out which charges the Incoterm puts on your customer. Not for trucking or air quotes, bill of lading checks, bookings, sanctions screening or demurrage costs.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "The same 14-field record, cue sweeps and readiness rules every time; dangerous goods, reefer and out-of-gauge cargo always go to a specialist."
+      },
+      {
+        "title": "",
+        "text": "A built-in Incoterm table, so a CIF quote never carries the buyer's destination charges. An unclear term is priced both ways."
+      },
+      {
+        "title": "",
+        "text": "A script picks the valid tariff line for each ready date and shows every rate × quantity and tie line; a manual method gives the same totals."
+      },
+      {
+        "title": "",
+        "text": "A ready date after the tariff expires makes that lot indicative and sends it to pricing; weight is tested against every limit in the tariff."
+      },
+      {
+        "title": "",
+        "text": "Never invents a rate, assigns an HS code or sends anything."
+      }
+    ]
+  },
+  "sample_invocation": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer.",
+  "first_run": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer."
+}

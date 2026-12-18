@@ -1,0 +1,56 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Related email thread after: Fabrikam × Contoso — Line-quality pilot steering meeting (Tuesday 15 Dec 2026)
+Analysis date: Thursday 17 Dec 2026
+Next meeting: Friday 18 Dec 2026, 11:00 (follow-up)
+Messages: 3, all dated Wednesday 16 Dec 2026, oldest first. Names only; addresses removed.
+----------------------------------------------------------------------
+
+Message 1
+Date: Wednesday 16 Dec 2026 14:05
+From: Ava (Contoso, solution architect)
+To: Ken (Fabrikam, IT security)
+Cc: Sam (Contoso, account lead)
+Subject: Line-quality pilot: integration architecture and data flow for Lines 2 and 5
+Attachments: Contoso-LineQuality-Integration-Architecture-v1.pdf; Contoso-LineQuality-DataFlow-Lines2-5.pdf
+
+Hi Ken,
+
+As promised on Tuesday, attached are the integration architecture and the data-flow diagram for extending the pilot to Lines 2 and 5. Page 1 of the data-flow document is the one-page view you asked for. Hosting region and retention period are in section 3 of the architecture document, and the historian service account is described in section 4.
+
+I'm still checking the on-premises question with our product team and will come back to you separately.
+
+Thanks,
+Ava
+
+----------------------------------------------------------------------
+
+Message 2
+Date: Wednesday 16 Dec 2026 16:40
+From: Ken (Fabrikam, IT security)
+To: Ava (Contoso, solution architect)
+Cc: Sam (Contoso, account lead)
+Subject: RE: Line-quality pilot: integration architecture and data flow for Lines 2 and 5
+
+Ava,
+
+Received, thanks, and thanks for getting it to me early. Looks clear at first glance.
+
+Heads up though: with holiday coverage I won't be able to start the review until after 4 Jan. Two of my team are already off and I'm covering incidents until I go. I'll pick it up as soon as I'm back and turn it round as fast as I can.
+
+Ken
+
+----------------------------------------------------------------------
+
+Message 3
+Date: Wednesday 16 Dec 2026 17:55
+From: Priya (Fabrikam, procurement lead)
+To: Sam (Contoso, account lead)
+Subject: MSA redlines
+
+Hi Sam,
+
+Quick update on the MSA. Legal needs more time; realistically you'll have our redlines the week of 4 Jan. They're short-staffed over the holidays.
+
+See you Friday.
+
+Priya

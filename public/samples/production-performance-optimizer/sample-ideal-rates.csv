@@ -1,0 +1,13 @@
+data_label,as_of,line,sku,ideal_rate_bpm,rate_source
+SYNTHETIC,2027-02-15 06:00,L1,WT-500-STILL,400,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L1,WT-500-SPARK,400,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L2,SD-1000-COLA,200,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L2,SD-1000-LEMON,200,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L3,SD-330-COLA,300,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L3,SD-330-LIME,300,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L3,SD-330-ORANGE,300,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L3,SD-500-COLA,250,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L3,SD-500-LIME,250,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L4,JU-250-APPLE,180,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L4,JU-250-ORANGE,180,rated filler speed (engineering)
+SYNTHETIC,2027-02-15 06:00,L4,JU-250-MANGO,,to be confirmed by engineering

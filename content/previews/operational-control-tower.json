@@ -1,0 +1,33 @@
+{
+  "_note": "Interactive preview data transcribed from the validated expected output (fictional sample data). build-catalog checks every 'check' string appears in that output.",
+  "kind": "control-tower",
+  "title": "Priority queue and risk drivers",
+  "context": "Adventure Works Manufacturing (fictional) · As of Mon 14 Dec 2026 07:00 · Horizon 72 h",
+  "kpis": [
+    { "label": "At-risk value (72 h)", "value": "$858.5K", "state": "off" },
+    { "label": "OTIF 7-day", "value": "88.6%", "state": "off" },
+    { "label": "Past-due orders", "value": "23", "state": "off" },
+    { "label": "Throughput vs plan", "value": "91.0%", "state": "watch" }
+  ],
+  "causes": [
+    { "key": "line3", "label": "Line 3 down, bearing", "orders": 28, "value": 409.9, "cumulative": 47.7 },
+    { "key": "contoso", "label": "Contoso Express no-shows", "orders": 19, "value": 184.6, "cumulative": 69.2 },
+    { "key": "hx200", "label": "HX-200 castings short", "orders": 11, "value": 129.8, "cumulative": 84.4 },
+    { "key": "lot4471", "label": "Quality hold lot 4471", "orders": 7, "value": 95.8, "cumulative": 95.5 },
+    { "key": "none", "label": "No blocker recorded", "orders": 5, "value": 38.5, "cumulative": 100.0 }
+  ],
+  "queue": [
+    { "order": "SO-42531", "customer": "Wide World Importers", "tier": "A", "due": "Sat 12 Dec", "late": true, "value": 26450, "cause": "line3", "blocker": "Line 3, DX-400", "score": 12, "priority": "P1", "action": "Re-promise; earliest ship Thu 17 Dec" },
+    { "order": "SO-46865", "customer": "Wide World Importers", "tier": "A", "due": "Mon 14 Dec", "late": false, "value": 35600, "cause": "line3", "blocker": "Line 3, DX-400", "score": 12, "priority": "P1", "action": "Re-promise; earliest ship Thu 17 Dec" },
+    { "order": "SO-44625", "customer": "Northwind Traders", "tier": "A", "due": "Mon 14 Dec", "late": false, "value": 30000, "cause": "lot4471", "blocker": "Lot 4471 hold", "score": 12, "priority": "P1", "action": "Ships today if released at 10:00" },
+    { "order": "SO-48569", "customer": "Northwind Traders", "tier": "A", "due": "Fri 11 Dec", "late": true, "value": 16800, "cause": "contoso", "blocker": "Contoso Express", "score": 11, "priority": "P1", "action": "First on Monday's Northwind Freight truck" },
+    { "order": "SO-48495", "customer": "Northwind Traders", "tier": "A", "due": "Mon 14 Dec", "late": false, "value": 33100, "cause": "line3", "blocker": "Line 3, AX-100", "score": 10, "priority": "P1", "action": "Re-promise; no line can finish by 17:00" },
+    { "order": "SO-43111", "customer": "Wide World Importers", "tier": "A", "due": "Tue 15 Dec", "late": false, "value": 32250, "cause": "line3", "blocker": "Line 3, AX-100", "score": 10, "priority": "P1", "action": "Move to L1/2 now → on time" },
+    { "order": "SO-48901", "customer": "Northwind Traders", "tier": "A", "due": "Sun 13 Dec", "late": true, "value": 14450, "cause": "line3", "blocker": "Line 3, AX-100", "score": 9, "priority": "P1", "action": "Re-promise; earliest ship Thu 17 Dec" },
+    { "order": "SO-48949", "customer": "Wide World Importers", "tier": "A", "due": "Mon 14 Dec", "late": false, "value": 24950, "cause": "hx200", "blocker": "HX-200 castings", "score": 9, "priority": "P1", "action": "First late order in Tuesday's castings → ships Wed" },
+    { "order": "SO-45807", "customer": "Northwind Traders", "tier": "A", "due": "Wed 16 Dec", "late": false, "value": 36600, "cause": "line3", "blocker": "Line 3, AX-100", "score": 9, "priority": "P1", "action": "Move to L1/2 → on time" },
+    { "order": "SO-42074", "customer": "Wingtip Toys", "tier": "B", "due": "Fri 11 Dec", "late": true, "value": 13450, "cause": "hx200", "blocker": "HX-200 castings", "score": 8, "priority": "P2", "action": "Waits for Friday's castings → Sat 19 Dec" }
+  ],
+  "footnote": "Top 10 of 70 at-risk orders as shown in the validated run: all 9 P1, then the top P2.",
+  "checks": ["$858.5K", "88.6%", "$409.9K", "47.7%", "$184.6K", "69.2%", "$129.8K", "84.4%", "$95.8K", "95.5%", "$38.5K", "SO-42531", "$26,450", "SO-45807", "$36,600", "SO-42074", "$13,450", "Ships today if released at 10:00", "9 P1 · 47 P2 · 14 P3"]
+}

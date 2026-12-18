@@ -1,0 +1,72 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Shared quote mailbox export · Relecloud Logistics pricing desk · exported Tue 12 Jan 2027 08:00 CT (as-of)
+Five rate-request emails from Wide World Importers, oldest first. Contact details removed.
+
+From: Dev (Import logistics lead), Wide World Importers
+Received: Mon 11 Jan 2027 07:52 CT
+Subject: Rate request WWI-RQ-102 Savannah to Charlotte
+
+Hi team,
+We have 2 x 40' containers of flat-pack furniture landing at the Port of Savannah. Once they are released and transloaded we need a 53' dry van from Savannah, GA 31408 to our Charlotte, NC 28214 store support center.
+Total weight is about 41,200 lbs on 26 pallets. Pickup will be as soon as the boxes are released, probably sometime next week. Driver assist needed at delivery.
+Can you send a rate?
+Thanks, Dev
+
+-----
+
+From: Marisol (Transportation coordinator), Wide World Importers
+Received: Mon 11 Jan 2027 13:15 CT
+Subject: Quote please - WWI-RQ-101 Houston to Memphis
+
+Hello,
+Please quote a truckload from Houston, TX 77029 to Memphis, TN 38118.
+Pickup: Thu 14 Jan 2027, 09:00-14:00
+Delivery: Fri 15 Jan 2027 by appointment
+Equipment: 53' dry van
+Commodity: industrial cleaning concentrate, 20 poly drums on 10 pallets
+Weight: 38,500 lb
+The drums are UN1760, Class 8 corrosive, PG III, so the truck will need placards.
+Thanks, Marisol
+
+-----
+
+From: Tomas (Distribution supervisor), Wide World Importers
+Received: Mon 11 Jan 2027 16:40 CT
+Subject: WWI-RQ-103 Dallas > Denver this Friday
+
+Hi, need a trailer from our Dallas, TX 75241 DC to Denver, CO 80216 - pick up Friday morning, deliver Monday 18 Jan.
+It's 18 pallets of boxed chocolate and candy, around 36,000 lbs. It can't get too warm in transit.
+Whatever trailer you have is fine.
+Tomas
+
+-----
+
+From: Dev (Import logistics lead), Wide World Importers
+Received: Tue 12 Jan 2027 06:05 CT
+Subject: WWI-RQ-104 Long Beach to Phoenix
+
+Origin: Long Beach, CA 90813 (transload warehouse)
+Destination: Phoenix, AZ 85043
+Pickup: Wed 13 Jan 2027
+Equipment: 53' dry van
+Commodity: porcelain floor tile, 24 pallets
+Gross weight: 23,950 kg
+Please quote ASAP, the floor-tile promotion starts next week.
+Dev
+
+-----
+
+From: Marisol (Transportation coordinator), Wide World Importers
+Received: Tue 12 Jan 2027 07:10 CT
+Subject: WWI-RQ-105 Atlanta to Columbus OH
+
+Origin: Atlanta, GA 30336
+Destination: Columbus, OH 43217
+Pickup: Thu 14 Jan 2027, 08:00-12:00
+Delivery: Fri 15 Jan 2027, appointment 07:00
+Equipment: 53' dry van
+Commodity: boxed kitchenware, non-hazardous, 22 pallets, stackable
+Weight: 40,000 lb
+Accessorials: driver assist at delivery
+We're hoping to land around $2,150 all-in.
+Marisol

@@ -1,0 +1,13 @@
+data_label,lane_id,origin,destination,equipment,miles,market_buy_usd,win_rate_30d,cover_rate_30d,trucks_available_48h,desk,signal_time
+SYNTHETIC,L01,Chicago IL,Atlanta GA,Dry van,716,1830,0.34,0.93,6,Midwest desk,2027-01-05T06:30
+SYNTHETIC,L02,Dallas TX,Denver CO,Reefer,795,2420,0.30,0.82,2,South desk,2027-01-05T06:30
+SYNTHETIC,L03,Los Angeles CA,Phoenix AZ,Dry van,372,1150,0.40,0.95,3,West desk,2027-01-05T06:30
+SYNTHETIC,L04,Memphis TN,Columbus OH,Dry van,585,1600,0.36,0.90,3,Midwest desk,2027-01-05T06:30
+SYNTHETIC,L05,Atlanta GA,Charlotte NC,Dry van,245,700,0.45,0.96,4,South desk,2027-01-05T06:30
+SYNTHETIC,L06,Laredo TX,Chicago IL,Dry van,1350,3050,0.28,0.78,1,South desk,2027-01-05T06:30
+SYNTHETIC,L07,Fresno CA,Seattle WA,Reefer,905,2780,0.31,0.85,4,West desk,2027-01-05T06:30
+SYNTHETIC,L08,Newark NJ,Boston MA,Dry van,225,820,0.42,0.94,5,East desk,2027-01-05T06:30
+SYNTHETIC,L09,Kansas City MO,Dallas TX,Flatbed,505,1520,0.33,0.80,2,South desk,2027-01-05T06:30
+SYNTHETIC,L10,Indianapolis IN,Nashville TN,Dry van,290,860,0.44,0.95,5,Midwest desk,2027-01-05T06:30
+SYNTHETIC,L11,Savannah GA,Charlotte NC,Dry van,250,760,0.40,0.93,4,South desk,2027-01-05T06:30
+SYNTHETIC,L12,Salinas CA,Denver CO,Reefer,1250,3600,0.29,0.84,1,West desk,2027-01-05T06:30

@@ -1,0 +1,20 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-pricing-email.txt · Email (customer-visible) · Customer Meeting Accelerator sample
+
+From: Daniel (VP Operations, Contoso)
+To: Maya (Account Executive, Litware)
+Cc: Elena (Procurement Lead, Contoso)
+Sent: Fri 8 Jan 2027, 16:40
+Subject: RE: Pilot scope — before Tuesday
+
+Maya,
+
+Thanks for the pilot scope Ravi sent yesterday — it's clear.
+
+Two things before Tuesday. First, after our budget review this week, cost reduction is now the first filter for any new spend this year. On-time delivery still matters, but anything we start has to pay back inside 12 months.
+
+Second, the indicative $96,000 a year for both sites is a lot more than we had in mind. We'd pencilled in around $60,000.
+
+I've asked Elena from procurement to join us on Tuesday so we can talk numbers properly.
+
+Daniel

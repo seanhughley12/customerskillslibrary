@@ -1,0 +1,32 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Wide World Importers (fictional freight broker) · Track-and-trace check-call log · Chicago operations floor
+As of: Tue 12 Jan 2027 13:00 CT (export time). Entry times are Central (CT); times inside an entry carry their own zone.
+Companies are Microsoft fictional companies; people are invented first names with roles.
+
+[05:30 CT] WWI-24140 · Proseware Freight · Driver ran out of hours (HOS) at Texarkana TX overnight and is on a 10-hour reset. Alpine Ski House Dallas DC appointment was 08:00 CT. Proseware says ETA 18:30 CT.
+[05:50 CT] WWI-24076 · Relecloud Transport · Check call: driver at the Memphis TN truck stop, starting his 10-hour break now. Carrier portal ETA still shows 15:30 CT for the 17:00 CT Lamna Nashville appointment.
+[06:15 CT] WWI-24118 · Relecloud Transport · Chain controls on I-80 over Donner Pass; driver holding at Auburn CA until controls lift. ETA 19:00 PT. Alpine Ski House Reno DC appointment was 12:00 PT.
+[06:20 CT] WWI-24086 · Woodgrove Haulage · Driver checked in at Fabrikam Columbus DC at 05:40 ET for the 06:00 ET appointment. Receiver has no open doors (two dock doors down) and told the driver to wait in the yard.
+[06:40 CT] WWI-24019 · Litware Carriers · Late dispatch at the origin: driver left Kansas City 4 hours after the planned departure. ETA 20:00 MT against the 16:00 MT Lamna Denver appointment.
+[06:50 CT] WWI-24087 · Woodgrove Haulage · Checked in at Fabrikam Columbus DC 06:50 ET (appointment 07:00 ET). Told to wait; no doors.
+[06:55 CT] WWI-24101 · Proseware Freight · Missed relay at Salina KS: relay driver did not show. Load sitting at the Salina drop yard.
+[07:10 CT] WWI-24063 · Proseware Freight · Late pickup at Joliet: driver arrived at the shipper 3 hours after the pickup appointment (Proseware dispatch error). ETA 18:00 CT vs 15:00 CT appointment.
+[07:30 CT] WWI-24088 · Woodgrove Haulage · Checked in at Fabrikam Columbus DC 07:30 ET (appointment 08:00 ET). Third Woodgrove truck in the yard; receiver still has no doors.
+[08:30 CT] WWI-24112 · Litware Carriers · I-80 closed between Laramie and Rawlins WY for high winds; driver holding at Laramie. State road report estimates reopening at 18:00 MT. Re-routing via I-70 adds about 6 hours, so no gain.
+[09:15 CT] WWI-24031 · Proseware Freight · Tractor breakdown (air line) on I-75 near Chattanooga TN. Roadside repair called.
+[09:40 CT] WWI-24072 · Litware Carriers · Late departure from Harrisburg after the driver's reset ran long; driver running behind. ETA 17:30 ET vs 16:00 ET Contoso Louisville appointment.
+[10:05 CT] Tracking team (Dana, track-and-trace lead): coded the three Woodgrove Columbus loads (WWI-24086, WWI-24087, WWI-24088) CARRIER-LATE in the TMS so they show on the carrier scorecard.
+[11:10 CT] Fabrikam Columbus DC receiving lead: dock doors back in service at 15:00 ET. They will unload one truck at a time, about 2 hours each, in arrival order: WWI-24086, then WWI-24087, then WWI-24088.
+[11:15 CT] Woodgrove Haulage rate confirmation (on file for these loads): detention $75 per hour per truck after 2 free hours.
+[11:30 CT] WWI-24095 · Litware Carriers · Driver running behind after a late dispatch; ETA now 17:30 CT for the 14:00 CT Northwind Minneapolis appointment.
+[11:50 CT] WWI-24045 · Trey Express · Trey dispatch (Dallas): driver lost 90 minutes at a fuel stop and is running late. "ETA 16:30" — Trey quotes all ETAs in Central time. Appointment at Adventure Works Atlanta DC is 17:00 ET.
+[12:05 CT] WWI-24140 · Proseware Freight · Reset ends 18:00 CT; new ETA 22:30 CT. Alpine Ski House Dallas DC receiving closes at 17:00 CT. Re-power: Proseware has no spare driver nearby; cost not quoted.
+[12:10 CT] WWI-24019 · Expedite option: Relecloud Transport can hot-shot the 4 priority pallets from the Limon CO truck stop for $2,100, arriving 17:30 MT. The rest of the load stays on the Litware truck (ETA 20:00 MT).
+[12:15 CT] Litware Carriers account rep (Marco): "Only one of our loads is running late today."
+[12:20 CT] WWI-24101 · Proseware Freight · Relay driver found and rolling from Salina; ETA improved to 19:30 MT vs the 14:00 MT Alpine Ski House Denver appointment.
+[12:20 CT] WWI-24019 · Lamna Healthcare Denver DC receiving can stay open until 22:00 MT tonight if we confirm a 20:00 MT slot by 15:00 CT. No fee mentioned.
+[12:25 CT] WWI-24112 · Adventure Works Salt Lake City DC receiving can offer Wed 07:00 MT instead of tonight's 20:00 MT. No fee mentioned.
+[12:35 CT] WWI-24031 · Roadside repair estimate is 4 more hours; Proseware now shows ETA 00:30 ET Wed against the 18:00 ET Contoso Atlanta appointment.
+[12:50 CT] WWI-24031 · Re-power option: Proseware can send a relief tractor from its Atlanta yard, at the truck by 15:00 CT, for $1,450 flat. New ETA 20:30 ET.
+[12:55 CT] WWI-24031 · Contoso Atlanta DC receiving can take the load at 21:00 ET tonight if we confirm by 16:00 CT; otherwise the next slot is Wed 06:00 ET.
+[12:58 CT] WWI-24139 · Trey Express · On schedule for Fabrikam Columbus DC, ETA 15:20 ET for the 16:00 ET appointment.

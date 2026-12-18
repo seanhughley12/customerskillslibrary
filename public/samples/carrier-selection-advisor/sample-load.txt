@@ -1,0 +1,15 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+As of: Tue 12 Jan 2027 09:00
+Broker: Litware Logistics (carrier sales, West desk)
+Load: LW-60218
+Shipper: Coho Winery
+Lane: Stockton, CA -> Phoenix, AZ (about 750 miles)
+Equipment: 53 ft reefer
+Temperature: 55 F continuous
+Commodity: Bottled wine, 20 pallets, 38,000 lb
+Pickup: Thu 14 Jan 2027 08:00
+Delivery: Fri 15 Jan 2027 06:00 (appointment)
+Lane benchmark: $2,450 all-in (Litware 90-day average buy on this lane)
+Tender decision needed by: Tue 12 Jan 2027 15:00
+Lookback for carrier history: 180 days
+Policy: Conditional safety rating not allowed unless the carrier procurement manager approves

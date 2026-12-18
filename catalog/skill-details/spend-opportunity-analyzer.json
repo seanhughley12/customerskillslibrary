@@ -1,0 +1,109 @@
+{
+  "id": "SX-PROC-04",
+  "slug": "spend-opportunity-analyzer",
+  "name": "Spend Opportunity Analyzer",
+  "collection_id": "PROC",
+  "collection": "Procurement",
+  "order_in_collection": 4,
+  "description": "Analyses a spend export to find savings: supplier fragmentation, price variance, off-contract and tail spend, sized and ranked by ease.",
+  "business_outcome": "Procurement teams get a sized pipeline of sourcing opportunities from their own spend data, with the evidence behind each and the order to pursue them, so savings targets rest on facts.",
+  "audience": "Procurement leaders and analysts",
+  "roles": [
+    "CPOs",
+    "category managers",
+    "procurement analysts",
+    "finance partners"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Procurement",
+    "Finance"
+  ],
+  "keywords": [
+    "spend analysis",
+    "spend cube",
+    "tail spend",
+    "price variance",
+    "off-contract",
+    "supplier consolidation",
+    "savings pipeline"
+  ],
+  "example_invocations": [
+    "Find savings opportunities in this 12-month spend file",
+    "Where are we paying different prices for the same item?",
+    "Where could we save the most on spend next year?"
+  ],
+  "min_information": [
+    "Spend or invoice lines with supplier, category and amount (uploaded)"
+  ],
+  "optional_enrichment": [
+    "Contract list",
+    "item master",
+    "price history"
+  ],
+  "expected_outputs": [
+    "Spend Pareto by category and supplier",
+    "fragmentation and tail view",
+    "price-variance findings",
+    "off-contract spend",
+    "sized and ranked opportunity list"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Quarterly: spend refresh on the first business day of the quarter",
+    "data_source": "AP or PO spend export in a named SharePoint folder",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Large spend files may exceed Chat upload limits",
+    "offer sampling and aggregation"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 74,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

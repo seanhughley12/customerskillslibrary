@@ -1,0 +1,196 @@
+{
+  "id": "SX-FRT-03",
+  "slug": "carrier-selection-advisor",
+  "name": "Carrier Selection Advisor",
+  "collection_id": "FRT",
+  "collection": "Freight Brokerage & 3PL",
+  "order_in_collection": 3,
+  "description": "Recommends the carrier for a load or lane: compliance and equipment checks first, then cost, on-time and acceptance history, with a backup.",
+  "business_outcome": "Carrier reps pick carriers that are compliant, available and reliable at the right cost, with a backup ready, so fewer loads fall off and service failures drop.",
+  "audience": "Carrier sales and procurement teams",
+  "roles": [
+    "Carrier reps",
+    "carrier procurement managers",
+    "operations managers"
+  ],
+  "industries": [
+    "Freight brokerage",
+    "3PL",
+    "Shippers with private fleets"
+  ],
+  "functions": [
+    "Operations",
+    "Procurement"
+  ],
+  "keywords": [
+    "carrier selection",
+    "carrier scorecard",
+    "on-time",
+    "tender acceptance",
+    "compliance",
+    "capacity",
+    "backup carrier"
+  ],
+  "example_invocations": [
+    "Which carrier should take this load to Dallas?",
+    "Rank our carriers on the Atlanta-Memphis lane",
+    "Who should I give this load to?"
+  ],
+  "min_information": [
+    "Load or lane details and candidate carriers with rates (typed or pasted)"
+  ],
+  "optional_enrichment": [
+    "Carrier scorecard export",
+    "compliance and insurance status",
+    "claims history"
+  ],
+  "expected_outputs": [
+    "Compliance screen",
+    "weighted carrier ranking with evidence",
+    "recommended and backup carrier",
+    "risk notes"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run per load or lane review",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for column mapping, duplicate removal, gates, scores, ranking and the pick (exact fractions); full manual method otherwise",
+    "scheduling": null
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Does not check carrier authority, insurance or safety with outside sources; keep your monitoring process",
+    "Does not send tenders, negotiate rates, book loads or update a TMS",
+    "Scores depend on your data and lookback; few loads mean low confidence",
+    "Without a benchmark the median quote is used and labelled Assumption",
+    "Not for load prioritization, customer quoting, margin investigation or in-transit exceptions"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 82,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 4 of 4 cases (sample tender, follow-up lane pack, typed carriers, should-not-trigger); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "description",
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/carrier-selection-advisor.zip",
+    "file": "carrier-selection-advisor.zip",
+    "bytes": 39470,
+    "sha256": "d8fcf48e53fb1a3251bc6b29c4cfdbeb794c5ff73d6a215d659e2adb0fe9a874",
+    "files": [
+      "SKILL.md",
+      "assets/sample-lane-carriers.csv",
+      "assets/sample-lane-notes.txt",
+      "assets/sample-load.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/carrier_rank.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-lane-carriers.csv",
+        "url": "samples/carrier-selection-advisor/sample-lane-carriers.csv",
+        "bytes": 1830
+      },
+      {
+        "name": "sample-lane-notes.txt",
+        "url": "samples/carrier-selection-advisor/sample-lane-notes.txt",
+        "bytes": 686
+      },
+      {
+        "name": "sample-load.txt",
+        "url": "samples/carrier-selection-advisor/sample-load.txt",
+        "bytes": 661
+      }
+    ],
+    "zip": {
+      "url": "samples/carrier-selection-advisor-samples.zip",
+      "file": "carrier-selection-advisor-samples.zip",
+      "bytes": 2145,
+      "sha256": "ce171e69d255d9384a45731c99c2bb3278cf62e3d5b84c3237771b71d67cb634"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/carrier-selection-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "Tender LW-60218 to Fabrikam Freight Lines at its $2,470 quote (score 79.6, 26 loads — High), with Contoso Cold Chain as backup — the two tie at 79.6 and Fabrikam's higher on-time (95.5 vs 93.5) decides. Northwind Reefer scores highest (91.0) but its cargo insurance expired Fri 8 Jan per your carrier file, so it is excluded; the tender needs your OK by Tue 15:00.",
+    "next_best_actions": [
+      "Build the lane pack: carrier scorecard workbook + tender emails + quarterly review invite",
+      "Post the carrier ranking to the ops Teams channel",
+      "Re-rank if Northwind Reefer's renewed certificate is recorded"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": null
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/carrier-selection-advisor/quick-start.md",
+    "what_it_does": "recommends the carrier for a load or lane. It checks four hard gates first from your own records — insurance, authority or compliance flag, equipment, safety rating — then ranks the remaining carriers on a stated weighted score (on-time, tender acceptance, claims, cost against your lane benchmark, capacity and recency), says how far each score can be trusted from the loads behind it, and gives you a primary carrier, a backup and tender drafts to approve.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "Gates before scores",
+        "text": "an expired certificate, an authority flag, the wrong trailer or an Unsatisfactory (by default also Conditional) safety rating excludes a carrier even when it scores highest."
+      },
+      {
+        "title": "Never asserts compliance",
+        "text": "every gate reads \"per your data\" with the check date; a note saying \"they sent the new certificate\" doesn't change a gate until your record does."
+      },
+      {
+        "title": "A stated score you can change",
+        "text": "default weights on-time 30, acceptance 25, claims 15, cost 20, capacity/recency 10, or yours."
+      },
+      {
+        "title": "Sample-size honesty",
+        "text": "three perfect loads don't beat a proven carrier; they make a trial candidate."
+      },
+      {
+        "title": "Fixed tie rule and a cheapest-quote check",
+        "text": "that weighs the saving against the chance of a rejection."
+      },
+      {
+        "title": "Exact numbers",
+        "text": "with a bundled script, or the same result by hand."
+      }
+    ]
+  },
+  "sample_invocation": "Run Carrier Selection Advisor on the sample data.",
+  "first_run": "Run Carrier Selection Advisor on the sample data."
+}

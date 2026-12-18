@@ -1,0 +1,214 @@
+{
+  "id": "SX-SALES-04",
+  "slug": "customer-meeting-accelerator",
+  "name": "Customer Meeting Accelerator",
+  "collection_id": "SALES",
+  "collection": "Sales",
+  "order_in_collection": 4,
+  "description": "Prepares a customer meeting in minutes: objective, people and roles, open commitments, agenda, questions, objections and the follow-up draft.",
+  "business_outcome": "Sellers arrive at every customer meeting knowing the goal, who matters in the room, what was promised last time, the questions to ask and how to handle likely objections. Preparation time drops and meetings end with a clear next step.",
+  "audience": "Sellers and account teams",
+  "roles": [
+    "Account executives",
+    "account managers",
+    "solution engineers",
+    "customer success managers"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Sales",
+    "Customer success"
+  ],
+  "keywords": [
+    "customer meeting",
+    "meeting prep",
+    "call prep",
+    "agenda",
+    "objections",
+    "discovery questions",
+    "follow-up"
+  ],
+  "example_invocations": [
+    "Prep me for my call with Fabrikam at 2 pm",
+    "What objections will Contoso raise about price and how do I answer?",
+    "Get me ready for tomorrow's customer meeting."
+  ],
+  "min_information": [
+    "Customer, meeting purpose and attendees (typed)"
+  ],
+  "optional_enrichment": [
+    "Calendar invite",
+    "previous meeting recap",
+    "related mail",
+    "CRM opportunity",
+    "public company news"
+  ],
+  "expected_outputs": [
+    "One-page brief",
+    "participant map with roles",
+    "commitment check",
+    "agenda",
+    "discovery questions",
+    "objection cards",
+    "follow-up draft"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run before a specific customer meeting; scheduled pre-meeting readiness is owned by Intelligence to Action",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not used",
+    "scheduling": null
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works only from the evidence it is given or can reach",
+    "Quotes depend on transcript or note quality; gaps are never filled with invented wording",
+    "Role-in-decision and priority calls are only as good as what people said",
+    "Unlock factors are judgments on written anchors; two readers may differ",
+    "Does not send, book or update anything, update CRM, approve prices or interpret contracts"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 80,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample prep brief failed); after 0.9.1 fixes, round 2 still missed on that case and round 3 passed it"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/customer-meeting-accelerator.zip",
+    "file": "customer-meeting-accelerator.zip",
+    "bytes": 39651,
+    "sha256": "070af118712634ccc41627bafc37d949cf6a9f250d5083ae7a392911c8590085",
+    "files": [
+      "SKILL.md",
+      "assets/sample-account-note.md",
+      "assets/sample-after-call-notes.txt",
+      "assets/sample-invite.txt",
+      "assets/sample-last-call-transcript.txt",
+      "assets/sample-pricing-email.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-account-note.md",
+        "url": "samples/customer-meeting-accelerator/sample-account-note.md",
+        "bytes": 1533
+      },
+      {
+        "name": "sample-after-call-notes.txt",
+        "url": "samples/customer-meeting-accelerator/sample-after-call-notes.txt",
+        "bytes": 1503
+      },
+      {
+        "name": "sample-invite.txt",
+        "url": "samples/customer-meeting-accelerator/sample-invite.txt",
+        "bytes": 1092
+      },
+      {
+        "name": "sample-last-call-transcript.txt",
+        "url": "samples/customer-meeting-accelerator/sample-last-call-transcript.txt",
+        "bytes": 2197
+      },
+      {
+        "name": "sample-pricing-email.txt",
+        "url": "samples/customer-meeting-accelerator/sample-pricing-email.txt",
+        "bytes": 863
+      }
+    ],
+    "zip": {
+      "url": "samples/customer-meeting-accelerator-samples.zip",
+      "file": "customer-meeting-accelerator-samples.zip",
+      "bytes": 5169,
+      "sha256": "f47c1aaf8e3ed0330f790ddfd81e6533681dde990582ee74803efec813d63863"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/customer-meeting-accelerator/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "Ask Daniel to book a pilot-scoping workshop with Priya and Tomas before Fri 22 Jan, built around his new test: payback inside 12 months. Open by owning the security pack we promised for Fri 18 Dec, now 25 days overdue and still with legal, because Tomas made it a condition and procurement joins for the first time.",
+    "next_best_actions": [
+      "Turn the brief into a 3-slide meeting deck",
+      "Build the meeting pack: agenda email + one-page brief + follow-up template",
+      "Rehearse Daniel's price objection with me"
+    ],
+    "sample_invocation": "Prep me for the Contoso meeting using the sample.",
+    "scheduled_invocation": null
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/customer-meeting-accelerator/quick-start.md",
+    "what_it_does": "before a customer meeting, a one-page prep brief: the one outcome to ask for, who's in the room and what they said last time, what both sides promised, their pains in their own words, objection cards, five ranked questions, a timed agenda and what not to say. After the meeting, a recap and a follow-up email draft. Nothing is sent.",
+    "when_to_use": "the morning of a customer meeting (or 15 minutes before), and right after it.",
+    "advantages": [
+      {
+        "title": "Quotes, not paraphrase",
+        "text": "fixed sweeps pull customers' exact words with speaker and time; gaps say \"Not stated\"."
+      },
+      {
+        "title": "Checks every promise",
+        "text": "five states (Done, Unverified, Overdue, Due before the meeting, Open) with days overdue; our overdue items go first on the agenda."
+      },
+      {
+        "title": "Reads the room",
+        "text": "new attendees, no replies (an invite is not attendance), priorities that changed since last call — with both quotes."
+      },
+      {
+        "title": "One testable ask",
+        "text": "specific, a named person, observable, dated — plus a fallback."
+      },
+      {
+        "title": "Objection cards with proof",
+        "text": "a question to ask back, a short answer, the customer's own numbers or a named proof gap."
+      },
+      {
+        "title": "Ranked questions",
+        "text": "a visible unlock score and a rule that new or changed stakeholders always get a question."
+      },
+      {
+        "title": "Protects you",
+        "text": "no unconfirmed pricing, roadmap promises or unverified competitor claims."
+      }
+    ]
+  },
+  "sample_invocation": "Prep me for the Contoso meeting using the sample.",
+  "first_run": "Prep me for the Contoso meeting using the sample."
+}

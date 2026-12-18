@@ -1,0 +1,9 @@
+data_label,as_of,licence,approver
+SYNTHETIC,2027-01-04 08:00,Office productivity suite,IT licence owner
+SYNTHETIC,2027-01-04 08:00,Maintenance planning system user,Maintenance systems owner
+SYNTHETIC,2027-01-04 08:00,Quality records system user,Quality systems owner
+SYNTHETIC,2027-01-04 08:00,Finance reporting user,Finance systems owner
+SYNTHETIC,2027-01-04 08:00,Service desk agent,Customer service systems owner
+SYNTHETIC,2027-01-04 08:00,Warehouse handheld user,Logistics systems owner
+SYNTHETIC,2027-01-04 08:00,2D CAD viewer,Engineering systems owner
+SYNTHETIC,2027-01-04 08:00,Plant historian viewer,Plant systems owner

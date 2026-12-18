@@ -1,0 +1,485 @@
+data_label,case_id,step,start_time,end_time,role,outcome,order_value_usd
+SYNTHETIC,RT-10001,Return requested,2026-11-02 13:50,2026-11-02 13:50,Customer (web portal),Submitted,50.43
+SYNTHETIC,RT-10001,RMA approval,2026-11-03 08:00,2026-11-03 08:11,Customer service,Approved,50.43
+SYNTHETIC,RT-10002,Return requested,2026-11-03 11:54,2026-11-03 11:54,Customer (web portal),Submitted,45.89
+SYNTHETIC,RT-10001,Label issued,2026-11-03 12:27,2026-11-03 12:31,Customer service,,50.43
+SYNTHETIC,RT-10003,Return requested,2026-11-04 20:44,2026-11-04 20:44,Customer (web portal),Submitted,146.01
+SYNTHETIC,RT-10002,RMA approval,2026-11-05 08:00,2026-11-05 08:12,Customer service,Approved,45.89
+SYNTHETIC,RT-10002,Label issued,2026-11-05 09:29,2026-11-05 09:38,Customer service,,45.89
+SYNTHETIC,RT-10004,Return requested,2026-11-05 15:23,2026-11-05 15:23,Customer (web portal),Submitted,25.46
+SYNTHETIC,RT-10005,Return requested,2026-11-05 17:47,2026-11-05 17:47,Customer (web portal),Submitted,42.19
+SYNTHETIC,RT-10003,RMA approval,2026-11-06 08:00,2026-11-06 08:10,Customer service,Approved,146.01
+SYNTHETIC,RT-10003,Label issued,2026-11-06 12:53,2026-11-06 12:57,Customer service,,146.01
+SYNTHETIC,RT-10004,RMA approval,2026-11-06 13:31,2026-11-06 13:42,Customer service,Approved,25.46
+SYNTHETIC,RT-10006,Return requested,2026-11-06 18:05,2026-11-06 18:05,Customer (web portal),Submitted,70.69
+SYNTHETIC,RT-10007,Return requested,2026-11-08 18:05,2026-11-08 18:05,Customer (web portal),Submitted,47.54
+SYNTHETIC,RT-10008,Return requested,2026-11-09 07:06,2026-11-09 07:06,Customer (web portal),Submitted,77.69
+SYNTHETIC,RT-10004,Label issued,2026-11-09 08:00,2026-11-09 08:10,Customer service,,25.46
+SYNTHETIC,RT-10005,RMA approval,2026-11-09 08:00,2026-11-09 08:12,Customer service,Approved,42.19
+SYNTHETIC,RT-10006,RMA approval,2026-11-09 08:00,2026-11-09 08:07,Customer service,Approved,70.69
+SYNTHETIC,RT-10009,Return requested,2026-11-09 08:37,2026-11-09 08:37,Customer (web portal),Submitted,24.28
+SYNTHETIC,RT-10006,Label issued,2026-11-09 09:58,2026-11-09 10:02,Customer service,,70.69
+SYNTHETIC,RT-10005,Label issued,2026-11-09 13:23,2026-11-09 13:27,Customer service,,42.19
+SYNTHETIC,RT-10010,Return requested,2026-11-09 16:59,2026-11-09 16:59,Customer (web portal),Submitted,83.31
+SYNTHETIC,RT-10007,RMA approval,2026-11-10 08:00,2026-11-10 08:06,Customer service,Approved,47.54
+SYNTHETIC,RT-10007,Label issued,2026-11-10 09:18,2026-11-10 09:28,Customer service,,47.54
+SYNTHETIC,RT-10008,RMA approval,2026-11-10 11:42,2026-11-10 11:50,Customer service,Approved,77.69
+SYNTHETIC,RT-10008,Label issued,2026-11-10 12:25,2026-11-10 12:31,Customer service,,77.69
+SYNTHETIC,RT-10009,RMA approval,2026-11-10 16:46,2026-11-10 16:55,Customer service,Approved,24.28
+SYNTHETIC,RT-10009,Label issued,2026-11-11 08:00,2026-11-11 08:09,Customer service,,24.28
+SYNTHETIC,RT-10010,RMA approval,2026-11-11 08:00,2026-11-11 08:12,Customer service,Approved,83.31
+SYNTHETIC,RT-10010,Label issued,2026-11-11 10:15,2026-11-11 10:25,Customer service,,83.31
+SYNTHETIC,RT-10011,Return requested,2026-11-11 11:43,2026-11-11 11:43,Customer (web portal),Submitted,55.84
+SYNTHETIC,RT-10012,Return requested,2026-11-11 14:23,2026-11-11 14:23,Customer (web portal),Submitted,42.49
+SYNTHETIC,RT-10003,Item received,2026-11-12 08:00,2026-11-12 08:09,Returns warehouse,,146.01
+SYNTHETIC,RT-10012,RMA approval,2026-11-12 08:00,2026-11-12 08:07,Customer service,Approved,42.49
+SYNTHETIC,RT-10013,Return requested,2026-11-12 08:42,2026-11-12 08:42,Customer (web portal),Submitted,95.82
+SYNTHETIC,RT-10001,Item received,2026-11-12 10:51,2026-11-12 11:03,Returns warehouse,,50.43
+SYNTHETIC,RT-10012,Label issued,2026-11-12 11:08,2026-11-12 11:16,Customer service,,42.49
+SYNTHETIC,RT-10012,Label issued,2026-11-12 11:08,2026-11-12 11:16,Customer service,,42.49
+SYNTHETIC,RT-10002,Item received,2026-11-12 13:17,2026-11-12 13:24,Returns warehouse,,45.89
+SYNTHETIC,RT-10014,Return requested,2026-11-12 21:42,2026-11-12 21:42,Customer (web portal),Submitted,56.74
+SYNTHETIC,RT-10015,Return requested,2026-11-12 22:45,2026-11-12 22:45,Customer (web portal),Submitted,246.63
+SYNTHETIC,RT-10016,Return requested,2026-11-12 22:57,2026-11-12 22:57,Customer (web portal),Submitted,67.02
+SYNTHETIC,RT-10003,Inspection,2026-11-13 08:00,2026-11-13 08:24,Returns warehouse,Graded,146.01
+SYNTHETIC,RT-10006,Item received,2026-11-13 08:00,2026-11-13 08:05,Returns warehouse,,70.69
+SYNTHETIC,RT-10011,RMA approval,2026-11-13 08:00,2026-11-13 08:11,Customer service,Approved,55.84
+SYNTHETIC,RT-10001,Inspection,2026-11-13 08:18,2026-11-13 08:33,Returns warehouse,Graded,50.43
+SYNTHETIC,RT-10011,Label issued,2026-11-13 14:10,2026-11-13 14:17,Customer service,,55.84
+SYNTHETIC,RT-10013,RMA approval,2026-11-13 15:28,2026-11-13 15:34,Customer service,Approved,95.82
+SYNTHETIC,RT-10002,Inspection,2026-11-13 15:31,2026-11-13 15:49,Returns warehouse,Graded,45.89
+SYNTHETIC,RT-10013,Label issued,2026-11-13 16:37,2026-11-13 16:45,Customer service,,95.82
+SYNTHETIC,RT-10017,Return requested,2026-11-15 15:58,2026-11-15 15:58,Customer (web portal),Submitted,139.01
+SYNTHETIC,RT-10001,Inspection,2026-11-16 08:00,2026-11-16 08:30,Returns warehouse,Graded,50.43
+SYNTHETIC,RT-10005,Item received,2026-11-16 08:00,2026-11-16 08:09,Returns warehouse,,42.19
+SYNTHETIC,RT-10006,Inspection,2026-11-16 08:00,2026-11-16 08:14,Returns warehouse,Graded,70.69
+SYNTHETIC,RT-10008,Item received,2026-11-16 08:00,2026-11-16 08:11,Returns warehouse,,77.69
+SYNTHETIC,RT-10014,RMA approval,2026-11-16 08:00,2026-11-16 08:06,Customer service,Approved,56.74
+SYNTHETIC,RT-10015,RMA approval,2026-11-16 08:00,2026-11-16 08:10,Customer service,Approved,246.63
+SYNTHETIC,RT-10016,RMA approval,2026-11-16 08:00,2026-11-16 08:13,Customer service,Approved,67.02
+SYNTHETIC,RT-10016,Label issued,2026-11-16 08:58,2026-11-16 09:07,Customer service,,67.02
+SYNTHETIC,RT-10018,Return requested,2026-11-16 10:57,2026-11-16 10:57,Customer (web portal),Submitted,45.33
+SYNTHETIC,RT-10014,Label issued,2026-11-16 12:46,2026-11-16 12:55,Customer service,,56.74
+SYNTHETIC,RT-10015,Label issued,2026-11-16 13:42,2026-11-16 13:47,Customer service,,246.63
+SYNTHETIC,RT-10019,Return requested,2026-11-16 17:56,2026-11-16 17:56,Customer (web portal),Submitted,73.08
+SYNTHETIC,RT-10020,Return requested,2026-11-16 20:20,2026-11-16 20:20,Customer (web portal),Submitted,108.08
+SYNTHETIC,RT-10021,Return requested,2026-11-17 07:40,2026-11-17 07:40,Customer (web portal),Submitted,129.35
+SYNTHETIC,RT-10022,Return requested,2026-11-17 07:43,2026-11-17 07:43,Customer (web portal),Submitted,60.06
+SYNTHETIC,RT-10005,Inspection,2026-11-17 08:00,2026-11-17 08:30,Returns warehouse,Graded,42.19
+SYNTHETIC,RT-10008,Inspection,2026-11-17 08:00,2026-11-17 08:30,Returns warehouse,Graded,77.69
+SYNTHETIC,RT-10011,Item received,2026-11-17 08:00,2026-11-17 08:11,Returns warehouse,,55.84
+SYNTHETIC,RT-10017,RMA approval,2026-11-17 08:00,2026-11-17 08:06,Customer service,Approved,139.01
+SYNTHETIC,RT-10023,Return requested,2026-11-17 08:04,2026-11-17 08:04,Customer (web portal),Submitted,56.73
+SYNTHETIC,RT-10024,Return requested,2026-11-17 10:39,2026-11-17 10:39,Customer (web portal),Submitted,78.43
+SYNTHETIC,RT-10017,Label issued,2026-11-17 11:13,2026-11-17 11:19,Customer service,,139.01
+SYNTHETIC,RT-10011,Inspection,2026-11-17 11:40,2026-11-17 11:52,Returns warehouse,Graded,55.84
+SYNTHETIC,RT-10003,Refund approval,2026-11-17 14:00,2026-11-17 14:16,Finance,Approved,146.01
+SYNTHETIC,RT-10002,Refund approval,2026-11-17 14:16,2026-11-17 14:28,Finance,Approved,45.89
+SYNTHETIC,RT-10006,Refund approval,2026-11-17 14:28,2026-11-17 14:41,Finance,Approved,70.69
+SYNTHETIC,RT-10001,Refund approval,2026-11-17 14:41,2026-11-17 14:54,Finance,Approved,50.43
+SYNTHETIC,RT-10005,Refund approval,2026-11-17 14:54,2026-11-17 15:03,Finance,Adjusted,42.19
+SYNTHETIC,RT-10001,Refund paid,2026-11-17 17:00,2026-11-17 17:02,Accounts payable,Paid,50.43
+SYNTHETIC,RT-10002,Refund paid,2026-11-17 17:00,2026-11-17 17:02,Accounts payable,Paid,45.89
+SYNTHETIC,RT-10003,Refund paid,2026-11-17 17:00,2026-11-17 17:02,Accounts payable,Paid,146.01
+SYNTHETIC,RT-10005,Refund paid,2026-11-17 17:00,2026-11-17 17:02,Accounts payable,Paid,42.19
+SYNTHETIC,RT-10006,Refund paid,2026-11-17 17:00,2026-11-17 17:02,Accounts payable,Paid,70.69
+SYNTHETIC,RT-10004,Item received,2026-11-18 08:00,2026-11-18 08:10,Returns warehouse,,25.46
+SYNTHETIC,RT-10018,RMA approval,2026-11-18 08:00,2026-11-18 08:12,Customer service,Approved,45.33
+SYNTHETIC,RT-10022,RMA approval,2026-11-18 08:00,2026-11-18 08:08,Customer service,Approved,60.06
+SYNTHETIC,RT-10023,RMA approval,2026-11-18 08:00,2026-11-18 08:10,Customer service,Approved,56.73
+SYNTHETIC,RT-10024,RMA approval,2026-11-18 08:00,2026-11-18 08:10,Customer service,Approved,78.43
+SYNTHETIC,RT-10021,RMA approval,2026-11-18 08:21,2026-11-18 08:35,Customer service,Approved,129.35
+SYNTHETIC,RT-10022,Label issued,2026-11-18 08:43,2026-11-18 08:52,Customer service,,60.06
+SYNTHETIC,RT-10023,Label issued,2026-11-18 09:44,2026-11-18 09:51,Customer service,,56.73
+SYNTHETIC,RT-10018,Label issued,2026-11-18 10:44,2026-11-18 10:53,Customer service,,45.33
+SYNTHETIC,RT-10025,Return requested,2026-11-18 13:33,2026-11-18 13:33,Customer (web portal),Submitted,135.75
+SYNTHETIC,RT-10024,Label issued,2026-11-18 13:38,2026-11-18 13:45,Customer service,,78.43
+SYNTHETIC,RT-10019,RMA approval,2026-11-18 13:43,2026-11-18 13:56,Customer service,Approved,73.08
+SYNTHETIC,RT-10021,Label issued,2026-11-18 13:52,2026-11-18 14:01,Customer service,,129.35
+SYNTHETIC,RT-10020,RMA approval,2026-11-18 13:54,2026-11-18 14:07,Customer service,Approved,108.08
+SYNTHETIC,RT-10026,Return requested,2026-11-18 14:28,2026-11-18 14:28,Customer (web portal),Submitted,124.87
+SYNTHETIC,RT-10004,Inspection,2026-11-18 16:30,2026-11-18 16:45,Returns warehouse,Graded,25.46
+SYNTHETIC,RT-10019,Label issued,2026-11-18 16:33,2026-11-18 16:39,Customer service,,73.08
+SYNTHETIC,RT-10027,Return requested,2026-11-18 16:53,2026-11-18 16:53,Customer (web portal),Submitted,31.46
+SYNTHETIC,RT-10028,Return requested,2026-11-18 18:23,2026-11-18 18:23,Customer (web portal),Submitted,30.13
+SYNTHETIC,RT-10029,Return requested,2026-11-18 21:32,2026-11-18 21:32,Customer (web portal),Submitted,88.93
+SYNTHETIC,RT-10007,Item received,2026-11-19 08:00,2026-11-19 08:05,Returns warehouse,,47.54
+SYNTHETIC,RT-10012,Item received,2026-11-19 08:00,2026-11-19 08:05,Returns warehouse,,42.49
+SYNTHETIC,RT-10020,Label issued,2026-11-19 08:00,2026-11-19 08:07,Customer service,,108.08
+SYNTHETIC,RT-10025,RMA approval,2026-11-19 08:00,2026-11-19 08:08,Customer service,Approved,135.75
+SYNTHETIC,RT-10009,Item received,2026-11-19 09:25,2026-11-19 09:30,Returns warehouse,,24.28
+SYNTHETIC,RT-10028,RMA approval,2026-11-19 10:54,2026-11-19 11:01,Customer service,Approved,30.13
+SYNTHETIC,RT-10025,Label issued,2026-11-19 11:42,2026-11-19 11:47,Customer service,,135.75
+SYNTHETIC,RT-10028,Label issued,2026-11-19 13:18,2026-11-19 13:22,Customer service,,30.13
+SYNTHETIC,RT-10008,Refund approval,2026-11-19 14:00,2026-11-19 14:08,Finance,Approved,77.69
+SYNTHETIC,RT-10004,Refund approval,2026-11-19 14:08,2026-11-19 14:20,Finance,Approved,25.46
+SYNTHETIC,RT-10004,Refund paid,2026-11-19 17:00,2026-11-19 17:02,Accounts payable,Paid,25.46
+SYNTHETIC,RT-10008,Refund paid,2026-11-19 17:00,2026-11-19 17:02,Accounts payable,Paid,77.69
+SYNTHETIC,RT-10030,Return requested,2026-11-19 17:26,2026-11-19 17:26,Customer (web portal),Submitted,61.58
+SYNTHETIC,RT-10007,Inspection,2026-11-20 08:00,2026-11-20 08:27,Returns warehouse,Graded,47.54
+SYNTHETIC,RT-10009,Inspection,2026-11-20 08:00,2026-11-20 08:18,Returns warehouse,Graded,24.28
+SYNTHETIC,RT-10010,Item received,2026-11-20 08:00,2026-11-20 08:06,Returns warehouse,,83.31
+SYNTHETIC,RT-10012,Inspection,2026-11-20 08:00,2026-11-20 08:25,Returns warehouse,Graded,42.49
+SYNTHETIC,RT-10013,Item received,2026-11-20 08:00,2026-11-20 08:06,Returns warehouse,,95.82
+SYNTHETIC,RT-10027,RMA approval,2026-11-20 08:00,2026-11-20 08:07,Customer service,Approved,31.46
+SYNTHETIC,RT-10030,RMA approval,2026-11-20 09:12,2026-11-20 09:20,Customer service,Approved,61.58
+SYNTHETIC,RT-10026,RMA approval,2026-11-20 09:53,2026-11-20 10:00,Customer service,Approved,124.87
+SYNTHETIC,RT-10011,Inspection,2026-11-20 10:30,2026-11-20 10:50,Returns warehouse,Graded,55.84
+SYNTHETIC,RT-10027,Label issued,2026-11-20 12:59,2026-11-20 13:07,Customer service,,31.46
+SYNTHETIC,RT-10026,Label issued,2026-11-20 13:44,2026-11-20 13:50,Customer service,,124.87
+SYNTHETIC,RT-10030,Label issued,2026-11-20 15:17,2026-11-20 15:23,Customer service,,61.58
+SYNTHETIC,RT-10013,Inspection,2026-11-20 16:47,2026-11-20 17:07,Returns warehouse,Graded,95.82
+SYNTHETIC,RT-10031,Return requested,2026-11-21 09:02,2026-11-21 09:02,Customer (web portal),Submitted,133.86
+SYNTHETIC,RT-10032,Return requested,2026-11-21 20:37,2026-11-21 20:37,Customer (web portal),Submitted,58.89
+SYNTHETIC,RT-10033,Return requested,2026-11-22 09:24,2026-11-22 09:24,Customer (web portal),Submitted,96.46
+SYNTHETIC,RT-10034,Return requested,2026-11-22 18:51,2026-11-22 18:51,Customer (web portal),Submitted,26.19
+SYNTHETIC,RT-10035,Return requested,2026-11-22 22:24,2026-11-22 22:24,Customer (web portal),Submitted,55.81
+SYNTHETIC,RT-10010,Inspection,2026-11-23 08:00,2026-11-23 08:21,Returns warehouse,Graded,83.31
+SYNTHETIC,RT-10016,Item received,2026-11-23 08:00,2026-11-23 08:08,Returns warehouse,,67.02
+SYNTHETIC,RT-10023,Item received,2026-11-23 08:00,2026-11-23 08:11,Returns warehouse,,56.73
+SYNTHETIC,RT-10025,Item received,2026-11-23 08:00,2026-11-23 08:08,Returns warehouse,,135.75
+SYNTHETIC,RT-10029,RMA approval,2026-11-23 08:00,2026-11-23 08:12,Customer service,Approved,88.93
+SYNTHETIC,RT-10031,RMA approval,2026-11-23 08:00,2026-11-23 08:12,Customer service,Approved,133.86
+SYNTHETIC,RT-10032,RMA approval,2026-11-23 08:00,2026-11-23 08:10,Customer service,Approved,58.89
+SYNTHETIC,RT-10029,Label issued,2026-11-23 08:55,2026-11-23 09:03,Customer service,,88.93
+SYNTHETIC,RT-10032,Label issued,2026-11-23 09:05,2026-11-23 09:14,Customer service,,58.89
+SYNTHETIC,RT-10036,Return requested,2026-11-23 09:14,2026-11-23 09:14,Customer (web portal),Submitted,44.73
+SYNTHETIC,RT-10033,RMA approval,2026-11-23 09:55,2026-11-23 10:04,Customer service,Approved,96.46
+SYNTHETIC,RT-10016,Inspection,2026-11-23 11:35,2026-11-23 11:55,Returns warehouse,Graded,67.02
+SYNTHETIC,RT-10025,Inspection,2026-11-23 11:41,2026-11-23 12:11,Returns warehouse,Graded,135.75
+SYNTHETIC,RT-10033,Label issued,2026-11-23 11:48,2026-11-23 11:54,Customer service,,96.46
+SYNTHETIC,RT-10031,Label issued,2026-11-23 12:32,2026-11-23 12:39,Customer service,,133.86
+SYNTHETIC,RT-10037,Return requested,2026-11-23 13:36,2026-11-23 13:36,Customer (web portal),Submitted,24.13
+SYNTHETIC,RT-10035,RMA approval,2026-11-23 14:02,2026-11-23 14:16,Customer service,Approved,55.81
+SYNTHETIC,RT-10035,Label issued,2026-11-23 14:50,2026-11-23 14:57,Customer service,,55.81
+SYNTHETIC,RT-10038,Return requested,2026-11-23 21:50,2026-11-23 21:50,Customer (web portal),Submitted,62.14
+SYNTHETIC,RT-10013,Inspection,2026-11-24 08:00,2026-11-24 08:18,Returns warehouse,Graded,95.82
+SYNTHETIC,RT-10018,Item received,2026-11-24 08:00,2026-11-24 08:11,Returns warehouse,,45.33
+SYNTHETIC,RT-10024,Item received,2026-11-24 08:00,2026-11-24 08:05,Returns warehouse,,78.43
+SYNTHETIC,RT-10034,RMA approval,2026-11-24 08:00,2026-11-24 08:07,Customer service,Approved,26.19
+SYNTHETIC,RT-10039,Return requested,2026-11-24 08:28,2026-11-24 08:28,Customer (web portal),Submitted,68.35
+SYNTHETIC,RT-10023,Inspection,2026-11-24 09:48,2026-11-24 10:03,Returns warehouse,Graded,56.73
+SYNTHETIC,RT-10018,Inspection,2026-11-24 13:06,2026-11-24 13:20,Returns warehouse,Graded,45.33
+SYNTHETIC,RT-10034,Label issued,2026-11-24 13:42,2026-11-24 13:49,Customer service,,26.19
+SYNTHETIC,RT-10009,Refund approval,2026-11-24 14:00,2026-11-24 14:13,Finance,Approved,24.28
+SYNTHETIC,RT-10012,Refund approval,2026-11-24 14:13,2026-11-24 14:23,Finance,Approved,42.49
+SYNTHETIC,RT-10007,Refund approval,2026-11-24 14:23,2026-11-24 14:36,Finance,Approved,47.54
+SYNTHETIC,RT-10011,Refund approval,2026-11-24 14:36,2026-11-24 14:48,Finance,Approved,55.84
+SYNTHETIC,RT-10010,Refund approval,2026-11-24 14:48,2026-11-24 14:57,Finance,Approved,83.31
+SYNTHETIC,RT-10040,Return requested,2026-11-24 15:04,2026-11-24 15:04,Customer (web portal),Submitted,135.45
+SYNTHETIC,RT-10007,Refund paid,2026-11-24 17:00,2026-11-24 17:02,Accounts payable,Paid,47.54
+SYNTHETIC,RT-10009,Refund paid,2026-11-24 17:00,2026-11-24 17:02,Accounts payable,Paid,24.28
+SYNTHETIC,RT-10010,Refund paid,2026-11-24 17:00,2026-11-24 17:02,Accounts payable,Paid,83.31
+SYNTHETIC,RT-10011,Refund paid,2026-11-24 17:00,2026-11-24 17:02,Accounts payable,Paid,55.84
+SYNTHETIC,RT-10012,Refund paid,2026-11-24 17:00,2026-11-24 17:02,Accounts payable,Paid,42.49
+SYNTHETIC,RT-10041,Return requested,2026-11-24 17:30,2026-11-24 17:30,Customer (web portal),Submitted,91.26
+SYNTHETIC,RT-10014,Item received,2026-11-25 08:00,2026-11-25 08:08,Returns warehouse,,56.74
+SYNTHETIC,RT-10015,Item received,2026-11-25 08:00,2026-11-25 08:08,Returns warehouse,,246.63
+SYNTHETIC,RT-10024,Inspection,2026-11-25 08:00,2026-11-25 08:20,Returns warehouse,Graded,78.43
+SYNTHETIC,RT-10036,RMA approval,2026-11-25 08:00,2026-11-25 08:07,Customer service,Approved,44.73
+SYNTHETIC,RT-10038,RMA approval,2026-11-25 08:00,2026-11-25 08:06,Customer service,Approved,62.14
+SYNTHETIC,RT-10039,RMA approval,2026-11-25 08:00,2026-11-25 08:14,Customer service,Approved,68.35
+SYNTHETIC,RT-10037,RMA approval,2026-11-25 08:14,2026-11-25 08:20,Customer service,Approved,24.13
+SYNTHETIC,RT-10042,Return requested,2026-11-25 09:16,2026-11-25 09:16,Customer (web portal),Submitted,71.41
+SYNTHETIC,RT-10038,Label issued,2026-11-25 11:26,2026-11-25 11:34,Customer service,,62.14
+SYNTHETIC,RT-10037,Label issued,2026-11-25 11:36,2026-11-25 11:41,Customer service,,24.13
+SYNTHETIC,RT-10027,Item received,2026-11-25 12:42,2026-11-25 10:42,Returns warehouse,,31.46
+SYNTHETIC,RT-10039,Label issued,2026-11-25 13:01,2026-11-25 13:09,Customer service,,68.35
+SYNTHETIC,RT-10022,Item received,2026-11-25 13:53,2026-11-25 14:00,Returns warehouse,,60.06
+SYNTHETIC,RT-10041,RMA approval,2026-11-25 13:55,2026-11-25 14:03,Customer service,Approved,91.26
+SYNTHETIC,RT-10036,Label issued,2026-11-25 14:07,2026-11-25 14:17,Customer service,,44.73
+SYNTHETIC,RT-10019,Item received,2026-11-25 15:31,2026-11-25 15:39,Returns warehouse,,73.08
+SYNTHETIC,RT-10027,Inspection,2026-11-25 16:35,2026-11-25 17:05,Returns warehouse,Graded,31.46
+SYNTHETIC,RT-10043,Return requested,2026-11-25 21:45,2026-11-25 21:45,Customer (web portal),Submitted,56.68
+SYNTHETIC,RT-10014,Inspection,2026-11-26 08:00,2026-11-26 08:24,Returns warehouse,Graded,56.74
+SYNTHETIC,RT-10015,Inspection,2026-11-26 08:00,2026-11-26 08:20,Returns warehouse,Graded,246.63
+SYNTHETIC,RT-10017,Item received,2026-11-26 08:00,2026-11-26 08:12,Returns warehouse,,139.01
+SYNTHETIC,RT-10019,Inspection,2026-11-26 08:00,2026-11-26 08:20,Returns warehouse,Graded,73.08
+SYNTHETIC,RT-10022,Inspection,2026-11-26 08:00,2026-11-26 08:16,Returns warehouse,Graded,60.06
+SYNTHETIC,RT-10025,Inspection,2026-11-26 08:00,2026-11-26 08:19,Returns warehouse,Graded,135.75
+SYNTHETIC,RT-10026,Item received,2026-11-26 08:00,2026-11-26 08:10,Returns warehouse,,124.87
+SYNTHETIC,RT-10040,RMA approval,2026-11-26 08:00,2026-11-26 08:07,Customer service,Approved,135.45
+SYNTHETIC,RT-10041,Label issued,2026-11-26 08:00,2026-11-26 08:10,Customer service,,91.26
+SYNTHETIC,RT-10042,RMA approval,2026-11-26 08:00,2026-11-26 08:11,Customer service,Approved,71.41
+SYNTHETIC,RT-10042,Label issued,2026-11-26 10:37,2026-11-26 10:41,Customer service,,71.41
+SYNTHETIC,RT-10040,Label issued,2026-11-26 10:39,2026-11-26 10:45,Customer service,,135.45
+SYNTHETIC,RT-10017,Inspection,2026-11-26 11:35,2026-11-26 12:01,Returns warehouse,Graded,139.01
+SYNTHETIC,RT-10016,Refund approval,2026-11-26 14:00,2026-11-26 14:10,Finance,Approved,67.02
+SYNTHETIC,RT-10013,Refund approval,2026-11-26 14:10,2026-11-26 14:26,Finance,Approved,95.82
+SYNTHETIC,RT-10023,Refund approval,2026-11-26 14:26,2026-11-26 14:42,Finance,Approved,56.73
+SYNTHETIC,RT-10018,Refund approval,2026-11-26 14:42,2026-11-26 14:53,Finance,Approved,45.33
+SYNTHETIC,RT-10024,Refund approval,2026-11-26 14:53,2026-11-26 15:08,Finance,Approved,78.43
+SYNTHETIC,RT-10043,RMA approval,2026-11-26 16:52,2026-11-26 17:02,Customer service,Approved,56.68
+SYNTHETIC,RT-10013,Refund paid,2026-11-26 17:00,2026-11-26 17:02,Accounts payable,Paid,95.82
+SYNTHETIC,RT-10016,Refund paid,2026-11-26 17:00,2026-11-26 17:02,Accounts payable,Paid,67.02
+SYNTHETIC,RT-10018,Refund paid,2026-11-26 17:00,2026-11-26 17:02,Accounts payable,Paid,45.33
+SYNTHETIC,RT-10023,Refund paid,2026-11-26 17:00,2026-11-26 17:02,Accounts payable,Paid,56.73
+SYNTHETIC,RT-10024,Refund paid,2026-11-26 17:00,2026-11-26 17:02,Accounts payable,Paid,78.43
+SYNTHETIC,RT-10044,Return requested,2026-11-26 21:20,2026-11-26 21:20,Customer (web portal),Submitted,54.39
+SYNTHETIC,RT-10020,Item received,2026-11-27 08:00,2026-11-27 08:08,Returns warehouse,,108.08
+SYNTHETIC,RT-10026,Inspection,2026-11-27 08:00,2026-11-27 08:20,Returns warehouse,Graded,124.87
+SYNTHETIC,RT-10029,Item received,2026-11-27 08:00,2026-11-27 08:05,Returns warehouse,,88.93
+SYNTHETIC,RT-10043,Label issued,2026-11-27 08:00,2026-11-27 08:05,Customer service,,56.68
+SYNTHETIC,RT-10035,Item received,2026-11-27 12:04,2026-11-27 12:11,Returns warehouse,,55.81
+SYNTHETIC,RT-10029,Inspection,2026-11-27 14:38,2026-11-27 15:01,Returns warehouse,Graded,88.93
+SYNTHETIC,RT-10045,Return requested,2026-11-28 11:08,2026-11-28 11:08,Customer (web portal),Submitted,79.82
+SYNTHETIC,RT-10015,Inspection,2026-11-30 08:00,2026-11-30 08:19,Returns warehouse,Graded,246.63
+SYNTHETIC,RT-10020,Inspection,2026-11-30 08:00,2026-11-30 08:24,Returns warehouse,Graded,108.08
+SYNTHETIC,RT-10028,Item received,2026-11-30 08:00,2026-11-30 08:05,Returns warehouse,,30.13
+SYNTHETIC,RT-10030,Item received,2026-11-30 08:00,2026-11-30 08:07,Returns warehouse,,61.58
+SYNTHETIC,RT-10033,Item received,2026-11-30 08:00,2026-11-30 08:05,Returns warehouse,,96.46
+SYNTHETIC,RT-10035,Inspection,2026-11-30 08:00,2026-11-30 08:27,Returns warehouse,Graded,55.81
+SYNTHETIC,RT-10036,Item received,2026-11-30 08:00,2026-11-30 08:12,Returns warehouse,,44.73
+SYNTHETIC,RT-10038,Item received,2026-11-30 08:00,2026-11-30 08:10,Returns warehouse,,62.14
+SYNTHETIC,RT-10044,RMA approval,2026-11-30 08:00,2026-11-30 08:11,Customer service,Approved,54.39
+SYNTHETIC,RT-10045,RMA approval,2026-11-30 08:00,2026-11-30 08:09,Customer service,Approved,79.82
+SYNTHETIC,RT-10044,Label issued,2026-11-30 11:11,2026-11-30 11:19,Customer service,,54.39
+SYNTHETIC,RT-10045,Label issued,2026-11-30 11:59,2026-11-30 12:07,Customer service,,79.82
+SYNTHETIC,RT-10034,Item received,2026-11-30 12:44,2026-11-30 12:56,Returns warehouse,,26.19
+SYNTHETIC,RT-10032,Item received,2026-11-30 16:37,2026-11-30 16:44,Returns warehouse,,58.89
+SYNTHETIC,RT-10015,Refund paid,2026-11-30 17:00,2026-11-30 17:02,Accounts payable,Paid,246.63
+SYNTHETIC,RT-10046,Return requested,2026-11-30 18:09,2026-11-30 18:09,Customer (web portal),Submitted,25.79
+SYNTHETIC,RT-10033,Inspection,2026-12-01 08:00,2026-12-01 08:22,Returns warehouse,Graded,96.46
+SYNTHETIC,RT-10036,Inspection,2026-12-01 08:00,2026-12-01 08:29,Returns warehouse,Graded,44.73
+SYNTHETIC,RT-10037,Item received,2026-12-01 08:00,2026-12-01 08:05,Returns warehouse,,24.13
+SYNTHETIC,RT-10038,Inspection,2026-12-01 08:00,2026-12-01 08:20,Returns warehouse,Graded,62.14
+SYNTHETIC,RT-10040,Item received,2026-12-01 08:00,2026-12-01 08:08,Returns warehouse,,135.45
+SYNTHETIC,RT-10028,Inspection,2026-12-01 10:26,2026-12-01 10:55,Returns warehouse,Graded,30.13
+SYNTHETIC,RT-10030,Inspection,2026-12-01 10:55,2026-12-01 11:21,Returns warehouse,Graded,61.58
+SYNTHETIC,RT-10032,Inspection,2026-12-01 11:45,2026-12-01 12:08,Returns warehouse,Graded,58.89
+SYNTHETIC,RT-10034,Inspection,2026-12-01 14:27,2026-12-01 14:40,Returns warehouse,Graded,26.19
+SYNTHETIC,RT-10047,Return requested,2026-12-01 16:14,2026-12-01 16:14,Customer (web portal),Submitted,67.51
+SYNTHETIC,RT-10048,Return requested,2026-12-01 17:12,2026-12-01 17:12,Customer (web portal),Submitted,67.75
+SYNTHETIC,RT-10049,Return requested,2026-12-01 18:51,2026-12-01 18:51,Customer (web portal),Submitted,95.37
+SYNTHETIC,RT-10050,Return requested,2026-12-01 19:44,2026-12-01 19:44,Customer (web portal),Submitted,60.80
+SYNTHETIC,RT-10031,Item received,2026-12-02 08:00,2026-12-02 08:08,Returns warehouse,,133.86
+SYNTHETIC,RT-10037,Inspection,2026-12-02 08:00,2026-12-02 08:25,Returns warehouse,Graded,24.13
+SYNTHETIC,RT-10040,Inspection,2026-12-02 08:00,2026-12-02 08:17,Returns warehouse,Graded,135.45
+SYNTHETIC,RT-10046,RMA approval,2026-12-02 08:00,2026-12-02 08:11,Customer service,Approved,25.79
+SYNTHETIC,RT-10046,Label issued,2026-12-02 13:07,2026-12-02 13:14,Customer service,,25.79
+SYNTHETIC,RT-10050,RMA approval,2026-12-02 14:27,2026-12-02 14:36,Customer service,Approved,60.80
+SYNTHETIC,RT-10050,Label issued,2026-12-02 16:21,2026-12-02 16:29,Customer service,,60.80
+SYNTHETIC,RT-10030,Inspection,2026-12-03 08:00,2026-12-03 08:19,Returns warehouse,Graded,61.58
+SYNTHETIC,RT-10031,Inspection,2026-12-03 08:00,2026-12-03 08:22,Returns warehouse,Graded,133.86
+SYNTHETIC,RT-10043,Item received,2026-12-03 08:00,2026-12-03 08:07,Returns warehouse,,56.68
+SYNTHETIC,RT-10047,RMA approval,2026-12-03 08:00,2026-12-03 08:08,Customer service,Approved,67.51
+SYNTHETIC,RT-10048,RMA approval,2026-12-03 08:00,2026-12-03 08:06,Customer service,Approved,67.75
+SYNTHETIC,RT-10048,Label issued,2026-12-03 08:52,2026-12-03 09:00,Customer service,,67.75
+SYNTHETIC,RT-10047,Label issued,2026-12-03 09:19,2026-12-03 09:26,Customer service,,67.51
+SYNTHETIC,RT-10027,Refund approval,2026-12-03 14:00,2026-12-03 14:13,Finance,Approved,31.46
+SYNTHETIC,RT-10022,Refund approval,2026-12-03 14:13,2026-12-03 14:22,Finance,Approved,60.06
+SYNTHETIC,RT-10025,Refund approval,2026-12-03 14:22,2026-12-03 14:35,Finance,Approved,135.75
+SYNTHETIC,RT-10019,Refund approval,2026-12-03 14:35,2026-12-03 14:49,Finance,Approved,73.08
+SYNTHETIC,RT-10039,Item received,2026-12-03 14:41,2026-12-03 14:53,Returns warehouse,,68.35
+SYNTHETIC,RT-10014,Refund approval,2026-12-03 14:49,2026-12-03 14:58,Finance,Approved,56.74
+SYNTHETIC,RT-10049,RMA approval,2026-12-03 16:11,2026-12-03 16:23,Customer service,Approved,95.37
+SYNTHETIC,RT-10014,Refund paid,2026-12-03 17:00,2026-12-03 17:02,Accounts payable,Paid,56.74
+SYNTHETIC,RT-10019,Refund paid,2026-12-03 17:00,2026-12-03 17:02,Accounts payable,Paid,73.08
+SYNTHETIC,RT-10022,Refund paid,2026-12-03 17:00,2026-12-03 17:02,Accounts payable,Paid,60.06
+SYNTHETIC,RT-10025,Refund paid,2026-12-03 17:00,2026-12-03 17:02,Accounts payable,Paid,135.75
+SYNTHETIC,RT-10027,Refund paid,2026-12-03 17:00,2026-12-03 17:02,Accounts payable,Paid,31.46
+SYNTHETIC,RT-10051,Return requested,2026-12-03 18:13,2026-12-03 18:13,Customer (web portal),Submitted,98.28
+SYNTHETIC,RT-10043,Inspection,2026-12-04 08:00,2026-12-04 08:17,Returns warehouse,Graded,56.68
+SYNTHETIC,RT-10049,Label issued,2026-12-04 08:00,2026-12-04 08:08,Customer service,,95.37
+SYNTHETIC,RT-10034,Inspection,2026-12-04 08:15,2026-12-04 08:43,Returns warehouse,Graded,26.19
+SYNTHETIC,RT-10052,Return requested,2026-12-04 09:23,2026-12-04 09:23,Customer (web portal),Submitted,101.37
+SYNTHETIC,RT-10053,Return requested,2026-12-04 09:28,2026-12-04 09:28,Customer (web portal),Submitted,88.64
+SYNTHETIC,RT-10039,Inspection,2026-12-04 09:47,2026-12-04 10:09,Returns warehouse,Graded,68.35
+SYNTHETIC,RT-10041,Item received,2026-12-07 08:00,2026-12-07 08:09,Returns warehouse,,91.26
+SYNTHETIC,RT-10044,Item received,2026-12-07 08:00,2026-12-07 08:06,Returns warehouse,,54.39
+SYNTHETIC,RT-10045,Item received,2026-12-07 08:00,2026-12-07 08:09,Returns warehouse,,79.82
+SYNTHETIC,RT-10051,RMA approval,2026-12-07 08:00,2026-12-07 08:14,Customer service,Approved,98.28
+SYNTHETIC,RT-10052,RMA approval,2026-12-07 08:00,2026-12-07 08:11,Customer service,Approved,101.37
+SYNTHETIC,RT-10053,RMA approval,2026-12-07 08:00,2026-12-07 08:14,Customer service,Approved,88.64
+SYNTHETIC,RT-10053,Label issued,2026-12-07 09:23,2026-12-07 09:28,Customer service,,88.64
+SYNTHETIC,RT-10051,Label issued,2026-12-07 11:01,2026-12-07 11:11,Customer service,,98.28
+SYNTHETIC,RT-10052,Label issued,2026-12-07 11:12,2026-12-07 11:20,Customer service,,101.37
+SYNTHETIC,RT-10041,Inspection,2026-12-07 11:59,2026-12-07 12:20,Returns warehouse,Graded,91.26
+SYNTHETIC,RT-10054,Return requested,2026-12-07 19:30,2026-12-07 19:30,Customer (web portal),Submitted,16.28
+SYNTHETIC,RT-10044,Inspection,2026-12-08 08:00,2026-12-08 08:12,Returns warehouse,Graded,54.39
+SYNTHETIC,RT-10045,Inspection,2026-12-08 08:00,2026-12-08 08:18,Returns warehouse,Graded,79.82
+SYNTHETIC,RT-10047,Item received,2026-12-08 08:00,2026-12-08 08:12,Returns warehouse,,67.51
+SYNTHETIC,RT-10017,Refund approval,2026-12-08 14:00,2026-12-08 14:14,Finance,Approved,139.01
+SYNTHETIC,RT-10026,Refund approval,2026-12-08 14:14,2026-12-08 14:27,Finance,Approved,124.87
+SYNTHETIC,RT-10029,Refund approval,2026-12-08 14:27,2026-12-08 14:35,Finance,Approved,88.93
+SYNTHETIC,RT-10020,Refund approval,2026-12-08 14:35,2026-12-08 14:51,Finance,Approved,108.08
+SYNTHETIC,RT-10035,Refund approval,2026-12-08 14:51,2026-12-08 15:01,Finance,Approved,55.81
+SYNTHETIC,RT-10017,Refund paid,2026-12-08 17:00,2026-12-08 17:02,Accounts payable,Paid,139.01
+SYNTHETIC,RT-10020,Refund paid,2026-12-08 17:00,2026-12-08 17:02,Accounts payable,Paid,108.08
+SYNTHETIC,RT-10026,Refund paid,2026-12-08 17:00,2026-12-08 17:02,Accounts payable,Paid,124.87
+SYNTHETIC,RT-10029,Refund paid,2026-12-08 17:00,2026-12-08 17:02,Accounts payable,Paid,88.93
+SYNTHETIC,RT-10035,Refund paid,2026-12-08 17:00,2026-12-08 17:02,Accounts payable,Paid,55.81
+SYNTHETIC,RT-10055,Return requested,2026-12-08 17:51,2026-12-08 17:51,Customer (web portal),Submitted,269.45
+SYNTHETIC,RT-10046,Item received,2026-12-09 08:00,2026-12-09 08:12,Returns warehouse,,25.79
+SYNTHETIC,RT-10047,Inspection,2026-12-09 08:00,2026-12-09 08:14,Returns warehouse,Graded,67.51
+SYNTHETIC,RT-10049,Item received,2026-12-09 08:00,2026-12-09 08:07,Returns warehouse,,95.37
+SYNTHETIC,RT-10050,Item received,2026-12-09 08:00,2026-12-09 08:08,Returns warehouse,,60.80
+SYNTHETIC,RT-10056,Return requested,2026-12-09 09:22,2026-12-09 09:22,Customer (web portal),Submitted,40.20
+SYNTHETIC,RT-10054,RMA approval,2026-12-09 09:35,2026-12-09 09:43,Customer service,Approved,16.28
+SYNTHETIC,RT-10057,Return requested,2026-12-09 11:15,2026-12-09 11:15,Customer (web portal),Submitted,68.69
+SYNTHETIC,RT-10054,Label issued,2026-12-09 11:43,2026-12-09 11:50,Customer service,,16.28
+SYNTHETIC,RT-10055,RMA approval,2026-12-09 12:45,2026-12-09 12:51,Customer service,Approved,269.45
+SYNTHETIC,RT-10055,Label issued,2026-12-09 14:54,2026-12-09 15:04,Customer service,,269.45
+SYNTHETIC,RT-10058,Return requested,2026-12-09 21:33,2026-12-09 21:33,Customer (web portal),Submitted,44.70
+SYNTHETIC,RT-10049,Inspection,2026-12-10 08:00,2026-12-10 08:28,Returns warehouse,Graded,95.37
+SYNTHETIC,RT-10050,Inspection,2026-12-10 08:00,2026-12-10 08:21,Returns warehouse,Graded,60.80
+SYNTHETIC,RT-10056,RMA approval,2026-12-10 08:00,2026-12-10 08:12,Customer service,Approved,40.20
+SYNTHETIC,RT-10048,Item received,2026-12-10 08:59,2026-12-10 09:09,Returns warehouse,,67.75
+SYNTHETIC,RT-10046,Inspection,2026-12-10 10:42,2026-12-10 10:56,Returns warehouse,Graded,25.79
+SYNTHETIC,RT-10056,Label issued,2026-12-10 12:05,2026-12-10 12:13,Customer service,,40.20
+SYNTHETIC,RT-10059,Return requested,2026-12-10 13:38,2026-12-10 13:38,Customer (web portal),Submitted,83.17
+SYNTHETIC,RT-10038,Refund approval,2026-12-10 14:00,2026-12-10 14:12,Finance,Approved,62.14
+SYNTHETIC,RT-10033,Refund approval,2026-12-10 14:12,2026-12-10 14:21,Finance,Approved,96.46
+SYNTHETIC,RT-10036,Refund approval,2026-12-10 14:21,2026-12-10 14:33,Finance,Approved,44.73
+SYNTHETIC,RT-10028,Refund approval,2026-12-10 14:33,2026-12-10 14:46,Finance,Approved,30.13
+SYNTHETIC,RT-10060,Return requested,2026-12-10 14:45,2026-12-10 14:45,Customer (web portal),Submitted,45.98
+SYNTHETIC,RT-10032,Refund approval,2026-12-10 14:46,2026-12-10 14:58,Finance,Approved,58.89
+SYNTHETIC,RT-10052,Item received,2026-12-10 16:11,2026-12-10 16:23,Returns warehouse,,101.37
+SYNTHETIC,RT-10028,Refund paid,2026-12-10 17:00,2026-12-10 17:02,Accounts payable,Paid,30.13
+SYNTHETIC,RT-10032,Refund paid,2026-12-10 17:00,2026-12-10 17:02,Accounts payable,Paid,58.89
+SYNTHETIC,RT-10033,Refund paid,2026-12-10 17:00,2026-12-10 17:02,Accounts payable,Paid,96.46
+SYNTHETIC,RT-10036,Refund paid,2026-12-10 17:00,2026-12-10 17:02,Accounts payable,Paid,44.73
+SYNTHETIC,RT-10038,Refund paid,2026-12-10 17:00,2026-12-10 17:02,Accounts payable,Paid,62.14
+SYNTHETIC,RT-10048,Inspection,2026-12-11 08:00,2026-12-11 08:19,Returns warehouse,Graded,67.75
+SYNTHETIC,RT-10051,Item received,2026-12-11 08:00,2026-12-11 08:08,Returns warehouse,,98.28
+SYNTHETIC,RT-10052,Inspection,2026-12-11 08:00,2026-12-11 08:15,Returns warehouse,Graded,101.37
+SYNTHETIC,RT-10057,RMA approval,2026-12-11 08:00,2026-12-11 08:12,Customer service,Approved,68.69
+SYNTHETIC,RT-10051,Inspection,2026-12-11 11:51,2026-12-11 12:16,Returns warehouse,Graded,98.28
+SYNTHETIC,RT-10057,Label issued,2026-12-11 12:30,2026-12-11 12:37,Customer service,,68.69
+SYNTHETIC,RT-10060,RMA approval,2026-12-11 12:47,2026-12-11 13:01,Customer service,Approved,45.98
+SYNTHETIC,RT-10060,Label issued,2026-12-11 13:42,2026-12-11 13:46,Customer service,,45.98
+SYNTHETIC,RT-10058,RMA approval,2026-12-11 15:58,2026-12-11 16:04,Customer service,Approved,44.70
+SYNTHETIC,RT-10061,Return requested,2026-12-12 16:24,2026-12-12 16:24,Customer (web portal),Submitted,34.75
+SYNTHETIC,RT-10062,Return requested,2026-12-13 14:21,2026-12-13 14:21,Customer (web portal),Submitted,47.85
+SYNTHETIC,RT-10045,Inspection,2026-12-14 08:00,2026-12-14 08:30,Returns warehouse,Graded,79.82
+SYNTHETIC,RT-10053,Item received,2026-12-14 08:00,2026-12-14 08:06,Returns warehouse,,88.64
+SYNTHETIC,RT-10058,Label issued,2026-12-14 08:00,2026-12-14 08:06,Customer service,,44.70
+SYNTHETIC,RT-10059,RMA approval,2026-12-14 08:00,2026-12-14 08:14,Customer service,Approved,83.17
+SYNTHETIC,RT-10061,RMA approval,2026-12-14 08:00,2026-12-14 08:11,Customer service,Approved,34.75
+SYNTHETIC,RT-10061,Label issued,2026-12-14 12:45,2026-12-14 12:53,Customer service,,34.75
+SYNTHETIC,RT-10063,Return requested,2026-12-14 13:01,2026-12-14 13:01,Customer (web portal),Submitted,56.98
+SYNTHETIC,RT-10059,Label issued,2026-12-14 13:07,2026-12-14 13:11,Customer service,,83.17
+SYNTHETIC,RT-10053,Inspection,2026-12-15 08:00,2026-12-15 08:20,Returns warehouse,Graded,88.64
+SYNTHETIC,RT-10055,Item received,2026-12-15 08:00,2026-12-15 08:06,Returns warehouse,,269.45
+SYNTHETIC,RT-10062,RMA approval,2026-12-15 08:00,2026-12-15 08:12,Customer service,Approved,47.85
+SYNTHETIC,RT-10063,RMA approval,2026-12-15 09:00,2026-12-15 09:12,Customer service,Approved,56.98
+SYNTHETIC,RT-10062,Label issued,2026-12-15 12:11,2026-12-15 12:16,Customer service,,47.85
+SYNTHETIC,RT-10040,Refund approval,2026-12-15 14:00,2026-12-15 14:12,Finance,Approved,135.45
+SYNTHETIC,RT-10037,Refund approval,2026-12-15 14:12,2026-12-15 14:25,Finance,Adjusted,24.13
+SYNTHETIC,RT-10030,Refund approval,2026-12-15 14:25,2026-12-15 14:35,Finance,Approved,61.58
+SYNTHETIC,RT-10031,Refund approval,2026-12-15 14:35,2026-12-15 14:47,Finance,Approved,133.86
+SYNTHETIC,RT-10043,Refund approval,2026-12-15 14:47,2026-12-15 15:02,Finance,Approved,56.68
+SYNTHETIC,RT-10063,Label issued,2026-12-15 14:55,2026-12-15 14:59,Customer service,,56.98
+SYNTHETIC,RT-10030,Refund paid,2026-12-15 17:00,2026-12-15 17:02,Accounts payable,Paid,61.58
+SYNTHETIC,RT-10031,Refund paid,2026-12-15 17:00,2026-12-15 17:02,Accounts payable,Paid,133.86
+SYNTHETIC,RT-10037,Refund paid,2026-12-15 17:00,2026-12-15 17:02,Accounts payable,Paid,24.13
+SYNTHETIC,RT-10040,Refund paid,2026-12-15 17:00,2026-12-15 17:02,Accounts payable,Paid,135.45
+SYNTHETIC,RT-10043,Refund paid,2026-12-15 17:00,2026-12-15 17:02,Accounts payable,Paid,56.68
+SYNTHETIC,RT-10055,Inspection,2026-12-16 11:36,2026-12-16 11:55,Returns warehouse,Graded,269.45
+SYNTHETIC,RT-10053,Inspection,2026-12-17 08:00,2026-12-17 08:21,Returns warehouse,Graded,88.64
+SYNTHETIC,RT-10057,Item received,2026-12-17 08:00,2026-12-17 08:12,Returns warehouse,,68.69
+SYNTHETIC,RT-10064,Return requested,2026-12-17 12:38,2026-12-17 12:38,Customer (web portal),Submitted,32.48
+SYNTHETIC,RT-10034,Refund approval,2026-12-17 14:00,2026-12-17 14:16,Finance,Approved,26.19
+SYNTHETIC,RT-10039,Refund approval,2026-12-17 14:16,2026-12-17 14:27,Finance,Approved,68.35
+SYNTHETIC,RT-10041,Refund approval,2026-12-17 14:27,2026-12-17 14:36,Finance,Approved,91.26
+SYNTHETIC,RT-10044,Refund approval,2026-12-17 14:36,2026-12-17 14:46,Finance,Approved,54.39
+SYNTHETIC,RT-10047,Refund approval,2026-12-17 14:46,2026-12-17 14:58,Finance,Approved,67.51
+SYNTHETIC,RT-10034,Refund paid,2026-12-17 17:00,2026-12-17 17:02,Accounts payable,Paid,26.19
+SYNTHETIC,RT-10039,Refund paid,2026-12-17 17:00,2026-12-17 17:02,Accounts payable,Paid,68.35
+SYNTHETIC,RT-10041,Refund paid,2026-12-17 17:00,2026-12-17 17:02,Accounts payable,Paid,91.26
+SYNTHETIC,RT-10044,Refund paid,2026-12-17 17:00,2026-12-17 17:02,Accounts payable,Paid,54.39
+SYNTHETIC,RT-10047,Refund paid,2026-12-17 17:00,2026-12-17 17:02,Accounts payable,Paid,67.51
+SYNTHETIC,RT-10065,Return requested,2026-12-17 19:29,2026-12-17 19:29,Customer (web portal),Submitted,118.64
+SYNTHETIC,RT-10054,Item received,2026-12-18 08:00,2026-12-18 08:07,Returns warehouse,,16.28
+SYNTHETIC,RT-10060,Item received,2026-12-18 08:00,2026-12-18 08:05,Returns warehouse,,45.98
+SYNTHETIC,RT-10057,Inspection,2026-12-18 10:35,2026-12-18 10:57,Returns warehouse,Graded,68.69
+SYNTHETIC,RT-10065,RMA approval,2026-12-18 12:52,2026-12-18 13:05,Customer service,Approved,118.64
+SYNTHETIC,RT-10065,Label issued,2026-12-18 15:41,2026-12-18 15:50,Customer service,,118.64
+SYNTHETIC,RT-10066,Return requested,2026-12-20 09:24,2026-12-20 09:24,Customer (web portal),Submitted,20.14
+SYNTHETIC,RT-10067,Return requested,2026-12-20 20:05,2026-12-20 20:05,Customer (web portal),Submitted,87.65
+SYNTHETIC,RT-10054,Inspection,2026-12-21 08:00,2026-12-21 08:12,Returns warehouse,Graded,16.28
+SYNTHETIC,RT-10055,Inspection,2026-12-21 08:00,2026-12-21 08:17,Returns warehouse,Graded,269.45
+SYNTHETIC,RT-10058,Item received,2026-12-21 08:00,2026-12-21 08:05,Returns warehouse,,44.70
+SYNTHETIC,RT-10060,Inspection,2026-12-21 08:00,2026-12-21 08:17,Returns warehouse,Graded,45.98
+SYNTHETIC,RT-10061,Item received,2026-12-21 08:00,2026-12-21 08:06,Returns warehouse,,34.75
+SYNTHETIC,RT-10062,Item received,2026-12-21 08:00,2026-12-21 08:11,Returns warehouse,,47.85
+SYNTHETIC,RT-10063,Item received,2026-12-21 08:00,2026-12-21 08:06,Returns warehouse,,56.98
+SYNTHETIC,RT-10064,RMA approval,2026-12-21 08:00,2026-12-21 08:13,Customer service,Approved,32.48
+SYNTHETIC,RT-10066,RMA approval,2026-12-21 08:00,2026-12-21 08:08,Customer service,Approved,20.14
+SYNTHETIC,RT-10066,Label issued,2026-12-21 09:39,2026-12-21 09:43,Customer service,,20.14
+SYNTHETIC,RT-10062,Inspection,2026-12-21 10:16,2026-12-21 10:40,Returns warehouse,Graded,47.85
+SYNTHETIC,RT-10064,Label issued,2026-12-21 11:17,2026-12-21 11:24,Customer service,,32.48
+SYNTHETIC,RT-10059,Item received,2026-12-21 12:38,2026-12-21 12:48,Returns warehouse,,83.17
+SYNTHETIC,RT-10068,Return requested,2026-12-21 12:57,2026-12-21 12:57,Customer (web portal),Submitted,61.55
+SYNTHETIC,RT-10058,Inspection,2026-12-22 08:00,2026-12-22 08:30,Returns warehouse,Graded,44.70
+SYNTHETIC,RT-10061,Inspection,2026-12-22 08:00,2026-12-22 08:20,Returns warehouse,Graded,34.75
+SYNTHETIC,RT-10063,Inspection,2026-12-22 08:00,2026-12-22 08:24,Returns warehouse,Graded,56.98
+SYNTHETIC,RT-10067,RMA approval,2026-12-22 08:00,2026-12-22 08:14,Customer service,Approved,87.65
+SYNTHETIC,RT-10067,Label issued,2026-12-22 08:51,2026-12-22 08:59,Customer service,,87.65
+SYNTHETIC,RT-10059,Inspection,2026-12-22 08:59,2026-12-22 09:28,Returns warehouse,Graded,83.17
+SYNTHETIC,RT-10050,Refund approval,2026-12-22 14:00,2026-12-22 14:10,Finance,Approved,60.80
+SYNTHETIC,RT-10049,Refund approval,2026-12-22 14:10,2026-12-22 14:26,Finance,Approved,95.37
+SYNTHETIC,RT-10046,Refund approval,2026-12-22 14:26,2026-12-22 14:41,Finance,Approved,25.79
+SYNTHETIC,RT-10052,Refund approval,2026-12-22 14:41,2026-12-22 14:55,Finance,Approved,101.37
+SYNTHETIC,RT-10048,Refund approval,2026-12-22 14:55,2026-12-22 15:04,Finance,Approved,67.75
+SYNTHETIC,RT-10046,Refund paid,2026-12-22 17:00,2026-12-22 17:02,Accounts payable,Paid,25.79
+SYNTHETIC,RT-10048,Refund paid,2026-12-22 17:00,2026-12-22 17:02,Accounts payable,Paid,67.75
+SYNTHETIC,RT-10049,Refund paid,2026-12-22 17:00,2026-12-22 17:02,Accounts payable,Paid,95.37
+SYNTHETIC,RT-10050,Refund paid,2026-12-22 17:00,2026-12-22 17:02,Accounts payable,Paid,60.80
+SYNTHETIC,RT-10052,Refund paid,2026-12-22 17:00,2026-12-22 17:02,Accounts payable,Paid,101.37
+SYNTHETIC,RT-10068,RMA approval,2026-12-23 08:00,2026-12-23 08:11,Customer service,Approved,61.55
+SYNTHETIC,RT-10068,Label issued,2026-12-23 12:52,2026-12-23 13:01,Customer service,,61.55
+SYNTHETIC,RT-10065,Item received,2026-12-24 08:00,2026-12-24 08:07,Returns warehouse,,118.64
+SYNTHETIC,RT-10069,Return requested,2026-12-24 12:04,2026-12-24 12:04,Customer (web portal),Submitted,75.66
+SYNTHETIC,RT-10070,Return requested,2026-12-26 07:52,2026-12-26 07:52,Customer (web portal),Submitted,242.96
+SYNTHETIC,RT-10071,Return requested,2026-12-26 09:01,2026-12-26 09:01,Customer (web portal),Submitted,44.25
+SYNTHETIC,RT-10072,Return requested,2026-12-27 11:52,2026-12-27 11:52,Customer (web portal),Submitted,36.72
+SYNTHETIC,RT-10058,Inspection,2026-12-28 08:00,2026-12-28 08:27,Returns warehouse,Graded,44.70
+SYNTHETIC,RT-10061,Inspection,2026-12-28 08:00,2026-12-28 08:30,Returns warehouse,Graded,34.75
+SYNTHETIC,RT-10064,Item received,2026-12-28 08:00,2026-12-28 08:05,Returns warehouse,,32.48
+SYNTHETIC,RT-10065,Inspection,2026-12-28 08:00,2026-12-28 08:25,Returns warehouse,Graded,118.64
+SYNTHETIC,RT-10066,Item received,2026-12-28 08:00,2026-12-28 08:08,Returns warehouse,,20.14
+SYNTHETIC,RT-10067,Item received,2026-12-28 08:00,2026-12-28 08:06,Returns warehouse,,87.65
+SYNTHETIC,RT-10069,RMA approval,2026-12-28 08:00,2026-12-28 08:08,Customer service,Approved,75.66
+SYNTHETIC,RT-10070,RMA approval,2026-12-28 08:00,2026-12-28 08:07,Customer service,Approved,242.96
+SYNTHETIC,RT-10071,RMA approval,2026-12-28 08:00,2026-12-28 08:12,Customer service,Approved,44.25
+SYNTHETIC,RT-10072,RMA approval,2026-12-28 08:00,2026-12-28 08:09,Customer service,Approved,36.72
+SYNTHETIC,RT-10070,Label issued,2026-12-28 11:39,2026-12-28 11:43,Customer service,,242.96
+SYNTHETIC,RT-10069,Label issued,2026-12-28 12:46,2026-12-28 12:55,Customer service,,75.66
+SYNTHETIC,RT-10073,Return requested,2026-12-28 13:10,2026-12-28 13:10,Customer (web portal),Submitted,29.93
+SYNTHETIC,RT-10071,Label issued,2026-12-28 13:25,2026-12-28 13:30,Customer service,,44.25
+SYNTHETIC,RT-10072,Label issued,2026-12-28 13:51,2026-12-28 14:00,Customer service,,36.72
+SYNTHETIC,RT-10074,Return requested,2026-12-28 22:34,2026-12-28 22:34,Customer (web portal),Submitted,154.61
+SYNTHETIC,RT-10064,Inspection,2026-12-29 08:00,2026-12-29 08:27,Returns warehouse,Graded,32.48
+SYNTHETIC,RT-10073,RMA approval,2026-12-29 08:00,2026-12-29 08:08,Customer service,Approved,29.93
+SYNTHETIC,RT-10067,Inspection,2026-12-29 10:43,2026-12-29 10:55,Returns warehouse,Graded,87.65
+SYNTHETIC,RT-10075,Return requested,2026-12-29 11:23,2026-12-29 11:23,Customer (web portal),Submitted,49.92
+SYNTHETIC,RT-10076,Return requested,2026-12-29 11:31,2026-12-29 11:31,Customer (web portal),Submitted,38.42
+SYNTHETIC,RT-10073,Label issued,2026-12-29 11:47,2026-12-29 11:56,Customer service,,29.93
+SYNTHETIC,RT-10066,Inspection,2026-12-29 13:34,2026-12-29 13:54,Returns warehouse,Graded,20.14
+SYNTHETIC,RT-10074,RMA approval,2026-12-29 14:47,2026-12-29 14:56,Customer service,Approved,154.61
+SYNTHETIC,RT-10077,Return requested,2026-12-29 14:49,2026-12-29 14:49,Customer (web portal),Submitted,58.18
+SYNTHETIC,RT-10068,Item received,2026-12-29 16:29,2026-12-29 16:38,Returns warehouse,,61.55
+SYNTHETIC,RT-10078,Return requested,2026-12-29 21:55,2026-12-29 21:55,Customer (web portal),Submitted,34.03
+SYNTHETIC,RT-10079,Return requested,2026-12-30 07:42,2026-12-30 07:42,Customer (web portal),Submitted,20.85
+SYNTHETIC,RT-10074,Label issued,2026-12-30 08:00,2026-12-30 08:09,Customer service,,154.61
+SYNTHETIC,RT-10076,RMA approval,2026-12-30 08:00,2026-12-30 08:07,Customer service,Approved,38.42
+SYNTHETIC,RT-10076,Label issued,2026-12-30 12:55,2026-12-30 13:03,Customer service,,38.42
+SYNTHETIC,RT-10068,Inspection,2026-12-30 13:01,2026-12-30 13:18,Returns warehouse,Graded,61.55
+SYNTHETIC,RT-10080,Return requested,2026-12-30 14:38,2026-12-30 14:38,Customer (web portal),Submitted,70.16
+SYNTHETIC,RT-10075,RMA approval,2026-12-31 08:00,2026-12-31 08:12,Customer service,Approved,49.92
+SYNTHETIC,RT-10077,RMA approval,2026-12-31 08:00,2026-12-31 08:06,Customer service,Approved,58.18
+SYNTHETIC,RT-10078,RMA approval,2026-12-31 09:02,2026-12-31 09:11,Customer service,Approved,34.03
+SYNTHETIC,RT-10075,Label issued,2026-12-31 10:35,2026-12-31 10:45,Customer service,,49.92
+SYNTHETIC,RT-10077,Label issued,2026-12-31 11:27,2026-12-31 11:36,Customer service,,58.18
+SYNTHETIC,RT-10078,Label issued,2026-12-31 14:41,2026-12-31 14:46,Customer service,,34.03
+SYNTHETIC,RT-10080,RMA approval,2026-12-31 16:17,2026-12-31 16:24,Customer service,Approved,70.16
+SYNTHETIC,RT-10069,Item received,2027-01-04 08:00,2027-01-04 08:11,Returns warehouse,,75.66
+SYNTHETIC,RT-10070,Item received,2027-01-04 08:00,2027-01-04 08:05,Returns warehouse,,242.96
+SYNTHETIC,RT-10071,Item received,2027-01-04 08:00,2027-01-04 08:09,Returns warehouse,,44.25
+SYNTHETIC,RT-10075,Item received,2027-01-04 08:00,2027-01-04 08:08,Returns warehouse,,49.92
+SYNTHETIC,RT-10079,RMA approval,2027-01-04 08:00,2027-01-04 08:09,Customer service,Approved,20.85
+SYNTHETIC,RT-10080,Label issued,2027-01-04 08:00,2027-01-04 08:08,Customer service,,70.16
+SYNTHETIC,RT-10073,Item received,2027-01-04 11:11,2027-01-04 11:23,Returns warehouse,,29.93
+SYNTHETIC,RT-10079,Label issued,2027-01-04 13:50,2027-01-04 13:56,Customer service,,20.85
+SYNTHETIC,RT-10072,Item received,2027-01-04 14:17,2027-01-04 14:26,Returns warehouse,,36.72

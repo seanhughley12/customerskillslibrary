@@ -1,0 +1,228 @@
+{
+  "id": "SX-OPS-01",
+  "slug": "operational-control-tower",
+  "name": "Operational Control Tower",
+  "collection_id": "OPS",
+  "collection": "Operations",
+  "order_in_collection": 1,
+  "description": "Shows what is off track today and what will go off track in the next 24-72 hours, why, and which interventions protect the most commitments.",
+  "business_outcome": "Operations leaders start each day with a ranked view of at-risk orders, shipments, work orders or tickets, the few causes behind most of the risk and the interventions that protect the most customer commitments and value, with clear escalations and a stand-up brief.",
+  "audience": "Operations leaders and control-tower teams",
+  "roles": [
+    "Plant, DC and site managers",
+    "supply-chain and logistics control-tower teams",
+    "service-operations managers",
+    "COO staff"
+  ],
+  "industries": [
+    "Cross-industry",
+    "Manufacturing",
+    "Distribution",
+    "Logistics",
+    "Field service"
+  ],
+  "functions": [
+    "Operations",
+    "Supply chain"
+  ],
+  "keywords": [
+    "control tower",
+    "at-risk orders",
+    "exceptions",
+    "OTIF",
+    "daily ops",
+    "escalation",
+    "stand-up",
+    "recovery"
+  ],
+  "example_invocations": [
+    "Run the control tower on today's export",
+    "Which orders are at risk this week and why?",
+    "What needs my attention in operations today?"
+  ],
+  "min_information": [
+    "Open work items with due dates and status (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Event and downtime logs",
+    "shift notes",
+    "KPI targets",
+    "yesterday's export"
+  ],
+  "expected_outputs": [
+    "Risk-ranked exceptions",
+    "cause clusters (Pareto)",
+    "interventions with value protected",
+    "escalations",
+    "stand-up brief",
+    "change since yesterday"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: weekday 06:45 morning control tower; optional 13:00 mid-shift check",
+    "data_source": "Newest daily export in a named OneDrive or SharePoint operations folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python engine (standard library) for exact scoring, clusters, change since the last export and a Pareto chart (matplotlib optional); full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Pilot – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Ranks and recommends; does not schedule labour, re-plan production or book carriers",
+    "Accuracy depends on due dates, statuses and recovery times in the data; unknown recovery is reported, not estimated",
+    "Costs are quantified only when the data states them",
+    "Without Python, very large files are scored exactly only for past-due and P1 candidates",
+    "Scheduled runs need a source Copilot can reach unattended"
+  ],
+  "wave": "Pilot",
+  "priority_score": 96,
+  "compatibility": {
+    "status": "Run in Copilot Chat by the library owner – formal verification pending",
+    "static_validation": "Pass (28 pass, 0 warn, 0 fail)",
+    "static_validation_date": "2026-12-17",
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: final version passed 5 of 5 cases (sample, Level 1 service desk, scheduled on sample, scheduled source unreachable, should-not-trigger);"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "pilot",
+  "download": {
+    "url": "skills/operational-control-tower.zip",
+    "file": "operational-control-tower.zip",
+    "bytes": 54388,
+    "sha256": "5f94832031c329e1cf928f6f077703862903a07585da9190ef9e39b2c406721b",
+    "files": [
+      "SKILL.md",
+      "assets/sample-daily-kpis.csv",
+      "assets/sample-kpi-targets.csv",
+      "assets/sample-open-orders-previous.csv",
+      "assets/sample-open-orders.csv",
+      "assets/sample-operations-events.csv",
+      "assets/sample-shift-notes.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/control_tower.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-daily-kpis.csv",
+        "url": "samples/operational-control-tower/sample-daily-kpis.csv",
+        "bytes": 1068
+      },
+      {
+        "name": "sample-kpi-targets.csv",
+        "url": "samples/operational-control-tower/sample-kpi-targets.csv",
+        "bytes": 578
+      },
+      {
+        "name": "sample-open-orders-previous.csv",
+        "url": "samples/operational-control-tower/sample-open-orders-previous.csv",
+        "bytes": 28295
+      },
+      {
+        "name": "sample-open-orders.csv",
+        "url": "samples/operational-control-tower/sample-open-orders.csv",
+        "bytes": 29706
+      },
+      {
+        "name": "sample-operations-events.csv",
+        "url": "samples/operational-control-tower/sample-operations-events.csv",
+        "bytes": 1061
+      },
+      {
+        "name": "sample-shift-notes.txt",
+        "url": "samples/operational-control-tower/sample-shift-notes.txt",
+        "bytes": 2260
+      }
+    ],
+    "zip": {
+      "url": "samples/operational-control-tower-samples.zip",
+      "file": "operational-control-tower-samples.zip",
+      "bytes": 12531,
+      "sha256": "b9d461860aaedaa5d1adb2d1c6cfc442741d72796b91cf0c7b2b48d66aceded9"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/operational-control-tower/expected-output.md",
+    "scheduled": "assets/previews/operational-control-tower/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/operational-control-tower/pareto-chart.png"
+    ],
+    "bottom_line": "$858.5K across 70 orders (14 Tier A) is past due or will miss its promise in the next 72 h; Line 3's bearing failure ($409.9K) and Contoso Express's missed pickups at DC East ($184.6K) are 69.2% of it. Approve two moves by 10:00 — Line 3's AX-100 work to Lines 1–2 and Northwind Freight's extra trucks — to put $217.6K back on time; quality rules on lot 4471 (7 orders, $95.8K) at 10:00.",
+    "next_best_actions": [
+      "Build the stand-up pack: 3 slides + Teams post + escalation emails",
+      "Re-run with Line 3 back at noon today",
+      "Draft the note to Wide World Importers"
+    ],
+    "sample_invocation": "Run the operational control tower on the sample data — what needs my attention in the next 72 hours?",
+    "scheduled_invocation": "Run Operational Control Tower in scheduled mode on the sample. Tell me what changed since yesterday and what needs a decision before 10:00."
+  },
+  "interactive": "content/previews/operational-control-tower.json",
+  "quick_start": {
+    "url": "guides/operational-control-tower/quick-start.md",
+    "what_it_does": "turns today's orders, work orders or tickets plus shift notes into one view of what is off track, what will slip in the next 72 hours, the few causes behind most of it, what to do about each, and who needs to decide what — with a five-line stand-up brief.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "Applies the same scoring and at-risk rules every time, so the queue is consistent across people and days."
+      },
+      {
+        "title": "",
+        "text": "Checks the data first — duplicates, missing dates, stale records — and flags when notes and logs disagree, with the orders that depend on it."
+      },
+      {
+        "title": "",
+        "text": "Ends in decisions: one recommended move per cause with a capacity check, owner, deadline and value protected, plus named escalations and Tier A exposure by customer."
+      },
+      {
+        "title": "",
+        "text": "Calculates exactly with a bundled script when Python is available (and the same rules by hand when not), including a Pareto chart."
+      },
+      {
+        "title": "",
+        "text": "Compares with yesterday's export: new, resolved, worse, still past due."
+      },
+      {
+        "title": "",
+        "text": "Runs on a schedule and sends an all-clear on quiet days."
+      },
+      {
+        "title": "",
+        "text": "Hands the answer on as work products — deck, emails, Teams post, tracker — in one click, as drafts."
+      }
+    ]
+  },
+  "sample_invocation": "Run the operational control tower on the sample data — what needs my attention in the next 72 hours?",
+  "first_run": "Run the control tower on the sample — what needs my attention in the next 72 hours?"
+}

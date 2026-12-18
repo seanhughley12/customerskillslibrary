@@ -1,0 +1,11 @@
+data_label,export_as_of,customer,sell_agreement,fuel_table,detention_billable,detention_free_hours,detention_rate_per_hour,lumper_passthrough,rebill_window_days
+SYNTHETIC,2027-02-01 07:00,Adventure Works,Contract 2027,FSC-2027,Yes,3,60.00,Yes,45
+SYNTHETIC,2027-02-01 07:00,Coho Winery,Contract 2027,FSC-2027,Yes,1,90.00,Yes,45
+SYNTHETIC,2027-02-01 07:00,Contoso,Contract 2027,FSC-2027,Yes,2,75.00,Yes,60
+SYNTHETIC,2027-02-01 07:00,Fabrikam,Contract 2027,FSC-2027,Yes,2,70.00,Yes,60
+SYNTHETIC,2027-02-01 07:00,Fourth Coffee,Contract 2027,FSC-2027,No,,,No,30
+SYNTHETIC,2027-02-01 07:00,Northwind Traders,Contract 2027,FSC-2027,Yes,2,75.00,Yes,21
+SYNTHETIC,2027-02-01 07:00,Proseware,Contract 2027,FSC-2027,Yes,2,80.00,Yes,90
+SYNTHETIC,2027-02-01 07:00,Tailspin Toys,Contract 2027,FSC-2027,Yes,2,65.00,Yes,60
+SYNTHETIC,2027-02-01 07:00,Wide World Importers,Contract 2027,FSC-2027,Yes,2,75.00,Yes,60
+SYNTHETIC,2027-02-01 07:00,Wingtip Toys,Contract 2027,FSC-2027,No,,,Yes,60

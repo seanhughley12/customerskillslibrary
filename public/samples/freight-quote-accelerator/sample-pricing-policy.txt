@@ -1,0 +1,12 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Relecloud Logistics — spot quote pricing policy (pricing desk) · as of Tue 12 Jan 2027 08:00 CT
+
+Target margin: 17%
+Margin floor: 12%
+Fuel surcharge: $0.62 per loaded mile (week of 11 Jan 2027, from our fuel schedule)
+Round sell prices up to the next: $25
+Stale after: 14 days (rate references older than this must be refreshed before quoting)
+Quote validity: 24 hours
+Weight limits (cargo, lb): Dry van 45,000; Reefer 43,500; Flatbed 48,000
+Final price approval: pricing lead
+Margin is applied to the total buy (linehaul + fuel + per-load accessorials). If-incurred charges are listed in the quote at the tariff customer charge.

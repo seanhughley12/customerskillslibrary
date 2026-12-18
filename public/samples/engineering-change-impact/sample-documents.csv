@@ -1,0 +1,17 @@
+data_label,as_of,doc_id,doc_type,title,linked_part,current_rev,released,owner_role,mentions
+SYNTHETIC,2027-01-13,DWG-FST-M6-12,Drawing,"Screw M6 x 12 zinc, part drawing",FST-M6-12-ZN,C,2025-06-02,Design engineering,FST-M6-12-ZN
+SYNTHETIC,2027-01-13,SPEC-PUR-FST-M6,Purchase specification,"M6 socket screws, purchase spec",FST-M6-12-ZN,B,2025-06-20,Purchasing,FST-M6-12-ZN
+SYNTHETIC,2027-01-13,DWG-RA-210,Drawing,Rear rack assembly,RA-210,C,2026-11-30,Design engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,WI-RA-210-030,Work instruction,"Rack sub-assembly, op 30 fasten rack plate",RA-210,4,2026-08-14,Manufacturing engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,CP-RA-210,Control plan,Rear rack assembly control plan,RA-210,2,2026-08-14,Quality engineering,torque 10.0 N·m
+SYNTHETIC,2027-01-13,DWG-FA-120,Drawing,Fender assembly,FA-120,D,2026-03-09,Design engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,WI-FA-120-020,Work instruction,"Fender assembly, op 20 fit stays",FA-120,2,2026-03-09,Manufacturing engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,CP-FA-120,Control plan,Fender assembly control plan,FA-120,1,2026-03-09,Quality engineering,torque 10.0 N·m
+SYNTHETIC,2027-01-13,DWG-MB-410,Drawing,Motor mount bracket assembly,MB-410,A,2025-11-17,Design engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,WI-MB-410-010,Work instruction,"Drive unit cell, op 10 fasten motor bracket",MB-410,3,2026-05-04,Manufacturing engineering,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,CP-MB-410,Control plan,Motor mount bracket control plan,MB-410,2,2026-05-04,Quality engineering,torque 10.0 N·m
+SYNTHETIC,2027-01-13,DWG-DU-400,Drawing,Drive unit assembly,DU-400,E,2026-09-28,Design engineering,MB-410
+SYNTHETIC,2027-01-13,SM-TR-500,Service manual,"Touring e-bike service manual, torque table",TR-500,3,2026-10-05,Service and aftermarket,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,SM-CT-300,Service manual,"City e-bike service manual, torque table",CT-300,2,2026-10-05,Service and aftermarket,FST-M6-12-ZN; torque 10.0 N·m
+SYNTHETIC,2027-01-13,DWG-FR-100,Drawing,"Frame assembly, touring",FR-100,G,2026-07-21,Design engineering,FST-M8-16-ZN
+SYNTHETIC,2027-01-13,WI-DU-400-040,Work instruction,"Drive unit cell, op 40 fit controller",DU-400,5,2026-09-28,Manufacturing engineering,FST-M5-10-ZN; torque 5.5 N·m

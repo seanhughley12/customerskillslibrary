@@ -1,0 +1,66 @@
+data_label,as_of,supplier,type,req,description,status,amount,currency,unit,timing,source
+SYNTHETIC,2027-02-01,Fabrikam,headline,,Quote total as presented,,268000.00,EUR,lot,,FVT-Q-27-8894 total
+SYNTHETIC,2027-02-01,Fabrikam,included_price,R1,"Flow-wrapper, 120 packs/min, with 2 format change-part sets",,239500.00,EUR,lot,,FVT-Q-27-8894 line 1
+SYNTHETIC,2027-02-01,Fabrikam,included_price,R3,Installation and commissioning on site (FAT and SAT),,21000.00,EUR,lot,,FVT-Q-27-8894 line 2
+SYNTHETIC,2027-02-01,Fabrikam,included_price,R4,"Operator and maintenance training, 3 days on site",,7500.00,EUR,lot,,FVT-Q-27-8894 line 3
+SYNTHETIC,2027-02-01,Fabrikam,option,R6,UL 508A listed control panel (option O1),,6500.00,EUR,lot,,FVT-Q-27-8894 options
+SYNTHETIC,2027-02-01,Fabrikam,running,,Recommended spares and wear parts,,3400.00,EUR,year,,FVT-Q-27-8894 recurring costs
+SYNTHETIC,2027-02-01,Fabrikam,running,,Preventive maintenance contract,,4200.00,EUR,year,,FVT-Q-27-8894 recurring costs
+SYNTHETIC,2027-02-01,Fabrikam,energy,,Power at rated speed,,9.5,,kW,,FVT-Q-27-8894 technical
+SYNTHETIC,2027-02-01,Fabrikam,payment,,Payment milestone,,30,,percent,order,FVT-Q-27-8894 payment terms
+SYNTHETIC,2027-02-01,Fabrikam,payment,,Payment milestone,,60,,percent,delivery-28,FVT-Q-27-8894 payment terms
+SYNTHETIC,2027-02-01,Fabrikam,payment,,Payment milestone,,10,,percent,acceptance,FVT-Q-27-8894 payment terms
+SYNTHETIC,2027-02-01,Fabrikam,lead_time,,Order to delivery on site,,16,,weeks,,FVT-Q-27-8894 lead time
+SYNTHETIC,2027-02-01,Fabrikam,validity,,Quote valid until,,,,,2027-02-26,FVT-Q-27-8894 header
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R1,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R2,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R3,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R4,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R5,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R6,,Excluded,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R7,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R8,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Fabrikam,coverage,R9,,Included,,,,,FVT-Q-27-8894
+SYNTHETIC,2027-02-01,Proseware,headline,,Quote total as presented,,262500.00,USD,lot,,PSW-27-3694 total
+SYNTHETIC,2027-02-01,Proseware,included_price,R1,"Flow-wrapper, 120 packs/min, with 2 format change-part sets",,255000.00,USD,lot,,PSW-27-3694 line 1
+SYNTHETIC,2027-02-01,Proseware,included_price,R4,"Operator and maintenance training, 3 days on site",,7500.00,USD,lot,,PSW-27-3694 line 2
+SYNTHETIC,2027-02-01,Proseware,option,R5,"Extended warranty, second year (option O1)",,7900.00,USD,lot,,PSW-27-3694 options
+SYNTHETIC,2027-02-01,Proseware,buyer_adder,R2,Truck freight EXW Proseware works to Litware plant,,4800.00,USD,lot,,"RFQ freight estimate (Litware logistics rate card, Jan 2027)"
+SYNTHETIC,2027-02-01,Proseware,open,R3,Installation and commissioning (excluded; no price),Excluded,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,running,,Spares and wear parts,,1250.00,USD,1000h,,PSW-27-3694 recurring costs
+SYNTHETIC,2027-02-01,Proseware,running,,Preventive maintenance agreement,,4000.00,USD,year,,PSW-27-3694 recurring costs
+SYNTHETIC,2027-02-01,Proseware,energy,,Power at rated speed,,1.5,,kWh_per_1000_units,,PSW-27-3694 technical
+SYNTHETIC,2027-02-01,Proseware,payment,,Payment milestone,,100,,percent,delivery+23,PSW-27-3694 payment terms
+SYNTHETIC,2027-02-01,Proseware,lead_time,,Order to delivery on site,,11,,weeks,,PSW-27-3694: 10 weeks ready for collection + 1 week transit (RFQ freight estimate)
+SYNTHETIC,2027-02-01,Proseware,validity,,Quote valid until,,,,,2027-03-15,PSW-27-3694 header
+SYNTHETIC,2027-02-01,Proseware,coverage,R1,,Included,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R2,,Excluded,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R3,,Excluded,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R4,,Included,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R5,,Excluded,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R6,,Included,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R7,,Included,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R8,,Included,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,coverage,R9,,Unclear,,,,,PSW-27-3694
+SYNTHETIC,2027-02-01,Proseware,flag,,Prices subject to raw-material surcharges at time of shipment; no cap,,,,price_adjustment,,PSW-27-3694
+SYNTHETIC,2027-02-01,Contoso,headline,,Quote total as presented,,284900.00,USD,lot,,CA-2701-213 total
+SYNTHETIC,2027-02-01,Contoso,included_price,R1,"Flow-wrapper, 120 packs/min, with 2 format change-part sets",,266400.00,USD,lot,,CA-2701-213 line 1
+SYNTHETIC,2027-02-01,Contoso,included_price,R3,Installation and commissioning on site (FAT and SAT),,18500.00,USD,lot,,CA-2701-213 line 2
+SYNTHETIC,2027-02-01,Contoso,open,R6,UL 508A listing not stated (panel built to NFPA 79),Unclear,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,running,,Spares and wear parts,,1700.00,USD,quarter,,CA-2701-213 recurring costs
+SYNTHETIC,2027-02-01,Contoso,running,,"Preventive maintenance, 1 visit",,3400.00,USD,year,,CA-2701-213 recurring costs
+SYNTHETIC,2027-02-01,Contoso,energy,,Power at rated speed,,8,,kW,,CA-2701-213 technical
+SYNTHETIC,2027-02-01,Contoso,payment,,Payment milestone,,20,,percent,order,CA-2701-213 payment terms
+SYNTHETIC,2027-02-01,Contoso,payment,,Payment milestone,,80,,percent,delivery+30,CA-2701-213 payment terms
+SYNTHETIC,2027-02-01,Contoso,lead_time,,Order to delivery on site,,12,,weeks,,CA-2701-213 lead time
+SYNTHETIC,2027-02-01,Contoso,validity,,Quote valid until,,,,,2027-02-10,CA-2701-213 header
+SYNTHETIC,2027-02-01,Contoso,coverage,R1,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R2,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R3,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R4,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R5,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R6,,Unclear,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R7,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R8,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,coverage,R9,,Included,,,,,CA-2701-213
+SYNTHETIC,2027-02-01,Contoso,flag,,Sealing jaws and cutting knives: OEM supply only,,,,single_source,,CA-2701-213

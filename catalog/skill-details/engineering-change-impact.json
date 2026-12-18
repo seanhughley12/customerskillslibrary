@@ -1,0 +1,228 @@
+{
+  "id": "SX-MFG-03",
+  "slug": "engineering-change-impact",
+  "name": "Engineering Change Impact",
+  "collection_id": "MFG",
+  "collection": "Manufacturing & Engineering",
+  "order_in_collection": 3,
+  "description": "Assesses an engineering change: affected parts, programs, suppliers, inventory, documents and validation, with cost, timing and a recommendation.",
+  "business_outcome": "Change boards approve or reject changes knowing their full impact: where-used parts and programs, inventory to scrap or use up, supplier and tooling effects, re-validation needed, cost and the effective-date options.",
+  "audience": "Engineering change boards and program teams",
+  "roles": [
+    "Change coordinators",
+    "design engineers",
+    "manufacturing engineers",
+    "supply-chain planners",
+    "quality engineers"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Automotive",
+    "Industrial equipment",
+    "Electronics"
+  ],
+  "functions": [
+    "Engineering",
+    "Supply chain",
+    "Quality"
+  ],
+  "keywords": [
+    "engineering change",
+    "ECR",
+    "ECO",
+    "change impact",
+    "where-used",
+    "effectivity",
+    "obsolescence",
+    "validation"
+  ],
+  "example_invocations": [
+    "Assess the impact of this ECR on parts, inventory and suppliers",
+    "What do we need to re-validate if we change this material?",
+    "Should we approve this change?"
+  ],
+  "min_information": [
+    "Change description and affected part numbers (typed or pasted)"
+  ],
+  "optional_enrichment": [
+    "BOM and where-used export",
+    "inventory and open orders",
+    "supplier list",
+    "validation plan"
+  ],
+  "expected_outputs": [
+    "Impact matrix (parts, programs, suppliers, inventory, documents, validation)",
+    "cost and timing",
+    "effectivity options",
+    "risks",
+    "recommendation"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Wednesday 09:00 change-request queue triage",
+    "data_source": "Change-request log export in a named SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for where-used explosion, stock and order netting, scrap and surplus costs, serial cut-ins and the use-up date; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "A where-used is only as complete as the BOM export",
+    "Very large BOMs may need filtering or the script",
+    "Weekly usage assumes a steady build rate",
+    "Cancellation charges, rework costs and supplier capacity are never assumed",
+    "Does not judge test results, approve deviations, qualify suppliers or release changes in PLM or ERP",
+    "Scheduled runs need a change-log export Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 80,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample change, follow-up pack, typed change, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/engineering-change-impact.zip",
+    "file": "engineering-change-impact.zip",
+    "bytes": 49257,
+    "sha256": "d4d6b4a0b8251bb23d0142b268b359270dae7b1fe28b74e89ccba97517ec3d0e",
+    "files": [
+      "SKILL.md",
+      "assets/sample-bom.csv",
+      "assets/sample-build-plan.csv",
+      "assets/sample-documents.csv",
+      "assets/sample-ecn-log.csv",
+      "assets/sample-ecr.txt",
+      "assets/sample-inventory.csv",
+      "assets/sample-suppliers.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/change_impact.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-bom.csv",
+        "url": "samples/engineering-change-impact/sample-bom.csv",
+        "bytes": 2980
+      },
+      {
+        "name": "sample-build-plan.csv",
+        "url": "samples/engineering-change-impact/sample-build-plan.csv",
+        "bytes": 173
+      },
+      {
+        "name": "sample-documents.csv",
+        "url": "samples/engineering-change-impact/sample-documents.csv",
+        "bytes": 2399
+      },
+      {
+        "name": "sample-ecn-log.csv",
+        "url": "samples/engineering-change-impact/sample-ecn-log.csv",
+        "bytes": 1655
+      },
+      {
+        "name": "sample-ecr.txt",
+        "url": "samples/engineering-change-impact/sample-ecr.txt",
+        "bytes": 1701
+      },
+      {
+        "name": "sample-inventory.csv",
+        "url": "samples/engineering-change-impact/sample-inventory.csv",
+        "bytes": 1157
+      },
+      {
+        "name": "sample-suppliers.csv",
+        "url": "samples/engineering-change-impact/sample-suppliers.csv",
+        "bytes": 404
+      }
+    ],
+    "zip": {
+      "url": "samples/engineering-change-impact-samples.zip",
+      "file": "engineering-change-impact-samples.zip",
+      "bytes": 5148,
+      "sha256": "c8556cea197e1a169ad9919446cf252c31e91b29d16fe7d1418ba151dd816802"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/engineering-change-impact/expected-output.md",
+    "scheduled": "assets/previews/engineering-change-impact/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "🟠 Ready with conditions — the screw also sits in the MB-410 motor mount bracket, two levels down inside the DU-400 drive unit and missing from the ECR, and 24 Feb is not feasible because Litware Precision Components is ready only on 17 Mar, Fabrikam's 500/wk cannot cover 660/wk alone and validation ends 26 Feb. Recommend a serial cut-in effective Wed 17 Mar 2027 (TR-500 from serial 4771, CT-300 from 8366) with MB-410 added and the surplus old-screw orders cut; board decision: Needs your OK.",
+    "next_best_actions": [
+      "Draft the supplier requalification requests for Fabrikam and Litware",
+      "What if Fabrikam supplies 660 a week from 17 Feb?",
+      "Build the change pack: impact workbook + change board deck + sign-off email"
+    ],
+    "sample_invocation": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide.",
+    "scheduled_invocation": "Run Engineering Change Impact in scheduled mode on the sample change log. Weekly open-ECN digest: what is overdue, at risk or stalled, what changed since last week, and what the change board must decide."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/engineering-change-impact/quick-start.md",
+    "what_it_does": "Assesses a proposed engineering change (ECR or ECN) before the change board decides: every assembly and end item that uses the part, at every BOM level; stock, work in progress and open orders, costed as quantity × unit cost; supplier requalification and readiness; date, serial and use-up effectivity options; documents to update; validation; and sign-offs by role. It ends with a recommendation and a board decision marked \"Needs your OK\".",
+    "when_to_use": "Before a change board, or when someone asks \"where is this part used?\". Not for design gate reviews, ranking cost-reduction ideas, or approving and releasing changes.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Walks the BOM up through every level, so a sub-assembly two levels down is not missed, and excludes look-alike part numbers."
+      },
+      {
+        "title": "",
+        "text": "Nets stock, work in progress and open orders against demand, and prices scrap and surplus orders, with the arithmetic shown."
+      },
+      {
+        "title": "",
+        "text": "Tests supplier ready dates and capacity, and finds the earliest date that actually works."
+      },
+      {
+        "title": "",
+        "text": "Compares date, serial and use-up effectivity on one table, with one recommendation rule."
+      },
+      {
+        "title": "",
+        "text": "Checks the request's own claims (affected assemblies, cost, \"stock can be used up\") against the data."
+      },
+      {
+        "title": "",
+        "text": "Flags BOM drawing revisions that no longer match the register."
+      }
+    ]
+  },
+  "sample_invocation": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide.",
+  "first_run": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide."
+}

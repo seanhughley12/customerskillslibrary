@@ -1,0 +1,7 @@
+data_label,item_id,item,owner,due,status_at_last_brief,source,first_seen
+SYNTHETIC,K1,Send Northwind the written OTIF recovery plan,Rosa,2026-12-31,Due today,Meeting recap 17 Dec,2026-12-17
+SYNTHETIC,K2,Q1 capacity plan to Rosa,Ivan,2026-12-30,Overdue 1 day,1:1 notes 16 Dec,2026-12-16
+SYNTHETIC,K3,Approve Plant 2 January overtime,Ivan,2026-12-31,Open,Teo email 29 Dec,2026-12-29
+SYNTHETIC,K4,Decide the Proseware MES renewal,Rosa,Not stated,Open - notice date not known,Finance reminder 18 Dec,2026-12-18
+SYNTHETIC,K5,Confirm the Q1 board meeting date,Rosa,Not stated,Open,Hana Teams 22 Dec,2026-12-22
+SYNTHETIC,K6,Review the Wide World Importers Q1 freight proposal,Rosa,2027-01-04,Open,Bea email 30 Dec,2026-12-30

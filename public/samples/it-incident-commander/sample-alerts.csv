@@ -1,0 +1,10 @@
+data_label,As of (UTC),Alert ID,Fired (UTC),Breach Start (UTC),Sev,Service,Region,Alert,Value,State
+SYNTHETIC,2027-01-14 10:40,A-108,2027-01-14 10:20:30,2027-01-14 10:15:00,P1,payment-service,us-west,Card authorisation error rate > 25%,31.5%,Firing
+SYNTHETIC,2027-01-14 10:40,A-107,2027-01-14 10:12:20,2027-01-14 10:10:00,P2,card-processor-client,us-west,Upstream timeouts to Woodgrove gateway > 100/min,312/min,Firing
+SYNTHETIC,2027-01-14 10:40,A-106,2027-01-14 10:05:00,,Info,payment-service,eu-west,Synthetic card payment check via Woodgrove gateway,Pass (0.4% errors),OK
+SYNTHETIC,2027-01-14 10:40,A-105,2027-01-14 10:02:15,2027-01-14 10:01:00,P2,payment-service,us-west,Connection pool saturation = 100%,50 of 50 connections in use,Firing
+SYNTHETIC,2027-01-14 10:40,A-104,2027-01-14 09:58:40,2027-01-14 09:56:00,P3,orders-db,us-west,Query latency p95 > 500 ms,620 ms,Firing
+SYNTHETIC,2027-01-14 10:40,A-103,2027-01-14 09:52:05,2027-01-14 09:49:00,P1,checkout-web,us-west,Checkout failure rate > 10%,18.2%,Firing
+SYNTHETIC,2027-01-14 10:40,A-102,2027-01-14 09:47:30,2027-01-14 09:44:00,P2,payment-service,us-west,Payment API p95 latency > 2 s,4.6 s,Firing
+SYNTHETIC,2027-01-14 10:40,A-103,2027-01-14 09:52:05,2027-01-14 09:49:00,P1,checkout-web,us-west,Checkout failure rate > 10%,18.2%,Firing
+SYNTHETIC,2027-01-14 10:40,A-101,2027-01-14 09:45:10,2027-01-14 09:40:00,P2,payment-service,us-west,Card authorisation error rate > 5% for 5 min,7.8%,Firing

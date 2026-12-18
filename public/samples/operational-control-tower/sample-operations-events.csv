@@ -1,0 +1,8 @@
+data_label,event_id,start_time,site,resource,event_type,status,expected_recovery,impact_note
+SYNTHETIC,EV-2033,2026-12-09T08:00,Riverside Plant,HX-200 castings (Proseware Castings),MATERIAL_SHORTAGE,Open,2026-12-18T12:00,Supplier casting rejects; Line 4 short of HX-200 castings
+SYNTHETIC,EV-2036,2026-12-10T05:20,Riverside Plant,L3,VIBRATION_ALARM,Closed,2026-12-10T07:00,Main drive vibration alarm; inspected and cleared
+SYNTHETIC,EV-2037,2026-12-12T10:00,DC East,Litware Logistics,CARRIER_MISSED_PICKUP,Closed,2026-12-13T12:00,Late pickup Sat; recovered Sun midday
+SYNTHETIC,EV-2038,2026-12-11T16:30,DC East,Contoso Express,CARRIER_MISSED_PICKUP,Open,,Missed scheduled pickup
+SYNTHETIC,EV-2039,2026-12-12T14:00,Riverside Plant,L4,CHANGEOVER_OVERRUN,Closed,2026-12-12T16:30,Changeover ran 2.5 h over plan
+SYNTHETIC,EV-2041,2026-12-14T02:10,Riverside Plant,L3,LINE_DOWN,Open,2026-12-15T12:00,Main drive bearing failure
+SYNTHETIC,EV-2042,2026-12-13T22:40,Riverside Plant,DX-400 lot 4471,QUALITY_HOLD,Open,,Torque test readings out of spec; lab retest requested

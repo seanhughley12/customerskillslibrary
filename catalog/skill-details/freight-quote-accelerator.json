@@ -1,0 +1,207 @@
+{
+  "id": "SX-FRT-02",
+  "slug": "freight-quote-accelerator",
+  "name": "Freight Quote Accelerator",
+  "collection_id": "FRT",
+  "collection": "Freight Brokerage & 3PL",
+  "order_in_collection": 2,
+  "description": "Turns a shipper's quote request into a quote-ready intake: missing details flagged, cost build-up, margin check and the reply drafted.",
+  "business_outcome": "Brokerage and 3PL pricing teams respond to quote requests faster and more consistently: every request checked for missing details, special requirements flagged, carrier cost and margin calculated and a reply drafted, so fewer quotes are lost to slow turnaround or mispricing.",
+  "audience": "Freight brokerage and 3PL pricing teams",
+  "roles": [
+    "Pricing analysts",
+    "customer reps",
+    "sales reps"
+  ],
+  "industries": [
+    "Freight brokerage",
+    "3PL",
+    "Logistics"
+  ],
+  "functions": [
+    "Sales",
+    "Pricing"
+  ],
+  "keywords": [
+    "freight quote",
+    "spot quote",
+    "rate request",
+    "RFQ",
+    "buy rate",
+    "sell rate",
+    "margin",
+    "turnaround"
+  ],
+  "example_invocations": [
+    "Turn this rate-request email into a quote",
+    "What's missing from this quote request?",
+    "Price this load from Chicago to Atlanta for tomorrow."
+  ],
+  "min_information": [
+    "The quote request (pasted email or text)"
+  ],
+  "optional_enrichment": [
+    "Recent lane rates",
+    "accessorial tariff",
+    "margin floor",
+    "shared quote mailbox"
+  ],
+  "expected_outputs": [
+    "Quote readiness (ready / conditional / not ready)",
+    "missing-detail questions",
+    "special-handling flags",
+    "buy-rate basis and sell price with margin",
+    "reply draft"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 08:00 quote-request backlog triage (drafts only)",
+    "data_source": "Shared quote mailbox folder Copilot can reach",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for buy, sell, walk-away and margin pricing from your rates; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Does not know or estimate market rates; without your rates it says \"rate source needed\"",
+    "Miles come from your rate reference or the request; it does not calculate road distances",
+    "Email reading is cue-based; every value cites the email and vague values are quoted, not guessed",
+    "Weight limits are defaults you can change",
+    "Flags hazmat, oversize and cross-border loads but does not classify or permit them",
+    "Does not choose, vet or book carriers"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 96,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample inbox, follow-up pack, typed request, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "notes",
+    "documents"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/freight-quote-accelerator.zip",
+    "file": "freight-quote-accelerator.zip",
+    "bytes": 49690,
+    "sha256": "04277e273dd06f766191ad8f17cbded051f2410b06fa5e94d3afee092428de12",
+    "files": [
+      "SKILL.md",
+      "assets/sample-accessorial-tariff.csv",
+      "assets/sample-lane-rates.csv",
+      "assets/sample-pricing-policy.txt",
+      "assets/sample-rate-requests.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/quote_calc.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-accessorial-tariff.csv",
+        "url": "samples/freight-quote-accelerator/sample-accessorial-tariff.csv",
+        "bytes": 548
+      },
+      {
+        "name": "sample-lane-rates.csv",
+        "url": "samples/freight-quote-accelerator/sample-lane-rates.csv",
+        "bytes": 1049
+      },
+      {
+        "name": "sample-pricing-policy.txt",
+        "url": "samples/freight-quote-accelerator/sample-pricing-policy.txt",
+        "bytes": 693
+      },
+      {
+        "name": "sample-rate-requests.txt",
+        "url": "samples/freight-quote-accelerator/sample-rate-requests.txt",
+        "bytes": 2662
+      }
+    ],
+    "zip": {
+      "url": "samples/freight-quote-accelerator-samples.zip",
+      "file": "freight-quote-accelerator-samples.zip",
+      "bytes": 3341,
+      "sha256": "f55b9a076ec14fd299bdf96914fe4f1d6816ed11642a92d34c6bfa25dbd54cd9"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/freight-quote-accelerator/expected-output.md",
+    "scheduled": "assets/previews/freight-quote-accelerator/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "1 of 5 is ready to quote: WWI-RQ-105 Atlanta → Columbus, OH at the customer's $2,150 all-in (16.0%: below the 17% target, above the 12% floor; Needs your OK). Two need answers from Wide World Importers (pickup date; dry van or reefer), two need review before pricing (Class 8 hazmat; 52,801 lb overweight), and Savannah → Charlotte has no rate source.",
+    "next_best_actions": [
+      "Build the quote pack: pricing workbook + reply drafts + pricing-desk Teams note",
+      "Turn the missing-info questions into Outlook draft replies",
+      "Show counter-offer options for WWI-RQ-105 at the customer's price"
+    ],
+    "sample_invocation": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies.",
+    "scheduled_invocation": "Run Freight Quote Accelerator in scheduled mode on the sample. Quote inbox triage: what is new since the last run, what is ready to quote, and what must happen today."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/freight-quote-accelerator/quick-start.md",
+    "what_it_does": "Turns inbound rate-request emails into quote-ready records: lane, dates, equipment, weight, commodity, accessorials, hazmat and special handling, checked and called Ready, Needs info or Needs human review. You also get the missing-info questions (one message per customer), a pricing worksheet from your own rates with every formula shown, a margin check and quote reply drafts.",
+    "when_to_use": "Spot quote requests, a shared quote inbox that needs morning triage, or a lane to price from the desk's rates. Not for booking carriers, contract bids, ranking open loads or margin post-mortems.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "The same ten-field checklist, readiness rule and pricing formulas every time."
+      },
+      {
+        "title": "",
+        "text": "Hazmat, overweight and cross-border checks on every email; a complete hazmat load is still reviewed."
+      },
+      {
+        "title": "",
+        "text": "Converts kg to lb, resolves \"Friday\" against the email's date, flags vague or conflicting dates."
+      },
+      {
+        "title": "",
+        "text": "Prices only from your rates: no reverse lanes or same-name cities, stale rates flagged, \"rate source needed\" instead of guessing."
+      },
+      {
+        "title": "",
+        "text": "Every formula shown; a bundled script for exact maths, a manual method without Python."
+      },
+      {
+        "title": "",
+        "text": "Buy rates and margins stay out of customer drafts. Nothing is sent."
+      }
+    ]
+  },
+  "sample_invocation": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies.",
+  "first_run": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies."
+}

@@ -1,0 +1,109 @@
+{
+  "id": "SX-IT-04",
+  "slug": "it-investment-prioritizer",
+  "name": "IT Investment Prioritizer",
+  "collection_id": "IT",
+  "collection": "IT",
+  "order_in_collection": 4,
+  "description": "Ranks a portfolio of IT projects and demands by value, risk, cost and dependencies within budget and capacity limits, and shows what to fund, defer or stop.",
+  "business_outcome": "IT leaders and business partners agree a funded portfolio based on transparent scoring, budget and team capacity, and dependencies, with a clear list of what is deferred or stopped and why.",
+  "audience": "IT leaders and portfolio managers",
+  "roles": [
+    "CIOs",
+    "IT portfolio managers",
+    "PMO leads",
+    "business relationship managers",
+    "finance partners"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "IT",
+    "PMO",
+    "Finance"
+  ],
+  "keywords": [
+    "IT portfolio",
+    "project prioritization",
+    "demand management",
+    "budget",
+    "capacity",
+    "scoring",
+    "roadmap"
+  ],
+  "example_invocations": [
+    "Rank these 25 IT requests within a 4 million budget",
+    "Which projects should we stop to fund the ERP upgrade?",
+    "What should IT fund next year?"
+  ],
+  "min_information": [
+    "List of projects with estimated cost and benefit or value (pasted or uploaded)"
+  ],
+  "optional_enrichment": [
+    "Team capacity",
+    "dependencies",
+    "strategic objectives",
+    "risk ratings"
+  ],
+  "expected_outputs": [
+    "Scored and ranked portfolio",
+    "funded/deferred/stop lines within budget and capacity",
+    "dependency checks",
+    "scenario comparison"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Quarterly: portfolio re-rank on the first business day of the quarter",
+    "data_source": "Demand register export in a named SharePoint folder",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Value estimates are often inconsistent across requests"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 68,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

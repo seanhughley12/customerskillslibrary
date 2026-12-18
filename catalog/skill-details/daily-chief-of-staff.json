@@ -1,0 +1,200 @@
+{
+  "id": "SX-EXEC-02",
+  "slug": "daily-chief-of-staff",
+  "name": "Daily Chief of Staff",
+  "collection_id": "EXEC",
+  "collection": "Executive & Leadership",
+  "order_in_collection": 2,
+  "description": "A morning brief that ranks what needs you today, forces the decisions that are due and cuts meetings that do not earn their time.",
+  "business_outcome": "Leaders start the day knowing the few decisions and actions that matter, which meetings to keep, delegate or skip, which commitments are at risk and what to stop doing. Drafts for agendas, delegate notes and follow-ups are ready to review, so the day runs on priorities rather than on the inbox.",
+  "audience": "Executives and senior managers",
+  "roles": [
+    "Executives",
+    "general managers",
+    "chiefs of staff",
+    "executive assistants",
+    "sales leaders"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Executive office",
+    "Leadership"
+  ],
+  "keywords": [
+    "daily brief",
+    "priorities",
+    "inbox",
+    "calendar",
+    "decisions due",
+    "meeting triage",
+    "chief of staff",
+    "morning brief"
+  ],
+  "example_invocations": [
+    "Run my daily chief of staff on the sample",
+    "Which of today's meetings should I skip or delegate?",
+    "What do I need to decide today and what can wait?"
+  ],
+  "min_information": [
+    "Today's meetings and top threads pasted or described (or the sample)"
+  ],
+  "optional_enrichment": [
+    "Outlook mail and calendar, Teams mentions and meeting recaps Copilot can reach",
+    "a priorities file"
+  ],
+  "expected_outputs": [
+    "Top 3 moves",
+    "decisions due with A/B options and a recommendation",
+    "meeting ROI (keep/delegate/skip) with ready text",
+    "commitments at risk",
+    "stop-doing list"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily + Weekly: weekday 07:00 daily brief; optional Friday 16:00 week-ahead",
+    "data_source": "Outlook mail, calendar and Teams mentions Copilot can reach; optional priorities file in OneDrive",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python scorer (standard library) for priority scores, ties, blockers and the kill rule; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the calendar, mail and priorities it is given or can reach; private events are shown by time only",
+    "Scores are judgements from stated anchors, shown with their points so you can challenge them",
+    "Drafts only; never declines, books, delegates or sends anything",
+    "Gives no view on any person's performance; HR matters go to the right owner",
+    "Scheduled runs need a calendar and mail Copilot can reach unattended"
+  ],
+  "wave": "RC",
+  "priority_score": 82,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 2 of 5 cases (should-not-trigger, scheduled source unreachable); 0.9.1 rewrites the scoring and meeting rules behind the failed cases; re-test in progress"
+  },
+  "input_types": [
+    "description",
+    "notes"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/daily-chief-of-staff.zip",
+    "file": "daily-chief-of-staff.zip",
+    "bytes": 42768,
+    "sha256": "778fe3bd502a7de2798358d3325d8ae6fd6868d1d440b44f710b9898f6f8af13",
+    "files": [
+      "SKILL.md",
+      "assets/sample-calendar.csv",
+      "assets/sample-carryover-previous.csv",
+      "assets/sample-messages.csv",
+      "assets/sample-priorities.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/priority_score.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-calendar.csv",
+        "url": "samples/daily-chief-of-staff/sample-calendar.csv",
+        "bytes": 2341
+      },
+      {
+        "name": "sample-carryover-previous.csv",
+        "url": "samples/daily-chief-of-staff/sample-carryover-previous.csv",
+        "bytes": 718
+      },
+      {
+        "name": "sample-messages.csv",
+        "url": "samples/daily-chief-of-staff/sample-messages.csv",
+        "bytes": 4474
+      },
+      {
+        "name": "sample-priorities.md",
+        "url": "samples/daily-chief-of-staff/sample-priorities.md",
+        "bytes": 2018
+      }
+    ],
+    "zip": {
+      "url": "samples/daily-chief-of-staff-samples.zip",
+      "file": "daily-chief-of-staff-samples.zip",
+      "bytes": 5487,
+      "sha256": "6fb78918b9c9b66f86853411bff6abda975ea3f1fc085c0b661d56f33ba69fe8"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/daily-chief-of-staff/expected-output.md",
+    "scheduled": "assets/previews/daily-chief-of-staff/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "Sign off Sam's recovery plan and send it to Olu before the 10:00 Northwind review; it is your commitment and 4 days overdue. Then settle Tuesday's clash: Lin builds Hana's board pre-read first and Malik gets his scenarios at 16:00, still 17 hours before his committee.",
+    "next_best_actions": [
+      "Run Intelligence to Action on the 10:00 Northwind follow-up",
+      "Prep my 2pm: agenda + pre-read email + decision slide",
+      "What if Malik keeps his Tuesday 10:00 deadline?"
+    ],
+    "sample_invocation": "Run my daily chief of staff on the sample.",
+    "scheduled_invocation": "Run Daily Chief of Staff in scheduled mode on the sample: my daily brief."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/daily-chief-of-staff/quick-start.md",
+    "what_it_does": "a short plan for your day: the three moves that matter, decisions due (options A/B and a recommendation), which meetings to keep, shorten, delegate or skip with the notes drafted, commitments at risk, what to stop doing, and what changed since yesterday. Nothing is sent.",
+    "when_to_use": "first thing in the morning, or whenever you ask \"what actually needs me today?\"",
+    "advantages": [
+      {
+        "title": "A visible score",
+        "text": "four ratings per item, a weighted formula, a penalty for work with no owner or deadline, a stated tie-break."
+      },
+      {
+        "title": "Forces decisions",
+        "text": "no owner, no deadline or no priority link → a yes/no question or the stop-doing list."
+      },
+      {
+        "title": "One meeting test",
+        "text": "delegates only to attendees with stated authority; time returned added up."
+      },
+      {
+        "title": "Catches slips and clashes",
+        "text": "days overdue, deadlines competing for the same people, sources that disagree."
+      },
+      {
+        "title": "Remembers yesterday from the data",
+        "text": "resolved, worse, new, carried. Runs weekdays at 07:00 if scheduled."
+      }
+    ]
+  },
+  "sample_invocation": "Run my daily chief of staff on the sample.",
+  "first_run": "Run my daily chief of staff on the sample."
+}

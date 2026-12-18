@@ -1,0 +1,24 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Commercial invoice
+As of: Thu 7 Jan 2027 08:00 Pacific
+Invoice number: CW-INV-27-0012
+Invoice date: Wed 6 Jan 2027
+Seller: COHO WINERY, 1480 VINEYARD LANE, SONOMA, CA 95476, USA
+Buyer: NORTHWIND TRADERS EUROPE B.V., HAVENWEG 210, 3089 ROTTERDAM, NETHERLANDS
+Incoterm: CIF ROTTERDAM (INCOTERMS 2020)
+Port of loading: OAKLAND, CA, USA (USOAK)
+Port of discharge: ROTTERDAM, NETHERLANDS (NLRTM)
+Vessel: HARBOR STAR
+LC number: WGB-DC-26-0457
+Goods (per LC): CALIFORNIA RED WINE AS PER PROFORMA INVOICE NO. CW-PI-2611
+HS code: 2204.21
+Currency: USD
+
+Line | Description | Cases | Unit price (USD) | Amount (USD)
+1 | CABERNET SAUVIGNON 2023, 12 X 750 ML BOTTLES PER CASE, 14.5% VOL | 1,800 | 96.00 | 172,800.00
+2 | ZINFANDEL 2024, 12 X 750 ML BOTTLES PER CASE, 13.5% VOL | 1,200 | 84.00 | 100,800.00
+
+Total packages: 3,000 CASES ON 40 PALLETS
+Total net weight: 40,500.0 KGS
+Total gross weight: 49,387.0 KGS
+Total amount: USD 273,600.00 CIF ROTTERDAM

@@ -1,0 +1,113 @@
+{
+  "id": "SX-FRONT-02",
+  "slug": "work-instruction-assistant",
+  "name": "Work Instruction Assistant",
+  "collection_id": "FRONT",
+  "collection": "Frontline",
+  "order_in_collection": 2,
+  "description": "Turns SOPs and manuals into clear step-by-step work instructions, checks them for missing safety and quality steps, and answers how-to questions with citations.",
+  "business_outcome": "Frontline teams get instructions they can follow first time: steps in order, tools, PPE, critical-to-quality checks and the source revision cited, and gaps in the source procedure are flagged to the owner.",
+  "audience": "Frontline workers, supervisors and process engineers",
+  "roles": [
+    "Process engineers",
+    "supervisors",
+    "technicians",
+    "trainers",
+    "quality technicians"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Maintenance",
+    "Field service",
+    "Retail operations"
+  ],
+  "functions": [
+    "Operations",
+    "Quality",
+    "Training"
+  ],
+  "keywords": [
+    "work instructions",
+    "SOP",
+    "standard work",
+    "how-to",
+    "one-point lesson",
+    "procedure",
+    "PPE",
+    "changeover"
+  ],
+  "example_invocations": [
+    "Turn this SOP into a one-page work instruction",
+    "What are the steps for a line 3 changeover according to the manual?",
+    "How do I reset the labeller safely?"
+  ],
+  "min_information": [
+    "The SOP, manual extract or procedure notes (pasted or uploaded)"
+  ],
+  "optional_enrichment": [
+    "Drawings",
+    "previous instruction revision",
+    "defect history"
+  ],
+  "expected_outputs": [
+    "Step-by-step instruction with checks and PPE",
+    "gap list (missing safety, quality or tool steps",
+    "ambiguous steps)",
+    "cited answers to questions",
+    "revision notes"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run when an instruction is written, revised or questioned",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": null
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Prompt-grade risk",
+    "safety liability if instructions are used unreviewed"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 74,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "notes",
+    "documents"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

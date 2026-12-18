@@ -1,0 +1,7 @@
+data_label,snapshot_date,opportunity_id,account,opportunity_name,stage,amount_usd,close_date,forecast_category,next_step,competitor,last_activity_date,owner_role
+SYNTHETIC,2026-10-15,OPP-2026-0417,Proseware,ERP replacement,Qualify,500000,2026-12-18,Pipeline,Demo 4 Nov,,2026-10-14,Account Executive
+SYNTHETIC,2026-11-05,OPP-2026-0417,Proseware,ERP replacement,Develop,500000,2026-12-18,Pipeline,Proposal by 20 Nov,,2026-11-04,Account Executive
+SYNTHETIC,2026-11-23,OPP-2026-0417,Proseware,ERP replacement,Proposal,480000,2027-01-29,Best case,Business case to CFO,,2026-11-20,Account Executive
+SYNTHETIC,2026-12-07,OPP-2026-0417,Proseware,ERP replacement,Proposal,480000,2027-01-29,Best case,Security review in progress,,2026-12-02,Account Executive
+SYNTHETIC,2026-12-21,OPP-2026-0417,Proseware,ERP replacement,Proposal,480000,2027-01-29,Best case,Security review in progress,,2026-12-21,Account Executive
+SYNTHETIC,2027-01-11,OPP-2026-0417,Proseware,ERP replacement,Proposal,480000,2027-03-31,Best case,Security review in progress,,2027-01-05,Account Executive

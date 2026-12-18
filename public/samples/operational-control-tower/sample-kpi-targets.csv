@@ -1,0 +1,6 @@
+data_label,kpi,target,amber_tolerance,unit,better,definition
+SYNTHETIC,otif_7day,95,3,%,higher,"Orders shipped on time and in full / orders shipped, last 7 complete days"
+SYNTHETIC,past_due_orders,5,5,orders,lower,Open orders whose promise date has passed (17:00 cut-off)
+SYNTHETIC,throughput_vs_plan,95,5,%,higher,"Actual units / planned units, all lines, last 7 complete days"
+SYNTHETIC,quality_hold_orders,2,5,orders,lower,Open orders on quality hold
+SYNTHETIC,at_risk_value_72h,100000,150000,USD,lower,Value of open orders past due or at risk of missing promise within 72 h

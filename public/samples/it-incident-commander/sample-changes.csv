@@ -1,0 +1,6 @@
+data_label,As of (UTC),Change #,Title,Service / CI,Region,Planned Start (PT),Actual End (PT),Status,Risk,Implementer,Rollback Plan,DB Migration
+SYNTHETIC,2027-01-14 10:40,CHG-4466,Marketing site CDN cache rules,cdn-marketing,global,2027-01-13 14:00,2027-01-13 14:20,Completed,Low,Sofia,Revert the rule set,None
+SYNTHETIC,2027-01-14 10:40,CHG-4469,payment-service OS security patching (eu-west),payment-service,eu-west,2027-01-13 18:00,2027-01-13 18:45,Completed,Low,Sofia,Restore the VM snapshot,None
+SYNTHETIC,2027-01-14 10:40,CHG-4471,payment-service v2.14.0: card-processor client connection pool and retry policy,payment-service; card-processor-client,us-west,2027-01-14 00:50,2027-01-14 01:05,Completed,Medium,Tomas,Redeploy v2.13.2 from the release pipeline; tested in staging 12 Jan; about 15 min,None
+SYNTHETIC,2027-01-14 10:40,CHG-4473,orders-db index rebuild (orders table),orders-db,us-west,2027-01-14 03:00,,Scheduled,Medium,Kenji,Cancel the job before it starts; the rebuild runs online,None
+SYNTHETIC,2027-01-14 10:40,CHG-4474,Loyalty points batch schedule change,loyalty-batch,global,2027-01-14 06:00,,Scheduled,Low,Sofia,Restore the previous schedule,None

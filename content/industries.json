@@ -1,0 +1,61 @@
+{
+  "_note": "Industry landing pages. Copy is app-authored; skills, availability and counts always come from the catalog. 'skills' in each outcome are catalog slugs.",
+  "industries": [
+    {
+      "slug": "freight",
+      "collection_id": "FRT",
+      "name": "Freight & Third-Party Logistics",
+      "short_name": "Freight & 3PL",
+      "image": "freight",
+      "eyebrow": "Freight brokerage and 3PL",
+      "headline": "Protect margin on every load.",
+      "intro": "Workflows for brokerage and 3PL teams that decide which loads to cover first, how to price them, which carrier to trust and what to do when a shipment goes sideways.",
+      "card_line": "Margin, quoting, carriers and exceptions.",
+      "outcomes": [
+        { "title": "Margin", "text": "See which loads, lanes and customers earn, where margin leaks, and which open loads to cover first.", "skills": ["profitable-load-prioritization", "freight-margin-investigator"] },
+        { "title": "Quoting", "text": "Turn a quote request into a priced, explained response without rebuilding the lane history each time.", "skills": ["freight-quote-accelerator"] },
+        { "title": "Carrier selection", "text": "Compare candidate carriers on rate, service and risk, and record why one was chosen.", "skills": ["carrier-selection-advisor"] },
+        { "title": "Exceptions", "text": "One view of shipments that will miss, why, and who needs to act before the customer calls.", "skills": ["shipment-exception-control-tower", "operational-control-tower"] }
+      ],
+      "universal": ["operational-control-tower", "financial-variance-analyst", "intelligence-to-action", "root-cause-investigator"]
+    },
+    {
+      "slug": "manufacturing",
+      "collection_id": "MFG",
+      "name": "Manufacturing & Engineering",
+      "short_name": "Manufacturing",
+      "image": "manufacturing",
+      "eyebrow": "Manufacturing and engineering",
+      "headline": "Cut cost. Ship quality. Keep lines moving.",
+      "intro": "Workflows for engineering, cost, quality and plant teams that rank savings, review designs against evidence, trace defects and find the throughput hidden in the line.",
+      "card_line": "Value engineering, quality and throughput.",
+      "outcomes": [
+        { "title": "Value engineering", "text": "Rank cost-reduction ideas by NPV, payback and cost of delay, and build the execution queue.", "skills": ["value-engineering-advisor"] },
+        { "title": "Design reviews", "text": "Check requirements against test evidence and surface the open risks before the gate.", "skills": ["engineering-design-review", "engineering-change-impact"] },
+        { "title": "Cost reduction", "text": "Find the cost base that moves and the supplier terms worth renegotiating.", "skills": ["value-engineering-advisor", "cost-optimization-advisor", "supplier-negotiation-advisor"] },
+        { "title": "Production quality", "text": "Go from defect counts to likely causes, containment and the checks that confirm them.", "skills": ["production-quality-investigator", "quality-issue-investigator"] },
+        { "title": "Throughput", "text": "See what is off track today, what will slip in the next 72 hours and where the line loses time.", "skills": ["operational-control-tower", "production-performance-optimizer"] }
+      ],
+      "universal": ["operational-control-tower", "financial-variance-analyst", "intelligence-to-action", "process-improvement-advisor"]
+    },
+    {
+      "slug": "ocean",
+      "collection_id": "OCEAN",
+      "name": "Ocean Shipping & Maritime",
+      "short_name": "Ocean Shipping",
+      "image": "ocean",
+      "eyebrow": "Ocean shipping and maritime",
+      "headline": "Cleaner documents. Fewer charges. Calmer disruptions.",
+      "intro": "Workflows for documentation, customer service and operations teams that check bills of lading, speed up quotes, keep bookings on track and get ahead of demurrage and detention.",
+      "card_line": "Bills of lading, bookings, quotes and D&D.",
+      "outcomes": [
+        { "title": "Bills of lading", "text": "Check a draft BL against the booking and shipping instructions, rank discrepancies and draft the amendments.", "skills": ["bill-of-lading-review"] },
+        { "title": "Bookings", "text": "See which bookings will miss a cut-off and what to do about each before the vessel sails.", "skills": ["booking-exception-management"] },
+        { "title": "Quotes", "text": "Turn a quote request into a clear, priced response with the assumptions stated.", "skills": ["shipping-quote-accelerator"] },
+        { "title": "Demurrage and detention", "text": "Find containers about to run out of free time and the charges you can still avoid.", "skills": ["demurrage-and-detention-analysis"] },
+        { "title": "Disruptions", "text": "Brief customers and teams on what a disruption means for their shipments and what happens next.", "skills": ["shipment-disruption-brief"] }
+      ],
+      "universal": ["intelligence-to-action", "operational-control-tower", "financial-variance-analyst"]
+    }
+  ]
+}

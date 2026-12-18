@@ -1,0 +1,197 @@
+{
+  "id": "SX-FRONT-05",
+  "slug": "safety-observation-and-escalation",
+  "name": "Safety Observation & Escalation",
+  "collection_id": "FRONT",
+  "collection": "Frontline",
+  "order_in_collection": 5,
+  "description": "Classifies safety observations and near misses by potential severity, routes urgent ones for escalation and shows leading-indicator trends.",
+  "business_outcome": "Safety teams and supervisors make sure every observation is classified the same way, high-potential items are escalated the same day and recurring hazards are visible early in leading indicators, so action happens before an injury.",
+  "audience": "EHS teams and supervisors",
+  "roles": [
+    "EHS managers",
+    "safety coordinators",
+    "supervisors",
+    "site managers"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Construction",
+    "Distribution",
+    "Utilities"
+  ],
+  "functions": [
+    "EHS",
+    "Operations"
+  ],
+  "keywords": [
+    "safety observation",
+    "near miss",
+    "hazard",
+    "escalation",
+    "leading indicators",
+    "EHS",
+    "unsafe condition"
+  ],
+  "example_invocations": [
+    "Classify this week's safety observations and flag what needs escalation",
+    "Which hazards keep coming up in area B?",
+    "Is this near miss serious enough to escalate today?"
+  ],
+  "min_information": [
+    "Observation descriptions (pasted), or the sample"
+  ],
+  "optional_enrichment": [
+    "Observation log export",
+    "site risk register",
+    "previous corrective actions"
+  ],
+  "expected_outputs": [
+    "Classification (act/condition, potential severity)",
+    "escalation list with route and timing",
+    "trend and hotspot view",
+    "corrective action proposals",
+    "draft alert"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily + Weekly: daily 06:00 new-observation digest; Monday leading-indicator trend",
+    "data_source": "Safety observation log (SharePoint list or Forms export) in a named site",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for data checks, potential-severity levels, escalation order, trend rules, overdue days and a chart; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Potential severity is read from the words in each record; people still read the records",
+    "Counts are not rates; without hours or headcount a busier shift shows more",
+    "Trends need at least two weeks of dated observations with area and shift",
+    "Control suggestions are starting points for the safety lead to adapt",
+    "Does not decide recordability or reporting, classify injuries, investigate incidents or give medical advice",
+    "Scheduled runs need a list or file Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 86,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample review failed); 0.9.1 fixes passed a round 2 re-check of that case"
+  },
+  "input_types": [
+    "notes"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/safety-observation-and-escalation.zip",
+    "file": "safety-observation-and-escalation.zip",
+    "bytes": 51968,
+    "sha256": "72c21e2f1cc24be818c72f131c5d8534a69102ad94dee9383e1d6a16e484830d",
+    "files": [
+      "SKILL.md",
+      "assets/sample-observations.csv",
+      "assets/sample-site-context.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/safety_trends.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-observations.csv",
+        "url": "samples/safety-observation-and-escalation/sample-observations.csv",
+        "bytes": 25880
+      },
+      {
+        "name": "sample-site-context.md",
+        "url": "samples/safety-observation-and-escalation/sample-site-context.md",
+        "bytes": 2110
+      }
+    ],
+    "zip": {
+      "url": "samples/safety-observation-and-escalation-samples.zip",
+      "file": "safety-observation-and-escalation-samples.zip",
+      "bytes": 6480,
+      "sha256": "abfe95ca6aa83356329714c5ef020f06558dec29135941161844538644b740f1"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/safety-observation-and-escalation/expected-output.md",
+    "scheduled": "assets/previews/safety-observation-and-escalation/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/safety-observation-and-escalation/weekly-trend-chart.png"
+    ],
+    "bottom_line": "Three items need same-shift escalation, led by OBS-4216, a press near miss logged Low that has serious-injury potential (P1), and forklift–pedestrian observations at Aisle 7 on 2nd shift are rising (2 → 4 a week) while their barrier is 14 days overdue. The EHS manager and the Production area manager act first on OBS-4216, and we are asking the warehouse area manager for a firm barrier date before tonight's 2nd shift (Needs your OK).",
+    "next_best_actions": [
+      "Draft the EHS manager escalation email for OBS-4216 and OBS-4217",
+      "Build the weekly safety pack: trend workbook + toolbox-talk slide + corrective-action follow-up email",
+      "Break down the Aisle 7 2nd-shift observations by hour and day"
+    ],
+    "sample_invocation": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?",
+    "scheduled_invocation": "Run Safety Observation & Escalation in scheduled mode on the sample. Shift-start safety brief: what came in since the last brief, what to escalate this shift, and which patterns and overdue actions affect today's shifts."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/safety-observation-and-escalation/quick-start.md",
+    "what_it_does": "Turns your safety observation and near-miss log into: what to escalate this shift and to which role, hazard patterns by category, area and shift, control suggestions for your safety lead, overdue corrective actions, and a toolbox-talk starter. Everything is a draft; observations are about conditions and behaviours, never named people.",
+    "when_to_use": "Start of shift, the weekly safety review, or one near miss you are unsure about. Not for incident investigation findings, recordability or reporting decisions, injury classification, discipline or medical advice.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Fixed cue rules for serious-injury potential (an energy source plus a person in the line of fire), with the deciding words shown."
+      },
+      {
+        "title": "",
+        "text": "Never lowers a logged severity; flags under-rated items for the EHS manager."
+      },
+      {
+        "title": "",
+        "text": "One explicit trend rule: 3 or more in two weeks and rising = emerging, plus the change since last week."
+      },
+      {
+        "title": "",
+        "text": "Removes duplicates before counting; flags records whose text contradicts their category."
+      },
+      {
+        "title": "",
+        "text": "Never repeats a name found in free text; classification, reporting and discipline stay with people."
+      },
+      {
+        "title": "",
+        "text": "A bundled script makes the counts exact; a manual method works without Python."
+      }
+    ]
+  },
+  "sample_invocation": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?",
+  "first_run": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?"
+}

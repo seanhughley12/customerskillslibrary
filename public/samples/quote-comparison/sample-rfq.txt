@@ -1,0 +1,32 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Request for quotation summary and evaluation parameters
+As of: Mon 1 Feb 2027 (sample clock — read every date against this, not today)
+Buyer: Litware, Inc. — Procurement, capital equipment
+RFQ number: LIT-RFQ-27-078
+Item: Horizontal flow-wrapping machine for packaging line 3, quantity 1
+Quotes received: Fabrikam Verpackungstechnik GmbH (FVT-Q-27-8894); Proseware, Inc. (PSW-27-3694); Contoso Automation, Inc. (CA-2701-213)
+Decision date: Fri 12 Feb 2027 (capital award committee; PO assumed the same day)
+Need date: Fri 28 May 2027 (machine delivered to site; line 3 start-up Mon 21 Jun 2027)
+Reporting currency: USD
+FX rate: EUR 1.0850 USD per EUR, as of Fri 29 Jan 2027 (Litware treasury planning rate)
+TCO horizon: 5 years
+Operating hours per year: 4,000 (two shifts)
+Output rate: 120 packs per minute (7,200 packs per hour)
+Electricity price: USD 0.140 per kWh
+Cost of money: 8.0% per year (Litware finance)
+Standard payment terms: net 60 days after delivery
+Site acceptance: 30 days after delivery
+Freight estimate for ex-works quotes: USD 4,800.00 per machine, transit 1 week (Litware logistics rate card, Jan 2027)
+Evaluation weights: Not stated in this RFQ
+
+Requirements
+ID | Requirement | Priority | Kind
+R1 | Flow-wrapper, 120 packs/min, with 2 format change-part sets | Must | Scope
+R2 | Delivered to Litware plant, line 3 (DAP) | Must | Scope
+R3 | Installation and commissioning on site (FAT and SAT) | Must | Scope
+R4 | Operator and maintenance training, 3 days on site | Should | Scope
+R5 | Warranty 24 months, parts and labour | Must | Scope
+R6 | Control panel UL 508A listed | Must | Certification
+R7 | Recommended spares and wear parts, annual price | Should | Scope
+R8 | Preventive maintenance, 1 visit per year | Should | Scope
+R9 | Remote support with 24-hour response | Should | Scope

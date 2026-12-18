@@ -1,0 +1,13 @@
+data_label,as_of,carrier,port,effective_from,charge_type,size,free_days,day_count,clock_start,end_day,tier,from_day,to_day,rate_usd_per_day,dispute_window_days
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,20,5,calendar,day after event,counts,T1,1,4,160,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,20,5,calendar,day after event,counts,T2,5,9,240,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,20,5,calendar,day after event,counts,T3,10,,350,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,40,5,calendar,day after event,counts,T1,1,4,220,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,40,5,calendar,day after event,counts,T2,5,9,330,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DEM,40,5,calendar,day after event,counts,T3,10,,480,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,20,7,calendar,day after event,counts,T1,1,4,90,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,20,7,calendar,day after event,counts,T2,5,9,140,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,20,7,calendar,day after event,counts,T3,10,,210,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,40,7,calendar,day after event,counts,T1,1,4,130,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,40,7,calendar,day after event,counts,T2,5,9,200,30
+SYNTHETIC,2027-01-12,Litware Line,Seattle (USSEA),2026-11-01,DET,40,7,calendar,day after event,counts,T3,10,,300,30

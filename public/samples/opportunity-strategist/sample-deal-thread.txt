@@ -1,0 +1,210 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Deal thread: Proseware — ERP replacement (opportunity OPP-2026-0417)
+Seller organization (we): Contoso · Customer: Proseware
+Compiled by: Jordan (Contoso, Account Executive) from mail and meeting notes; every message and note about this deal is included
+Period: Wed 14 Oct 2026 – Fri 8 Jan 2027 · As-of date: Monday 11 Jan 2027
+Format: one entry per email, meeting or note, in date order. Entry header: [id] date time · type · subject, then From and To/Cc/With lines, a blank line and the text. Undated entries say "Date not recorded".
+======================================================================
+
+[E01] Wed 14 Oct 2026 10:00 · Meeting notes · Discovery workshop (90 min, on site)
+From: Jordan (Contoso, Account Executive)
+With: Marta (Proseware, Director of Finance Systems); Ravi (Proseware, IT Security Lead); Kofi (Contoso, Solution Engineer)
+
+- Proseware runs finance on an on-premises ERP whose vendor ends support on Thu 30 Sep 2027. Marta: "We have to be live on something new before support ends. The board has seen the risk."
+- Month-end close takes 9 working days today. Marta's target is 5.
+- Decision criteria, in Marta's words: (1) month-end close in 5 days or less; (2) works with our warehouse management system; (3) passes Ravi's security review, which needs a SOC 2 Type II report and single sign-on; (4) three-year cost inside the budget earmarked in the FY27 plan.
+- Budget, Marta: "Roughly $500K over three years is earmarked. Helen's budget committee has to approve it."
+- Decision process, Marta: her team evaluates and recommends; Helen (CFO) approves; procurement, run by Grace (Procurement Manager), handles vendor onboarding, "about three weeks once we pick".
+- Ravi: "Security sign-off is mine. Once you're on the shortlist I'll send our questionnaire."
+- Next step agreed: solution demo on Wed 4 Nov.
+
+----------------------------------------------------------------------
+
+[E02] Fri 16 Oct 2026 09:15 · Email · Recap and demo date
+From: Jordan (Contoso, Account Executive)
+To: Marta (Proseware)
+
+Marta, thanks for Wednesday. I've attached a recap of your four decision criteria. Confirming the demo on Wed 4 Nov at 14:00, focused on month-end close and the warehouse integration. — Jordan
+
+----------------------------------------------------------------------
+
+[E03] Mon 19 Oct 2026 11:40 · Email · Re: Recap and demo date
+From: Marta (Proseware, Director of Finance Systems)
+To: Jordan (Contoso)
+
+Confirmed for the 4th. I'll bring four people from the finance team, including Ines (Finance Controller). Your summary of the criteria matches ours. — Marta
+
+----------------------------------------------------------------------
+
+[E04] Wed 4 Nov 2026 14:00 · Meeting notes · Solution demo (2 h, online)
+From: Jordan (Contoso, Account Executive)
+With: Marta (Proseware, Director of Finance Systems); Ines (Proseware, Finance Controller); Ravi (Proseware, IT Security Lead); three finance analysts (names not recorded); Kofi (Contoso, Solution Engineer)
+
+- Demo covered close dashboards, intercompany reconciliation and the warehouse connector.
+- Ines asked detailed questions on intercompany eliminations; Kofi answered them live.
+- Ravi asked for the API documentation for the warehouse connector. Kofi sent it the same afternoon.
+- Marta: "Please send a proposal by 20 November."
+- No pricing discussed.
+
+----------------------------------------------------------------------
+
+[E05] Thu 19 Nov 2026 10:00 · Meeting notes · Executive briefing (45 min, Proseware office)
+From: Jordan (Contoso, Account Executive)
+With: Helen (Proseware, Chief Financial Officer); Marta (Proseware, Director of Finance Systems); Kofi (Contoso, Solution Engineer)
+
+- Helen: "The old system has to go; I don't need convincing on that. What I need is a business case I can put to the budget committee on 20 January. Payback matters more to me than features."
+- Helen asked who else we work with at a similar size. Jordan offered reference customers; no date was set.
+- Helen: "Send the proposal through Marta."
+- Marta: contracts cannot be signed before the committee approves the budget.
+
+----------------------------------------------------------------------
+
+[E06] Fri 20 Nov 2026 16:05 · Email · Proposal — Proseware ERP replacement
+From: Jordan (Contoso, Account Executive)
+To: Marta (Proseware)
+Cc: Helen (Proseware)
+
+Marta, attached is our proposal: $480,000 over three years ($330,000 subscription and $150,000 implementation), valid until 31 Mar 2027. — Jordan
+
+----------------------------------------------------------------------
+
+[E07] Mon 23 Nov 2026 08:30 · Internal note · Close date
+From: Jordan (Contoso, Account Executive)
+To: Contoso deal team
+
+Moved the close date from 18 Dec to 29 Jan in the CRM: Helen's committee is on 20 Jan, so December can't happen. Stage is now Proposal.
+
+----------------------------------------------------------------------
+
+[E08] Wed 25 Nov 2026 13:10 · Email · Security review — questionnaire
+From: Ravi (Proseware, IT Security Lead)
+To: Kofi (Contoso)
+Cc: Jordan (Contoso)
+
+You're on the shortlist, so here is our vendor security questionnaire (62 questions). I also need your current SOC 2 Type II report. I can't put a vendor forward for security sign-off without both. — Ravi
+
+----------------------------------------------------------------------
+
+[E09] Thu 26 Nov 2026 09:00 · Email · Re: Security review — questionnaire
+From: Kofi (Contoso, Solution Engineer)
+To: Ravi (Proseware)
+Cc: Jordan (Contoso)
+
+Thanks, Ravi. We'll send the completed questionnaire and the SOC 2 Type II report by Friday 4 December. — Kofi
+
+----------------------------------------------------------------------
+
+[E10] Mon 30 Nov 2026 18:20 · Email · Re: Proposal — Proseware ERP replacement
+From: Helen (Proseware, Chief Financial Officer)
+To: Jordan (Contoso)
+Cc: Marta (Proseware)
+
+Thanks for the proposal. Before the committee pack closes on Friday 15 January I'd like a one-page business case: payback period and what we stop paying for. Keep it to one page. — Helen
+
+----------------------------------------------------------------------
+
+[E11] Wed 2 Dec 2026 17:45 · Email · Business case — one page
+From: Jordan (Contoso, Account Executive)
+To: Helen (Proseware)
+Cc: Marta (Proseware)
+
+Helen, the one-page business case is attached. On our estimate the payback is 22 months, mainly from retiring the current support contract and the overtime in close week. Happy to walk you through it. — Jordan
+
+----------------------------------------------------------------------
+
+[E12] Mon 7 Dec 2026 12:30 · Email · A change on our side
+From: Marta (Proseware, Director of Finance Systems)
+To: Jordan (Contoso)
+
+Some news before it goes round: from 4 January I'm moving to lead our shared-services integration. Tomas (Finance Systems Manager) will run the ERP evaluation from then. I'll still be around, but not day to day. I'll introduce you properly next week. — Marta
+
+----------------------------------------------------------------------
+
+[E13] Wed 9 Dec 2026 15:55 · Email · Heads-up
+From: Marta (Proseware, Director of Finance Systems)
+To: Jordan (Contoso)
+
+A heads-up, between us: Helen has asked us to get a quote from Litware as well before the committee. She wants a comparison on the table. Nothing has been decided. — Marta
+
+----------------------------------------------------------------------
+
+[E14] Mon 14 Dec 2026 10:05 · Email · Business case — any questions?
+From: Jordan (Contoso, Account Executive)
+To: Helen (Proseware)
+
+Helen, following up on the business case I sent on 2 December. Would 20 minutes this week or next help before the committee pack? — Jordan
+
+----------------------------------------------------------------------
+
+[E15] Tue 15 Dec 2026 11:30 · Email · Re: Security review — questionnaire
+From: Ravi (Proseware, IT Security Lead)
+To: Kofi (Contoso)
+Cc: Jordan (Contoso)
+
+Following up: I haven't received the questionnaire or the SOC 2 report you said would come by 4 December. Without them I can't start the review, and the committee will want to know security is signed off. — Ravi
+
+----------------------------------------------------------------------
+
+[E16] Wed 16 Dec 2026 15:00 · Meeting notes · Handover call (45 min, online)
+From: Jordan (Contoso, Account Executive)
+With: Tomas (Proseware, Finance Systems Manager); Marta (Proseware, Director of Finance Systems) (first 15 minutes); Kofi (Contoso, Solution Engineer)
+
+- Marta introduced Tomas and left after 15 minutes.
+- Tomas: "Litware came in at about $384K for the three years, so about 20% under you. I'm not saying price decides it, but Helen will ask."
+- Tomas: "Q1 is heavy for us: the new warehouse system goes live in February and it uses the same IT people."
+- Tomas asked for time to get up to speed: "I'll come back to you in early January."
+- The security questionnaire was not discussed. Ravi was not on the call.
+- No next meeting booked.
+
+----------------------------------------------------------------------
+
+[E17] Mon 21 Dec 2026 09:10 · Email · Season's greetings and the business case
+From: Jordan (Contoso, Account Executive)
+To: Helen (Proseware)
+
+Wishing you a good break, Helen. If it helps, I can take you through the business case in the first week of January. — Jordan
+
+----------------------------------------------------------------------
+
+[E18] Mon 21 Dec 2026 09:11 · Auto-reply · Out of office
+From: Helen (Proseware, Chief Financial Officer)
+To: Jordan (Contoso)
+
+I am out of the office until Monday 4 January with limited access to email.
+
+----------------------------------------------------------------------
+
+[E19] Mon 4 Jan 2027 08:45 · Internal note · Close date
+From: Jordan (Contoso, Account Executive)
+To: Contoso deal team
+
+Moved the close date from 29 Jan to 31 Mar in the CRM. Tomas needs time and Litware is in the mix. Still no word from Helen.
+
+----------------------------------------------------------------------
+
+[E20] Tue 5 Jan 2027 09:30 · Email · Happy new year — business case
+From: Jordan (Contoso, Account Executive)
+To: Helen (Proseware)
+Cc: Tomas (Proseware)
+
+Happy new year, Helen. Any questions on the business case before the pack closes on 15 January? I can come to you any day this week. — Jordan
+
+----------------------------------------------------------------------
+
+[E21] Date not recorded · Call notes · Quick call with Marta
+From: Jordan (Contoso, Account Executive)
+With: Marta (Proseware, Director of Finance Systems)
+
+Marta thinks Helen is "leaning towards the cheaper option", but said she hasn't heard that from Helen directly.
+
+----------------------------------------------------------------------
+
+[E22] Fri 8 Jan 2027 16:40 · Email · Catching up
+From: Tomas (Proseware, Finance Systems Manager)
+To: Jordan (Contoso)
+
+Hi Jordan, I'm up to speed now. The finance team scored your demo highest of the two on month-end close reporting. Could you set up a reference call with a customer of our size before the committee? Also, Ravi tells me security is still open on your side; that needs to be fixed before the 15th. — Tomas
+
+----------------------------------------------------------------------
+
+End of thread.

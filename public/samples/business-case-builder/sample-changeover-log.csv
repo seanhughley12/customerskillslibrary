@@ -1,0 +1,19 @@
+data_label,month,roaster,operating_weeks,weeks_logged,changeovers,avg_changeover_minutes,scrap_kg,decaf_organic_changeovers,note
+SYNTHETIC,2026-07,R1,4,4,46,44.3,515,8,
+SYNTHETIC,2026-07,R2,4,4,44,42.7,520,9,
+SYNTHETIC,2026-07,R3,4,0,,,,,R3 log sheet not started until August
+SYNTHETIC,2026-08,R1,5,3,37,45.2,432,7,Scheduling system down weeks of 17 and 24 Aug; not logged
+SYNTHETIC,2026-08,R2,5,3,35,43.0,406,7,Scheduling system down weeks of 17 and 24 Aug; not logged
+SYNTHETIC,2026-08,R3,5,3,35,44.6,399,7,Scheduling system down weeks of 17 and 24 Aug; not logged
+SYNTHETIC,2026-09,R1,4,4,50,44.0,566,10,
+SYNTHETIC,2026-09,R2,4,4,49,43.8,546,10,
+SYNTHETIC,2026-09,R3,4,4,47,45.6,563,9,
+SYNTHETIC,2026-10,R1,4,4,53,45.1,594,10,
+SYNTHETIC,2026-10,R2,4,4,51,42.7,592,10,
+SYNTHETIC,2026-10,R3,4,4,49,45.4,570,11,
+SYNTHETIC,2026-11,R1,5,5,60,42.9,669,12,
+SYNTHETIC,2026-11,R2,5,5,59,45.8,683,12,
+SYNTHETIC,2026-11,R3,5,5,59,43.3,699,13,
+SYNTHETIC,2026-12,R1,2,2,22,44.8,248,4,Plant closed weeks of 21 and 28 Dec
+SYNTHETIC,2026-12,R2,2,2,21,43.3,246,4,Plant closed weeks of 21 and 28 Dec
+SYNTHETIC,2026-12,R3,2,2,21,42.9,236,4,Plant closed weeks of 21 and 28 Dec

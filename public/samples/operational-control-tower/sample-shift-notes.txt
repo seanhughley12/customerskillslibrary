@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Adventure Works Manufacturing · Riverside Plant and DC East
+Night-shift handover notes · Sun 13 Dec 22:00 to Mon 14 Dec 2026 07:00
+Written by Mara (night-shift supervisor) with input from maintenance, planning, dispatch and QA.
+
+STANDING RULES (plant handbook)
+- DC East last carrier pickup is 17:00. An order promised for a date must be on a truck by 17:00 that day.
+- Production orders need about 24 h from start or restart to ready-to-ship. Finished goods released from a hold can ship the same day.
+- Lines 1 and 2 are tooled for AX-100 frames and WX-300 wheels. DX-400 drivetrains run only on Line 3. HX-200 housings run only on Line 4.
+
+LINE 3
+- 02:10 Line 3 stopped: main drive bearing failure. Area made safe and locked out. No injuries.
+- Dev (maintenance lead): spare bearing ETA Tue 15 Dec 14:00 from the regional depot. With fitting and a test run, Line 3 back around Tue 15 Dec 20:00.
+- Same drive had a vibration alarm on Thu 10 Dec; it was inspected and cleared at the time.
+
+PLANNING
+- Ravi (production planner): Lines 1 and 2 ran 104% of plan last week.
+- Lines 1 and 2 can take about 1,500 extra AX-100 frames by Wed 16 Dec 17:00, but only if Line 2 2nd shift is fully staffed and low-priority AX-100 work due Fri 18 Dec or later is pushed back.
+- Line 2 2nd shift: 12% absenteeism the last two nights. Backfill needs overtime approval.
+
+DISPATCH (DC East)
+- Tomas (dispatcher): Contoso Express missed our scheduled pickups on Fri, Sat and Sun. No recovery date from them yet.
+- Northwind Freight can add 2 trucks on Mon and 2 on Tue at +12% on the standard rate. Each truck takes about 10 DC East orders.
+- Litware Logistics pickups back on schedule since Sun midday.
+
+MATERIAL
+- Proseware Castings confirms 60% of the HX-200 casting shortfall (about 734 castings) arrives Tue 15 Dec around 10:00. The rest arrives Fri 18 Dec.
+
+QUALITY
+- Ines (QA lead): lot 4471 (DX-400 drivetrains) on hold since Sun 22:40 after torque readings out of spec. Lab result due Mon 14 Dec 10:00. The plant quality manager decides release or hold. 7 customer orders are allocated to this lot.
+
+SAFETY
+- No injuries or safety incidents this shift. Line 3 lockout in place until maintenance signs off.

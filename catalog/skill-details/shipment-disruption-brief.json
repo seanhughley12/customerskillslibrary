@@ -1,0 +1,199 @@
+{
+  "id": "SX-OCEAN-05",
+  "slug": "shipment-disruption-brief",
+  "name": "Shipment Disruption Brief",
+  "collection_id": "OCEAN",
+  "collection": "Ocean Shipping & Maritime",
+  "order_in_collection": 5,
+  "description": "Turns a disruption (port congestion, weather, strike, route closure) into a brief: affected shipments, delay and cost exposure, options and customer messages.",
+  "business_outcome": "Operations and customer teams respond to disruptions in hours rather than days: affected shipments identified, delay and cost exposure estimated, options compared and consistent customer messages drafted.",
+  "audience": "Ocean operations, logistics and customer teams",
+  "roles": [
+    "Operations managers",
+    "logistics planners",
+    "customer service leads",
+    "account managers"
+  ],
+  "industries": [
+    "Ocean shipping",
+    "Freight forwarding",
+    "Importers and exporters"
+  ],
+  "functions": [
+    "Operations",
+    "Customer service",
+    "Supply chain"
+  ],
+  "keywords": [
+    "disruption",
+    "port congestion",
+    "strike",
+    "weather",
+    "route closure",
+    "reroute",
+    "delay exposure",
+    "customer advisory"
+  ],
+  "example_invocations": [
+    "Brief me on how the port strike affects our open shipments",
+    "Which customers are exposed to the canal closure?",
+    "What do we do about this port congestion?"
+  ],
+  "min_information": [
+    "Description of the disruption and a list of open shipments (pasted or uploaded)"
+  ],
+  "optional_enrichment": [
+    "Carrier advisories",
+    "vessel schedules",
+    "customer tiers",
+    "web news"
+  ],
+  "expected_outputs": [
+    "Disruption summary",
+    "affected shipment list with delay and cost exposure",
+    "options (wait, reroute, transship) compared",
+    "customer advisory drafts",
+    "watch triggers"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 07:00 disruption watch against open shipments",
+    "data_source": "Carrier advisory mail folder, web news and an open-shipments export in a named folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for screening every open shipment, delay and delivery projections, stock-out gaps and demurrage days at risk; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Does not forecast how long a disruption lasts; scenarios are planning cases",
+    "Works in calendar days at the affected location; no berth, vessel or inland capacity modelling",
+    "Option costs and times are only as good as your quotes",
+    "Demurrage is flagged in days; money needs your tariff",
+    "Web news can be wrong and never sets a scenario",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 70,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (sample brief, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the sample, the disruption pack and the typed notice"
+  },
+  "input_types": [
+    "description",
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/shipment-disruption-brief.zip",
+    "file": "shipment-disruption-brief.zip",
+    "bytes": 48402,
+    "sha256": "679198349e844917d2f40904b6bfc8c308e25c773ea0417ab2dda9bfc5a3fc8a",
+    "files": [
+      "SKILL.md",
+      "assets/sample-disruption-notices.txt",
+      "assets/sample-open-shipments.csv",
+      "assets/sample-options-and-quotes.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/disruption_screen.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-disruption-notices.txt",
+        "url": "samples/shipment-disruption-brief/sample-disruption-notices.txt",
+        "bytes": 2345
+      },
+      {
+        "name": "sample-open-shipments.csv",
+        "url": "samples/shipment-disruption-brief/sample-open-shipments.csv",
+        "bytes": 12630
+      },
+      {
+        "name": "sample-options-and-quotes.csv",
+        "url": "samples/shipment-disruption-brief/sample-options-and-quotes.csv",
+        "bytes": 1494
+      }
+    ],
+    "zip": {
+      "url": "samples/shipment-disruption-brief-samples.zip",
+      "file": "shipment-disruption-brief-samples.zip",
+      "bytes": 4625,
+      "sha256": "75a0eb2c493f063a18e173a37ade3359238871449db6aa0f8bb4b13e93dffb92"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/shipment-disruption-brief/expected-output.md",
+    "scheduled": "assets/previews/shipment-disruption-brief/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "22 of 70 open shipments (33 containers, $4.9M) are exposed: 8 miss need-by if Savannah reopens Wed 20 Jan as announced, 18 if it slips to Sun 24 Jan, led by Contoso's production-critical SH-1012 (stock runs out Thu 21 Jan). Approve the Contoso air replacement ($11,520) before 17:00 today and make Tier 1 calls by noon; an official estimate later than Thu 21 Jan turns more shipments late.",
+    "next_best_actions": [
+      "Build the disruption pack: exposure workbook + customer notices + leadership slide",
+      "Post the internal brief to the ops Teams channel",
+      "Re-run the brief with Savannah reopening on 22 Jan"
+    ],
+    "sample_invocation": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?",
+    "scheduled_invocation": "Run Shipment Disruption Brief in scheduled mode on the sample. Port closure update: what changed since the last run at 16:00, who is newly late, and what needs my OK before the next run."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/shipment-disruption-brief/quick-start.md",
+    "what_it_does": "Turns a disruption notice (port closure, strike, storm, canal restriction, vessel incident) into a brief you can act on: what is known and not known, which open shipments and customers are exposed under two stated scenarios, options costed from your own quotes, D&D and stock-out flags, customer messages by tier and an internal brief.",
+    "when_to_use": "A notice arrives or is updated, or you want a twice-daily update during an event. Not for routine booking exceptions, D&D invoice audits or the daily operations view.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Never guesses the duration: Scenario A uses the latest official estimate, B extends it by a stated rule; you can change either."
+      },
+      {
+        "title": "",
+        "text": "Screens every shipment in a fixed order with a tie line, so cargo already gated out is not counted by mistake."
+      },
+      {
+        "title": "",
+        "text": "Computes delay, days late, stock-out gap, D&D days and the reopening date that would make each on-time shipment late."
+      },
+      {
+        "title": "",
+        "text": "Costs options only from your quotes; unoffered options never become the plan."
+      },
+      {
+        "title": "",
+        "text": "Labels rumours as unconfirmed; marks every re-route and spend \"Needs your OK\"; sends nothing."
+      }
+    ]
+  },
+  "sample_invocation": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?",
+  "first_run": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?"
+}

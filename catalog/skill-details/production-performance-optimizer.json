@@ -1,0 +1,215 @@
+{
+  "id": "SX-MFG-05",
+  "slug": "production-performance-optimizer",
+  "name": "Production Performance Optimizer",
+  "collection_id": "MFG",
+  "collection": "Manufacturing & Engineering",
+  "order_in_collection": 5,
+  "description": "Breaks down OEE and throughput losses by line and cause, finds the bottleneck and ranks improvement actions by recovered output and cost.",
+  "business_outcome": "Plant leaders know where output is lost (availability, speed, quality), which constraint limits throughput and which actions recover the most units for the least effort, with daily loss tracking to confirm the gains.",
+  "audience": "Plant and production leaders",
+  "roles": [
+    "Plant managers",
+    "production managers",
+    "manufacturing engineers",
+    "continuous-improvement leads"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Food and beverage",
+    "Packaging",
+    "Automotive"
+  ],
+  "functions": [
+    "Operations",
+    "Engineering"
+  ],
+  "keywords": [
+    "OEE",
+    "throughput",
+    "bottleneck",
+    "downtime",
+    "speed loss",
+    "scrap",
+    "loss tree",
+    "productivity"
+  ],
+  "example_invocations": [
+    "Break down last week's OEE losses for lines 1 to 4",
+    "Where is our bottleneck and what is it costing us?",
+    "How do we get more output from the plant?"
+  ],
+  "min_information": [
+    "Run time, downtime, output and good units by line (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Downtime reason codes",
+    "ideal rates",
+    "staffing",
+    "changeover logs"
+  ],
+  "expected_outputs": [
+    "OEE and loss tree by line",
+    "top losses Pareto",
+    "bottleneck identification",
+    "improvement actions ranked by recovered units and cost",
+    "change since last period"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily + Weekly: weekday 06:30 OEE loss brief; Monday loss Pareto",
+    "data_source": "MES or OEE export in a named OneDrive or SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for OEE per line, the loss tree, Paretos, changeover and small-stop statistics and ranked improvement candidates (chart optional); full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "OEE is only as good as planned time, ideal rates and reason codes; gaps are flagged, not filled",
+    "Ideal rates set to typical output make performance read high",
+    "Comment-based attribution of \"Other\" stops is a Hypothesis",
+    "Recoverable units are first-order scenarios, not forecasts",
+    "Does not find defect root causes, plan maintenance, schedule staff or approve capital",
+    "Scheduled runs need the export in a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 86,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample review failed); after 0.9.1 fixes, round 2 still missed on that case and round 3 passed it"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/production-performance-optimizer.zip",
+    "file": "production-performance-optimizer.zip",
+    "bytes": 60369,
+    "sha256": "21798581e64afe941100a186ebcade2992745ed390f84dfce49d9fb4df1d034d",
+    "files": [
+      "SKILL.md",
+      "assets/sample-downtime-events.csv",
+      "assets/sample-ideal-rates.csv",
+      "assets/sample-plant-notes.md",
+      "assets/sample-production.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/oee_analyzer.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-downtime-events.csv",
+        "url": "samples/production-performance-optimizer/sample-downtime-events.csv",
+        "bytes": 61186
+      },
+      {
+        "name": "sample-ideal-rates.csv",
+        "url": "samples/production-performance-optimizer/sample-ideal-rates.csv",
+        "bytes": 1007
+      },
+      {
+        "name": "sample-plant-notes.md",
+        "url": "samples/production-performance-optimizer/sample-plant-notes.md",
+        "bytes": 1588
+      },
+      {
+        "name": "sample-production.csv",
+        "url": "samples/production-performance-optimizer/sample-production.csv",
+        "bytes": 16960
+      }
+    ],
+    "zip": {
+      "url": "samples/production-performance-optimizer-samples.zip",
+      "file": "production-performance-optimizer-samples.zip",
+      "bytes": 13982,
+      "sha256": "bf4f2201ec007dd8944cfee2f839e57d1189686b37cf1a87e0514170cb51f63f"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/production-performance-optimizer/expected-output.md",
+    "scheduled": "assets/previews/production-performance-optimizer/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/production-performance-optimizer/downtime-pareto.png"
+    ],
+    "bottom_line": "Plant OEE is 80.5%: L1 is best at 86.1% but its largest loss is rejects (575 min, 230,086 bottles, quality 95.0%), L3 is lowest at 72.4% because of changeovers (2,791 min), and L2's 'Other' code hides capper stops. Start with a SMED event on L3 changeovers (about 95,641 units a week, Scenario), then L1 rejects and the L2 capper.",
+    "next_best_actions": [
+      "Build the performance pack: OEE workbook + 3-slide review + kaizen meeting invite",
+      "Draft the changeover improvement proposal for line 3",
+      "Drill into line 2: losses by asset and day"
+    ],
+    "sample_invocation": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?",
+    "scheduled_invocation": "Run Production Performance Optimizer in scheduled mode on the sample. Weekday 06:00 line brief: yesterday's line performance, and on Mondays the weekly review."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/production-performance-optimizer/quick-start.md",
+    "what_it_does": "Turns production counts and downtime events into a line performance review: OEE per line (availability × performance × quality) with the formulas shown, a six-big-losses tree that ties to planned time, a downtime Pareto, changeover and small-stop analysis, a shift comparison that never blames people, and the three actions that recover the most good units per week, with the arithmetic.",
+    "when_to_use": "OEE reviews, the production meeting, sizing a kaizen or SMED event, a daily line brief. Not for defect root cause (use Production Quality Investigator), maintenance work orders, staffing or capital decisions.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Fixed definitions (planned time, ideal cycle time) and a loss tree that must tie to planned time."
+      },
+      {
+        "title": "",
+        "text": "A bundled script for OEE, Pareto and changeover maths, with a written manual method."
+      },
+      {
+        "title": "",
+        "text": "Counts overlapping stops once; never guesses a missing rated speed."
+      },
+      {
+        "title": "",
+        "text": "Reads the comments behind 'Other' codes to find hidden recurring stops."
+      },
+      {
+        "title": "",
+        "text": "Tests every claim in your notes and shows both values."
+      },
+      {
+        "title": "",
+        "text": "Explains shift gaps by conditions such as changeover mix, never by people."
+      },
+      {
+        "title": "",
+        "text": "Ranks actions by recoverable units per week with the arithmetic shown."
+      }
+    ]
+  },
+  "sample_invocation": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?",
+  "first_run": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?"
+}

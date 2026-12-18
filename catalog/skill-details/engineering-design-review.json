@@ -1,0 +1,216 @@
+{
+  "id": "SX-MFG-02",
+  "slug": "engineering-design-review",
+  "name": "Engineering Design Review",
+  "collection_id": "MFG",
+  "collection": "Manufacturing & Engineering",
+  "order_in_collection": 2,
+  "description": "Prepares a design gate review: requirement-to-evidence matrix, test results checked against limits, revision conflicts and a hold or ready call.",
+  "business_outcome": "Engineering leads walk into design reviews with a traceable evidence package: every requirement mapped to tests and results, revision conflicts and missing evidence flagged, failures quantified and a readiness recommendation for the human gate decision.",
+  "audience": "Engineering program and design teams",
+  "roles": [
+    "Program engineering managers",
+    "design engineers",
+    "validation engineers",
+    "quality engineers"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Automotive",
+    "Aerospace",
+    "Industrial equipment",
+    "Medical devices"
+  ],
+  "functions": [
+    "Engineering",
+    "Quality"
+  ],
+  "keywords": [
+    "design review",
+    "gate review",
+    "requirements traceability",
+    "validation",
+    "test evidence",
+    "DVP&R",
+    "readiness"
+  ],
+  "example_invocations": [
+    "Prepare the gate review for this bracket design from these reports",
+    "Which requirements have no valid test evidence?",
+    "Are we ready for next week's design review?"
+  ],
+  "min_information": [
+    "Requirements and test evidence (uploaded or pasted), or the sample"
+  ],
+  "optional_enrichment": [
+    "Change notices",
+    "previous review minutes",
+    "raw test data"
+  ],
+  "expected_outputs": [
+    "Requirement-to-evidence matrix (PASS, FAIL, CONFLICT, NOT TESTED, NOT VERIFIED)",
+    "quantified failures",
+    "revision conflicts",
+    "risk and action register",
+    "HOLD / CONDITIONAL / READY recommendation"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 07:00 during gate weeks (evidence-gap burn-down)",
+    "data_source": "Program folder in SharePoint with requirements and test reports",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for operator-aware margin checks on every data point, frequency coverage and input checks; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Tables in scans, GD&T symbols and drawing callouts may not extract; unread items are listed, never guessed",
+    "Checks evidence against written limits; does not judge the limits or redo FEA or tolerance stacks",
+    "The ambient adjustment is an indicative estimate that never replaces a retest",
+    "The 10% low-margin threshold is a default you can change",
+    "Does not approve designs, accept deviations or make safety, regulatory or certification conclusions",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 80,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample review, follow-up pack, typed values, should-not-trigger, scheduled source unreachable); 0.9.1 tightens rules from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "documents"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/engineering-design-review.zip",
+    "file": "engineering-design-review.zip",
+    "bytes": 47293,
+    "sha256": "e5147ab0c47f854534191c4b47a5f1572f59d93f753dee412a864979b5ba3f5a",
+    "files": [
+      "SKILL.md",
+      "assets/sample-revision-notice.txt",
+      "assets/sample-spec-approved-revB.txt",
+      "assets/sample-spec-draft-revC.txt",
+      "assets/sample-thermal-report.txt",
+      "assets/sample-vibration-sweep.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/design_review_check.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-revision-notice.txt",
+        "url": "samples/engineering-design-review/sample-revision-notice.txt",
+        "bytes": 1342
+      },
+      {
+        "name": "sample-spec-approved-revB.txt",
+        "url": "samples/engineering-design-review/sample-spec-approved-revB.txt",
+        "bytes": 1979
+      },
+      {
+        "name": "sample-spec-draft-revC.txt",
+        "url": "samples/engineering-design-review/sample-spec-draft-revC.txt",
+        "bytes": 2010
+      },
+      {
+        "name": "sample-thermal-report.txt",
+        "url": "samples/engineering-design-review/sample-thermal-report.txt",
+        "bytes": 1361
+      },
+      {
+        "name": "sample-vibration-sweep.csv",
+        "url": "samples/engineering-design-review/sample-vibration-sweep.csv",
+        "bytes": 2310
+      }
+    ],
+    "zip": {
+      "url": "samples/engineering-design-review-samples.zip",
+      "file": "engineering-design-review-samples.zip",
+      "bytes": 5016,
+      "sha256": "eb6afd6d07f8eb743e254e231e2762f53bf06a0cc1b8de91b78bd9398d0625ec"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/engineering-design-review/expected-output.md",
+    "scheduled": "assets/previews/engineering-design-review/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/engineering-design-review/vibration-vs-limit.png"
+    ],
+    "bottom_line": "🔴 Hold — 2 of 6 requirements are Not met (Z-axis vibration 4.62 g at 250 Hz vs ≤ 4.0 g; flatness 0.08 mm vs ≤ 0.05 mm) and 2 are Not verified (thermal test run at 23.0 °C, not 40 ± 2 °C; no corrosion evidence), and draft Rev C loosens flatness to ≤ 0.10 mm without declaring it. Use DR-3 to choose fix paths and retests, not to sign off; engineering sign-off stays with the review board (Needs your OK).",
+    "next_best_actions": [
+      "Build the review pack: traceability workbook + review deck + action-item email",
+      "Send the DR-3 agenda and pre-read to the reviewers",
+      "Show which statuses change if draft Rev C is approved"
+    ],
+    "sample_invocation": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda.",
+    "scheduled_invocation": "Run Engineering Design Review in scheduled mode on the sample. Weekly open-review-items digest: open items, what changed since last run, and decisions due before DR-3."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/engineering-design-review/quick-start.md",
+    "what_it_does": "Prepares your design review. Every requirement is traced to its spec clause and evidence and marked Met, Not met or Not verified. Every value changed between the approved spec and the draft is listed with both values, and checked against the revision notice. Test results are checked against limits with the formula shown. You also get open risks, DFM/DFA questions, missing evidence and an agenda with decisions needed. It recommends; engineering sign-off is always yours.",
+    "when_to_use": "Before a design, gate or freeze review; when a draft revision or new test reports arrive. Not for approving or releasing a design, safety or regulatory conclusions, change impact on parts and stock, or cost-reduction ranking.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "The approved revision controls every status, and draft values sit beside it. You see which statuses the draft would change."
+      },
+      {
+        "title": "",
+        "text": "Operator-aware margin formulas (≤, <, ≥, ±, ranges); a value at a strict limit fails; margins under 10% are flagged."
+      },
+      {
+        "title": "",
+        "text": "Checks every point of a test sweep, plus frequency coverage, input level and test conditions such as ambient temperature."
+      },
+      {
+        "title": "",
+        "text": "Catches undeclared spec changes and tests \"PASS\", \"closed\" and \"no other changes\" claims against the data."
+      },
+      {
+        "title": "",
+        "text": "Fixed severity and readiness rules, DFM/DFA prompts as questions, and an agenda built around decisions."
+      },
+      {
+        "title": "",
+        "text": "Never approves a design; anything that changes another team's work is marked \"Needs your OK\"."
+      }
+    ]
+  },
+  "sample_invocation": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda.",
+  "first_run": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda."
+}

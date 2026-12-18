@@ -1,0 +1,31 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Quotation from Fabrikam Verpackungstechnik GmbH to Litware, Inc. (text extracted from PDF)
+As of: Mon 1 Feb 2027 (sample clock)
+Quote reference: FVT-Q-27-8894
+Quote date: Wed 27 Jan 2027
+RFQ: LIT-RFQ-27-078
+Valid until: Fri 26 Feb 2027
+Currency: EUR
+Incoterms: DAP Litware plant, line 3 (Incoterms 2020) — packing, freight and insurance included
+
+Line | Description | Amount (EUR)
+1 | Horizontal flow-wrapper FW-120, rated 120 packs/min, incl. 2 format change-part sets | 239,500.00
+2 | Installation, commissioning, FAT and SAT on site | 21,000.00
+3 | Operator and maintenance training, 3 days on site | 7,500.00
+Total | Total quoted price, DAP Litware plant | 268,000.00
+
+Options (not included in the total)
+O1 | Control panel UL 508A listed (for installation in the United States) | 6,500.00
+
+Recurring costs
+Recommended spares and wear parts: EUR 3,400.00 per year
+Preventive maintenance contract (1 visit per year): EUR 4,200.00 per year
+Remote support: included, response within 24 hours
+
+Technical
+Average power consumption at rated speed: 9.5 kW
+Electrical: CE marked; control panel to EN 60204-1 (UL 508A listed panel available as option O1)
+
+Warranty: 24 months, parts and labour, from site acceptance
+Delivery: 16 weeks after order, delivered to site (sea transit of about 4 weeks included)
+Payment terms: 30% with order; 60% before shipment (4 weeks before delivery); 10% at site acceptance

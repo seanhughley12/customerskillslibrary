@@ -1,0 +1,175 @@
+{
+  "id": "SX-EXEC-01",
+  "slug": "intelligence-to-action",
+  "name": "Intelligence to Action",
+  "collection_id": "EXEC",
+  "collection": "Executive & Leadership",
+  "order_in_collection": 1,
+  "description": "Turns meetings, notes and threads into decisions, owned commitments, risks and follow-ups, and tracks what changed since last time.",
+  "business_outcome": "Leaders and teams leave every meeting with confirmed decisions, commitments that have an owner and a date, open risks and ready-to-send follow-up drafts. Before the next meeting with the same people, it shows which commitments are due, late or done, so nothing agreed is lost between meetings.",
+  "audience": "Leaders, managers and anyone who runs recurring meetings",
+  "roles": [
+    "Executives",
+    "chiefs of staff",
+    "program managers",
+    "sales and account leads",
+    "operations managers"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Executive office",
+    "Program management",
+    "Sales",
+    "Operations"
+  ],
+  "keywords": [
+    "meeting notes",
+    "action items",
+    "decisions",
+    "commitments",
+    "follow-up",
+    "recap",
+    "transcript",
+    "pre-meeting readiness"
+  ],
+  "example_invocations": [
+    "Turn this transcript into decisions, owners and follow-ups",
+    "What did we commit to the Contoso team last week and what is overdue?",
+    "Tell me what I promised people this week and what I still owe them."
+  ],
+  "min_information": [
+    "Pasted notes, a transcript or a thread (or the bundled sample)"
+  ],
+  "optional_enrichment": [
+    "Earlier meeting with the same people",
+    "Teams meeting recaps and transcripts",
+    "related mail"
+  ],
+  "expected_outputs": [
+    "Decision log",
+    "commitments ledger (owner, date, status)",
+    "risks and open questions",
+    "follow-up drafts",
+    "change since last meeting"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily + Weekly: weekday 07:30 pre-meeting readiness for today's meetings; Friday 15:00 weekly commitments sweep",
+    "data_source": "Recent Teams meeting transcripts and recaps, calendar, related mail; optional notes folder in OneDrive",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not used",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Pilot – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works only from evidence it is given or can reach; cannot confirm what happened outside that evidence",
+    "Automatic transcripts can mislabel speakers",
+    "Value ranges are scenarios from stated numbers, not forecasts",
+    "Drafts only; never sends, books or updates anything",
+    "Pricing, contract, legal and security answers are routed to the right owner",
+    "Level 3 and scheduled runs depend on meetings having transcripts or recaps that Copilot can reach"
+  ],
+  "wave": "Pilot",
+  "priority_score": 94,
+  "compatibility": {
+    "status": "Run in Copilot Chat by the library owner – formal verification pending",
+    "static_validation": "Pass (25 pass, 0 warn, 0 fail)",
+    "static_validation_date": "2026-12-17",
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: final version passed 4 of 4 cases (sample, Level 1, scheduled source unreachable, should-not-trigger); 21 runs across 3 rounds for all pilots"
+  },
+  "input_types": [
+    "notes"
+  ],
+  "availability": "pilot",
+  "download": {
+    "url": "skills/intelligence-to-action.zip",
+    "file": "intelligence-to-action.zip",
+    "bytes": 42374,
+    "sha256": "d346024fa8be985084c1a777a5bbef9e5c6998eb37670885c9b2c8fc4c74faaa",
+    "files": [
+      "SKILL.md",
+      "assets/sample-meeting-transcript.txt",
+      "assets/sample-notes-short.md",
+      "assets/sample-related-email.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-meeting-transcript.txt",
+        "url": "samples/intelligence-to-action/sample-meeting-transcript.txt",
+        "bytes": 30639
+      },
+      {
+        "name": "sample-notes-short.md",
+        "url": "samples/intelligence-to-action/sample-notes-short.md",
+        "bytes": 1321
+      },
+      {
+        "name": "sample-related-email.txt",
+        "url": "samples/intelligence-to-action/sample-related-email.txt",
+        "bytes": 2277
+      }
+    ],
+    "zip": {
+      "url": "samples/intelligence-to-action-samples.zip",
+      "file": "intelligence-to-action-samples.zip",
+      "bytes": 14338,
+      "sha256": "b62812e5e203fc6dcb7f8400d2805baa45ab328adf2e776def7a93d71c1949af"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/intelligence-to-action/expected-output.md",
+    "scheduled": "assets/previews/intelligence-to-action/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "The 5 Jan start for Lines 2 and 5 can't happen: Ken's review starts after 4 Jan and gates a firewall change that waits for 12 Jan. The bigger prize, a four-plant program worth roughly $0.8M–$2.0M a year, needs a case in the FY27 submission by 29 Jan, so use Friday to re-plan the start and get a finance owner named.",
+    "next_best_actions": [
+      "Build the Friday pack: 4-slide deck + note to Dana + tracker",
+      "Draft the one-page ROI for Dana",
+      "What if the security review slips two weeks?"
+    ],
+    "sample_invocation": "Run Intelligence to Action on the sample meeting. We meet again Friday. What did we commit to, what's still open, and where's the bigger opportunity?",
+    "scheduled_invocation": "Run Intelligence to Action in scheduled mode on the sample: pre-meeting readiness for today's meetings."
+  },
+  "interactive": "content/previews/intelligence-to-action.json",
+  "quick_start": {
+    "url": "guides/intelligence-to-action/quick-start.md",
+    "what_it_does": "turns a meeting into a plan for the next one: commitments and their status, open issues, the date that breaks the plan, the bigger opportunity and the one thing to ask next time.",
+    "when_to_use": "after any meeting where you own the follow-through.",
+    "advantages": []
+  },
+  "sample_invocation": "Run Intelligence to Action on the sample meeting. We meet again Friday. What did we commit to, what's still open, and where's the bigger opportunity?",
+  "first_run": "Run Intelligence to Action on the sample meeting. We meet again Friday."
+}

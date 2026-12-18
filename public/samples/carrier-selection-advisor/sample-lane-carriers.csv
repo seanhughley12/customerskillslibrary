@@ -1,0 +1,10 @@
+data_label,Export As Of,Carrier ID,Carrier Name,Equipment,Loads on Lane (180d),OT Pickup %,OT Delivery %,Tenders Offered,Tenders Accepted,Claims (180d),Quote USD (all-in),Quote Date,Last Load on Lane,Trucks Offered (pickup date),Cargo Ins Expiry,Auto Liability Expiry,Authority Status,Compliance Flag,Safety Rating,Compliance Checked On
+SYNTHETIC,2027-01-12T09:00,CR-102,Northwind Reefer,Reefer,46,98,97,47,45,0,2380,2027-01-11,2027-01-09,2,2027-01-08,2027-09-30,Active,,Satisfactory,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-108,Relecloud Logistics,Reefer,9,91,90,12,10,0,2400,2027-01-11,2026-10-20,1,2027-03-31,2027-03-31,Active,Under review - authority change reported,Satisfactory,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-104,Proseware Express,Reefer,18,95,94,22,20,0,2430,2027-01-11,2026-12-30,1,2027-05-31,2027-05-31,Active,,Conditional,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-101,Fabrikam Freight Lines,Reefer; Dry van,26,96,95,30,27,1,2470,2027-01-11,2027-01-05,2,2027-06-30,2027-06-30,Active,,Satisfactory,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-107,Woodgrove Carriers,Dry van,15,93,92,20,17,0,2650,2027-01-11,2026-12-18,2,2027-07-31,2027-07-31,Active,,Satisfactory,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-106,Wingtip Haulage,Reefer,3,100,100,3,3,0,2450,2027-01-11,2026-12-23,1,2027-10-31,2027-10-31,Active,,Not rated,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-103,Contoso Cold Chain,Reefer,31,94,93,36,33,0,2520,2027-01-11,2026-11-30,1,2027-02-05,2027-08-31,Active,,Satisfactory,2027-01-11
+SYNTHETIC,2027-01-12T09:00,CR-105,Trey Transport,Reefer; Dry van,24,88,90,21,11,1,2260,2027-01-04,2027-01-07,3,2027-04-30,2027-04-30,Active,,Satisfactory,2026-11-20
+SYNTHETIC,2027-01-12T09:00,CR-105,Trey Transport,Reefer; Dry van,24,88,90,21,11,1,2210,2027-01-11,2027-01-07,3,2027-04-30,2027-04-30,Active,,Satisfactory,2026-11-20

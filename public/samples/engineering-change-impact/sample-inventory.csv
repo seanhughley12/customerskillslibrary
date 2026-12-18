@@ -1,0 +1,11 @@
+data_label,as_of,item,item_description,stock_type,location_or_ref,supplier,qty,unit_cost_usd,due_date,note
+SYNTHETIC,2027-01-13,FST-M6-12-ZN,Screw M6 x 12 zinc,On hand,Main stores,,3200,0.18,,
+SYNTHETIC,2027-01-13,FST-M6-12-ZN,Screw M6 x 12 zinc,On hand,"Line-side, final assembly",,800,0.18,,
+SYNTHETIC,2027-01-13,RA-210,Rear rack assembly,WIP,Rack sub-assembly area,,90,14.6,,"Built, awaiting final assembly"
+SYNTHETIC,2027-01-13,MB-410,Motor mount bracket assembly,WIP,Drive unit cell,,40,6.85,,"Built, awaiting drive unit"
+SYNTHETIC,2027-01-13,FST-M6-12-ZN,Screw M6 x 12 zinc,On order,PO-27014,Fabrikam Fasteners,3000,0.18,2027-01-22,
+SYNTHETIC,2027-01-13,FST-M6-12-ZN,Screw M6 x 12 zinc,On order,PO-27031,Fabrikam Fasteners,5000,0.18,2027-02-26,
+SYNTHETIC,2027-01-13,FST-M6-12-ZN,Screw M6 x 12 zinc,On order,PO-27045,Litware Precision Components,4000,0.18,2027-03-05,
+SYNTHETIC,2027-01-13,FST-M5-10-ZN,Screw M5 x 10 zinc,On hand,Main stores,,6000,0.12,,
+SYNTHETIC,2027-01-13,FST-M5-10-ZN,Screw M5 x 10 zinc,On order,PO-27022,Fabrikam Fasteners,8000,0.12,2027-02-12,
+SYNTHETIC,2027-01-13,FST-M8-16-ZN,Screw M8 x 16 zinc,On hand,Main stores,,2500,0.27,,

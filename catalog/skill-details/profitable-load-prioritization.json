@@ -1,0 +1,197 @@
+{
+  "id": "SX-FRT-01",
+  "slug": "profitable-load-prioritization",
+  "name": "Profitable Load Prioritization",
+  "collection_id": "FRT",
+  "collection": "Freight Brokerage & 3PL",
+  "order_in_collection": 1,
+  "description": "Ranks open loads and lanes by expected gross profit, service risk and capacity, so the team covers the loads that matter most first.",
+  "business_outcome": "Brokerage teams cover the right loads first: open loads ranked by expected margin, pickup urgency, customer priority and carrier capacity, with the few lanes to push today and the loads at risk of failing service.",
+  "audience": "Freight brokerage and 3PL operations and sales teams",
+  "roles": [
+    "Carrier sales reps",
+    "customer reps",
+    "operations managers",
+    "branch managers"
+  ],
+  "industries": [
+    "Freight brokerage",
+    "3PL",
+    "Logistics"
+  ],
+  "functions": [
+    "Operations",
+    "Sales"
+  ],
+  "keywords": [
+    "load prioritization",
+    "lanes",
+    "gross profit",
+    "margin per load",
+    "capacity",
+    "load board",
+    "coverage",
+    "win probability"
+  ],
+  "example_invocations": [
+    "Rank today's open loads by profit and risk",
+    "Which three lanes should we push today?",
+    "Which loads should we cover first this morning?"
+  ],
+  "min_information": [
+    "Open loads or lanes with expected margin and pickup time (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Win rates",
+    "carrier capacity signals",
+    "customer tiers",
+    "TMS export"
+  ],
+  "expected_outputs": [
+    "Ranked load list with expected GP and why-now",
+    "at-risk service loads",
+    "top lanes with owners",
+    "change since last run",
+    "outreach drafts"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: weekday 07:00 and 13:00 load ranking",
+    "data_source": "TMS open-loads export in a named OneDrive or SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python ranker (standard library) for expected gross profit, priority, service risk, margin leakage and lane capacity; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the open-loads export and lane signals it is given or can reach",
+    "Win and cover probabilities are multiplied as if independent; defaults are labelled Assumption",
+    "Carrier drafts never include a rate; walk-away buys are shown to the rep only",
+    "Not for setting customer rates, committing carrier rates, carrier compliance vetting or dispatching",
+    "Scheduled runs need an export Copilot can reach unattended, timed after each export"
+  ],
+  "wave": "RC",
+  "priority_score": 88,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 5 of 5 cases (sample ranking, huddle pack follow-up, typed loads, scheduled source unreachable, should-not-trigger); 0.9.1 tightens counts, labels and scheduled staleness; re-test in progress"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/profitable-load-prioritization.zip",
+    "file": "profitable-load-prioritization.zip",
+    "bytes": 48716,
+    "sha256": "b667ae88ffea5aa8aba6f11452abdd12b141defb19fc0f0596f8edaa9d8562ec",
+    "files": [
+      "SKILL.md",
+      "assets/sample-desk-notes.txt",
+      "assets/sample-lane-signals.csv",
+      "assets/sample-open-loads-previous.csv",
+      "assets/sample-open-loads.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/rank_loads.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-desk-notes.txt",
+        "url": "samples/profitable-load-prioritization/sample-desk-notes.txt",
+        "bytes": 1072
+      },
+      {
+        "name": "sample-lane-signals.csv",
+        "url": "samples/profitable-load-prioritization/sample-lane-signals.csv",
+        "bytes": 1261
+      },
+      {
+        "name": "sample-open-loads-previous.csv",
+        "url": "samples/profitable-load-prioritization/sample-open-loads-previous.csv",
+        "bytes": 8398
+      },
+      {
+        "name": "sample-open-loads.csv",
+        "url": "samples/profitable-load-prioritization/sample-open-loads.csv",
+        "bytes": 8995
+      }
+    ],
+    "zip": {
+      "url": "samples/profitable-load-prioritization-samples.zip",
+      "file": "profitable-load-prioritization-samples.zip",
+      "bytes": 5607,
+      "sha256": "15fa0b3976ec282cddca77979f7ab47d66c27c70f401c8049a3303a16c419ace"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/profitable-load-prioritization/expected-output.md",
+    "scheduled": "assets/previews/profitable-load-prioritization/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/profitable-load-prioritization/lane-priority.png"
+    ],
+    "bottom_line": "Cover LW-50417 first — Northwind Traders' Fresno → Seattle reefer picks up at 10:00 with no carrier and carries the board's best GP ($1,150, 28.9%) — then push Fresno → Seattle, Chicago → Atlanta and Salinas → Denver, which hold $6.3K of the $11.7K expected GP still to cover. Laredo → Chicago is a capacity problem, not a push lane — 1 truck for 5 loads, with Fabrikam's Tier A load picking up at 15:00 — so the South desk carrier sales manager must source trucks by 11:00 and the customer sales rep should update Fabrikam now.",
+    "next_best_actions": [
+      "Build the 1pm huddle pack: lane priority slide + Teams post + carrier emails",
+      "Draft carrier outreach for the top 5 uncovered loads",
+      "Re-run with Laredo → Chicago at 6 trucks available"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": "Run Profitable Load Prioritization in scheduled mode on the sample. Tell me what changed since the last export and what to cover before 13:00."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/profitable-load-prioritization/quick-start.md",
+    "what_it_does": "ranks open loads by expected gross profit, pickup urgency, customer tier and carrier capacity, then names the load to cover first, loads at risk of failing service, margin leakage and the three lanes to push today — with owner roles, change since the last export, and carrier and customer drafts.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "One fixed formula — expected GP = (rate − carrier cost) × win/cover probability × capacity confidence, weighted for urgency, tier and what can still be influenced today."
+      },
+      {
+        "title": "",
+        "text": "Checks the board first and tests desk notes against the data."
+      },
+      {
+        "title": "",
+        "text": "Ends in decisions with owners; exact ranking by script or by hand; change since the last export; never commits a rate."
+      }
+    ]
+  },
+  "sample_invocation": "Rank today's open loads by profit and risk — use the sample.",
+  "first_run": "Rank today's open loads by profit and risk — use the sample."
+}

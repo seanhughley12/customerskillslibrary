@@ -1,0 +1,3 @@
+data_label,as_of,supplier,current_part,current_share_pct,new_part,requalification,lead_time_weeks,capacity_per_week_new_part,new_unit_cost_usd,contact_role
+SYNTHETIC,2027-01-13,Fabrikam Fasteners,FST-M6-12-ZN,60,FST-M6-12-SS,PPAP level 3,5,500,0.42,Supplier quality engineer
+SYNTHETIC,2027-01-13,Litware Precision Components,FST-M6-12-ZN,40,FST-M6-12-SS,PPAP level 3,9,400,0.42,Supplier quality engineer

@@ -1,0 +1,33 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Quotation from Proseware, Inc. — Packaging Systems Division, to Litware, Inc. (text extracted from PDF)
+As of: Mon 1 Feb 2027 (sample clock)
+Quote reference: PSW-27-3694
+Quote date: Thu 28 Jan 2027
+RFQ: LIT-RFQ-27-078
+Valid until: Mon 15 Mar 2027
+Currency: USD
+Incoterms: EXW Proseware works (Incoterms 2020) — loading, freight and insurance by the buyer
+
+Line | Description | Amount (USD)
+1 | Flow-wrapper PW-7, 120 packs/min, incl. 2 format change-part sets | 255,000.00
+2 | Operator and maintenance training, 3 days on site | 7,500.00
+Total | Total | 262,500.00
+
+Exclusions: installation, mechanical and electrical hook-up and commissioning are by the buyer or the buyer's contractor. Commissioning supervision is available on request at daily rates (not quoted).
+
+Options (not included in the total)
+O1 | Extended warranty, second year, parts and labour | 7,900.00
+
+Recurring costs
+Spares and wear parts: USD 1,250.00 per 1,000 operating hours
+Preventive maintenance agreement: USD 4,000.00 per year
+Remote support: available (response time not stated)
+
+Technical
+Energy use: 1.50 kWh per 1,000 packs at rated speed
+Control panel: UL 508A listed
+
+Warranty: 12 months, parts and labour
+Lead time: 10 weeks after order, ready for collection at Proseware works
+Payment terms: 100% net 30 days from shipment
+Price adjustment: prices are subject to documented raw-material surcharges applied at time of shipment

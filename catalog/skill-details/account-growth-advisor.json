@@ -1,0 +1,110 @@
+{
+  "id": "SX-SALES-03",
+  "slug": "account-growth-advisor",
+  "name": "Account Growth Advisor",
+  "collection_id": "SALES",
+  "collection": "Sales",
+  "order_in_collection": 3,
+  "description": "Finds and ranks growth opportunities in an account from signals, usage and white space, and builds the plan and outreach to pursue them.",
+  "business_outcome": "Account teams see where the next revenue is likely to come from in each account, why now, who to engage and what to propose, with renewal and churn risks flagged. A weekly signal brief keeps the plan current without manual research.",
+  "audience": "Account managers and customer success teams",
+  "roles": [
+    "Account managers",
+    "key account managers",
+    "customer success managers",
+    "sales leaders"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Sales",
+    "Customer success"
+  ],
+  "keywords": [
+    "account planning",
+    "expansion",
+    "upsell",
+    "cross-sell",
+    "white space",
+    "renewal risk",
+    "account signals",
+    "QBR"
+  ],
+  "example_invocations": [
+    "Find the top expansion opportunities in the Contoso account",
+    "What changed in my key accounts last week?",
+    "Which of my accounts should I focus on this quarter and why?"
+  ],
+  "min_information": [
+    "Account name and what they buy today (typed or pasted)"
+  ],
+  "optional_enrichment": [
+    "Product usage or order history export",
+    "renewal dates",
+    "CRM opportunities",
+    "recent mail and meetings",
+    "public news"
+  ],
+  "expected_outputs": [
+    "Ranked opportunity list with why-now and evidence",
+    "white-space map",
+    "renewal and churn risks",
+    "stakeholder plan",
+    "outreach drafts"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Weekly: Monday 07:30 account signal brief for named accounts",
+    "data_source": "Mail and meeting recaps about the named accounts, usage or order export in OneDrive, optional CRM connector and web news",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Usage data often sits in systems the user cannot export"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 70,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

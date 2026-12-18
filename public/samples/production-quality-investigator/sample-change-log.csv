@@ -1,0 +1,5 @@
+data_label,as_of,Event ID,Date,Time,Event Type,Asset / Scope,Description,Reference,Recorded By (role)
+SYNTHETIC,2027-02-15 07:00,CE-01,2027-01-25,06:00,Material,"Cell 3, both fixtures",Casting lot change: Fabrikam Castings lot 25-4471 used up; lot 26-0119 issued to the cell,GRN-26-0119,Stores lead
+SYNTHETIC,2027-02-15 07:00,CE-02,2027-01-25,14:00,People,"Cell 3, shift B, both fixtures",Setter rotation: a newly trained setter takes over shift B setups (training signed off),TR-0311,Production supervisor
+SYNTHETIC,2027-02-15 07:00,CE-03,2027-01-27,05:30,Maintenance,Fixture F-07,Clamp cylinder replaced and locating pin re-set; first-off part checked OK,WO-5523,Maintenance technician
+SYNTHETIC,2027-02-15 07:00,CE-04,2027-02-01,06:00,Measurement,"Cell 3 in-process air gauge, both fixtures",Air gauge AG-12 sent for calibration; spare AG-15 installed; GR&R pending,CAL-2027-014,Metrology technician

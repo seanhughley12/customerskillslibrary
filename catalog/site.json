@@ -1,0 +1,324 @@
+{
+  "name": "The Skills Exchange",
+  "tagline": "Less prompting. More doing.",
+  "supporting": "Ready-to-use AI workflows for your business, your industry and your everyday work.",
+  "preview_notice": "Preview release — not yet approved for external distribution.",
+  "affiliation": "Independent library of workflows for Microsoft 365 Copilot. Not an official Microsoft product.",
+  "repository_url": null,
+  "site_url": "https://seanhughley12.github.io/customerskillslibrary/",
+  "license_note": "MIT License.",
+  "generated": "2026-12-18",
+  "catalog_generated": "2026-12-17",
+  "schema_version": "1.0",
+  "library_versions": [
+    "0.9.1"
+  ],
+  "counts": {
+    "skills": 55,
+    "available": 27,
+    "pilot": 3,
+    "release_candidate": 24,
+    "chat_verified": 0,
+    "planned": 28,
+    "collections": 11
+  },
+  "install": {
+    "status_note": null,
+    "steps": [
+      "Download the skill ZIP, for example `operational-control-tower.zip`. Do not unzip it.",
+      "In Microsoft 365 Copilot, select **Plugins** → **Add** → **Upload**. If your Copilot shows the newer Home layout instead: open **Home**, right-click **Agents**, choose **More agents**, then **Add** → **Upload skill**.",
+      "Choose the ZIP.",
+      "Check the name and description Copilot shows, then **Save**.",
+      "Open the skill again and confirm the files are listed (SKILL.md, references, assets, and scripts where the skill has them).",
+      "Start a **new** chat. Either select the skill, or just ask for the outcome — Copilot can pick the skill automatically."
+    ],
+    "before_you_start": [
+      {
+        "need": "Microsoft Copilot (Premium) licence",
+        "why": "Skills in Copilot Chat are not available to Copilot Chat (Basic) users"
+      },
+      {
+        "need": "A tenant without Microsoft Purview Information Barriers",
+        "why": "Skills are not supported in Copilot Chat in tenants that use Information Barriers"
+      },
+      {
+        "need": "Permission to open Agents & Skills (or Plugins)",
+        "why": "Your admin can restrict it"
+      },
+      {
+        "need": "The skill ZIP, still zipped",
+        "why": "Copilot reads SKILL.md from the root of the ZIP"
+      },
+      {
+        "need": "A desktop or web browser",
+        "why": "Upload is done in Copilot on web or desktop"
+      }
+    ],
+    "first_run": {
+      "intelligence to action": "Run Intelligence to Action on the sample meeting. We meet again Friday.",
+      "financial variance analyst": "Run Financial Variance Analyst on the sample — explain October vs budget.",
+      "operational control tower": "Run the control tower on the sample — what needs my attention in the next 72 hours?",
+      "daily chief of staff": "Run my daily chief of staff on the sample.",
+      "bill of lading review": "Run Bill of Lading Review on the sample. Identify discrepancies and give me a prioritized correction plan.",
+      "value engineering advisor": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay.",
+      "process improvement advisor": "Run the process improvement advisor on the sample — where are we losing time in returns?",
+      "business case builder": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
+      "profitable load prioritization": "Rank today's open loads by profit and risk — use the sample.",
+      "opportunity strategist": "Is the Proseware deal still real and what should I do this week? Use the sample."
+    },
+    "schedule_steps": [
+      "In Copilot Chat, run the scheduled-mode request from the skill's quick-start (for example: \"Run Operational Control Tower in scheduled mode on the newest file in OneDrive > Operations > Daily export…\").",
+      "Hover over your prompt and select **Schedule this** (or create the task from Task Hub).",
+      "Choose when and how often it runs, then **Save**.",
+      "Results appear in your Chats list, in bold with a task icon. Manage tasks from the **Task** icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete."
+    ],
+    "troubleshooting": [
+      {
+        "see": "Upload rejected",
+        "cause": "ZIP has an extra folder above SKILL.md, was unzipped and re-zipped, or holds more than one skill",
+        "fix": "Upload the original single-skill ZIP from the library"
+      },
+      {
+        "see": "Skill saved but never used",
+        "cause": "Automatic use is off, or the request didn't match the description",
+        "fix": "Select the skill explicitly, or use the \"Say this\" examples"
+      },
+      {
+        "see": "Old behaviour after an update",
+        "cause": "An earlier version is still installed, or the chat was already open",
+        "fix": "Remove the older version and start a new chat"
+      },
+      {
+        "see": "\"Upload skill\" or \"Plugins\" missing",
+        "cause": "Licence, policy or Information Barriers",
+        "fix": "Ask IT to confirm Microsoft Copilot (Premium) and skills policy"
+      },
+      {
+        "see": "Charts don't render",
+        "cause": "Code execution not available in your session",
+        "fix": "The skill falls back to text tables and text bars"
+      }
+    ]
+  },
+  "guides": [
+    {
+      "id": "install-guide",
+      "title": "Install a Skills Exchange skill in Microsoft 365 Copilot Chat",
+      "url": "guides/install-guide.md",
+      "group": "core",
+      "order": 1,
+      "bytes": 8956
+    },
+    {
+      "id": "it-kit--data-and-security",
+      "title": "Data access and governance — The Skills Exchange",
+      "url": "guides/it-kit/data-and-security.md",
+      "group": "it-kit",
+      "order": 1,
+      "bytes": 6597
+    },
+    {
+      "id": "compatibility-and-licensing",
+      "title": "Compatibility and licensing — The Skills Exchange",
+      "url": "guides/compatibility-and-licensing.md",
+      "group": "core",
+      "order": 2,
+      "bytes": 5085
+    },
+    {
+      "id": "it-kit--known-limitations",
+      "title": "Known limitations — The Skills Exchange",
+      "url": "guides/it-kit/known-limitations.md",
+      "group": "it-kit",
+      "order": 2,
+      "bytes": 4205
+    },
+    {
+      "id": "it-kit--rollout-checklist",
+      "title": "Rollout checklist — one department",
+      "url": "guides/it-kit/rollout-checklist.md",
+      "group": "it-kit",
+      "order": 3,
+      "bytes": 2458
+    },
+    {
+      "id": "it-kit--adoption-measurement",
+      "title": "Measuring adoption — The Skills Exchange",
+      "url": "guides/it-kit/adoption-measurement.md",
+      "group": "it-kit",
+      "order": 4,
+      "bytes": 4332
+    },
+    {
+      "id": "it-kit--employee-quick-start",
+      "title": "The Skills Exchange — quick start",
+      "url": "guides/it-kit/employee-quick-start.md",
+      "group": "it-kit",
+      "order": 5,
+      "bytes": 2600
+    },
+    {
+      "id": "it-kit--announcement-email",
+      "title": "Announcement — email and Teams post",
+      "url": "guides/it-kit/announcement-email.md",
+      "group": "it-kit",
+      "order": 6,
+      "bytes": 3980
+    },
+    {
+      "id": "it-kit--enablement-session-15min",
+      "title": "Facilitator guide — The Skills Exchange in 15 minutes",
+      "url": "guides/it-kit/enablement-session-15min.md",
+      "group": "it-kit",
+      "order": 7,
+      "bytes": 6479
+    },
+    {
+      "id": "it-kit--README",
+      "title": "Central IT enablement kit — The Skills Exchange",
+      "url": "guides/it-kit/README.md",
+      "group": "it-kit",
+      "order": 9,
+      "bytes": 3730
+    }
+  ],
+  "images": {
+    "hero": {
+      "alt": "Layered translucent glass planes connected by fine glowing lines and warm points of light against a deep navy background, suggesting connected workflows.",
+      "width": 3840,
+      "height": 2160,
+      "webp": [
+        {
+          "url": "assets/images/hero-640.webp",
+          "w": 640
+        },
+        {
+          "url": "assets/images/hero-1280.webp",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/hero-1920.webp",
+          "w": 1920
+        }
+      ],
+      "jpg": [
+        {
+          "url": "assets/images/hero-640.jpg",
+          "w": 640
+        },
+        {
+          "url": "assets/images/hero-1280.jpg",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/hero-1920.jpg",
+          "w": 1920
+        }
+      ],
+      "placeholder": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDhquWVtHNKqtJweoAwRx78VWjGTitS3LFWLKjIMdRg/pW9iETRpbwwBJXJJGQm7v74oqWURIqmAEZAPzAGiqT0Bo//2Q=="
+    },
+    "freight": {
+      "alt": "Unmarked white tractor-trailers parked at the loading docks of a modern distribution center at blue hour, with lights reflecting on wet pavement.",
+      "width": 3840,
+      "height": 2160,
+      "webp": [
+        {
+          "url": "assets/images/freight-640.webp",
+          "w": 640
+        },
+        {
+          "url": "assets/images/freight-1280.webp",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/freight-1920.webp",
+          "w": 1920
+        }
+      ],
+      "jpg": [
+        {
+          "url": "assets/images/freight-640.jpg",
+          "w": 640
+        },
+        {
+          "url": "assets/images/freight-1280.jpg",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/freight-1920.jpg",
+          "w": 1920
+        }
+      ],
+      "placeholder": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwDn4i8i5K7Qf7xxUixMwOZDt28Fex96jEy7cFA3GOR70mIyNwTDAZ4NdMpSRjGKJ2t1jtZeYHJK8lst17fnRUcAjFrcukS5RVwT1GW7UVkpSuzRpWR//9k="
+    },
+    "manufacturing": {
+      "alt": "Industrial robotic arms machining polished metal parts inside glass-guarded work cells on a clean, modern factory floor.",
+      "width": 3840,
+      "height": 2160,
+      "webp": [
+        {
+          "url": "assets/images/manufacturing-640.webp",
+          "w": 640
+        },
+        {
+          "url": "assets/images/manufacturing-1280.webp",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/manufacturing-1920.webp",
+          "w": 1920
+        }
+      ],
+      "jpg": [
+        {
+          "url": "assets/images/manufacturing-640.jpg",
+          "w": 640
+        },
+        {
+          "url": "assets/images/manufacturing-1280.jpg",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/manufacturing-1920.jpg",
+          "w": 1920
+        }
+      ],
+      "placeholder": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwCi7oJhMCqAYAUHrxyaGjtpAxlUh9xOG+XH5VVk+zxqJZIirOWB2H8utNN356oEjC5+U55zxTUWnuJtWLCWkJfy/OKAYABHNFXEgWC2kEYzIMKGY/TNFaXIsf/Z"
+    },
+    "ocean": {
+      "alt": "A container ship stacked with plain shipping containers, moored beneath gantry cranes at dusk, with port lights reflected in calm water.",
+      "width": 3840,
+      "height": 2160,
+      "webp": [
+        {
+          "url": "assets/images/ocean-640.webp",
+          "w": 640
+        },
+        {
+          "url": "assets/images/ocean-1280.webp",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/ocean-1920.webp",
+          "w": 1920
+        }
+      ],
+      "jpg": [
+        {
+          "url": "assets/images/ocean-640.jpg",
+          "w": 640
+        },
+        {
+          "url": "assets/images/ocean-1280.jpg",
+          "w": 1280
+        },
+        {
+          "url": "assets/images/ocean-1920.jpg",
+          "w": 1920
+        }
+      ],
+      "placeholder": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDABALDA4MChAODQ4SERATGCgaGBYWGDEjJR0oOjM9PDkzODdASFxOQERXRTc4UG1RV19iZ2hnPk1xeXBkeFxlZ2P/2wBDARESEhgVGC8aGi9jQjhCY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2NjY2P/wAARCAAOABgDASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwBl9M1uNsrRZ9sZqg99HsOJGAP8O3P61NqFtG+6aPKnI4Jz2rKuLf5PmIz2xVQk7FTirmhazGZSBKmF4xjBoqrp1mp3M+MdBt4OcZoqudkcqP/Z"
+    }
+  },
+  "image_credits": "assets/images/CREDITS.md"
+}

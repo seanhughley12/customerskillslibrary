@@ -1,0 +1,46 @@
+{
+  "name": "skills-exchange",
+  "private": true,
+  "version": "0.5.0",
+  "description": "The Skills Exchange \u2014 discovery and distribution for Microsoft 365 Copilot Chat skills. Less prompting. More doing.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "sync": "node scripts/build-catalog.mjs && node scripts/build-collections.mjs && node scripts/validate-packages.mjs && node scripts/validate-downloads.mjs",
+    "build-catalog": "node scripts/build-catalog.mjs",
+    "build-collections": "node scripts/build-collections.mjs",
+    "validate-packages": "node scripts/validate-packages.mjs",
+    "validate-downloads": "node scripts/validate-downloads.mjs",
+    "dev": "vite",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "npm run typecheck && vite build && node scripts/validate-downloads.mjs --root dist",
+    "build:pages": "npm run typecheck && VITE_BASE=${VITE_BASE:-/customerskillslibrary/} vite build && node scripts/validate-downloads.mjs --root dist",
+    "build:portable": "vite build --mode portable && node scripts/validate-downloads.mjs --root dist-portable",
+    "preview": "vite preview",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "qa": "node tests/e2e.mjs && node tests/portable.mjs",
+    "screenshots": "node tests/screenshots.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.8",
+    "fflate": "^0.8.3",
+    "lucide-react": "^1.14.0",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.5",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.2.0",
+    "tailwindcss": "^4.2.4",
+    "typescript": "~5.8.3",
+    "vite": "^7.3.7"
+  }
+}

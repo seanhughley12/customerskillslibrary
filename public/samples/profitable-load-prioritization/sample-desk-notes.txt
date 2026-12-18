@@ -1,0 +1,17 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Litware Logistics (fictional broker) · Desk notes for the Tuesday 07:00 huddle · written Mon 4 Jan 2027 18:30
+Names are invented first names; all companies are Microsoft fictional companies.
+
+South desk (Rosa, carrier sales):
+- Laredo–Chicago (L06): six carriers confirmed for this week, capacity is fine. No need to escalate.
+- Kansas City–Dallas flatbed: two regular carriers back from holiday on Wednesday.
+
+West desk (Tomas, carrier sales):
+- Fresno–Seattle reefer: Monday storms pushed trucks north; expect tighter capacity through Wednesday.
+- Coho Winery's contract rate on Fresno–Seattle resets on 1 Feb. Current rate is below what the lane pays carriers plus our floor.
+
+Midwest desk (Grace, carrier sales):
+- Memphis–Columbus market buy is about $1,600; we raised the target buy on the Tailspin Toys load because no carrier bit at the old target.
+
+Customer sales (Imani, Fabrikam account):
+- Fabrikam is Tier A. They want a proactive update on any load not covered 24 hours before pickup.

@@ -1,0 +1,52 @@
+# Builds the site and publishes it to GitHub Pages.
+# One-time setup: Settings → Pages → Build and deployment → Source: "GitHub Actions".
+# The site is served under https://<owner>.github.io/<repository-name>/ — the base path is set from
+# the repository name automatically (repository "customerskillslibrary" → /customerskillslibrary/,
+# live at https://seanhughley12.github.io/customerskillslibrary/).
+# Pre-launch: search engines are asked not to index the site until the repository variable
+# SX_PRE_LAUNCH is set to 0 (Settings → Secrets and variables → Actions → Variables). See PUT-IT-ON-GITHUB.md.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build:pages
+        env:
+          VITE_BASE: /${{ github.event.repository.name }}/
+          SX_PRE_LAUNCH: ${{ vars.SX_PRE_LAUNCH || '1' }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

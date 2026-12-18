@@ -1,0 +1,112 @@
+{
+  "id": "SX-FRONT-01",
+  "slug": "shift-handover",
+  "name": "Shift Handover",
+  "collection_id": "FRONT",
+  "collection": "Frontline",
+  "order_in_collection": 1,
+  "description": "Turns shift notes and logs into a structured handover: safety, quality and equipment status, open issues carried over and the next shift's priorities.",
+  "business_outcome": "Incoming shifts start with a complete, consistent handover: what happened, what is still open, what is unsafe or on hold and what must happen first, so issues are not lost between shifts.",
+  "audience": "Shift supervisors and team leads",
+  "roles": [
+    "Shift supervisors",
+    "team leads",
+    "control-room operators",
+    "maintenance leads"
+  ],
+  "industries": [
+    "Manufacturing",
+    "Distribution",
+    "Utilities",
+    "Healthcare operations",
+    "Hospitality"
+  ],
+  "functions": [
+    "Operations",
+    "Frontline"
+  ],
+  "keywords": [
+    "shift handover",
+    "shift report",
+    "handoff",
+    "open issues",
+    "equipment status",
+    "safety",
+    "carry-over"
+  ],
+  "example_invocations": [
+    "Write the handover from tonight's shift notes",
+    "What is still open from the last three shifts?",
+    "Give me the handover for the morning shift."
+  ],
+  "min_information": [
+    "Shift notes or log entries (pasted), or the sample"
+  ],
+  "optional_enrichment": [
+    "Previous handover",
+    "equipment and quality-hold logs",
+    "Teams shift channel"
+  ],
+  "expected_outputs": [
+    "Structured handover (safety, quality, equipment, people, production)",
+    "carried-over items with age",
+    "priorities for next shift",
+    "escalations"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: at each shift change (for example 05:45, 13:45, 21:45)",
+    "data_source": "Shift log (SharePoint list or Excel) or the shift Teams channel",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Many frontline workers lack Microsoft Copilot (Premium)",
+    "target supervisors",
+    "scheduled tasks not yet in Teams or mobile"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 76,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "notes"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

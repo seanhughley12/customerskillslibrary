@@ -1,0 +1,111 @@
+{
+  "id": "SX-IT-05",
+  "slug": "technology-change-readiness",
+  "name": "Technology Change Readiness",
+  "collection_id": "IT",
+  "collection": "IT",
+  "order_in_collection": 5,
+  "description": "Checks whether a system change or rollout is ready to go live: people, process, technical and support readiness, with a go, hold or conditional call.",
+  "business_outcome": "Release and rollout leads make go-live decisions on evidence: readiness scored across users, training, data, testing, cutover and support, open risks with owners, and a trend across checkpoints so problems surface weeks before cutover.",
+  "audience": "IT program and release managers",
+  "roles": [
+    "Program managers",
+    "release managers",
+    "change managers",
+    "IT service owners"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "IT",
+    "Program management",
+    "Change management"
+  ],
+  "keywords": [
+    "go-live readiness",
+    "cutover",
+    "release readiness",
+    "rollout",
+    "adoption",
+    "training",
+    "hypercare"
+  ],
+  "example_invocations": [
+    "Are we ready for the CRM go-live on the 12th?",
+    "Score readiness for the new MES rollout from these trackers",
+    "Should we go live next week or hold?"
+  ],
+  "min_information": [
+    "The change, go-live date and readiness status by area (typed)"
+  ],
+  "optional_enrichment": [
+    "Test results",
+    "defect log",
+    "training completion",
+    "cutover plan",
+    "support model"
+  ],
+  "expected_outputs": [
+    "Readiness score by dimension and group",
+    "go/hold/conditional recommendation",
+    "blocking criteria",
+    "risk and action list",
+    "trend vs last checkpoint"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 08:00 in the two weeks before go-live",
+    "data_source": "Readiness tracker, defect export and training completion file in a named SharePoint folder",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Readiness data spread across tools"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 74,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

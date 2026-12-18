@@ -1,0 +1,108 @@
+{
+  "id": "SX-SALES-02",
+  "slug": "deal-economics",
+  "name": "Deal Economics",
+  "collection_id": "SALES",
+  "collection": "Sales",
+  "order_in_collection": 2,
+  "description": "Models a deal's price, discount, margin and term options so you can see what each concession costs and which structure to propose.",
+  "business_outcome": "Sellers and deal desks see the economics of a deal before they commit: margin by option, the cost of each discount or term change, approval thresholds crossed and a recommended structure. Fewer margin-eroding concessions and faster approvals.",
+  "audience": "Sellers, deal desks and sales finance",
+  "roles": [
+    "Account executives",
+    "deal desk analysts",
+    "pricing managers",
+    "sales finance"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Sales",
+    "Finance",
+    "Pricing"
+  ],
+  "keywords": [
+    "deal pricing",
+    "discount",
+    "margin",
+    "deal desk",
+    "concession",
+    "payment terms",
+    "multi-year",
+    "approval thresholds"
+  ],
+  "example_invocations": [
+    "Model three pricing options for this renewal",
+    "What does a 12% discount plus net-60 cost us in margin?",
+    "Tell me the best deal structure I can offer without going to the VP."
+  ],
+  "min_information": [
+    "Products or services, quantities, list prices and the discount or terms on the table"
+  ],
+  "optional_enrichment": [
+    "Cost data",
+    "approval matrix",
+    "price list or contract export"
+  ],
+  "expected_outputs": [
+    "Option comparison (revenue, margin, TCV)",
+    "concession cost table",
+    "approval thresholds crossed",
+    "recommended structure",
+    "give-get list"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run when a deal structure is being negotiated",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": null
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Cost data often unavailable to sellers - must work with margin assumptions clearly labelled"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 84,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

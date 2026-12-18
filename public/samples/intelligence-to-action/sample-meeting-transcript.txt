@@ -1,0 +1,455 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Meeting: Fabrikam × Contoso — Line-quality pilot steering meeting
+Date: Tuesday 15 Dec 2026, 10:00–10:50 (online meeting, transcript)
+Analysis date: Thursday 17 Dec 2026
+Next meeting: Friday 18 Dec 2026, 11:00 (follow-up)
+User: Sam (Contoso account lead)
+Attendees:
+  Fabrikam — Dana (VP Operations), Luis (Plant 2 manager), Priya (Procurement lead), Ken (IT security)
+  Contoso — Sam (account lead), Ava (solution architect), Marco (customer success)
+Format: automatic transcript, lightly cleaned. Timestamps are elapsed time from 10:00 (hh:mm:ss).
+----------------------------------------------------------------------
+
+[00:00:04] Sam: Morning, everyone. Thanks for making the time this close to the holidays. I can see Dana, Luis, Priya. Ken, are you with us?
+
+[00:00:16] Ken: Yeah, I'm here. Camera's off, sorry, I'm sitting in the comms room and the signal in here is terrible. If I drop, that's why.
+
+[00:00:29] Sam: No problem at all. From our side it's me, Ava and Marco. So, quick agenda. I'd like to spend the first part on the Line 4 results, then talk about what extending the pilot looks like, then data and security, and leave the last part for the bigger picture and commercial next steps. We've got fifty minutes. Dana, anything you want to add or change?
+
+[00:01:00] Dana: No, that works. I have a hard stop at ten fifty, I'm presenting to the plant leadership group straight after, so let's be disciplined. And honestly, the thing I care about most today is what I can do with these results, not the results themselves. I'll come back to that.
+
+[00:01:24] Sam: Understood. Marco, do you want to kick us off?
+
+[00:01:30] Marco: Sure. So, just as a reminder for everyone, the pilot ran on Line 4 at Plant 2 for six weeks. We started on Monday the 26th of October and wrapped up on Friday the 4th of December. The idea was pretty simple. Take the sensor and quality-check data that's already being collected on the line, run the model on it, and give the operators an early warning when the line starts drifting, before it actually starts producing scrap. Luis, before Ava goes through the numbers, could you give everyone the baseline? It lands better coming from you than from us.
+
+[00:02:19] Luis: Yeah, sure. So, Plant 2. We make about 2.4 million units a year across all the lines. Scrap has been the sore point for, oh, a couple of years now. Plant-wide we've been running at about 4.8% scrap. Our target, the number that's actually in my objectives, is 3.0%. So there's a gap of, what, nearly two points. And Line 4 was sitting right at the plant average, 4.8, which is partly why we picked it. It's not our best line and it's not our worst.
+
+[00:03:02] Dana: It's representative. That's the argument.
+
+[00:03:06] Luis: That's the argument. Although, you know, every line has its own personality. Line 5 has the older press, for example, and Line 2 runs more changeovers than anybody else because it does the short orders. So I wouldn't promise anyone that every line will behave exactly like 4. But 4 is a fair test, I'd say.
+
+[00:03:35] Marco: That's helpful, thanks. Ava, over to you.
+
+[00:03:40] Ava: Thanks, Marco. Let me share my screen. Can everyone see the weekly chart? Okay, good. So I'll keep this short because you've all seen the weekly updates. Over the six weeks, Line 4 scrap came down from 4.8% to 4.1%. So that's seven tenths of a point. And unplanned downtime on Line 4 fell by 22% compared with the six weeks before the pilot.
+
+[00:04:29] Ava: If you look at the shape, weeks one and two barely moved, which we expected, because the operators were still learning to trust the alerts. You can see the drop starts in week three. Weeks four, five and six were all at or below 4.2, and week six was the best week, just under 4.
+
+[00:05:12] Dana: Seven tenths of a point. Okay. And that's held, it's not one good week dragging the average down?
+
+[00:05:27] Ava: It's held. I'll be honest, six weeks is not a long time, and it's one line. But the trend is consistent, and it hasn't bounced back since we stopped actively tuning in week five.
+
+[00:05:55] Dana: Okay. Stop sharing for a second, I want to see faces.
+
+[00:06:06] Ava: Sure. Done.
+
+[00:06:10] Luis: And I'd add, the operators are the real story for me. The first week, the night shift basically ignored the alerts. There was one supervisor, I won't say who, who muted the tablet because it kept pinging during the break. The coffee machine on nights had broken that week as well, so morale was, let's say, not great.
+
+[00:06:43] Marco: I remember that week.
+
+[00:06:47] Luis: Everybody remembers that week. But by week three the same supervisor was coming to me saying, the alert went off, we adjusted the die temperature, and we didn't lose the next batch. That's when I knew it was working. People don't change behaviour because of a slide. They change it when the thing saves them a headache at three in the morning.
+
+[00:07:22] Dana: That's good. That's actually the kind of thing I want in the story later. Luis, remind me, what does a scrapped unit cost us? I know you've told me before.
+
+[00:07:40] Luis: Finance uses $11.50 per scrapped unit, fully loaded. Material, the labour that went into it, the rework attempt where there is one. It's an internal number but it's the one everybody uses.
+
+[00:07:57] Dana: Eleven fifty. Okay.
+
+[00:08:00] Marco: Can I just say, I actually think the downtime number might end up being a bigger story than scrap. Twenty-two percent fewer unplanned stops is a lot.
+
+[00:08:15] Luis: Could be. When 4 stops, it hurts. Everything behind it backs up, the packing line sits there, and then you pay overtime on Saturday to catch up.
+
+[00:08:30] Dana: Let's not go down that hole today. I don't carry a cost per hour for downtime in my head, and if I guess, someone in finance will tell me I'm wrong in front of the CFO. Let's stay on scrap for now.
+
+[00:08:58] Marco: Fair enough.
+
+[00:09:02] Sam: Before we move on, is there anything else on the Line 4 results? Any questions on how we measured it?
+
+[00:09:17] Priya: Just one from me. The 4.1, that's measured the same way as the 4.8? Same definition of scrap?
+
+[00:09:30] Ava: Same definition, same source. It comes out of your quality system, we didn't change anything in how it's counted. Luis's team signed off the definition in week one.
+
+[00:09:50] Luis: Yes, we did. Same numbers that go into my monthly report.
+
+[00:09:59] Priya: Okay, good. That's all I needed.
+
+[00:10:05] Ken: Can I ask one too? The alerts, are they going to the operators' tablets over the plant wireless, or something else?
+
+[00:10:15] Ava: Over the plant wireless, to the same tablets they already use for work instructions. Nothing new on the floor apart from the two sensors we added on Line 4.
+
+[00:10:29] Ken: Okay. That's what I thought. Thanks.
+
+[00:10:33] Luis: The tablets are the one thing nobody complains about, funnily enough. They complain about the chairs, the canteen, the car park. Not the tablets.
+
+[00:10:44] Marco: I'll take that as a win.
+
+[00:10:49] Sam: Great. Then I think we can call the Line 4 review done. Dana, you said you wanted to talk about what we do next.
+
+[00:11:00] Dana: Yes. So. I've talked to Luis about this already. I think the right next step is to extend the pilot to more lines at Plant 2 before we start talking about anything bigger. Luis, you suggested 2 and 5.
+
+[00:11:29] Luis: Right. Lines 2 and 5. They're the two worst for scrap right now, and they're different enough from 4 that if it works there, nobody can say we cherry-picked. Line 2 because of all the changeovers, Line 5 because of the old press.
+
+[00:12:02] Ava: From our side that makes sense. The model setup for each line is a few days of work. Most of the effort is in getting clean data and getting the alert thresholds right with the shift leads. On Line 4 we spent more time arguing about thresholds than building anything.
+
+[00:12:39] Luis: That's true. Too sensitive and they mute it, not sensitive enough and it's pointless.
+
+[00:12:51] Ava: Exactly. And every line will need its own thresholds. Line 2 especially, because after a changeover the first few minutes always look a bit wild.
+
+[00:13:11] Dana: What's the earliest we can start?
+
+[00:13:18] Ava: Technically, if the data's flowing, we could be ready the first week of January.
+
+[00:13:30] Luis: The plant's back from the shutdown on Monday the 4th. I'd rather not start anything new on the first day back, everybody's catching up on the holiday backlog. Tuesday the 5th would be better.
+
+[00:13:46] Dana: How long is the shutdown this year?
+
+[00:13:50] Luis: We stop on the 23rd after the late shift and we're back on the 4th. Maintenance are in for some of it, but production is down.
+
+[00:14:03] Dana: Right. I always forget it's that long.
+
+[00:14:08] Luis: It's the same every year, Dana. You sign it off.
+
+[00:14:13] Dana: I sign a lot of things, Luis.
+
+[00:14:18] Ava: For us the 5th is fine. It gives us the first couple of days of January to check the connections before anybody's relying on it.
+
+[00:14:30] Dana: Then let's do it. We extend the pilot to Lines 2 and 5 at Plant 2, starting Tuesday the 5th of January. Everyone okay with that?
+
+[00:14:56] Sam: Yes, from Contoso.
+
+[00:15:02] Luis: Yes.
+
+[00:15:06] Priya: From my side that's fine. And just so everyone knows, I checked last week, the Lines 2 and 5 extension can run under the pilot agreement we already have. So no new paperwork for that part. Anything beyond Plant 2 is a different story, that needs the MSA in place.
+
+[00:15:53] Sam: That's really helpful, thanks Priya. We'll come back to the MSA.
+
+[00:16:06] Dana: Good. Decision made, then. Lines 2 and 5, the 5th of January.
+
+[00:16:20] Ava: So the next question is data. For Line 4 we put two extra vibration sensors on the press, if you remember, plus the feed from your historian. For 2 and 5 we have a choice. We can add the same sensors, or we can run only on what's already in the historian.
+
+[00:17:00] Dana: How long do new sensors take?
+
+[00:17:07] Ava: Procurement, install, calibration. Realistically four to six weeks. We wouldn't make the 5th.
+
+[00:17:19] Luis: And I'd have to get a maintenance window on both lines, which in January, honestly, good luck.
+
+[00:17:34] Ava: The good news is that when we looked back at Line 4, most of the signal came from the historian tags anyway. Temperatures, pressures, cycle times. The extra sensors added a bit, but not much. I'd be comfortable running 2 and 5 on the historian feed alone.
+
+[00:18:10] Ken: The historian is fine with me in principle. It's already a governed system, the data's already inside our network, I know exactly who has access to it. New devices on the floor are a much bigger conversation for me.
+
+[00:18:40] Dana: Then that's the decision. We use the existing historian data feed for Lines 2 and 5. No new sensors.
+
+[00:18:53] Luis: Agreed.
+
+[00:18:56] Ava: Agreed. That makes life simpler for everybody.
+
+[00:19:02] Luis: Honestly, the fewer things I have to bolt onto Line 5, the happier I am. That press has enough going on.
+
+[00:19:16] Sam: Ken, since you're on, maybe this is a good moment for the security side. What do you need from us?
+
+[00:19:30] Ken: So, the main thing. I need to see the integration architecture and the data flow. Where the data goes, what leaves the plant network, what's stored where, who can see it. For Line 4 we did a lighter review because it was one line and a time-boxed pilot. If we're widening it, I need to do it properly. Identity, access, encryption, the usual list.
+
+[00:20:03] Ava: Understood. Is there a template you want us to use, or is our own format fine?
+
+[00:20:13] Ken: Your own format is fine as long as it answers the questions. I'd rather have a clear diagram than a forty-page document. If I can't follow the data from the line to wherever it ends up on one page, I'll come back with questions, and that takes longer for everybody.
+
+[00:20:39] Ava: One page for the flow, then the detail behind it. That's how we did it for Line 4.
+
+[00:20:49] Ken: That's fine. And show me which accounts touch the historian. Service accounts especially. That's where people usually get sloppy.
+
+[00:21:00] Ava: Noted. We use one read-only service account for the historian, and I'll show how it's managed.
+
+[00:21:10] Ava: Completely fair. I'll send you the integration architecture and the data-flow diagram by Thursday.
+
+[00:21:20] Ken: Thursday this week?
+
+[00:21:24] Ava: Thursday this week, yes. The seventeenth.
+
+[00:21:30] Ken: Great. Once I have that, I can get the security review done by end of next week.
+
+[00:21:41] Sam: That would be brilliant.
+
+[00:21:45] Ken: I should say, I'm out from the 24th of December through the 2nd of January. So, you know, whatever I can do before that.
+
+[00:21:58] Sam: Of course. Enjoy the break when it comes.
+
+[00:22:04] Ken: Thanks. I'll believe it when I'm on the sofa.
+
+[00:22:10] Ken: There's one more thing, and I don't want to be the person who ruins the plan. Lines 2 and 5 aren't on the same network segment as Line 4. When we did the Line 4 pilot, we opened a route from that segment to the historian back in October. For 2 and 5 we'll need a firewall change so they can reach the historian. That goes through change control.
+
+[00:22:41] Ava: How long does that usually take?
+
+[00:22:45] Ken: It's not the work, the work is small. It's the change window. We do network changes in scheduled windows, and with the freeze over the holidays, the next change window is the 12th of January. And I won't raise the change request until the security review is signed off. That's just our process.
+
+[00:23:20] Sam: Okay. Understood. We'll, um, we'll work out the sequencing offline.
+
+[00:23:29] Ken: Sure.
+
+[00:23:32] Luis: Sorry, can I go back to the sensors for a second? If we're not putting sensors on Line 5, I want to make sure the model knows about the old press. It has a warm-up pattern in the mornings that looks like a fault if you don't know it.
+
+[00:24:05] Ava: Good point. We'll ask the shift leads to label a week of normal warm-ups so the model doesn't alert on them. We did something similar on Line 4 with the die change.
+
+[00:24:27] Luis: Perfect.
+
+[00:24:30] Ken: One more question from me, while we're on architecture. Can the model run on-prem? Inside our network, I mean, rather than calling out to the cloud. It would make my review a lot easier if nothing left the building.
+
+[00:24:45] Ava: Let me check. I think the answer is yes, there's an edge deployment option, but I don't want to promise something and then find out it doesn't support the historian connector. Let me check and come back to you.
+
+[00:25:06] Ken: That's fine. It's not a blocker, it just changes how much paperwork I need.
+
+[00:25:15] Marco: Shall I talk about training?
+
+[00:25:20] Sam: Please.
+
+[00:25:22] Marco: So for Line 4 we did a two-hour session with the shift supervisors from all three shifts, plus a short refresher in week two. The feedback was that the refresher mattered more than the first session, because by then they'd seen real alerts. For 2 and 5 I'd suggest the same format, but bring the refresher forward to the end of week one.
+
+[00:25:56] Luis: That's fine by me. The supervisors liked the format. They liked that it wasn't a classroom thing, it was on the floor with the tablet.
+
+[00:26:10] Marco: Great. Then I'll schedule the shift-supervisor training for Lines 2 and 5 on the 8th of January.
+
+[00:26:22] Luis: The 8th is a Friday, right? That works, we can do it in the mid-shift overlap.
+
+[00:26:33] Marco: Friday the 8th, mid-shift overlap. I'll send the invites to your supervisors.
+
+[00:26:43] Dana: Good. So the training plan is agreed. What else is on the operational side?
+
+[00:26:53] Marco: Just the cadence. During the Line 4 pilot we had the Tuesday call, which I think worked.
+
+[00:27:05] Dana: It did. Let's keep a weekly status call, Tuesdays at nine. Thirty minutes, no more.
+
+[00:27:16] Marco: There's already a recurring invite from the pilot on Tuesdays at nine. I'll just leave it running weekly.
+
+[00:27:29] Dana: Perfect. Weekly status, Tuesdays at nine.
+
+[00:27:35] Luis: Oh, and before I forget, and this is a bit awkward. I'm on leave from the 5th to the 16th of January. It's a family thing, it's been booked for over a year, I can't move it.
+
+[00:27:55] Marco: Ah. So you'll be out for the start.
+
+[00:28:01] Luis: I will be out for the start, yes. Sorry. Bad timing.
+
+[00:28:08] Marco: No, no, these things happen. Who should we work with on the floor while you're away?
+
+[00:28:18] Luis: Good question. Probably one of the shift leads. Let me think about who. Maybe Arturo on days, he was good on Line 4. I'll come back to you.
+
+[00:28:33] Dana: Make sure it's someone who can actually make a call on the line, not just someone who passes messages.
+
+[00:28:44] Luis: Yes, understood.
+
+[00:28:47] Sam: Okay. Thanks, everyone. That covers the operational side. Dana, you said earlier the thing you care about most is what you can do with the results. Do you want to take us there?
+
+[00:29:05] Dana: Yes. So, let me be straight with you. Line 4 is good. Lines 2 and 5 will tell us if it's real. But Plant 2 on its own isn't the prize, for me or, I suspect, for you. We have four plants all running basically the same lines. Same presses, same kind of products, broadly the same process.
+
+[00:29:27] Sam: And the same scrap problem?
+
+[00:29:30] Dana: Plants 3 and 4 have the same headaches. I hear about scrap from those plant managers every month. Plant 1 is a bit better, it's newer, but it's not at target either.
+
+[00:29:41] Ava: Are 3 and 4 similar in size to Plant 2?
+
+[00:29:45] Dana: Volumes at 3 and 4 are a bit bigger than Plant 2, if anything. I don't have the exact numbers in front of me, and I don't want to quote them wrong.
+
+[00:29:55] Ava: That's actually encouraging from a model point of view. If the presses and the failure patterns are similar, what we learn on Line 5 should travel well.
+
+[00:30:03] Dana: That's what I'm hoping. Plants 3 and 4 are the older ones. Older presses, a lot of the same problems as Line 5. Same kind of drift, same arguments about whose fault it is.
+
+[00:30:14] Sam: That's a really interesting picture. So what would it take to get Plants 3 and 4 into the conversation?
+
+[00:30:20] Dana: Honestly? I can't take a six-week result on one line to the CFO and ask for money for three more plants. I need numbers I can take to the CFO. Real numbers, in her language. What it's worth, what it costs, when it pays back. So I'm not saying no to Plants 3 and 4. I'm saying not yet. Let's see the business case first, and let's see 2 and 5 working.
+
+[00:30:45] Sam: That's fair. So we hold the Plants 3 and 4 conversation until we have the numbers.
+
+[00:30:52] Dana: Yes. And here's the timing thing, which is why I care. The CFO wants a scrap-reduction story for the February board meeting. She's been asked about margin twice this year and she wants to show the board that we're doing something about it, not just talking.
+
+[00:31:12] Dana: And the other date is budget. Anything we want funded in FY27 has to be submitted by the 29th of January. If it's not in by then, it waits a year, realistically. I'm not saying that to pressure you, I'm saying it because it's true for me too.
+
+[00:31:32] Sam: That's really important context, thank you. The 29th of January.
+
+[00:31:38] Dana: The 29th.
+
+[00:31:40] Priya: Can I come in here? Because there's something you should know, for transparency. Another vendor has approached us about Plant 3. They've offered us a free 90-day pilot at Plant 3. Same kind of thing, scrap prediction.
+
+[00:31:59] Sam: Oh. Okay. That's good to know. Thank you for telling us.
+
+[00:32:05] Priya: I'm not saying we'll take it. I haven't even taken it to Dana properly yet. But free is free, and the Plant 3 manager has heard about it, so it's out there.
+
+[00:32:22] Dana: I've heard about it in the corridor. I'm not excited about running two different pilots on two different platforms in two plants. But I also can't stop a plant manager from taking a free offer if I have nothing better to give him.
+
+[00:32:43] Sam: That makes sense. Do you know their timeline?
+
+[00:32:48] Priya: Not really. They said they could start in Q1.
+
+[00:32:54] Sam: Okay. We'll think about how we respond to that.
+
+[00:33:00] Priya: While I have the floor, the commercial side. If this does go beyond Plant 2, from procurement's side I'd prefer we contract per site. Each plant opts in, each plant has its own purchase order. It's cleaner for us, the plants own their budgets, and nobody gets locked in for four plants on day one.
+
+[00:33:23] Sam: I understand the logic. I'd just say, if this goes to four plants, an enterprise agreement would probably work out better for Fabrikam on price, and it means one set of terms and one rollout plan instead of four.
+
+[00:33:39] Priya: Maybe. I'd need to see it. My instinct is per site.
+
+[00:33:45] Dana: Let's park that. We're not deciding the commercial model today. We don't even know if we're going beyond Plant 2 yet.
+
+[00:33:59] Sam: Fair enough. Parked.
+
+[00:34:03] Marco: Just to add a bit of colour from our side, the customers who did this plant by plant sometimes ended up with each plant configuring things slightly differently, and then it's harder to compare. But that's a conversation for later.
+
+[00:34:27] Priya: Noted.
+
+[00:34:30] Sam: So, Dana, coming back to the CFO. Here's what I'd suggest. I'll pull together some ROI numbers for you. Based on what we've seen on Line 4, what it might look like across Plant 2, and how you'd think about the other plants.
+
+[00:34:50] Dana: That would help. If I could see something before Friday, that would really help, then we can go through it together.
+
+[00:35:01] Sam: Friday, okay. We'll see what we can do.
+
+[00:35:06] Dana: And keep it simple. One page. If it has more than one page, the CFO reads the first page anyway.
+
+[00:35:17] Sam: Understood. One page.
+
+[00:35:20] Ava: Can I ask, Dana, who actually signs off the ROI model on your side? Is it you, or does it need to go through finance?
+
+[00:35:30] Dana: Probably finance, let me think. It depends on how big the number is. If it's just the Plant 2 extension, it's my budget. If it's three plants, it's finance and probably the CFO's office. Let me think about who the right person is.
+
+[00:36:00] Marco: We should loop finance in on the business case at some point. In my experience it goes faster if they help build it rather than receive it at the end.
+
+[00:36:17] Dana: Yes. Probably.
+
+[00:36:20] Luis: For what it's worth, finance always wants to see more than six weeks. They'll ask about seasonality straight away. So I can share the Q3 and Q4 scrap data by line, so you can see it's not just Line 4 having a good autumn.
+
+[00:36:47] Ava: That would be really useful, Luis. Then we can compare Line 4 against the other lines over the same period.
+
+[00:37:00] Luis: Yeah, I'll get that over to you.
+
+[00:37:07] Sam: Thanks, Luis.
+
+[00:37:10] Priya: And on the MSA. Legal's had your draft for a couple of weeks now. I'll get you our redlines by the 19th.
+
+[00:37:26] Sam: The 19th of December?
+
+[00:37:31] Priya: Yes, by the 19th.
+
+[00:37:36] Sam: Great, thank you. That would keep us in good shape if we do get to Plants 3 and 4.
+
+[00:37:50] Priya: That's the idea. I don't want paper to be the reason we're slow.
+
+[00:38:01] Ken: Sorry, going back one step. Ava, when you send the architecture, can you include where the model is hosted and the retention period for the data? That's always my first question.
+
+[00:38:23] Ava: Yes, I'll put both in. Hosting region and retention.
+
+[00:38:31] Ken: Thanks.
+
+[00:38:34] Sam: Okay. I want to make sure we've got everything. Is there anything else anyone wants to raise before I try to summarize?
+
+[00:38:50] Luis: Only the weather. If we get snow like last January, half my night shift doesn't make it in, and then nobody's looking at alerts.
+
+[00:39:06] Dana: Luis, you can't blame the snow on the vendor.
+
+[00:39:13] Luis: I'm not blaming anyone. I'm just saying January is January.
+
+[00:39:21] Marco: We'll bring snow boots to the training.
+
+[00:39:27] Luis: Ha. Bring coffee. The machine on nights is still not fixed.
+
+[00:39:35] Dana: Okay, okay. Sam, go ahead.
+
+[00:39:40] Sam: Alright. Let me play it back. One, the Line 4 results, we've reviewed them, scrap from 4.8 to 4.1 over six weeks and downtime down 22%. Two, we're extending to Lines 2 and 5 at Plant 2 from the 5th of January, running on the historian feed, no new sensors. Three, Ava sends the architecture and data flow to Ken by Thursday, and Ken does the security review after that. Four, Marco does the supervisor training on the 8th. Five, weekly call on Tuesdays at nine. Six, I'll get some ROI numbers to Dana. And Plants 3 and 4 and the commercial model, we come back to once we have the numbers. Did I miss anything?
+
+[00:40:41] Priya: The redlines. By the 19th.
+
+[00:40:46] Sam: Sorry, yes. Priya sends the MSA redlines by the 19th.
+
+[00:40:53] Luis: And my scrap data.
+
+[00:40:57] Sam: And Luis's Q3 and Q4 scrap data by line. Got it.
+
+[00:41:05] Ken: And Ava's checking the on-prem thing.
+
+[00:41:10] Sam: Yes, Ava's checking on-prem. Thank you.
+
+[00:41:15] Dana: Good. Now, we've got some time left, so let me use it. I want to talk about how I tell this story internally, because that's where I'm going to need your help. When I present to my leadership group, they don't care about the model. They care about three things. Is it real, is it repeatable, and what does it cost me. Line 4 answers the first question, sort of. Lines 2 and 5 answer the second. Nobody has answered the third yet.
+
+[00:42:00] Ava: On cost, the extension to 2 and 5 is covered by the pilot agreement, like Priya said. So the cost question is really about what happens after.
+
+[00:42:16] Dana: Right. And that's where I get nervous. Because the first thing the CFO will ask is, if we do this everywhere, what does it cost and what do we get. And I don't want to make up the answer.
+
+[00:42:39] Sam: That's exactly what the ROI numbers should cover. What it's worth on your numbers, and what it would cost under the different commercial options.
+
+[00:42:53] Dana: Good. Use our numbers. Not industry averages. The CFO hates industry averages.
+
+[00:43:01] Sam: Understood. Your numbers.
+
+[00:43:05] Luis: Can I add one thing about the story? The thing that will convince the plant managers at 3 and 4 is not the CFO. It's the operators. If my night supervisor tells their night supervisor it saved him a batch at three in the morning, that's worth more than any slide.
+
+[00:43:33] Dana: That's true. But the plant managers don't sign the cheque.
+
+[00:43:40] Luis: No. But they can block it.
+
+[00:43:46] Dana: Fair.
+
+[00:43:48] Marco: We could think about a short video from the Line 4 supervisors. We've done that with other customers, it's two minutes, it's very powerful.
+
+[00:44:03] Luis: Maybe. I'd have to ask them. Some of them would love it, some of them would rather hide under the press.
+
+[00:44:15] Marco: No pressure. Just an idea.
+
+[00:44:20] Priya: From procurement's side, the other thing the CFO will ask is about lock-in. If we go with one vendor across four plants and it doesn't work, how do we get out? That's another reason I like per site, honestly.
+
+[00:44:42] Sam: That's a fair concern. We can show what the exit terms look like under each model.
+
+[00:44:52] Priya: That would help.
+
+[00:44:55] Ken: Can I raise one more thing on security, then I'll be quiet? If this goes to four plants, I'm not doing four separate reviews. Whatever we approve for Plant 2 needs to be the pattern for the others. So it's worth getting the Plant 2 architecture right.
+
+[00:45:21] Ava: Agreed. That's how I'd want to do it too. One reference architecture, the same for each plant, with the plant-specific bits, network segments and so on, as an appendix.
+
+[00:45:38] Ken: Good. That's what I want.
+
+[00:45:43] Dana: See, this is useful. Ken's thinking about four plants already.
+
+[00:45:50] Ken: I'm thinking about not doing four times the work.
+
+[00:45:57] Dana: Same thing.
+
+[00:46:00] Sam: Dana, can I ask about the board meeting? When in February is it?
+
+[00:46:08] Dana: Later in the month. I'd have to check the exact date. The pack closes a couple of weeks before.
+
+[00:46:18] Dana: And honestly, if we have Lines 2 and 5 running by mid-January and a decent first couple of weeks, that would be a nice line in the board story. Not the whole story. A line.
+
+[00:46:36] Ava: Two weeks of data is not a lot, but if the trend looks like Line 4, it's a signal.
+
+[00:46:46] Dana: A signal is all I need for the board. The CFO needs more for the money.
+
+[00:46:55] Luis: Can I just check one thing on the start date? On the 5th, what actually happens on the floor? Is it the alerts going live, or is it you lot setting things up?
+
+[00:47:11] Ava: On the 5th the model starts reading the data and we start tuning the thresholds with the shift leads. Alerts go live to operators after a few days of tuning, usually end of the first week. So the 5th is go-live for the data, not for the operators.
+
+[00:47:33] Luis: Okay. So the data has to be there on the 5th.
+
+[00:47:40] Ava: The data has to be there on the 5th, yes.
+
+[00:47:46] Marco: And the training on the 8th lines up with alerts going live at the end of that first week. That was the thinking.
+
+[00:47:57] Luis: Makes sense.
+
+[00:48:00] Sam: Dana, can we get back together before the break to go through the ROI numbers? Even thirty minutes.
+
+[00:48:13] Dana: Friday. I have eleven o'clock free on Friday. Same group if people can make it, but at least me, you and Priya.
+
+[00:48:27] Sam: Friday at eleven. Perfect. I'll send the invite.
+
+[00:48:34] Dana: Good. And Sam, one page.
+
+[00:48:39] Sam: One page.
+
+[00:48:43] Luis: I'll try to join Friday but I might be on the floor. If I'm not there, assume I agree with whatever Dana says.
+
+[00:48:58] Dana: Always a safe assumption.
+
+[00:49:03] Marco: Before everyone drops, thank you to Luis's team. The Line 4 supervisors were great to work with. That doesn't always happen.
+
+[00:49:17] Luis: I'll pass it on. They'll be pleased. And they'll want the coffee machine fixed as a reward.
+
+[00:49:29] Dana: I'll see what I can do about the coffee machine. Okay, I really do need to go. Thanks, everyone. Good session.
+
+[00:49:43] Sam: Thanks, Dana. Thanks, all. Speak on Friday.
+
+[00:49:49] Ken: Cheers.
+
+[00:49:52] Priya: Thanks, bye.

@@ -1,0 +1,27 @@
+{
+  "_note": "Interactive preview data transcribed from the validated expected output (fictional sample data). Base, budget and forecast are in $K; checks are verified by build-catalog.",
+  "kind": "variance-scenario",
+  "title": "Full-year operating income — change a lever",
+  "context": "Northwind Traders — Industrial Distribution (fictional) · FY 2026 operating income · USD",
+  "base_k": 9070.7,
+  "base_formula": "YTD actual $8,141.9K + Nov–Dec budget $1,589.4K + 2 × −$205.3K − $250.0K",
+  "budget_k": 9982.8,
+  "forecast_k": 9433.5,
+  "base_levers": [
+    { "label": "West loss and trade-down, net of materials", "assumption": "October level: −$216.6K a month", "fy_k": -433.2 },
+    { "label": "Price realisation", "assumption": "Holds at +2.1%", "fy_k": 478.9 },
+    { "label": "Premium material inflation", "assumption": "Continues; no surcharge", "fy_k": -175.1 },
+    { "label": "Freight", "assumption": "+18.4% rate, +3% shipments", "fy_k": -219.5 },
+    { "label": "People", "assumption": "3 of 6 roles filled in November", "fy_k": 22.0 },
+    { "label": "Cloud hosting", "assumption": "$41.8K a month", "fy_k": -83.6 },
+    { "label": "Marketing campaign", "assumption": "$250K spent in November", "fy_k": -250.0 }
+  ],
+  "levers": [
+    { "id": "discount", "label": "Discounting returns", "detail": "Price realisation gain disappears", "delta_k": -239.4, "scenario": "downside" },
+    { "id": "roles", "label": "All six open roles filled in November", "detail": "Instead of three", "delta_k": -86.5, "scenario": "downside" },
+    { "id": "west", "label": "West replacement accounts recover half", "detail": "Half the $176.8K monthly margin shortfall, in December", "delta_k": 88.4, "scenario": "upside" },
+    { "id": "surcharge", "label": "Premium surcharge from 1 December", "detail": "Recovers material inflation", "delta_k": 87.6, "scenario": "upside" }
+  ],
+  "footnote": "Scenarios, not forecasts. Base $9.07M · Downside $8.74M · Upside $9.25M in the validated run.",
+  "checks": ["$9.07M", "$8.74M", "$9.25M", "$9.98M", "$9.43M", "$8,141.9K", "$1,589.4K", "−$205.3K", "−$239.4K", "−$86.5K", "+$88.4K", "+$87.6K", "−$912.1K", "−$362.8K", "−433.2", "+478.9", "−175.1", "−219.5", "+22.0", "−83.6", "−250.0"]
+}

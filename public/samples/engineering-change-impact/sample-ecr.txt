@@ -1,0 +1,22 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Adventure Works Cycles — Engineering Change Request (ECR)
+As of: Wed 13 Jan 2027 08:00 plant time
+ECR number: ECR-2027-014
+Title: Rack and fender fastener, zinc-plated steel to stainless steel
+Change board: Wed 13 Jan 2027 14:00
+Requested by: Design engineering, frames and accessories
+Change class: Major (material and tightening torque change)
+Current part: FST-M6-12-ZN, Screw, socket head, M6 x 12, steel class 8.8, zinc plated (drawing DWG-FST-M6-12 rev C)
+New part: FST-M6-12-SS, Screw, socket head, M6 x 12, stainless steel A4-80 (new part number; new drawing needed)
+Reason: Corrosion of rack and fender screws reported by dealers in coastal markets. Stainless A4-80 matches the
+proof strength of class 8.8 and does not need plating.
+Interchangeability: Same form and fit. Tightening torque changes from 10.0 N·m to 8.5 N·m with thread lubricant,
+so old and new screws must not be mixed in one bin or at one station.
+Affected assemblies (per requester): RA-210 Rear rack assembly; FA-120 Fender assembly.
+Requested effectivity: Wed 24 Feb 2027 (date effectivity).
+Cost estimate (requester): piece price +$0.24 per screw (old $0.18, new $0.42); annual impact about +$4,490.
+Warranty exposure (finance estimate): about $1,150 per week while zinc-plated screws remain in new builds.
+Validation plan: torque-tension study, 720-hour neutral salt spray test, first-article dimensional check.
+Lab estimate: complete Fri 26 Feb 2027.
+Stock note (requester): "Existing stock of about 4,000 screws can be used up before the change."
+Suppliers: Fabrikam Fasteners (60%) and Litware Precision Components (40%) both supply the current screw.

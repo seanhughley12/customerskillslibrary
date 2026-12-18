@@ -1,0 +1,111 @@
+{
+  "id": "SX-HR-05",
+  "slug": "organizational-change-readiness",
+  "name": "Organizational Change Readiness",
+  "collection_id": "HR",
+  "collection": "Human Resources",
+  "order_in_collection": 5,
+  "description": "Assesses whether groups are ready for a change, scores readiness by group and dimension, names the risks and the actions to close the gaps.",
+  "business_outcome": "Change leaders see which groups are not ready, why (awareness, capability, capacity, sponsorship) and what to do before go-live, with a readiness trend across checkpoints. Changes land with less resistance and fewer reversals.",
+  "audience": "Change leads, HR partners and program managers",
+  "roles": [
+    "Change managers",
+    "HR business partners",
+    "program managers",
+    "sponsors"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Human resources",
+    "Transformation",
+    "Program management"
+  ],
+  "keywords": [
+    "change readiness",
+    "change management",
+    "stakeholder impact",
+    "adoption",
+    "resistance",
+    "go-live readiness"
+  ],
+  "example_invocations": [
+    "Assess readiness for the new shift pattern from this survey",
+    "Which teams are least ready for the ERP go-live?",
+    "Are we ready to launch the reorganisation next month?"
+  ],
+  "min_information": [
+    "The change and affected groups (typed)"
+  ],
+  "optional_enrichment": [
+    "Pulse survey results",
+    "training completion",
+    "stakeholder notes",
+    "incident or feedback logs"
+  ],
+  "expected_outputs": [
+    "Readiness score by group and dimension",
+    "heatmap",
+    "top risks",
+    "interventions with owners",
+    "go/hold recommendation",
+    "trend vs last checkpoint"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Monday 09:00 during a change program",
+    "data_source": "Pulse survey export and training completion file in a named SharePoint folder; change program Teams channel",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Survey data quality",
+    "proprietary framework names must not be used"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 68,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

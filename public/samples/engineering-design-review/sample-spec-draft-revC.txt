@@ -1,0 +1,41 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Design specification DS-FB220 — FB-220 sensor mounting bracket
+Company: Fabrikam, Inc. — Sensor Products (fictional)
+Revision: C (draft)
+Status: DRAFT — not approved; submitted for DR-3
+Dated: 6 Jan 2027
+As of: Mon 11 Jan 2027 09:00 (sample clock)
+Design review: DR-3, Thu 14 Jan 2027 10:00
+
+1 Purpose
+The FB-220 bracket holds a vibration and temperature sensor on the housing of a pump motor in a washdown area.
+
+2 Requirements
+| Req ID | Requirement | Clause | Verification |
+|---|---|---|---|
+| R-01 | Keep sensor vibration within the measurable range across the operating band | 6.2 | Test |
+| R-02 | Keep the sensor mounting face cool enough at worst-case ambient | 6.3 | Test |
+| R-03 | Survive thermal cycling without cracking or losing fastener preload | 6.4 | Test |
+| R-04 | Give a flat mounting face for repeatable sensor coupling | 3.4 | Inspection |
+| R-05 | Stay within the mass budget for the motor housing | 5.1 | Inspection |
+| R-06 | Resist corrosion in daily washdown | 6.5 | Test |
+
+3 Design characteristics and limits
+| Clause | Parameter | Value |
+|---|---|---|
+| 3.1 | Material | 6061-T6 Aluminium. |
+| 3.2 | Rib thickness | 2.5 mm ±0.10 |
+| 3.3 | Sensor hole position | ±0.10 mm |
+| 3.4 | Mounting-face flatness | ≤ 0.10 mm |
+| 3.5 | Mounting hole diameter | 6.6 mm +0.10/-0 |
+| 3.6 | Surface finish | Anodize Type III hardcoat, black |
+| 4.1 | Fastener | M6 x 16, property class 8.8 |
+| 4.2 | Fastener torque | 9.0 N·m ±0.5 |
+| 5.1 | Mass | ≤ 90 g |
+| 6.1 | Vibration input | 1.0 g sine sweep, 10-500 Hz, X, Y and Z axes |
+| 6.2 | Peak response at sensor mount, 10-500 Hz, each axis | ≤ 4.0 g |
+| 6.3 | Steady-state mounting-face temperature | ≤ 85 °C at 40 ± 2 °C ambient |
+| 6.4 | Fastener preload retained after 500 cycles, -40 to +85 °C, no cracks | ≥ 80 % |
+| 6.5 | Salt spray resistance, no red rust | ≥ 240 h |
+
+Limits apply to every production part unless a clause says otherwise.

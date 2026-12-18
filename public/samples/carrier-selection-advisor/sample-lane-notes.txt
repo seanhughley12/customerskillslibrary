@@ -1,0 +1,6 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Litware Logistics — West desk notes, Mon 11 Jan 2027 (as of Tue 12 Jan 2027 09:00)
+- Dana (carrier rep, West desk), Mon 16:40: Northwind Reefer says their renewed cargo certificate went out Monday, so they should be fine for Thursday.
+- Marco (carrier rep, West desk), Mon 17:05: Trey Transport told me they will take every load we tender on Stockton to Phoenix this month.
+- Coho Winery requirements: 55 F continuous, pulp temperature checked at pickup, temperature download required at delivery.
+- Priya (operations manager), Mon 17:30: tender decisions on Coho loads by Tue 15:00 so the backup carrier has time to plan.

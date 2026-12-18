@@ -1,0 +1,201 @@
+{
+  "id": "SX-IT-01",
+  "slug": "it-incident-commander",
+  "name": "IT Incident Commander",
+  "collection_id": "IT",
+  "collection": "IT",
+  "order_in_collection": 1,
+  "description": "Runs the command side of a major IT incident: impact and severity, timeline, roles, decision log, stakeholder updates on a cadence and the post-incident review.",
+  "business_outcome": "Incident leads keep a major incident under control: severity and business impact assessed consistently, a clean timeline and decision log, updates drafted for each audience on schedule, and a post-incident review with root cause and actions ready when service is restored.",
+  "audience": "IT operations and service management teams",
+  "roles": [
+    "Incident managers",
+    "IT operations leads",
+    "service desk managers",
+    "CIO staff"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "IT operations",
+    "Service management"
+  ],
+  "keywords": [
+    "major incident",
+    "incident command",
+    "severity",
+    "outage",
+    "status update",
+    "timeline",
+    "post-incident review",
+    "war room"
+  ],
+  "example_invocations": [
+    "Run incident command for this outage from the bridge notes",
+    "Draft the 30-minute executive update for the payment outage",
+    "Tell me what we know, what we don't and what to decide next on this outage."
+  ],
+  "min_information": [
+    "What is failing, since when and who is affected (typed or pasted)"
+  ],
+  "optional_enrichment": [
+    "Monitoring alerts",
+    "ticket export",
+    "bridge chat or transcript",
+    "change log",
+    "service map"
+  ],
+  "expected_outputs": [
+    "Severity and impact assessment",
+    "timeline",
+    "hypotheses and decision log",
+    "role assignments",
+    "audience-specific updates",
+    "post-incident review draft"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Daily: weekday 07:00 open major-incident and change-collision check",
+    "data_source": "ITSM export (incidents and changes) in a named SharePoint folder or an enabled ITSM connector",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for the merged cross-time-zone timeline, incident clock, change collisions, suspects and update due times; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Reflects the evidence at its as-of time; re-run it or paste new messages at each update",
+    "Reads the evidence it is given; does not query monitoring systems or run commands",
+    "Unstated time zones are treated as the reference zone and labelled Assumption",
+    "Scores and severity support the incident commander; they do not replace judgment",
+    "No security forensics and no breach, regulator or card-scheme notifications",
+    "Scheduled runs need sources Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 80,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (follow-up pack, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample incident picture, typed description)"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/it-incident-commander.zip",
+    "file": "it-incident-commander.zip",
+    "bytes": 54581,
+    "sha256": "3a7477abde26b1615947227d361e45a7b8d2ed933b95f13b4c98fa1f97deb195",
+    "files": [
+      "SKILL.md",
+      "assets/sample-alerts.csv",
+      "assets/sample-bridge-chat.md",
+      "assets/sample-changes.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/incident_timeline.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-alerts.csv",
+        "url": "samples/it-incident-commander/sample-alerts.csv",
+        "bytes": 1455
+      },
+      {
+        "name": "sample-bridge-chat.md",
+        "url": "samples/it-incident-commander/sample-bridge-chat.md",
+        "bytes": 4190
+      },
+      {
+        "name": "sample-changes.csv",
+        "url": "samples/it-incident-commander/sample-changes.csv",
+        "bytes": 1172
+      }
+    ],
+    "zip": {
+      "url": "samples/it-incident-commander-samples.zip",
+      "file": "it-incident-commander-samples.zip",
+      "bytes": 3452,
+      "sha256": "8c804d5e50b63c06ae6dfadec24b3345223a59920d313dd49bd26c51783d1ce5"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/it-incident-commander/expected-output.md",
+    "scheduled": "assets/previews/it-incident-commander/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "Proposed: approve the rollback of CHG-4471 to v2.13.2 now — it completed at 09:05 UTC, 40 min before the first alert, it explains the us-west-only pool exhaustion, and the tested 15-minute rollback is staged. Raise it to Sev1, send the three overdue updates, and give the CHG-4473 hold an owner before it starts at 11:00 UTC.",
+    "next_best_actions": [
+      "Post the bridge update to the INC-20714 channel",
+      "What if the rollback doesn't clear the errors?",
+      "Build the post-incident pack: PIR doc + timeline workbook + review invite"
+    ],
+    "sample_invocation": "Run incident command on the sample.",
+    "scheduled_invocation": "Run IT Incident Commander in scheduled mode on the sample: active-incident update for INC-20714 every 30 minutes."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/it-incident-commander/quick-start.md",
+    "what_it_does": "turns bridge chat, alerts, recent changes and notes from a major IT incident into one picture: a timeline on one clock, impact, Sev1–Sev3 severity, ranked hypotheses, the suspect change, the decision needed now (roll back or fix forward, \"Needs your OK\"), owned actions and the updates that are due. Nothing is sent, posted or changed.",
+    "when_to_use": "while running a bridge, at each update interval, at handover, and after mitigation for the post-incident review.",
+    "advantages": [
+      {
+        "title": "One clock",
+        "text": "every time is converted before comparing; wrong \"that was hours ago\" claims are flagged."
+      },
+      {
+        "title": "Fixed severity matrix and cadence",
+        "text": "impact × urgency; due and overdue times per audience."
+      },
+      {
+        "title": "Scored hypotheses",
+        "text": "the first theory raised is tested, not trusted."
+      },
+      {
+        "title": "Change rules",
+        "text": "a suspect-change window and a collision check."
+      },
+      {
+        "title": "A real decision",
+        "text": "four rollback criteria, a decision owner, time waited, a fallback."
+      },
+      {
+        "title": "No dropped actions",
+        "text": "\"someone should…\" becomes a flagged unowned action."
+      }
+    ]
+  },
+  "sample_invocation": "Run incident command on the sample.",
+  "first_run": "Run incident command on the sample."
+}

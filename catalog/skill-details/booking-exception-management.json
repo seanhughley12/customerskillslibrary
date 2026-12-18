@@ -1,0 +1,200 @@
+{
+  "id": "SX-OCEAN-03",
+  "slug": "booking-exception-management",
+  "name": "Booking Exception Management",
+  "collection_id": "OCEAN",
+  "collection": "Ocean Shipping & Maritime",
+  "order_in_collection": 3,
+  "description": "Ranks booking exceptions such as rollovers, missing documents and cut-off risks by customer impact and deadline, and drafts the recovery and customer updates.",
+  "business_outcome": "Ocean customer service teams resolve the booking exceptions that will miss a cut-off or a customer promise first, see the causes behind most exceptions and send consistent updates, protecting service and avoiding charges.",
+  "audience": "Ocean carrier and forwarder customer service teams",
+  "roles": [
+    "Customer service agents",
+    "booking desk",
+    "operations managers"
+  ],
+  "industries": [
+    "Ocean shipping",
+    "Freight forwarding"
+  ],
+  "functions": [
+    "Customer service",
+    "Operations"
+  ],
+  "keywords": [
+    "booking exceptions",
+    "rollover",
+    "cut-off",
+    "VGM",
+    "SI missing",
+    "equipment shortage",
+    "customer updates"
+  ],
+  "example_invocations": [
+    "Run the booking exception tower on today's export",
+    "Which bookings will miss the documentation cut-off?",
+    "What bookings need action before noon?"
+  ],
+  "min_information": [
+    "Open bookings with status and cut-off dates (pasted or uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Vessel schedule",
+    "equipment availability",
+    "customer tiers",
+    "yesterday's export"
+  ],
+  "expected_outputs": [
+    "Risk-ranked exceptions by deadline",
+    "cause clusters",
+    "recovery actions",
+    "customer update drafts",
+    "escalations",
+    "change since last run"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: weekday 07:00 and 15:00 booking exception check",
+    "data_source": "Booking export in a named OneDrive or SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for the cut-off clock, risk scores, ranking, counts and change since the last run; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "The queue is only as current as the export and the carrier notices",
+    "Cut-offs need a time zone; rows without one use the desk zone and are labelled Assumption",
+    "Default risk factors and horizons are starting points you can change",
+    "Roll options, space and release times come only from carrier notices",
+    "Does not classify dangerous goods, check bills of lading, calculate fees or track cargo",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 82,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (typed bookings, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample sweep, roll-over pack)"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/booking-exception-management.zip",
+    "file": "booking-exception-management.zip",
+    "bytes": 47923,
+    "sha256": "c15ba852ada8a6b39c083903908082b3bf39063668e178e44a233db20e8ada61",
+    "files": [
+      "SKILL.md",
+      "assets/sample-carrier-notices.txt",
+      "assets/sample-open-bookings-previous.csv",
+      "assets/sample-open-bookings.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/cutoff_queue.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-carrier-notices.txt",
+        "url": "samples/booking-exception-management/sample-carrier-notices.txt",
+        "bytes": 3426
+      },
+      {
+        "name": "sample-open-bookings-previous.csv",
+        "url": "samples/booking-exception-management/sample-open-bookings-previous.csv",
+        "bytes": 22884
+      },
+      {
+        "name": "sample-open-bookings.csv",
+        "url": "samples/booking-exception-management/sample-open-bookings.csv",
+        "bytes": 23200
+      }
+    ],
+    "zip": {
+      "url": "samples/booking-exception-management-samples.zip",
+      "file": "booking-exception-management-samples.zip",
+      "bytes": 7307,
+      "sha256": "1cfc238968200df273f51fae09ae1cea3a41768d239e4e3145399ce3801e10f5"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/booking-exception-management/expected-output.md",
+    "scheduled": "assets/previews/booking-exception-management/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "30 exceptions on 29 of 80 bookings, 10 Act now; Tailspin Toys' SI cut-off on SILVER TIDE 203E passed Tue 17:00 ET, and seven more Act now items fall due between 13:00 and 16:00 ET today. Choose sailings for the six rolled BLUE HERON 512E bookings before Woodgrove's 17:00 ET reply-by (Needs your OK).",
+    "next_best_actions": [
+      "Build the roll-over pack: re-booking workbook + customer notices + carrier email",
+      "Draft the VGM chaser emails to shippers",
+      "What must be done before 13:00 ET?"
+    ],
+    "sample_invocation": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?",
+    "scheduled_invocation": "Run Booking Exception Management in scheduled mode on the sample. 07:00 cut-off sweep: what changed since the last run, what needs action first, and which decisions need me today."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/booking-exception-management/quick-start.md",
+    "what_it_does": "Turns your open-bookings export and carrier notices into one cut-off queue: missing VGMs, SIs and documents with hours left (time zones converted), rolled bookings with next-sailing options, equipment shortages, pending DG approvals and probable duplicates. Each item gets a fix, an owner role and a customer message draft; re-booking decisions are marked Needs your OK.",
+    "when_to_use": "The 07:00 and 14:00 cut-off sweep, or after a roll or shortage notice. Not for BL checks, demurrage and detention, freight rates or tracking.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Reads every cut-off in its port's time zone, converts it, and flags any row whose rank would change if a zone were misread."
+      },
+      {
+        "title": "",
+        "text": "Ranks with one stated score: hours to cut-off × customer factor (A 0.5, B 0.75, C 1.0) × cargo factor (reefer, DG, special 0.8), with fixed bands and tie-breaks."
+      },
+      {
+        "title": "",
+        "text": "Never counts a \"sent\" VGM as received; checks the carrier's report."
+      },
+      {
+        "title": "",
+        "text": "Lets carrier notices override a stale export; flags probable duplicates."
+      },
+      {
+        "title": "",
+        "text": "Checks roll options against commitments and space, and shortages against the next release."
+      },
+      {
+        "title": "",
+        "text": "A bundled script does the maths; a written manual method gives the same result."
+      }
+    ]
+  },
+  "sample_invocation": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?",
+  "first_run": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?"
+}

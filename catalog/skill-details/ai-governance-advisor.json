@@ -1,0 +1,113 @@
+{
+  "id": "SX-IT-03",
+  "slug": "ai-governance-advisor",
+  "name": "AI Governance Advisor",
+  "collection_id": "IT",
+  "collection": "IT",
+  "order_in_collection": 3,
+  "description": "Assesses an AI use case before approval: risk tier, data sensitivity, human oversight, harms and controls, and gives an approve, conditions or stop call.",
+  "business_outcome": "IT, risk and business owners review AI use cases consistently: each one gets a risk tier, the controls it needs, the residual risk and a clear recommendation, with an intake queue that does not stall innovation.",
+  "audience": "IT, risk and AI governance teams",
+  "roles": [
+    "AI governance leads",
+    "CISOs and security architects",
+    "risk and compliance managers",
+    "IT leaders"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "IT",
+    "Risk",
+    "Compliance"
+  ],
+  "keywords": [
+    "AI governance",
+    "responsible AI",
+    "risk assessment",
+    "AI use case",
+    "controls",
+    "data protection",
+    "human oversight",
+    "approval"
+  ],
+  "example_invocations": [
+    "Assess this AI use case for approval",
+    "What controls does an agent that drafts customer emails need?",
+    "Is this AI idea safe to approve and under what conditions?"
+  ],
+  "min_information": [
+    "Use case description: purpose, users, data used, actions the AI can take (typed)"
+  ],
+  "optional_enrichment": [
+    "Data classification",
+    "architecture notes",
+    "vendor documentation",
+    "internal AI policy"
+  ],
+  "expected_outputs": [
+    "Risk tier with reasons",
+    "data and action-authority assessment",
+    "harm scenarios",
+    "required controls",
+    "residual risk",
+    "recommendation",
+    "queue view"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Thursday 10:00 intake queue review",
+    "data_source": "AI use-case intake list (SharePoint list or Excel) in a named site",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Regulatory requirements vary by jurisdiction",
+    "must not claim compliance"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 78,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

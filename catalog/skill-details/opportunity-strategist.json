@@ -1,0 +1,190 @@
+{
+  "id": "SX-SALES-01",
+  "slug": "opportunity-strategist",
+  "name": "Opportunity Strategist",
+  "collection_id": "SALES",
+  "collection": "Sales",
+  "order_in_collection": 1,
+  "description": "Diagnoses one deal: health, stall causes, buying-group gaps, competitive position and the next three moves to win or to walk away.",
+  "business_outcome": "Sellers and managers get an evidence-based view of a single opportunity: whether it is really progressing, what is blocking it, who is missing from the conversation and what to do next. Deals that should be rescued get a plan; deals that should be dropped get a clear reason.",
+  "audience": "Sellers and sales managers",
+  "roles": [
+    "Account executives",
+    "sales managers",
+    "solution specialists",
+    "sales leaders"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Sales"
+  ],
+  "keywords": [
+    "deal strategy",
+    "opportunity review",
+    "stalled deal",
+    "buying committee",
+    "competitive",
+    "close plan",
+    "deal health",
+    "next steps"
+  ],
+  "example_invocations": [
+    "Review this opportunity and tell me why it has stalled",
+    "Map the buying group for the Fabrikam deal and show the gaps",
+    "Is the Proseware deal still real and what should I do this week?"
+  ],
+  "min_information": [
+    "Deal description: stage, value, close date, people involved, recent events"
+  ],
+  "optional_enrichment": [
+    "CRM export",
+    "email and meeting history",
+    "competitor information"
+  ],
+  "expected_outputs": [
+    "Deal verdict",
+    "dated timeline",
+    "ranked stall hypotheses with counter-evidence",
+    "stakeholder map with gaps",
+    "competitive position",
+    "next three moves",
+    "stop conditions"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Monday 08:00 review of named top deals",
+    "data_source": "Pipeline export in OneDrive or an enabled CRM connector, plus related mail and meeting recaps",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python timeline tool (standard library) for dated entries, silences, close-date moves, stall flags and coverage scores; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the emails, notes and CRM record it is given or can reach; silence alone never confirms a cause",
+    "Verdicts and causes are evidence-graded judgements, shown with counter-evidence",
+    "Proposes CRM updates; never writes to CRM records",
+    "Not for pricing or discount approval, or pipeline-wide forecasting",
+    "Scheduled runs need a pipeline export and mail Copilot can reach unattended"
+  ],
+  "wave": "RC",
+  "priority_score": 90,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (sample review, scheduled source unreachable, should-not-trigger); 0.9.1 fixes file claims after the rescue pack and champion scoring from a spoken description; re-test in progress"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/opportunity-strategist.zip",
+    "file": "opportunity-strategist.zip",
+    "bytes": 54019,
+    "sha256": "dc609241224809b300fbe4e5d84b12101a1a404a6dcaa1e2d07029907c0b3d93",
+    "files": [
+      "SKILL.md",
+      "assets/sample-deal-record.csv",
+      "assets/sample-deal-thread.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/deal_timeline.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-deal-record.csv",
+        "url": "samples/opportunity-strategist/sample-deal-record.csv",
+        "bytes": 1061
+      },
+      {
+        "name": "sample-deal-thread.txt",
+        "url": "samples/opportunity-strategist/sample-deal-thread.txt",
+        "bytes": 11294
+      }
+    ],
+    "zip": {
+      "url": "samples/opportunity-strategist-samples.zip",
+      "file": "opportunity-strategist-samples.zip",
+      "bytes": 4419,
+      "sha256": "23635cb34c96e216cc80f840dfbd04c9090cefaa55df511d82d7678563aba415"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/opportunity-strategist/expected-output.md",
+    "scheduled": "assets/previews/opportunity-strategist/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/opportunity-strategist/engagement-timeline.png"
+    ],
+    "bottom_line": "Proseware is still talking — on Fri 8 Jan Tomas said his finance team scored our demo highest — but the deal is stuck behind our security pack, 38 days overdue, and a CFO silent for 42 days. Send Ravi the pack today, then reach Helen through Tomas before the committee pack closes on Fri 15 Jan.",
+    "next_best_actions": [
+      "Build the deal rescue pack: review slides + Helen email + action plan",
+      "Draft the note to Ravi with the security pack",
+      "What if Helen stays silent past Fri 15 Jan?"
+    ],
+    "sample_invocation": "Is the Proseware deal still real and what should I do this week? Use the sample.",
+    "scheduled_invocation": "Run Opportunity Strategist in scheduled mode on the sample: Monday deal review for Proseware. Tell me what changed since last week and what needs me this week."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/opportunity-strategist/quick-start.md",
+    "what_it_does": "reviews one deal from its emails, meeting notes and CRM record: is it really moving, what is blocking it, who is missing, how you stand on the customer's own criteria, and the three things to do this week. Deals worth saving get a plan; deals to drop get a clear reason for you and your manager to decide.",
+    "when_to_use": "before a forecast call or deal review, when a deal goes quiet or a competitor shows up, or on Monday to plan the week.",
+    "advantages": [
+      {
+        "title": "Same verdict for the same evidence",
+        "text": "fixed causes, evidence states and verdict rules."
+      },
+      {
+        "title": "Symptoms are not causes",
+        "text": "silence is never read as a blocker on its own; undated or second-hand remarks are never treated as fact."
+      },
+      {
+        "title": "Our gaps count too",
+        "text": "our overdue promises are found and counted in days."
+      },
+      {
+        "title": "Exact numbers",
+        "text": "an optional script computes silence, gaps, pushes and coverage."
+      },
+      {
+        "title": "Ends in action",
+        "text": "dated moves, stop conditions and one-click deliverables. Drafts only."
+      }
+    ]
+  },
+  "sample_invocation": "Is the Proseware deal still real and what should I do this week? Use the sample.",
+  "first_run": "Is the Proseware deal still real and what should I do this week? Use the sample."
+}

@@ -1,0 +1,9 @@
+data_label,ref_id,origin,destination,equipment,carrier,rate_type,rate_usd,miles,quoted_on,hazmat_ok,notes
+SYNTHETIC,LR-01,"Houston, TX","Memphis, TN",Dry van,Fabrikam Freight Lines,flat,1450.00,561,2027-01-08,yes,Hazmat-qualified carrier; spot quote
+SYNTHETIC,LR-02,"Dallas, TX","Denver, CO",Dry van,Tailspin Transport,per_mile,1.95,794,2027-01-07,no,
+SYNTHETIC,LR-03,"Dallas, TX","Denver, CO",Reefer,Northwind Cold Haul,per_mile,2.35,794,2026-12-21,no,Older carrier quote
+SYNTHETIC,LR-04,"Long Beach, CA","Phoenix, AZ",Dry van,Fabrikam Freight Lines,flat,1150.00,373,2027-01-05,no,Legal weight only
+SYNTHETIC,LR-05,"Atlanta, GA","Columbus, OH",Dry van,Tailspin Transport,per_mile,2.40,573,2027-01-11,no,
+SYNTHETIC,LR-06,"Atlanta, GA","Columbus, GA",Dry van,Northwind Haulage,flat,755.00,108,2027-01-06,no,Different Columbus
+SYNTHETIC,LR-07,"Charlotte, NC","Savannah, GA",Dry van,Tailspin Transport,flat,725.00,255,2027-01-04,no,Reverse direction
+SYNTHETIC,LR-08,"Savannah, GA","Atlanta, GA",Dry van,Northwind Haulage,flat,590.00,248,2027-01-09,no,

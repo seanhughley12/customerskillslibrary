@@ -1,0 +1,216 @@
+{
+  "id": "SX-OCEAN-04",
+  "slug": "demurrage-and-detention-analysis",
+  "name": "Demurrage & Detention Analysis",
+  "collection_id": "OCEAN",
+  "collection": "Ocean Shipping & Maritime",
+  "order_in_collection": 4,
+  "description": "Calculates free time and demurrage and detention exposure per container, flags containers about to incur charges and finds the causes and disputes.",
+  "business_outcome": "Logistics and finance teams stop paying avoidable demurrage and detention: free time tracked per container, charges forecast before they start, invoices checked against tariff and the recurring causes addressed.",
+  "audience": "Importers, exporters, forwarders and carrier finance teams",
+  "roles": [
+    "Logistics coordinators",
+    "import/export managers",
+    "freight audit analysts",
+    "customer service agents"
+  ],
+  "industries": [
+    "Ocean shipping",
+    "Freight forwarding",
+    "Importers and exporters"
+  ],
+  "functions": [
+    "Logistics",
+    "Finance",
+    "Operations"
+  ],
+  "keywords": [
+    "demurrage",
+    "detention",
+    "free time",
+    "per diem",
+    "D&D",
+    "container charges",
+    "invoice dispute"
+  ],
+  "example_invocations": [
+    "Which containers will start incurring demurrage this week?",
+    "Check these D&D invoices against our free-time terms",
+    "How much are we paying in demurrage and why?"
+  ],
+  "min_information": [
+    "Container milestones (discharge, gate-out, return dates) and free-time terms (uploaded), or the sample"
+  ],
+  "optional_enrichment": [
+    "Carrier tariff",
+    "D&D invoices",
+    "customs hold records"
+  ],
+  "expected_outputs": [
+    "Free-time clock per container",
+    "charges accrued and forecast",
+    "containers at risk in the next days",
+    "invoice check",
+    "cause analysis",
+    "dispute drafts"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Daily: weekday 07:00 containers nearing free-time expiry",
+    "data_source": "Container status export in a named OneDrive or SharePoint folder",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for last free day, chargeable days, tier splits and charges per clock, and invoice checks; full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Results are only as good as the event dates; gaps are flagged, not estimated",
+    "Tariff and contract terms vary; defaults are labelled Assumption",
+    "Hold-period charges and contract interpretation are for people to decide",
+    "Export clocks are calculated by hand with the same rules; PDF tariffs need converting to a table first",
+    "Does not file claims or customs entries, negotiate, book trucks or pay invoices",
+    "Scheduled runs need a folder Copilot can reach unattended"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 86,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample analysis, follow-up pack, typed events, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/demurrage-and-detention-analysis.zip",
+    "file": "demurrage-and-detention-analysis.zip",
+    "bytes": 46999,
+    "sha256": "5335db5faeebfd59aa76c141cb614c1123ae9cefefb2229f3634cab610fd05fe",
+    "files": [
+      "SKILL.md",
+      "assets/sample-carrier-invoices.csv",
+      "assets/sample-container-events.csv",
+      "assets/sample-holds.csv",
+      "assets/sample-ops-notes.txt",
+      "assets/sample-tariff.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/dd_calc.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-carrier-invoices.csv",
+        "url": "samples/demurrage-and-detention-analysis/sample-carrier-invoices.csv",
+        "bytes": 1512
+      },
+      {
+        "name": "sample-container-events.csv",
+        "url": "samples/demurrage-and-detention-analysis/sample-container-events.csv",
+        "bytes": 6044
+      },
+      {
+        "name": "sample-holds.csv",
+        "url": "samples/demurrage-and-detention-analysis/sample-holds.csv",
+        "bytes": 299
+      },
+      {
+        "name": "sample-ops-notes.txt",
+        "url": "samples/demurrage-and-detention-analysis/sample-ops-notes.txt",
+        "bytes": 715
+      },
+      {
+        "name": "sample-tariff.csv",
+        "url": "samples/demurrage-and-detention-analysis/sample-tariff.csv",
+        "bytes": 1551
+      }
+    ],
+    "zip": {
+      "url": "samples/demurrage-and-detention-analysis-samples.zip",
+      "file": "demurrage-and-detention-analysis-samples.zip",
+      "bytes": 3310,
+      "sha256": "ef67bf12b082817ba70b9f30f823d0c13b6494b86ade0750c1c6bb4fecd5dfad"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/demurrage-and-detention-analysis/expected-output.md",
+    "scheduled": "assets/previews/demurrage-and-detention-analysis/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/demurrage-and-detention-analysis/dd-cause-chart.png"
+    ],
+    "bottom_line": "Exposure is $11,580 today and running clocks grow from $5,750 to $11,120 by Fri 15 Jan if nothing moves; return LTWU5710050 and pick up LTWU3258357 and LTWU9885375 first ($2,180 avoided over 3 days), then move the three containers whose free time ends by Wed 13 Jan. Dispute $860 on LL-DD-27-0102 and LL-DD-27-0103 by Fri 5 Feb 2027, while $980 of hold-window charges ($320 billed, $660 on the open hold) and $910 that cannot be verified go to a reviewer.",
+    "next_best_actions": [
+      "Build the D&D pack: audit workbook + dispute email + monthly cost summary slide",
+      "Post today's pick-up priorities to the drayage Teams channel",
+      "Re-run priorities if the LTWU4550321 customs hold releases tomorrow"
+    ],
+    "sample_invocation": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first.",
+    "scheduled_invocation": "Run Demurrage & Detention Analysis in scheduled mode on the sample. At-risk container list: free time ending within 48 hours, what is accruing, what changed since the last run, and what to move today."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/demurrage-and-detention-analysis/quick-start.md",
+    "what_it_does": "Calculates container demurrage and detention exactly from your event dates and the carrier's tiered tariff. It forecasts each open container's cost if moved today, tomorrow or in 3 days, ranks pick-ups and returns by cost avoided, audits invoices line by line, flags hold-period charges for review, and drafts the dispute.",
+    "when_to_use": "Daily pick-up and return planning, checking a D&D invoice before payment, month-end accruals. Not for legal claims, customs filings or contract negotiation with carriers.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same day-count rules every time: last free day, chargeable days, tier split and rate × days, with the formula shown."
+      },
+      {
+        "title": "",
+        "text": "A bundled script does the maths exactly; a manual method covers no-Python runs."
+      },
+      {
+        "title": "",
+        "text": "Ranks moves by cost avoided with a stated sort key; sets containers on an open hold apart as Blocked."
+      },
+      {
+        "title": "",
+        "text": "Audits each invoice line in a fixed order (over-billed days, arithmetic, wrong rate, wrong tier) and ties billed to tariff."
+      },
+      {
+        "title": "",
+        "text": "Never guesses a missing gate-out; tests notes against the data; flags hold charges for review instead of asserting them."
+      },
+      {
+        "title": "",
+        "text": "Runs as a weekday 07:00 at-risk check."
+      }
+    ]
+  },
+  "sample_invocation": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first.",
+  "first_run": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first."
+}

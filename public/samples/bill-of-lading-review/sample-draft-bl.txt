@@ -1,0 +1,32 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Draft bill of lading returned by the carrier for approval (text extracted from the scanned draft; [ILLEGIBLE] marks text that could not be read)
+As of: Thu 7 Jan 2027 08:00 Pacific
+Draft approval due: Fri 8 Jan 2027 12:00 Pacific (carrier documentation cut-off)
+Carrier: WIDE WORLD IMPORTERS LINE
+BL number: WWIL27OAK00458
+Booking number: WWB2701458
+Shipper: COHO WINERY, 1480 VINEYARD LANE, SONOMA, CA 95476, USA
+Consignee: TO ORDER OF WOODGROVE BANK, ROTTERDAM
+Notify party: NORTHWIND TRADERS INC., 800 MARKET STREET, SEATTLE, WA 98101, USA
+Vessel: HARBOR STAR
+Voyage: 701E
+Port of loading: OAKLAND, USA (USOAK)
+Port of discharge: ROTTERDAM, NETHERLANDS (NLRTM)
+Freight terms: FREIGHT PREPAID
+Description of goods: 3,000 CASES CALIFORNIA RED WINE, 12 X 750 ML BOTTLES PER CASE, LC NO. WGB-DC-26-0457
+Clauses: SHIPPER'S LOAD, STOW AND COUNT; SAID TO CONTAIN
+HS code: 2204.21
+Marks and numbers: COHO WINERY / ROTTERDAM / C/NO. 1-3000 / MADE IN USA
+Total packages: 40 PALLETS STC 3,000 CASES
+Total gross weight: 49,837.0 KGS
+Total measurement: 72.360 M3
+Number of original BLs: [ILLEGIBLE]
+Shipped on board date: TO BE ADDED AT LOADING
+Place and date of issue: OAKLAND, TO BE ADDED AT ISSUE
+Dangerous goods: NO
+
+Container no. | Seal no. | Type | Packages | Gross weight (kg) | Measurement (m3)
+WWLU 869577 6 | WWL9753506 | 20GP | 10 PALLETS STC 760 CASES | 12,514.0 | 17.880
+WWLU 525785 8 | WWL5094551 | 20GP | 10 PALLETS STC 740 CASES | 12,250.0 | 18.000
+WWLU 457595 2 | WWL6106065 | 20GP | 10 PALLETS STC 750 CASES | 12,338.0 | 18.360
+WWLU 413718 5 | WWL2125766 | 20GP | 10 PALLETS STC 750 CASES | 12,285.0 | 18.120

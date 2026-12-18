@@ -1,0 +1,16 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-after-call-notes.txt · Seller's notes after the meeting (internal) · Customer Meeting Accelerator sample
+Meeting: Contoso × Litware — discovery follow-up · Tue 12 Jan 2027, 14:00–14:30
+Notes written: Tue 12 Jan 2027, 14:40 by Maya (Account Executive, Litware)
+Attended: Daniel, Priya, Elena (Contoso); Maya, Ravi (Litware). Tomas did not join — Priya says he is at a supplier site today.
+
+- Opened on the security pack: said it is with our legal team. Daniel asked for a date. I said I'll confirm a date by Thursday.
+- Priya: a planner hour costs them about $42 fully loaded.
+- Daniel: "If the numbers show payback inside 12 months, I'm comfortable starting with North."
+- Daniel: "Yes — let's do the workshop. Priya, find two slots before the end of the month." Priya will propose two slots by Friday.
+- Daniel: "Our CFO will want to see the payback numbers, even though it's under my limit." I'll send the payback figures by Friday.
+- Elena: "Could you do $70,000 a year for both sites if we sign for three years?" I said I'd take it back. Nothing agreed.
+- Elena: procurement needs our standard terms and a completed supplier questionnaire before any order. She'll send the questionnaire tomorrow.
+- Trey Research: Priya said "Trey's quote was lower, but their mapping needs our IT to maintain it."
+- Ravi: I'll send Tomas a one-page integration overview tomorrow.
+- API access: still not confirmed (Tomas absent).

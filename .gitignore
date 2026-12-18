@@ -1,0 +1,7 @@
+node_modules
+dist
+dist-portable
+.cache
+qa/scratch
+*.log
+dist-single/

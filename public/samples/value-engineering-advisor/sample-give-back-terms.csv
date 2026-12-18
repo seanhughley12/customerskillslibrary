@@ -1,0 +1,4 @@
+data_label,customer,give_back_pct,applies_when,basis,status,clause
+SYNTHETIC,Fabrikam Motors,30,customer approval required,from first saved part,Agreed,"VE and productivity agreement 2026-2028, clause 7.2"
+SYNTHETIC,Proseware Mobility,50,customer approval required,"from first saved part, for program life",Agreed,"Supply agreement, VE savings clause 11.4"
+SYNTHETIC,Litware Automotive,,customer approval required,Not stated,Unresolved,VE terms under negotiation since October 2026

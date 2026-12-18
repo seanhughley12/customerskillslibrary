@@ -1,0 +1,11 @@
+{
+  "_note": "Site-level settings. repository_url stays null until the library owner approves a public repository. site_url is the live address: share links and the Download-all README point to it (override with VITE_SITE_URL / SX_SITE_URL).",
+  "name": "The Skills Exchange",
+  "tagline": "Less prompting. More doing.",
+  "supporting": "Ready-to-use AI workflows for your business, your industry and your everyday work.",
+  "preview_notice": "Preview release — not yet approved for external distribution.",
+  "affiliation": "Independent library of workflows for Microsoft 365 Copilot. Not an official Microsoft product.",
+  "repository_url": null,
+  "site_url": "https://seanhughley12.github.io/customerskillslibrary/",
+  "license_note": "MIT License."
+}

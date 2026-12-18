@@ -1,0 +1,51 @@
+data_label,part_number,part_description,program_code,qty_per_vehicle,plant
+SYNTHETIC,SC-1448,Locking pin,PRW-C10,2,Plant South
+SYNTHETIC,SC-1559,Grommet,PRW-C10,2,Plant South
+SYNTHETIC,SC-5120,Cover trim,PRW-C10,1,Plant South
+SYNTHETIC,SC-2210,Mounting bracket,FAB-A21,1,Plant North
+SYNTHETIC,SC-1300,Guide sleeve,PRW-C10,4,Plant South
+SYNTHETIC,SC-2650,Support bracket,LIT-D05,1,Plant South
+SYNTHETIC,SC-1596,Wiring clip,FAB-B34,2,Plant North
+SYNTHETIC,SC-3105,Anchor plate,FAB-A21,1,Plant North
+SYNTHETIC,SC-0090,Part identification label,LIT-D05,1,Plant South
+SYNTHETIC,SC-1707,End cap,PRW-C10,4,Plant South
+SYNTHETIC,SC-1180,Harness retainer clip,FAB-A21,4,Plant North
+SYNTHETIC,SC-1633,Shim plate,FAB-A21,2,Plant North
+SYNTHETIC,SC-1633,Shim plate,PRW-C10,4,Plant South
+SYNTHETIC,SC-1522,Damper pad,PRW-C10,4,Plant South
+SYNTHETIC,SC-1485,Seal ring,FAB-B34,1,Plant North
+SYNTHETIC,SC-1596,Wiring clip,FAB-A21,2,Plant North
+SYNTHETIC,SC-1522,Damper pad,FAB-A21,2,Plant North
+SYNTHETIC,SC-1180,Harness retainer clip,FAB-B34,4,Plant North
+SYNTHETIC,SC-1670,Pivot pin,PRW-C10,2,Plant South
+SYNTHETIC,SC-1180,Harness retainer clip,PRW-C10,3,Plant South
+SYNTHETIC,SC-1300,Guide sleeve,FAB-B34,1,Plant North
+SYNTHETIC,PKG-301,Dunnage set (per part shipped),LIT-D05,1,Plant South
+SYNTHETIC,SC-6230,Sensor bracket,PRW-C10,1,Plant South
+SYNTHETIC,SC-1707,End cap,LIT-D05,4,Plant South
+SYNTHETIC,SC-9310,Spring retainer,FAB-B34,1,Plant North
+SYNTHETIC,SC-0090,Part identification label,FAB-A21,1,Plant North
+SYNTHETIC,SC-1559,Grommet,LIT-D05,1,Plant South
+SYNTHETIC,SC-1411,Rivet set,FAB-B34,2,Plant North
+SYNTHETIC,SC-1485,Seal ring,PRW-C10,1,Plant South
+SYNTHETIC,SC-3105,Anchor plate,FAB-B34,2,Plant North
+SYNTHETIC,SC-4410,Safety module housing,FAB-A21,1,Plant North
+SYNTHETIC,SC-1300,Guide sleeve,FAB-A21,1,Plant North
+SYNTHETIC,SC-0090,Part identification label,FAB-B34,1,Plant North
+SYNTHETIC,SC-1707,End cap,FAB-A21,4,Plant North
+SYNTHETIC,SC-1411,Rivet set,FAB-A21,4,Plant North
+SYNTHETIC,PKG-301,Dunnage set (per part shipped),PRW-C10,1,Plant South
+SYNTHETIC,SC-5120,Cover trim,FAB-B34,1,Plant North
+SYNTHETIC,SC-1374,Spacer bushing,PRW-C10,2,Plant South
+SYNTHETIC,SC-8120,Reinforcement stamping,PRW-C10,1,Plant South
+SYNTHETIC,SC-1670,Pivot pin,FAB-A21,4,Plant North
+SYNTHETIC,SC-0090,Part identification label,PRW-C10,1,Plant South
+SYNTHETIC,SC-2650,Support bracket,PRW-C10,1,Plant South
+SYNTHETIC,SC-8120,Reinforcement stamping,FAB-A21,1,Plant North
+SYNTHETIC,SC-1596,Wiring clip,LIT-D05,4,Plant South
+SYNTHETIC,PKG-301,Dunnage set (per part shipped),FAB-B34,1,Plant North
+SYNTHETIC,PKG-301,Dunnage set (per part shipped),FAB-A21,1,Plant North
+SYNTHETIC,SC-1337,Cable tie mount,FAB-A21,2,Plant North
+SYNTHETIC,SC-4410,Safety module housing,FAB-B34,1,Plant North
+SYNTHETIC,SC-7040,Fastener set,LIT-D05,1,Plant South
+SYNTHETIC,SC-9310,Spring retainer,FAB-A21,1,Plant North

@@ -1,0 +1,10 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Fourth Coffee — import logistics notes (drayage and customs desk)
+As of: Tue 12 Jan 2027 07:00 Pacific
+Carrier: Litware Line · Port: Seattle (USSEA)
+
+1. Fabrikam Haulage dispatcher, 4 Jan: "All our HARMONY 650N returns were made inside free time."
+2. Proseware Drayage, 22 Dec: customs released LTWU9472659 on 21 Dec; we pulled it on the first slot, 22 Dec.
+3. Fabrikam Haulage, 5 Jan: our driver thinks LTWU0336292 went out of the terminal "around the 23rd". No gate ticket found yet.
+4. Customs broker, 11 Jan: LTWU4550321 is still on hold for document review. No release date given.
+5. Warehouse: receiving capacity is 6 containers a day this week.

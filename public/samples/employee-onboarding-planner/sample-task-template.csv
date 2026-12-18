@@ -1,0 +1,33 @@
+data_label,as_of,task_id,phase,owner_group,task,site,role,lead_time_days,due_day,day_one_gate,slot
+SYNTHETIC,2027-01-04 08:00,T01,Pre-start,HR,Pre-employment paperwork complete,All,All,7,,Y,
+SYNTHETIC,2027-01-04 08:00,T02,Pre-start,HR,Background check complete,All,All,10,,Y,
+SYNTHETIC,2027-01-04 08:00,T03,Pre-start,IT access,Identity account and email created,All,All,5,,Y,
+SYNTHETIC,2027-01-04 08:00,T04,Pre-start,IT access,"Plant systems access (maintenance, quality, warehouse)",Riverside Plant,All,10,,Y,
+SYNTHETIC,2027-01-04 08:00,T04,Pre-start,IT access,Office systems access,Northgate Office,All,5,,Y,
+SYNTHETIC,2027-01-04 08:00,T04,Pre-start,IT access,Remote access and service desk systems,Remote,All,7,,Y,
+SYNTHETIC,2027-01-04 08:00,T05,Pre-start,IT access,Role licences assigned (licence catalog),All,All,5,,Y,
+SYNTHETIC,2027-01-04 08:00,T06,Pre-start,Equipment,"Laptop ordered, imaged and ready",Riverside Plant,All,7,,Y,
+SYNTHETIC,2027-01-04 08:00,T06,Pre-start,Equipment,"Laptop ordered, imaged and ready",Northgate Office,All,7,,Y,
+SYNTHETIC,2027-01-04 08:00,T06,Pre-start,Equipment,"Laptop ordered, imaged and shipped to home",Remote,All,12,,Y,
+SYNTHETIC,2027-01-04 08:00,T07,Pre-start,Equipment,Safety kit (PPE) issued,Riverside Plant,All,5,,Y,
+SYNTHETIC,2027-01-04 08:00,T08,Pre-start,Facilities,Site badge and safety induction slot,Riverside Plant,All,10,,Y,
+SYNTHETIC,2027-01-04 08:00,T08,Pre-start,Facilities,Building badge,Northgate Office,All,3,,Y,
+SYNTHETIC,2027-01-04 08:00,T09,Pre-start,Facilities,Workstation assigned,Riverside Plant,All,3,,N,
+SYNTHETIC,2027-01-04 08:00,T09,Pre-start,Facilities,Desk assigned,Northgate Office,All,3,,N,
+SYNTHETIC,2027-01-04 08:00,T10,Pre-start,Manager,Buddy named,All,All,5,,N,
+SYNTHETIC,2027-01-04 08:00,T11,Pre-start,Manager,Day-1 agenda and welcome message sent,All,All,3,,N,
+SYNTHETIC,2027-01-04 08:00,T12,Pre-start,Buddy,Week-1 buddy intro booked,All,All,2,,N,
+SYNTHETIC,2027-01-04 08:00,T13,Pre-start,Compliance training,Mandatory training enrolled,All,All,2,,N,
+SYNTHETIC,2027-01-04 08:00,W01,Week 1,HR,Welcome and orientation,All,All,,1,N,AM
+SYNTHETIC,2027-01-04 08:00,W02,Week 1,IT access,Equipment handover and first sign-in,All,All,,1,N,AM
+SYNTHETIC,2027-01-04 08:00,W03,Week 1,Manager,"Welcome 1:1: role, first-week plan, 30/60/90 starter",All,All,,1,N,PM
+SYNTHETIC,2027-01-04 08:00,W04,Week 1,Compliance training,Site safety induction,Riverside Plant,All,,1,N,PM
+SYNTHETIC,2027-01-04 08:00,W05,Week 1,Buddy,Buddy intro (video call for remote hires),All,All,,2,N,AM
+SYNTHETIC,2027-01-04 08:00,W06,Week 1,Manager,Team introductions,All,All,,2,N,PM
+SYNTHETIC,2027-01-04 08:00,W07,Week 1,Manager,Role training: core systems and processes,All,All,,3,N,All day
+SYNTHETIC,2027-01-04 08:00,W08,Week 1,Compliance training,"Mandatory e-learning: code of conduct, information security",All,All,,4,N,AM
+SYNTHETIC,2027-01-04 08:00,W09,Week 1,Manager,End-of-week check-in: questions and access gaps,All,All,,5,N,PM
+SYNTHETIC,2027-01-04 08:00,G30,Day 30,Manager,30-day check-in: learning goals,All,All,,30,N,
+SYNTHETIC,2027-01-04 08:00,C30,Day 30,Compliance training,Mandatory training complete,All,All,,30,N,
+SYNTHETIC,2027-01-04 08:00,G60,Day 60,Manager,60-day check-in: contribution goals,All,All,,60,N,
+SYNTHETIC,2027-01-04 08:00,G90,Day 90,Manager,90-day goals review (not a performance rating),All,All,,90,N,

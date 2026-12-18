@@ -1,0 +1,209 @@
+{
+  "id": "SX-PROC-03",
+  "slug": "quote-comparison",
+  "name": "Quote Comparison",
+  "collection_id": "PROC",
+  "collection": "Procurement",
+  "order_in_collection": 3,
+  "description": "Levels supplier quotes line by line: normalizes units, scope and terms, finds gaps and exceptions, and shows the true like-for-like total.",
+  "business_outcome": "Buyers compare quotes on a like-for-like basis in minutes: missing items, hidden charges, different units and terms all surfaced, with clarification questions ready for suppliers, so awards are based on true cost.",
+  "audience": "Buyers and project procurement",
+  "roles": [
+    "Buyers",
+    "category managers",
+    "project engineers",
+    "estimators"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Procurement"
+  ],
+  "keywords": [
+    "quote comparison",
+    "bid leveling",
+    "RFQ",
+    "tender evaluation",
+    "normalization",
+    "landed cost",
+    "clarifications"
+  ],
+  "example_invocations": [
+    "Level these three quotes for the conveyor upgrade",
+    "Which supplier is really cheapest once freight and terms are included?",
+    "Compare these quotes and tell me what's missing."
+  ],
+  "min_information": [
+    "Two or more quotes (pasted text or uploaded files)"
+  ],
+  "optional_enrichment": [
+    "RFQ scope or bill of materials",
+    "Incoterms and freight assumptions",
+    "payment-term cost of capital"
+  ],
+  "expected_outputs": [
+    "Normalized line-by-line comparison",
+    "scope gaps and exceptions",
+    "like-for-like total and landed cost",
+    "clarification questions per supplier",
+    "recommendation inputs"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run when quotes arrive",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for currency and unit normalization, total cost of ownership, cost of money, break-even values and the weighted scorecard (chart optional); full manual method otherwise",
+    "scheduling": null
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Quote PDFs with complex tables may extract poorly; unread lines are listed, never guessed",
+    "Compares what the quotes state; does not judge technical equivalence",
+    "FX rates, horizon, cost of money and weights are inputs; defaults are labelled",
+    "TCO covers only the cost lines the quotes and your parameters give",
+    "Does not review contracts, screen suppliers or sanctions, negotiate or place orders",
+    "Rankings stay provisional when no quote prices a missing item"
+  ],
+  "wave": "Wave 3",
+  "priority_score": 88,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 2 of 4 cases (follow-up award pack, should-not-trigger); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample comparison, typed figures with no FX rate)"
+  },
+  "input_types": [
+    "documents"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/quote-comparison.zip",
+    "file": "quote-comparison.zip",
+    "bytes": 53248,
+    "sha256": "86b1bf513a1940b78ee87ed4e9dad9a77b10029e979f27fb180b9b79683f917d",
+    "files": [
+      "SKILL.md",
+      "assets/sample-quote-contoso.txt",
+      "assets/sample-quote-fabrikam.txt",
+      "assets/sample-quote-lines.csv",
+      "assets/sample-quote-proseware.txt",
+      "assets/sample-rfq.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/quote_compare.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-quote-contoso.txt",
+        "url": "samples/quote-comparison/sample-quote-contoso.txt",
+        "bytes": 1077
+      },
+      {
+        "name": "sample-quote-fabrikam.txt",
+        "url": "samples/quote-comparison/sample-quote-fabrikam.txt",
+        "bytes": 1474
+      },
+      {
+        "name": "sample-quote-lines.csv",
+        "url": "samples/quote-comparison/sample-quote-lines.csv",
+        "bytes": 6438
+      },
+      {
+        "name": "sample-quote-proseware.txt",
+        "url": "samples/quote-comparison/sample-quote-proseware.txt",
+        "bytes": 1485
+      },
+      {
+        "name": "sample-rfq.txt",
+        "url": "samples/quote-comparison/sample-rfq.txt",
+        "bytes": 1882
+      }
+    ],
+    "zip": {
+      "url": "samples/quote-comparison-samples.zip",
+      "file": "quote-comparison-samples.zip",
+      "bytes": 5756,
+      "sha256": "633ea2319dfc94a7fc89b09705e2e85f6bb33af233a33d06a65571d7b7ed60f2"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/quote-comparison/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/quote-comparison/tco-chart.png"
+    ],
+    "bottom_line": "🟠 Recommend Contoso with conditions at USD 361.6K–368.6K over 5 years — Proseware's cheapest headline (USD 262.5K) loses once its excluded installation, ex-works freight, second-year warranty and higher running costs are added. Before award, Contoso must extend its quote (it expires Wed 10 Feb, two days before the decision) and confirm the UL 508A panel; Fabrikam is the fallback if it can meet the need date — Needs your OK.",
+    "next_best_actions": [
+      "Draft the clarification emails to each supplier",
+      "Build the award pack: comparison workbook + approval memo + supplier notification drafts",
+      "Re-run the scorecard with risk weighted at 30 points"
+    ],
+    "sample_invocation": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier.",
+    "scheduled_invocation": null
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/quote-comparison/quick-start.md",
+    "what_it_does": "Levels supplier quotes like-for-like and recommends an award. You get: - a coverage matrix (what each quote includes, excludes or leaves unclear); - currency, unit, freight, installation, warranty and payment-term adjustments with the formulas shown; - total cost of ownership over your horizon; - risk flags, a weighted scorecard and clarification questions for each supplier; - a recommendation marked **Needs your OK**.",
+    "when_to_use": "When two or more quotes for the same need have arrived and differ in currency, units, Incoterms, scope, warranty or payment terms — and again when suppliers answer your questions. Not for legal contract review, sanctions or supplier due diligence, or negotiating.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Applies the same extraction checklist and cue sweep (\"excluded\", \"by others\", \"EXW\", \"subject to\", \"OEM only\") to every quote, every time."
+      },
+      {
+        "title": "",
+        "text": "Never shows a silent or partial item as included."
+      },
+      {
+        "title": "",
+        "text": "Converts currencies and units, and prices payment terms as cost of money, with the arithmetic shown. A bundled script does the calculation, and a manual method gives the same results without Python."
+      },
+      {
+        "title": "",
+        "text": "Holds missing prices open with a range and break-even, instead of guessing."
+      },
+      {
+        "title": "",
+        "text": "Sets the recommendation status by fixed rules and tests it against the weights and the exchange rate."
+      },
+      {
+        "title": "",
+        "text": "Keeps each supplier's information out of every other supplier's drafts; never negotiates or sends."
+      }
+    ]
+  },
+  "sample_invocation": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier.",
+  "first_run": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier."
+}

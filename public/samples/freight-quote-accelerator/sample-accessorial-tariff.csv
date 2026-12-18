@@ -1,0 +1,9 @@
+data_label,code,description,applies,unit,carrier_cost_usd,customer_charge_usd
+SYNTHETIC,DRVA,Driver assist (load or unload),per load,flat,75.00,
+SYNTHETIC,LIFT,Liftgate,per load,flat,85.00,
+SYNTHETIC,INSD,Inside delivery,per load,flat,120.00,
+SYNTHETIC,STOP,Extra stop,per load,per stop,75.00,
+SYNTHETIC,HAZ,Hazmat handling,per load,flat,150.00,
+SYNTHETIC,DET,Detention after 2 free hours,if incurred,per hour,60.00,75.00
+SYNTHETIC,TONU,Truck ordered not used,if incurred,flat,150.00,200.00
+SYNTHETIC,LAYO,Layover,if incurred,per day,250.00,300.00

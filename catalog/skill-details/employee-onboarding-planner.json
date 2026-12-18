@@ -1,0 +1,203 @@
+{
+  "id": "SX-HR-01",
+  "slug": "employee-onboarding-planner",
+  "name": "Employee Onboarding Planner",
+  "collection_id": "HR",
+  "collection": "Human Resources",
+  "order_in_collection": 1,
+  "description": "Plans and tracks onboarding for new hires: role-based tasks with lead times, day-one readiness checks and cohort status with overdue items.",
+  "business_outcome": "HR and hiring managers know, for every new starter, whether access, equipment, training and introductions will be ready on day one and what is late. New hires become productive sooner and fewer start without tools.",
+  "audience": "HR teams and hiring managers",
+  "roles": [
+    "HR business partners",
+    "HR coordinators",
+    "hiring managers",
+    "IT service coordinators"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Human resources"
+  ],
+  "keywords": [
+    "onboarding",
+    "new hire",
+    "30-60-90",
+    "day one readiness",
+    "access provisioning",
+    "orientation",
+    "cohort"
+  ],
+  "example_invocations": [
+    "Build an onboarding plan for a new maintenance planner starting 6 January",
+    "Which new starters this month are at risk of not being ready on day one?",
+    "What still needs to happen before Maria starts on Monday?"
+  ],
+  "min_information": [
+    "Role, start date and location (typed)"
+  ],
+  "optional_enrichment": [
+    "Onboarding task template",
+    "new-hire list or tracker export",
+    "lead times for access and equipment"
+  ],
+  "expected_outputs": [
+    "Role-based plan by week with owners",
+    "lead-time back-schedule",
+    "day-one readiness check",
+    "cohort status with overdue tasks"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Weekly: Monday 08:00 cohort readiness check",
+    "data_source": "Onboarding tracker (SharePoint list or Excel file) in a named location",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python script (standard library) for back-scheduled dates, task status and escalation calls (chart optional); full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Sees only what it is given; without a tracker every status is \"Not stated\"",
+    "Default lead times are assumptions; your own template gives better dates",
+    "Calendar days unless you say working days; public holidays are not removed",
+    "Drafts only: cannot order, request access, book or send anything",
+    "Does not decide start dates, judge background checks, set pay or rate people",
+    "Scheduled runs cannot use uploaded files; keep the tracker where Copilot can reach it"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 66,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the onboarding-pack follow-up failed); after 0.9.1 fixes, round 2 passed the follow-up but not the full sample check, and round 3 passed it"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/employee-onboarding-planner.zip",
+    "file": "employee-onboarding-planner.zip",
+    "bytes": 45868,
+    "sha256": "03b665b3923033596861093cff75861af719ee1dfa37df1bf9c8324ef2cb4059",
+    "files": [
+      "SKILL.md",
+      "assets/sample-licence-catalog.csv",
+      "assets/sample-new-hires.csv",
+      "assets/sample-onboarding-tracker.csv",
+      "assets/sample-task-template.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/onboarding_backschedule.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-licence-catalog.csv",
+        "url": "samples/employee-onboarding-planner/sample-licence-catalog.csv",
+        "bytes": 628
+      },
+      {
+        "name": "sample-new-hires.csv",
+        "url": "samples/employee-onboarding-planner/sample-new-hires.csv",
+        "bytes": 1945
+      },
+      {
+        "name": "sample-onboarding-tracker.csv",
+        "url": "samples/employee-onboarding-planner/sample-onboarding-tracker.csv",
+        "bytes": 4576
+      },
+      {
+        "name": "sample-task-template.csv",
+        "url": "samples/employee-onboarding-planner/sample-task-template.csv",
+        "bytes": 3376
+      }
+    ],
+    "zip": {
+      "url": "samples/employee-onboarding-planner-samples.zip",
+      "file": "employee-onboarding-planner-samples.zip",
+      "bytes": 3394,
+      "sha256": "542b17cdae828a6b5f30d5f23b46ed195307450ffb13c202e88fd6c598356c29"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/employee-onboarding-planner/expected-output.md",
+    "scheduled": "assets/previews/employee-onboarding-planner/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/employee-onboarding-planner/back-schedule-chart.png"
+    ],
+    "bottom_line": "2 of 6 hires are not ready for day one: Elif's laptop was never ordered (latest start Wed 30 Dec, 5 days late) and Ben's background check finishes Thu 14 Jan, 3 days after Ben's Mon 11 Jan start. Order Elif's laptop today, let HR decide Ben's next step under its policy, and ask Noor to name a week-1 cover for Dev — each Needs your OK.",
+    "next_best_actions": [
+      "Draft the IT and equipment requests as one email",
+      "Show Ben's full plan from day −10 to day 90",
+      "Build the onboarding pack: tracker workbook + manager checklist doc + week-1 calendar holds"
+    ],
+    "sample_invocation": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?",
+    "scheduled_invocation": "Run Employee Onboarding Planner in scheduled mode on the sample. Monday readiness check: hires starting in the next 14 days, what changed since last week, and what must happen this week."
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/employee-onboarding-planner/quick-start.md",
+    "what_it_does": "Checks whether upcoming new hires will have what they need on day one. Every task is back-scheduled from the start date (latest start = start date − lead time); anything already too late is Red, and each hire gets a call: Not ready, At risk or On track. You also get this week's actions per team, a first-week schedule, a 30/60/90 goals starter and a welcome draft.",
+    "when_to_use": "Weekly new-starter checks, the days before a start date, or planning one hire from day −N to day 90. Not for hiring decisions, pay, background-check results or legal advice.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "The same formula, status rules and day-one gate list every time, with the arithmetic shown."
+      },
+      {
+        "title": "",
+        "text": "It checks your data first: duplicates, missing tracker rows, licences not in your catalog, managers away in week 1."
+      },
+      {
+        "title": "",
+        "text": "Owner actions, with Needs your OK on anything that changes another team's work."
+      },
+      {
+        "title": "",
+        "text": "It reports what changed since last week from your tracker's dates."
+      },
+      {
+        "title": "",
+        "text": "Built-in guardrails: no protected characteristics, no judging background checks, no performance ratings."
+      },
+      {
+        "title": "",
+        "text": "It runs as a Monday morning check."
+      }
+    ]
+  },
+  "sample_invocation": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?",
+  "first_run": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?"
+}

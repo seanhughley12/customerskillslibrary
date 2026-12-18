@@ -1,0 +1,6 @@
+data_label,as_of,Defect Code,Defect Description,Disposition,Unit Cost (USD),Cost Basis
+SYNTHETIC,2027-02-15 07:00,BO-01,Bore oversize (Op 30 bore above 32.025 mm),Scrap,164.00,Casting 118.00 + machining to Op 30 46.00
+SYNTHETIC,2027-02-15 07:00,LK-01,Leak test failure (casting porosity),Scrap,310.00,Finished housing incl. leak test
+SYNTHETIC,2027-02-15 07:00,CH-01,Chatter marks on seal face,Rework,12.00,"Re-finish seal face, 9 min at 80.00 per hour"
+SYNTHETIC,2027-02-15 07:00,BU-01,Burr on cross-hole,Rework,4.00,"Manual deburr, 3 min at 80.00 per hour"
+SYNTHETIC,2027-02-15 07:00,TH-01,M8 thread gauge reject,Rework,18.00,"Re-tap and re-gauge, 13.5 min at 80.00 per hour"

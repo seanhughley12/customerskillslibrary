@@ -1,0 +1,113 @@
+{
+  "id": "SX-EXEC-04",
+  "slug": "strategic-business-review",
+  "name": "Strategic Business Review",
+  "collection_id": "EXEC",
+  "collection": "Executive & Leadership",
+  "order_in_collection": 4,
+  "description": "Builds a monthly or quarterly business review: KPIs against plan, the drivers behind the gaps, risks and the decisions leaders must take.",
+  "business_outcome": "Leadership teams get a review pack that leads with the few gaps that matter, explains why they happened, shows the trend and names the decisions and owners needed. Review meetings spend time on decisions, not on reconciling numbers.",
+  "audience": "Executive teams and business-unit leaders",
+  "roles": [
+    "CEOs",
+    "general managers",
+    "chiefs of staff",
+    "strategy and planning leads",
+    "finance business partners"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Executive office",
+    "Strategy",
+    "Finance"
+  ],
+  "keywords": [
+    "business review",
+    "MBR",
+    "QBR",
+    "KPI scorecard",
+    "strategy execution",
+    "board pre-read",
+    "initiatives",
+    "decisions"
+  ],
+  "example_invocations": [
+    "Build our quarterly business review from this KPI file",
+    "Which strategic initiatives are off track and why?",
+    "Give me the three things the leadership team needs to decide this month."
+  ],
+  "min_information": [
+    "KPI actuals and targets for the period (typed, pasted or uploaded)"
+  ],
+  "optional_enrichment": [
+    "Initiative tracker",
+    "prior review",
+    "finance and operations packs in SharePoint"
+  ],
+  "expected_outputs": [
+    "Scorecard with status",
+    "gap drivers",
+    "initiative progress",
+    "risks",
+    "decisions with owners",
+    "pre-read narrative"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Optional",
+    "recommended": "Monthly: business day 6 after close; quarterly variant",
+    "data_source": "Named SharePoint folder holding the KPI workbook and initiative tracker",
+    "status": "Not built"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Not required",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Not started",
+  "version": null,
+  "known_limitations": [
+    "Overlap with Financial Performance Review and Operational Performance Review - separate by audience and KPI set"
+  ],
+  "wave": "Wave 4",
+  "priority_score": 74,
+  "compatibility": {
+    "status": "Proposed",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": null
+  },
+  "input_types": [
+    "description",
+    "figures"
+  ],
+  "availability": "planned",
+  "download": null,
+  "samples": null,
+  "preview": null,
+  "interactive": null,
+  "quick_start": null
+}

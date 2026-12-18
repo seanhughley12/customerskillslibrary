@@ -1,0 +1,24 @@
+{
+  "_note": "Interactive preview data transcribed from the validated expected output (fictional sample data). build-catalog checks every 'check' string appears in that output.",
+  "kind": "action-tracker",
+  "title": "Readiness tracker for Fri 18 Dec, 11:00",
+  "context": "Fabrikam × Contoso line-quality pilot (fictional) · steering meeting Tue 15 Dec 2026",
+  "tracker": [
+    { "n": 1, "priority": "P1", "item": "One-page ROI (C7)", "owner": "Sam", "by": "Fri 09:00", "status": "At risk — not started", "state": "red" },
+    { "n": 2, "priority": "P1", "item": "Start-date options checked with Ken", "owner": "Ava", "by": "Thu 17:00", "status": "Not started", "state": "none" },
+    { "n": 3, "priority": "P1", "item": "Questions: ROI decider, downtime cost, board date and \"good\", plant volumes", "owner": "Sam", "by": "Thu", "status": "Not started", "state": "none" },
+    { "n": 4, "priority": "P2", "item": "Reply to Priya accepting week of 4 Jan (C10)", "owner": "Sam", "by": "Fri", "status": "Not started", "state": "none" },
+    { "n": 5, "priority": "P2", "item": "Interim on-prem answer (C4)", "owner": "Ava", "by": "Fri 11:00", "status": "At risk", "state": "amber" },
+    { "n": 6, "priority": "P2", "item": "Data by line + stand-in (C9, C6)", "owner": "Marco with Luis", "by": "Wed 23 Dec", "status": "At risk", "state": "amber" },
+    { "n": 7, "priority": "P3", "item": "Re-time training (C5) and warm-up labelling (C3)", "owner": "Marco, Ava", "by": "After date set", "status": "Not started", "state": "none" },
+    { "n": 8, "priority": "P3", "item": "Finance session (C8); exit-terms options", "owner": "Sam", "by": "Week of 4 Jan", "status": "At risk", "state": "amber" }
+  ],
+  "summary": [
+    { "label": "Commitments", "value": "10 · 8 at risk" },
+    { "label": "Open issues", "value": "9" },
+    { "label": "Decisions", "value": "3 made · 2 deferred" }
+  ],
+  "ask": "Dana, will you sponsor a Plants 3–4 business case in the FY27 submission and name the finance person who signs it off, so we can build it with them in the week of 4 Jan?",
+  "footnote": "Tick items off to see how the tracker reads on the morning of the meeting. Nothing is saved.",
+  "checks": ["One-page ROI (C7)", "Start-date options checked with Ken", "Reply to Priya accepting week of 4 Jan (C10)", "Interim on-prem answer (C4)", "Data by line + stand-in (C9, C6)", "Finance session (C8); exit-terms options", "10 · 8 at risk", "3 made · 2 deferred", "Wed 23 Dec", "name the finance person who signs it off"]
+}

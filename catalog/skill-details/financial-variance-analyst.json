@@ -1,0 +1,209 @@
+{
+  "id": "SX-FIN-01",
+  "slug": "financial-variance-analyst",
+  "name": "Financial Variance Analyst",
+  "collection_id": "FIN",
+  "collection": "Finance",
+  "order_in_collection": 1,
+  "description": "Explains actual vs budget or forecast: ranks material variances, splits them into price, volume, mix and cost drivers, and drafts the commentary.",
+  "business_outcome": "Finance teams produce a variance pack that ties to the ledger, explains each material movement by driver with evidence and owner, and tells leaders what to do about it. Close commentary takes hours instead of days.",
+  "audience": "FP&A and finance business partners",
+  "roles": [
+    "FP&A analysts",
+    "finance managers",
+    "controllers",
+    "finance business partners"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Finance"
+  ],
+  "keywords": [
+    "variance analysis",
+    "budget vs actual",
+    "P&L bridge",
+    "price volume mix",
+    "commentary",
+    "month-end",
+    "flash"
+  ],
+  "example_invocations": [
+    "Explain this month's variances against budget",
+    "Build a bridge from budget to actual operating profit",
+    "Tell me why we missed margin this month."
+  ],
+  "min_information": [
+    "Actual and comparison figures by line (pasted or uploaded)"
+  ],
+  "optional_enrichment": [
+    "Volume, price and headcount drivers",
+    "budget-owner notes",
+    "finance folder in SharePoint"
+  ],
+  "expected_outputs": [
+    "Materiality-ranked variance table",
+    "driver bridge that ties",
+    "commentary per line",
+    "owners and actions",
+    "forecast implications"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Change over time",
+    "Repeatable on a schedule",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "Yes",
+    "recommended": "Monthly + Weekly: monthly variance pack on business day 4; optional Monday weekly flash",
+    "data_source": "Named SharePoint or OneDrive finance folder with the P&L export and budget file",
+    "status": "Designed; not verified in Chat (test T-S1 pending)"
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python engine (standard library) for exact decomposition and a bridge chart (matplotlib optional); full manual method otherwise",
+    "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
+  },
+  "release_status": "Pilot – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Reads CSV and XLSX exports; the engine needs CSV (convert XLSX first)",
+    "Price/volume/mix needs units and prices for the comparison basis",
+    "Timing, run-rate and one-time classification is evidence-based judgment with confidence shown",
+    "Full-year numbers are scenarios, not a forecast",
+    "Never books, posts or approves entries; reclasses are proposals for the controller",
+    "Scheduled runs need a finance file Copilot can reach unattended"
+  ],
+  "wave": "Pilot",
+  "priority_score": 90,
+  "compatibility": {
+    "status": "Run in Copilot Chat by the library owner – formal verification pending",
+    "static_validation": "Pass (28 pass, 0 warn, 0 fail)",
+    "static_validation_date": "2026-12-17",
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: final version passed 3 of 3 cases (sample, Level 1 with an owner claim to test, should-not-trigger);"
+  },
+  "input_types": [
+    "figures"
+  ],
+  "availability": "pilot",
+  "download": {
+    "url": "skills/financial-variance-analyst.zip",
+    "file": "financial-variance-analyst.zip",
+    "bytes": 51730,
+    "sha256": "7a76c633e980fc2013903dcca213b68dc3880e551bd462f8e533cc409b08b0cb",
+    "files": [
+      "SKILL.md",
+      "assets/sample-budget-owner-notes.md",
+      "assets/sample-cost-drivers.csv",
+      "assets/sample-pl-detail.csv",
+      "assets/sample-revenue-drivers.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/variance_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-budget-owner-notes.md",
+        "url": "samples/financial-variance-analyst/sample-budget-owner-notes.md",
+        "bytes": 1749
+      },
+      {
+        "name": "sample-cost-drivers.csv",
+        "url": "samples/financial-variance-analyst/sample-cost-drivers.csv",
+        "bytes": 4720
+      },
+      {
+        "name": "sample-pl-detail.csv",
+        "url": "samples/financial-variance-analyst/sample-pl-detail.csv",
+        "bytes": 27681
+      },
+      {
+        "name": "sample-revenue-drivers.csv",
+        "url": "samples/financial-variance-analyst/sample-revenue-drivers.csv",
+        "bytes": 5100
+      }
+    ],
+    "zip": {
+      "url": "samples/financial-variance-analyst-samples.zip",
+      "file": "financial-variance-analyst-samples.zip",
+      "bytes": 7813,
+      "sha256": "80d6fe6b79a6944c88191e17e3342e20754df155fa046d3297317377f226d243"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/financial-variance-analyst/expected-output.md",
+    "scheduled": "assets/previews/financial-variance-analyst/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/financial-variance-analyst/bridge-october-2026.png"
+    ],
+    "bottom_line": "October operating income was $655.4K, $120.7K (15.6%) below budget. Timing and one-time items net to +$41.4K — mainly the $248.8K marketing campaign moved to November and the $185.4K software true-up — so the underlying gap is −$162.1K a month, driven by the West customer loss, freight rates and Premium material costs, partly offset by price.",
+    "next_best_actions": [
+      "Build the CFO pack: bridge deck + commentary email + driver tracker",
+      "Draft the budget-owner questions as one email",
+      "Assume West recovers half in December"
+    ],
+    "sample_invocation": "Run Financial Variance Analyst on the sample data — explain October vs budget and what it means for the full year.",
+    "scheduled_invocation": "Run Financial Variance Analyst in scheduled mode on the sample. Monthly variance pack: tell me what changed since last month and what needs a decision today."
+  },
+  "interactive": "content/previews/financial-variance-analyst.json",
+  "quick_start": {
+    "url": "guides/financial-variance-analyst/quick-start.md",
+    "what_it_does": "Explains why results differ from budget, forecast or prior period and gives you a decision-ready brief: an operating-income bridge that ties, the drivers ranked and classified (timing, run-rate, one-time, accounting, data issue), what it means for the full year, actions and questions for budget owners, and commentary you can paste into the monthly pack.",
+    "when_to_use": "Month-end and quarter-end reviews, forecast updates, opex questions, and any time someone asks \"why are we off plan, and will it last?\". Not for building a budget, booking journal entries, reconciliations or audit testing.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Applies the same formulas and thresholds every time: price/volume/mix that ties to the dollar, rate and volume splits, 5% and 0.5%-of-revenue materiality."
+      },
+      {
+        "title": "",
+        "text": "Checks the data first: duplicate rows, spend with no budget, postings that offset across cost centers, owner notes that contradict the numbers."
+      },
+      {
+        "title": "",
+        "text": "Runs a bundled calculation script and draws the bridge chart when Python is available; follows a written manual method when it isn't."
+      },
+      {
+        "title": "",
+        "text": "Compares this month's drivers with earlier months in your data: confirmed run-rate, new, worse, reversed as expected."
+      },
+      {
+        "title": "",
+        "text": "Ends in decisions — forecast update, actions by role, questions for owners — and routes reclasses to the controller instead of booking them."
+      },
+      {
+        "title": "",
+        "text": "Runs on a schedule and leads with what changed since last month."
+      },
+      {
+        "title": "",
+        "text": "Ends with next best actions that turn the answer into a deck, email and tracker in one step."
+      }
+    ]
+  },
+  "sample_invocation": "Run Financial Variance Analyst on the sample data — explain October vs budget and what it means for the full year.",
+  "first_run": "Run Financial Variance Analyst on the sample — explain October vs budget."
+}

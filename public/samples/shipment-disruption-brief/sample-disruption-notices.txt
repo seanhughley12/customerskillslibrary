@@ -1,0 +1,55 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Disruption notices and advisories collected by Wide World Importers ocean operations
+As of: Fri 15 Jan 2027 08:00 ET (sample clock). Times are US Eastern.
+
+---
+Notice ID: SDB-N1
+Source: Port of Savannah harbour notice (synthetic)
+Source type: Official
+Issued: 2027-01-13 21:00 ET
+Location: Savannah (USSAV), all container terminals
+Event: Port closure - substation fire cut power to all container terminals
+Status: Closed
+Closure start: 2027-01-13 18:00 ET
+Estimated reopening: 2027-01-18
+Supersedes: none
+Statement: Vessel operations and truck gates are suspended at all container terminals from 13 Jan 18:00. Estimated reopening 18 Jan, subject to repairs. Vessels will be held at anchorage. Next update within 24 hours.
+
+---
+Notice ID: SDB-N2
+Source: Fabrikam Ocean Line customer advisory (synthetic)
+Source type: Carrier
+Issued: 2027-01-14 12:00 ET
+Location: Savannah (USSAV)
+Event: Port closure - carrier service update
+Status: Closed
+Closure start: 2027-01-13 18:00 ET
+Estimated reopening: not stated
+Supersedes: none
+Statement: Our vessels bound for Savannah will wait at anchorage. Diversion to Charleston (USCHS) is under review and not confirmed. If diversion is offered, a diversion fee of USD 400 per container will apply. Standard free time applies; no extension has been announced. A congestion surcharge may apply after reopening; amount not announced.
+
+---
+Notice ID: SDB-N3
+Source: Port of Savannah harbour notice (synthetic)
+Source type: Official
+Issued: 2027-01-14 20:00 ET
+Location: Savannah (USSAV), all container terminals
+Event: Port closure - update
+Status: Closed
+Closure start: 2027-01-13 18:00 ET
+Estimated reopening: 2027-01-20
+Supersedes: SDB-N1
+Statement: Replacement switchgear will arrive later than planned. Estimated reopening is revised to 20 Jan. Estimates remain subject to change. Truck gates and vessel operations will restart together. Next update by 15 Jan 20:00.
+
+---
+Notice ID: SDB-N4
+Source: Local news report (synthetic)
+Source type: News
+Issued: 2027-01-14 22:30 ET
+Location: Savannah (USSAV)
+Event: Port closure - press report
+Status: Closed
+Closure start: not stated
+Estimated reopening: not stated
+Supersedes: none
+Statement: Unnamed sources told the paper that repairs could take up to three weeks. The port authority did not comment.

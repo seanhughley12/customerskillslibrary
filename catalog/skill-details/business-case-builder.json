@@ -1,0 +1,203 @@
+{
+  "id": "SX-FIN-02",
+  "slug": "business-case-builder",
+  "name": "Business Case Builder",
+  "collection_id": "FIN",
+  "collection": "Finance",
+  "order_in_collection": 2,
+  "description": "Builds an investment or initiative business case: baseline, cost of inaction, benefits, costs, NPV, payback and sensitivity, with every input sourced.",
+  "business_outcome": "Teams produce a business case that a finance reviewer can trust: every number traced to a source or labelled as an assumption, benefits and costs kept separate, returns calculated the same way every time and the key sensitivities shown. Approval cycles shorten because the challenge questions are already answered.",
+  "audience": "Anyone proposing an investment, and the finance partners who review it",
+  "roles": [
+    "Project leads",
+    "operations and IT managers",
+    "finance business partners",
+    "sellers building customer value cases"
+  ],
+  "industries": [
+    "Cross-industry"
+  ],
+  "functions": [
+    "Finance",
+    "Strategy",
+    "Operations",
+    "IT",
+    "Sales"
+  ],
+  "keywords": [
+    "business case",
+    "ROI",
+    "NPV",
+    "payback",
+    "cost of inaction",
+    "investment proposal",
+    "value case",
+    "sensitivity"
+  ],
+  "example_invocations": [
+    "Build a business case for automating invoice processing",
+    "What is the payback on a new warehouse scanner fleet?",
+    "Help me justify the new MES project to finance."
+  ],
+  "min_information": [
+    "The initiative and at least one problem or cost figure (typed)"
+  ],
+  "optional_enrichment": [
+    "Volumes and unit costs",
+    "quotes",
+    "historical project data",
+    "uploaded model"
+  ],
+  "expected_outputs": [
+    "Business case narrative",
+    "benefit and cost ledgers",
+    "NPV, IRR, payback",
+    "sensitivity and break-even",
+    "missing-input table",
+    "next steps"
+  ],
+  "beyond_a_prompt": [
+    "Bundled method",
+    "Evidence discipline",
+    "Decision output",
+    "Deterministic calculation",
+    "Try-it sample",
+    "Built-in guardrails",
+    "Guided follow-through"
+  ],
+  "schedule": {
+    "schedulable": "No",
+    "recommended": "None (event-driven): run when an initiative needs funding",
+    "data_source": "Not applicable",
+    "status": null
+  },
+  "data_levels": {
+    "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
+    "level_2": "Bring your work: upload files or exports",
+    "level_3": "Connect your organization: optional Microsoft 365 content or enabled connectors"
+  },
+  "runtime": {
+    "primary": "Microsoft 365 Copilot Chat (skills)",
+    "licence": "Microsoft Copilot (Premium); not available to Copilot Chat (Basic)",
+    "not_supported": [
+      "Tenants that use Microsoft Purview Information Barriers"
+    ],
+    "connectors_required": "None",
+    "code_execution": "Optional: bundled Python engine (standard library) for NPV, IRR, payback, break-even and the tornado sensitivity; chart optional (matplotlib); full manual method otherwise",
+    "scheduling": null
+  },
+  "release_status": "Release candidate – not released",
+  "version": "0.9.1",
+  "known_limitations": [
+    "Works from the quotes, logs and notes it is given or can reach; every figure is sourced or labelled Assumption",
+    "NPV, IRR and payback are scenarios from stated inputs, not forecasts",
+    "Vendor benefits are tested against your data; unverified claims stay Assumption",
+    "Drafts only; never approves, budgets, orders or books anything",
+    "Not for building budgets, pricing quotes for customers or booking entries"
+  ],
+  "wave": "RC",
+  "priority_score": 84,
+  "compatibility": {
+    "status": "Release candidate – Chat verification pending",
+    "static_validation": null,
+    "static_validation_date": null,
+    "chat_validation_date": null,
+    "simulation": "Simulated outside Chat: round 1 passed 3 of 4 cases (approval pack follow-up, one-line payback question, should-not-trigger); 0.9.1 fixes the failed sample item (ramp and adoption missing from the sensitivity); re-test in progress"
+  },
+  "input_types": [
+    "description"
+  ],
+  "availability": "release-candidate",
+  "download": {
+    "url": "skills/business-case-builder.zip",
+    "file": "business-case-builder.zip",
+    "bytes": 48635,
+    "sha256": "e53e14b8e841f31cdcdcc9399c16c7e11400e282e6662a54b789313bbc58ca50",
+    "files": [
+      "SKILL.md",
+      "assets/sample-changeover-log.csv",
+      "assets/sample-plant-notes.md",
+      "assets/sample-vendor-quote.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/business_case_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-changeover-log.csv",
+        "url": "samples/business-case-builder/sample-changeover-log.csv",
+        "bytes": 1160
+      },
+      {
+        "name": "sample-plant-notes.md",
+        "url": "samples/business-case-builder/sample-plant-notes.md",
+        "bytes": 2224
+      },
+      {
+        "name": "sample-vendor-quote.md",
+        "url": "samples/business-case-builder/sample-vendor-quote.md",
+        "bytes": 1666
+      }
+    ],
+    "zip": {
+      "url": "samples/business-case-builder-samples.zip",
+      "file": "business-case-builder-samples.zip",
+      "bytes": 3073,
+      "sha256": "072642aa855893c6d84dd9c8e9e1ab536100f527def99f48b142bbeb50ec224f"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/business-case-builder/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/business-case-builder/tornado-fourth-coffee.png"
+    ],
+    "bottom_line": "On hard savings only, changeover automation returns NPV +$84.8K at 10% over 3 years (IRR 29.5%) and pays back in 22.7 months — inside the 24-month hurdle, against the vendor's claimed 7.7 months. 🟠 Submit with conditions: if adoption ramps like the 2025 bag-filler, payback slips to 27.5 months (CFO route), and below 60.8% adoption NPV turns negative — so ask the 20 Jan committee for $220.0K plus $19.4K a year, conditional on a maintenance price and an R1 checkpoint.",
+    "next_best_actions": [
+      "Build the approval pack: deck, one-page memo, finance partner email",
+      "Show the case if adoption reaches only 60%",
+      "Draft the questions for the vendor as one email"
+    ],
+    "sample_invocation": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
+    "scheduled_invocation": null
+  },
+  "interactive": null,
+  "quick_start": {
+    "url": "guides/business-case-builder/quick-start.md",
+    "what_it_does": "Builds a business case a finance reviewer can trust: what doing nothing costs, separate benefit and cost ledgers, every number sourced or labelled as an assumption, NPV, IRR, payback and ROI calculated the same way every time, break-even values for the drivers that matter, the missing inputs, and the reviewer's questions answered in advance.",
+    "when_to_use": "Proposing an investment, checking a vendor's ROI claim, or reviewing a case before a capex committee. Not for budgets, customer price quotes or booking entries.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same formulas every time; 3-year horizon and 10% rate are labelled defaults you change in one sentence."
+      },
+      {
+        "title": "",
+        "text": "Benefit realism checks: double counting, hard vs soft savings (only hard in NPV), adoption caps, ramp-up, labour counted as cash only when paid hours stop."
+      },
+      {
+        "title": "",
+        "text": "A sweep for missing costs, such as maintenance a quote leaves out."
+      },
+      {
+        "title": "",
+        "text": "Vendor figures tested against your data, and their payback reconciled to yours line by line."
+      },
+      {
+        "title": "",
+        "text": "A bundled calculation script with a tornado chart, or a written manual method without Python."
+      },
+      {
+        "title": "",
+        "text": "A decision: conditions from break-even values, owner roles, approval left with your approvers."
+      }
+    ]
+  },
+  "sample_invocation": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
+  "first_run": "Run Business Case Builder on the sample — build the case for automating roaster changeovers."
+}
