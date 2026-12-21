@@ -3,7 +3,7 @@
 **Bottom line:** 14 of 120 loads are late (6 Act now); Contoso's Atlanta load WWI-24031 (Tier A) ranks first at 58.5 after a tractor breakdown. Decide the $1,450 re-power plus 21:00 ET slot by 16:00 CT and Lamna's 20:00 MT slot by 15:00 CT; Lamna's WWI-24076 looks on time but tracking is 7.2 h old.
 
 | In transit | Late | Act now | Stale (> 4 h) | On time % |
-|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: |
 | 120 | 14 | 6 | 3 | 85.0% |
 
 Since last run (07:00 CT): 4 new late · 5 worse · 1 better · 2 resolved · 3 new stale (stale and no-ETA loads excluded from on time).
@@ -11,7 +11,7 @@ Since last run (07:00 CT): 4 new late · 5 worse · 1 better · 2 resolved · 3 
 ### 1. Exception queue (score = impact × hours late × value points; appointments Tue 12 Jan)
 
 | # | Load | Customer (tier) | Carrier | Appt → ETA (h late) | Score | Cause |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | WWI-24031 | Contoso (A) | Proseware Freight | 18:00 → Wed 00:30 ET (6.5) | 3 × 6.5 × 3 = 58.5 🔴 Act now | Equipment — breakdown |
 | 2 | WWI-24112 | Adventure Works (B) | Litware Carriers | 20:00 → Wed 05:30 MT (9.5) | 2 × 9.5 × 3 = 57.0 🔴 Act now | Weather — I-80 closed |
 | 3 | WWI-24088 | Fabrikam (B) | Woodgrove Haulage | 08:00 → 19:00 ET (11.0) | 2 × 11.0 × 2 = 44.0 🔴 Act now | Consignee — no doors |
@@ -36,7 +36,7 @@ Also late (Watch): WWI-24072 9.0 · WWI-24128 8.0 · WWI-24095 7.0 · WWI-24045 
 ### 3. Root causes
 
 | Bucket | Late | Share | Score share | Loads |
-|---|---:|---:|---:|---|
+| --- | ---: | ---: | ---: | --- |
 | Carrier | 7 | 50.0% | 26.2% | 24019, 24140, 24063, 24101, 24072, 24095, 24045 |
 | Shipper/consignee | 3 | 21.4% | 34.4% | 24088, 24087, 24086 |
 | Weather | 2 | 14.3% | 20.3% | 24112, 24118 |
@@ -48,7 +48,7 @@ Also late (Watch): WWI-24072 9.0 · WWI-24128 8.0 · WWI-24095 7.0 · WWI-24045 
 ### 4. Carrier pattern
 
 | Carrier | Loads (share) | Late (share) | Ratio | Controllable late | Read |
-|---|---|---|---:|---:|---|
+| --- | --- | --- | ---: | ---: | --- |
 | Proseware Freight | 24 (20.0%) | 5 (35.7%) | 1.79 | 4 | 🔴 Concentrated |
 | Litware Carriers | 20 (16.7%) | 4 (28.6%) | 1.71 | 3 | 🔴 Concentrated |
 | Woodgrove Haulage | 12 (10.0%) | 3 (21.4%) | 2.14 | 0 | 🟠 Not carrier-driven — all 3 at Fabrikam Columbus DC dock |
@@ -62,7 +62,7 @@ Chart: share of loads vs late and controllable late by carrier.
 ### 5. Recovery options and escalations (Needs your OK)
 
 | Load | Option | Cost | Effect | Decide by | Call |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | WWI-24086–88 | Dock work-in at Fabrikam Columbus DC | Not stated | Doors from 15:00 ET | Before 15:00 ET | Recommended — Needs your OK |
 | WWI-24019 | Re-appointment 20:00 MT | Not stated | On time vs new slot | 15:00 CT | Recommended — Needs your OK |
 | WWI-24019 | Hot-shot 4 priority pallets | $2,100 | Arrive 17:30 MT (1.5 h late) | Not stated | Alternative — Needs your OK |

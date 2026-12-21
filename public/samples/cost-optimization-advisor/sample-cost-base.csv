@@ -1,0 +1,42 @@
+data_label,as_of,line_id,cost_center,cost_center_name,owner_role,category,description,vendor,cost_type,function_tag,driver,driver_qty,py_total,2026-01,2026-02,2026-03,2026-04,2026-05,2026-06,2026-07,2026-08,2026-09,2026-10,2026-11,2026-12
+SYNTHETIC,2027-01-15,L-01,CC-100,Finance,Finance controller,Salaries,Finance team salaries,,Run,,FTE,14,618000,52758,53058,53290,54249,53009,53516,52871,54210,53726,53689,53917,51707
+SYNTHETIC,2027-01-15,L-02,CC-100,Finance,Finance controller,Professional fees,Audit and tax advisory,,Run,,,,205000,18555,15523,13264,18452,19379,20666,18707,20307,15847,14134,21399,13767
+SYNTHETIC,2027-01-15,L-03,CC-100,Finance,Finance controller,Legal fees,Settlement of a contract dispute (July),,One-off,,,,12000,0,0,0,0,0,0,85000,0,0,0,0,0
+SYNTHETIC,2027-01-15,L-04,CC-100,Finance,Finance controller,Software subscriptions,"Litware Sign e-signature, 60 seats",Litware,Run,e-signature,,,20160,1680,1680,1680,1680,1680,1680,1680,1680,1680,1680,1680,1680
+SYNTHETIC,2027-01-15,L-05,CC-100,Finance,Finance controller,Mobile phones,Mobile plans,Fabrikam Mobile,Run,,users,14,7500,644,644,644,644,644,644,644,644,644,644,644,644
+SYNTHETIC,2027-01-15,L-06,CC-100,Finance,Finance controller,Travel,Finance travel,,Run,,,,31000,3500,3500,3500,3500,3500,3500,3500,3500,3500,2750,2700,3050
+SYNTHETIC,2027-01-15,L-07,CC-100,Finance,Finance controller,IT shared services allocation,IT recharge,,Allocation,,,,90000,8000,8000,8000,8000,8000,8000,8000,8000,8000,8000,8000,8000
+SYNTHETIC,2027-01-15,L-08,CC-100,Finance,Finance controller,Print and office supplies,Print and office supplies,,Run,,,,15000,1300,1300,1300,1300,1300,1300,1300,1300,950,950,950,950
+SYNTHETIC,2027-01-15,L-09,CC-200,HR,HR lead,Salaries,HR team salaries,,Run,,FTE,9,398000,34196,34650,34317,34461,34847,33779,34578,34234,33680,33797,34199,33262
+SYNTHETIC,2027-01-15,L-10,CC-200,HR,HR lead,Recruiting fees,Agency recruiting fees,,Run,,,,89000,7603,5649,7362,7367,10351,8850,7590,5792,5860,10292,7192,12092
+SYNTHETIC,2027-01-15,L-11,CC-200,HR,HR lead,Training,Leadership and compliance training,,Run,,,,55800,4369,5625,3791,3716,4700,5482,4767,5298,4258,6114,5382,4498
+SYNTHETIC,2027-01-15,L-12,CC-200,HR,HR lead,Software subscriptions,"Proseware eSign e-signature, 45 seats",Proseware,Run,e-signature,,,19440,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620,1620
+SYNTHETIC,2027-01-15,L-13,CC-200,HR,HR lead,Software subscriptions,"Trey Research Forms surveys, 20 seats",Trey Research,Run,survey,,,7680,640,640,640,640,640,640,640,640,640,640,640,640
+SYNTHETIC,2027-01-15,L-14,CC-200,HR,HR lead,Mobile phones,Mobile plans,Fabrikam Mobile,Run,,users,9,4700,396,396,396,396,396,396,396,396,396,396,396,396
+SYNTHETIC,2027-01-15,L-15,CC-200,HR,HR lead,Travel,HR travel,,Run,,,,19000,2100,2100,2100,2100,2100,2100,2100,2100,2100,1650,1600,1850
+SYNTHETIC,2027-01-15,L-16,CC-200,HR,HR lead,IT shared services allocation,IT recharge,,Allocation,,,,60000,5200,5200,5200,5200,5200,5200,5200,5200,5200,5200,5200,5200
+SYNTHETIC,2027-01-15,L-17,CC-300,IT,IT lead,Salaries,IT team salaries,,Run,,FTE,16,846000,72358,72833,74778,72593,74291,74480,73371,72192,72580,74389,73587,72548
+SYNTHETIC,2027-01-15,L-18,CC-300,IT,IT lead,Cloud hosting and storage,Hosting and storage,Relecloud,Run,,,,158000,15000,15000,15000,15000,15000,15000,15000,15000,15000,15000,12200,11900
+SYNTHETIC,2027-01-15,L-19,CC-300,IT,IT lead,Software subscriptions,"Contoso Canvas design and collaboration, 120 seats",Contoso,Run,design and collaboration,,,100800,8400,8400,8400,8400,8400,8400,8400,8400,8400,8400,8400,8400
+SYNTHETIC,2027-01-15,L-20,CC-300,IT,IT lead,Mobile phones,Mobile plans (unlimited),Fabrikam Mobile,Run,,users,16,17900,1520,1520,1520,1520,1520,1520,1520,1520,1520,1520,1520,1520
+SYNTHETIC,2027-01-15,L-21,CC-300,IT,IT lead,Contractors,Service desk and project contractors,,Run,,,,226000,20776,20241,19267,20981,20468,20166,19016,20020,20531,19069,20056,19409
+SYNTHETIC,2027-01-15,L-22,CC-300,IT,IT lead,Depreciation,IT equipment depreciation,,Depreciation,,,,176000,15000,15000,15000,15000,15000,15000,15000,15000,15000,15000,15000,15000
+SYNTHETIC,2027-01-15,L-23,CC-300,IT,IT lead,IT shared services allocation,IT recharge out to G&A cost centers,,Allocation,,,,-420000,-36700,-36700,-36700,-36700,-36700,-36700,-36700,-36700,-36700,-36700,-36700,-36700
+SYNTHETIC,2027-01-15,L-24,CC-300,IT,IT lead,Print and office supplies,Print and office supplies,,Run,,,,10000,850,850,850,850,850,850,850,850,600,600,600,600
+SYNTHETIC,2027-01-15,L-25,CC-400,Marketing,Marketing lead,Salaries,Marketing team salaries,,Run,,FTE,12,505000,43957,43675,43151,42925,43620,43006,43589,42759,42829,44048,42732,43709
+SYNTHETIC,2027-01-15,L-26,CC-400,Marketing,Marketing lead,Travel,Marketing travel and trade shows,,Run,,,,62000,8152,8474,5193,7629,7282,5966,7446,8668,5556,7761,6925,6548
+SYNTHETIC,2027-01-15,L-27,CC-400,Marketing,Marketing lead,Events and catering,Guest events and catering,,Run,,,,70000,5531,6934,5116,4407,6248,7565,5056,7136,5168,6140,5248,7451
+SYNTHETIC,2027-01-15,L-10,CC-200,HR,HR lead,Recruiting fees,Agency recruiting fees,,Run,,,,89000,7603,5649,7362,7367,10351,8850,7590,5792,5860,10292,7192,12092
+SYNTHETIC,2027-01-15,L-28,CC-400,Marketing,Marketing lead,Software subscriptions,"Relecloud Survey, 30 seats",Relecloud,Run,survey,,,8640,720,720,720,720,720,720,720,720,720,720,720,720
+SYNTHETIC,2027-01-15,L-29,CC-400,Marketing,Marketing lead,Mobile phones,Mobile plans,Fabrikam Mobile,Run,,users,12,11300,960,960,960,960,960,960,960,960,960,960,960,960
+SYNTHETIC,2027-01-15,L-30,CC-400,Marketing,Marketing lead,IT shared services allocation,IT recharge,,Allocation,,,,80000,7000,7000,7000,7000,7000,7000,7000,7000,7000,7000,7000,7000
+SYNTHETIC,2027-01-15,L-31,CC-400,Marketing,Marketing lead,Agency and consulting,Creative agency and consulting,,Run,,,,150000,16743,16799,17841,16883,14639,19046,18634,15355,13435,18578,13771,10276
+SYNTHETIC,2027-01-15,L-32,CC-500,Guest Services Admin,Guest Services lead,Salaries,Reservations and guest admin salaries,,Run,,FTE,22,741000,62267,64078,63879,62842,63313,62630,63789,62825,63324,63804,64438,62811
+SYNTHETIC,2027-01-15,L-33,CC-500,Guest Services Admin,Guest Services lead,Overtime,Reservations and guest admin overtime,,Run,,,,171000,31500,33600,36200,10800,8400,8900,9400,9100,8700,9000,11100,28800
+SYNTHETIC,2027-01-15,L-34,CC-500,Guest Services Admin,Guest Services lead,Software subscriptions,"Contoso Pulse guest surveys, 50 seats",Contoso,Run,survey,,,11400,950,950,950,950,950,950,950,950,950,950,950,950
+SYNTHETIC,2027-01-15,L-35,CC-500,Guest Services Admin,Guest Services lead,Mobile phones,Mobile plans,Fabrikam Mobile,Run,,users,22,11700,990,990,990,990,990,990,990,990,990,990,990,990
+SYNTHETIC,2027-01-15,L-36,CC-500,Guest Services Admin,Guest Services lead,IT shared services allocation,IT recharge,,Allocation,,,,145000,12500,12500,12500,12500,12500,12500,12500,12500,12500,12500,12500,12500
+SYNTHETIC,2027-01-15,L-37,CC-500,Guest Services Admin,Guest Services lead,Print and office supplies,Print and office supplies,,Run,,,,13500,1150,1150,1150,1150,1150,1150,1150,1150,800,800,800,800
+SYNTHETIC,2027-01-15,L-38,CC-600,Facilities Admin,Facilities lead,Salaries,Facilities admin salaries,,Run,,FTE,8,292000,25456,24565,24941,25422,24504,24775,25257,25009,25202,25161,25212,24496
+SYNTHETIC,2027-01-15,L-39,CC-600,Facilities Admin,Facilities lead,Mobile phones,Mobile plans,Fabrikam Mobile,Run,,users,8,4400,376,376,376,376,376,376,376,376,376,376,376,376
+SYNTHETIC,2027-01-15,L-40,CC-600,Facilities Admin,Facilities lead,IT shared services allocation,IT recharge,,Allocation,,,,45000,4000,4000,4000,4000,4000,4000,4000,4000,4000,4000,4000,4000

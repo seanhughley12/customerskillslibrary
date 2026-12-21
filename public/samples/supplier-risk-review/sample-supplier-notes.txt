@@ -1,0 +1,23 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Adventure Works — supplier notices and buyer notes · exported Mon 1 Feb 2027 07:00 · as of 2027-02-01
+
+[2027-01-29] Tailspin Precision (S-015) — call logged by Priya (supplier quality engineer)
+Tailspin's quality manager says the ISO 9001 recertification audit was passed on 18 Jan and the new certificate will follow in a few weeks. No certificate copy has been received.
+
+[2027-01-27] Fabrikam Composites (S-003) — update logged by Diego (buyer, frames and forks)
+Fabrikam's account manager says deliveries are back on track after the December curing-oven outage and asks us to keep the current carbon fork schedule.
+
+[2027-01-25] Northwind Metals (S-007) — letter from the supplier's finance director
+Northwind Metals requests a change of payment terms from net 60 to net 15 from 1 March 2027 and asks whether Adventure Works can pay open invoices early this month.
+
+[2027-01-20] Litware Rubber (S-012) — business continuity note
+The Ayutthaya plant sits in the river flood plain. Flooding last October halted output for 9 days. An updated business continuity plan is due 31 March 2027.
+
+[2027-01-18] Wingtip Chains (S-021) — recovery plan closed by Diego
+Recovery plan closed: on-time delivery back above 95% since November after a second shift was added.
+
+[2027-01-12] Proseware Hydraulics (S-009) — certificate reminder
+ISO 9001 surveillance audit booked for 2 March 2027; the current certificate expires 12 March 2027.
+
+[2027-01-08] Contoso Wheels (S-011) — receiving inspection note
+Rim seam defects on WH-300 wheelsets since November; quarantined lots returned. The supplier has not yet sent a corrective action.

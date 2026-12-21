@@ -1,0 +1,4 @@
+data_label,as_of,team,available_days,run_reserve_days,basis
+SYNTHETIC,2027-01-04,Applications,2400,800,Plan year 2027 person-days; run reserve = keep-the-lights-on work
+SYNTHETIC,2027-01-04,Data & Integration,1300,400,Plan year 2027 person-days; run reserve = keep-the-lights-on work
+SYNTHETIC,2027-01-04,Infrastructure & Security,1900,700,Plan year 2027 person-days; run reserve = keep-the-lights-on work

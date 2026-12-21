@@ -26,7 +26,7 @@ export function IndustriesPage() {
                   <h2 className="t-section mt-3">{ind.name}</h2>
                   <p className="mt-2 text-white/80">{ind.headline}</p>
                   <p className="t-meta mt-5 text-white/70">
-                    {c.specializedReady ? `${plural(c.specializedReady, 'specialized skill')} ready` : `${c.specializedTotal} specialized skills planned`} · {plural(c.universalReady, 'cross-industry skill')} ready
+                    {c.specializedReady ? `${plural(c.specializedReady, 'specialized skill')} available` : `${c.specializedTotal} specialized skills coming soon`} · {plural(c.universalReady, 'cross-industry skill')} available
                   </p>
                 </div>
               </Link>

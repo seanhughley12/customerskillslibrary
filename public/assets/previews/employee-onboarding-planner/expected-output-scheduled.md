@@ -3,7 +3,7 @@
 **Bottom line:** 2 not ready, 2 at risk, 1 on track. Elif's laptop has no order and is 5 days past its latest start (Wed 30 Dec); Ben's background check lands Thu 14 Jan, after Ben's Mon 11 Jan start.
 
 | Hire | Role · site | Start | Call | Red / Amber | Top issue | Owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Ben (H-102) | Quality technician · Riverside Plant | Mon 11 Jan | 🔴 Not ready | 1 / 1 | Background check ready Thu 14 Jan, after start | HR |
 | Elif (H-105) | Customer service advisor · Remote | Mon 11 Jan | 🔴 Not ready | 1 / 2 | No laptop order; latest start Wed 30 Dec | Equipment |
 | Dev (H-104) | Finance analyst · Northgate Office | Mon 11 Jan | 🟠 At risk | 0 / 1 | Manager away all of week 1; no cover named | Manager (Noor) |

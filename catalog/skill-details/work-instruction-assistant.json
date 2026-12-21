@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when an instruction is written, revised or questioned",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -82,32 +81,117 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Not used",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Prompt-grade risk",
-    "safety liability if instructions are used unreviewed"
+    "It is not a document control system",
+    "It sees only what it is given or can reach",
+    "Classifying a step as safety-critical follows written rules;",
+    "It does not assess people",
+    "Scanned or image-only PDFs may not be readable;",
+    "It cannot send, post, publish, book or update anything"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "notes",
     "documents"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/work-instruction-assistant.zip",
+    "file": "work-instruction-assistant.zip",
+    "bytes": 30522,
+    "sha256": "27ad4fc4f708d2aada2cdf67e36e152b4ac1dffd88cf3670e1f0264699c58dff",
+    "files": [
+      "SKILL.md",
+      "assets/sample-drawing-extract.md",
+      "assets/sample-operator-questions.md",
+      "assets/sample-ppe-matrix.csv",
+      "assets/sample-work-instruction.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-drawing-extract.md",
+        "url": "samples/work-instruction-assistant/sample-drawing-extract.md",
+        "bytes": 909
+      },
+      {
+        "name": "sample-operator-questions.md",
+        "url": "samples/work-instruction-assistant/sample-operator-questions.md",
+        "bytes": 670
+      },
+      {
+        "name": "sample-ppe-matrix.csv",
+        "url": "samples/work-instruction-assistant/sample-ppe-matrix.csv",
+        "bytes": 977
+      },
+      {
+        "name": "sample-work-instruction.md",
+        "url": "samples/work-instruction-assistant/sample-work-instruction.md",
+        "bytes": 3053
+      }
+    ],
+    "zip": {
+      "url": "samples/work-instruction-assistant-samples.zip",
+      "file": "work-instruction-assistant-samples.zip",
+      "bytes": 3833,
+      "sha256": "1a4bd62302460242eb5c543de4efda57d96309d401f5d4af56c5da430b69be01"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/work-instruction-assistant/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "WI-WLD-014 Rev D needs owner action now: 2 stop items — step 12 grinding lacks the face shield and hearing protection in SAF-PPE-01 row 7, and step 10 says 8 N·m where drawing Rev F says 10 N·m ± 0.5 N·m. Until the process engineer revises it, cell 2 stops and asks before step 10 and grinds with row 7 PPE (Proposed; Needs your OK); 4 fixes are due at the review, already 45 days overdue.",
+    "next_best_actions": [
+      "Draft the change request to the process engineer for 2 stop items",
+      "Build an 8-question competency check from WI-WLD-014 Rev D",
+      "Build the floor pack: Word quick card + Teams post + briefing script"
+    ],
+    "sample_invocation": "Run Work Instruction Assistant on the sample.",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/work-instruction-assistant/quick-start.md",
+    "what_it_does": null,
+    "when_to_use": "when someone asks \"how do I…?\", when an instruction or drawing changes, or when new starters need checking on a procedure.",
+    "advantages": [
+      {
+        "title": "Never fills gaps from general knowledge",
+        "text": "Missing values, times, PPE and reaction plans read \"Not stated\" with the role to ask."
+      },
+      {
+        "title": "Safety-critical steps stay word for word,",
+        "text": "chosen by a written test, everywhere they are given as instructions."
+      },
+      {
+        "title": "A fixed 13-code gap sweep",
+        "text": "with severity rules and a stated sort order, including PPE subtracted row by row from your matrix."
+      },
+      {
+        "title": "Checks the evidence first",
+        "text": "review dates, reference revisions, revision-history claims and values that disagree across documents."
+      },
+      {
+        "title": "Never picks between two controlled documents",
+        "text": "— it shows both and routes them to the owners; for PPE it never advises less than any document requires."
+      },
+      {
+        "title": "A card that provably covers every step,",
+        "text": "with a coverage line that must tie."
+      }
+    ]
+  },
+  "sample_invocation": "Run Work Instruction Assistant on the sample.",
+  "first_run": "Run Work Instruction Assistant on the sample."
 }

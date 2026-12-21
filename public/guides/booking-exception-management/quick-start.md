@@ -1,6 +1,6 @@
 # Booking Exception Management — quick start
 
-Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime
 
 ## What it does
 
@@ -19,7 +19,7 @@ The 07:00 and 14:00 cut-off sweep, or after a roll or shortage notice. Not for B
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A few bookings typed: booking, cut-off with time zone, what is missing | Hours left, score, fix and one customer draft |
 | 2 Bring your work | Booking export (CSV or Excel) plus carrier notices; optional yesterday's export | The full queue, rolled options, equipment and DG, change since last run |
 | 3 Optional | A OneDrive or SharePoint export folder, or an enabled connector | Same queue; needed for scheduled runs |
@@ -60,7 +60,7 @@ Task text (replace the folder), weekdays at 07:00 and again at 14:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules (this uses two); web or desktop. A scheduled run can't use uploads, so save each export to the folder. No access or no new export gives a three-line notice; a quiet sweep gives an all-clear. Whether scheduled tasks use installed skills is not yet documented — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules (this uses two); web or desktop. A scheduled run can't use uploads, so save each export to the folder. No access or no new export gives a three-line notice; a quiet sweep gives an all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

@@ -1,0 +1,8 @@
+data_label,as_of,document,matrix_row,task,hazards,required_ppe
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,1,All production areas,General,safety glasses; safety shoes
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,4,TIG welding (aluminium),Arc radiation; fume; heat,auto-darkening helmet shade 10–13; leather welding gloves; flame-resistant jacket; safety glasses under helmet; fume extraction at source
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,7,Hand-held angle grinding,Flying particles; sparks; noise,face shield over safety glasses; hearing protection; leather gloves
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,8,Tungsten preparation on a guarded bench grinder,Particles,safety glasses
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,11,Solvent wipe (acetone),Skin and eye contact; flammable vapour,nitrile gloves; safety glasses
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,12,Handling hot parts,Burns,leather gloves
+SYNTHETIC,2027-01-14,SAF-PPE-01 Rev 6,14,Manual torqueing,None specific,site minimum (row 1)

@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { RoleIcon } from '../components/Icon.tsx';
 import { usePageMeta } from '../hooks/usePageMeta.ts';
+import { availabilityLine } from '../utilities/format.ts';
 import { roles } from '../utilities/catalog.ts';
 
 export function RolesPage() {
@@ -24,7 +25,7 @@ export function RolesPage() {
               <h2 className="mt-5 text-[19px] font-semibold tracking-tight text-ink group-hover:text-accent-strong">{r.label}</h2>
               <p className="mt-1.5 text-[15px] leading-relaxed text-subtle">{r.audience}</p>
               <p className="t-meta mt-auto flex items-center justify-between gap-3 pt-5 text-muted">
-                <span data-testid="role-counts">{r.counts.ready} ready · {r.counts.planned} planned</span>
+                <span data-testid="role-counts">{availabilityLine(r.counts.ready, r.counts.planned)}</span>
                 <ArrowRight className="size-4 text-ink/40 transition-colors group-hover:text-accent" aria-hidden="true" />
               </p>
             </Link>

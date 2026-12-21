@@ -1,0 +1,5 @@
+data_label,as_of,team,role,headcount_fte,weekly_hours,unplanned_absence_pct,annual_attrition_pct,hourly_cost
+SYNTHETIC,2027-03-01,Field Service North,Service technician,14,40,6,8,42
+SYNTHETIC,2027-03-01,Field Service North,Install technician,8,40,5,8,40
+SYNTHETIC,2027-03-01,Field Service North,Commissioning engineer,3,40,4,8,52
+SYNTHETIC,2027-03-01,Field Service North,Service coordinator,4,37.5,5,8,34

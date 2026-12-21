@@ -3,7 +3,7 @@
 **Bottom line:** 1 draft is not ready. Booking WWB2701458 (HARBOR STAR 701E) has 5 Critical findings and 1 Major finding on the carrier's draft, and approval is due Fri 8 Jan 12:00 Pacific, so the amendment request should go to the carrier today (Needs your OK).
 
 | Booking | Draft BL | Approval due | Call | Crit / Maj / Min | Top issue | Fix owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | WWB2701458 | WWIL27OAK00458 | Fri 8 Jan 12:00 | 🔴 Not ready | 5 / 1 / 1 | Notify party: Seattle parent instead of Northwind Traders Europe B.V. (SI) | BL issuer; LC desk confirms |
 
 **What changed since last run**

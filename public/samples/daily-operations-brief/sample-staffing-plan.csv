@@ -1,0 +1,10 @@
+data_label,date,shift,shift_start,area,critical_role,planned_volume,volume_unit,plan_rate_per_head_hour,productive_hours,required_heads,scheduled_heads,absent_heads,rate_kpi,updated,notes
+SYNTHETIC,2027-01-12,Day,06:00,Receiving,no,,,,7.5,6,6,0,,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Day,06:00,Picking,no,14400,lines,120,7.5,,16,2,Lines per labour hour,2027-01-12 05:45,Two absences called in before 05:30
+SYNTHETIC,2027-01-12,Day,06:00,Packing,no,,,,7.5,8,9,1,,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Day,06:00,Shipping,no,,,,7.5,5,5,0,,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Day,06:00,Reach-truck operators,yes,,,,7.5,2,2,0,,2027-01-12 05:45,Certified operators only
+SYNTHETIC,2027-01-12,Late,14:30,Picking,no,8100,lines,120,7.5,,9,0,Lines per labour hour,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Late,14:30,Packing,no,,,,7.5,6,6,0,,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Late,14:30,Shipping,no,,,,7.5,5,5,0,,2027-01-12 05:45,
+SYNTHETIC,2027-01-12,Late,14:30,Reach-truck operators,yes,,,,7.5,2,2,1,,2027-01-12 05:45,"Certified operators only; one on leave, no cover found yet"

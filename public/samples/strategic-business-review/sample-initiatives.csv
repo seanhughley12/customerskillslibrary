@@ -1,0 +1,6 @@
+data_label,initiative_id,initiative,objective_id,owner_role,reported_status,milestones_due,milestones_done,budget_total_m,planned_spend_m,actual_spend_m,planned_benefit_m,benefit_m,benefit_type,next_milestone,note
+SYNTHETIC,I4,Warehouse automation Stage 2,O4,Chief Operating Officer,Amber,5,3,9.0,5.0,6.1,0.9,0.3,operating cost savings,Stage 2 commissioning - moved to 2027Q2 (vendor notice 22 Sep 2026),Trial cell running since June
+SYNTHETIC,I1,Foodservice key-account program,O1,Chief Commercial Officer,Green,6,4,4.0,2.4,2.5,6.0,4.9,incremental revenue,Top-50 account plans signed - 30 Oct 2026,Owner reports on track; two account-plan milestones moved into Q4
+SYNTHETIC,I3,Customer care and retention program,O3,VP Customer Care,Amber,4,2,1.2,0.6,0.4,0.8,0.2,retained revenue,Churn early-warning model live - slipped from 31 Aug 2026; new date not stated,Two analyst roles unfilled since July
+SYNTHETIC,I5,Private-label range expansion,,Chief Commercial Officer,Amber,3,3,2.5,1.0,1.1,0.5,0.5,incremental gross profit,Stage gate 2 - 30 Nov 2026,Approved in 2025 before Strategy 2028; no objective assigned
+SYNTHETIC,I2,Digital ordering platform,O2,Chief Digital Officer,Green,8,8,6.0,3.6,3.5,1.5,1.9,cost-to-serve savings,Stage 3 scope decision - 19 Oct 2026,Stage 3 proposal submitted 5 Oct 2026 (ask 1.5 $M)

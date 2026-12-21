@@ -3,12 +3,12 @@ _Synthetic sample data — fictional company (Litware Logistics) · LW-60218 Sto
 **Bottom line:** Tender LW-60218 to Fabrikam Freight Lines at its $2,470 quote (score 79.6, 26 loads — High), with Contoso Cold Chain as backup — the two tie at 79.6 and Fabrikam's higher on-time (95.5 vs 93.5) decides. Northwind Reefer scores highest (91.0) but its cargo insurance expired Fri 8 Jan per your carrier file, so it is excluded; the tender needs your OK by Tue 15:00.
 
 | Candidates | Excluded by gates | Recommended | Backup | Quote vs benchmark |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 8 carriers (9 rows) | 🔴 Excluded 4 · 🟠 Verify 1 | 🟢 Fabrikam Freight Lines · 79.6 | 🟢 Contoso Cold Chain · 79.6 | $2,470 (+0.8%) vs $2,450 |
 
 ### 1. Gate check (per your data)
 | Carrier | Gate | Your data says | Effect | Fix (owner role) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Northwind Reefer | G1 Insurance | Cargo expired Fri 8 Jan 2027 (checked Mon 11 Jan) | 🔴 Excluded | Carrier compliance team records a current certificate |
 | Proseware Express | G4 Safety | Conditional; policy needs approval | 🔴 Excluded | Carrier procurement manager decides (**Needs your OK**) |
 | Relecloud Logistics | G2 Compliance flag | "Under review - authority change reported" | 🔴 Excluded | Carrier compliance team clears or keeps the flag |
@@ -18,16 +18,16 @@ _Synthetic sample data — fictional company (Litware Logistics) · LW-60218 Sto
 Passed all four gates per your data (checked Mon 11 Jan): Fabrikam Freight Lines, Contoso Cold Chain, Wingtip Haulage.
 
 ### 2. Ranking (weighted score, highest first; ties within 0.5 → on-time, acceptance, lower quote, ID)
-| Carrier | Score | On-time · Accept | Claims /100 | Quote vs bench | Loads (conf.) | Status |
-|---|---|---|---|---|---|---|
-| Northwind Reefer | `█████████░` 91.0 | 97.5 · 95.7 | 0.0 | $2,380 (−2.9%) | 46 — High | 🔴 Excluded — insurance |
-| Wingtip Haulage | `█████████░` 88.5 | 100.0 · 100.0 | 0.0 | $2,450 (0.0%) | 3 — Low | 🟠 Low confidence |
-| Proseware Express | `█████████░` 85.4 | 94.5 · 90.9 | 0.0 | $2,430 (−0.8%) | 18 — Medium | 🔴 Excluded — safety |
-| Relecloud Logistics | `████████░░` 81.5 | 90.5 · 83.3 | 0.0 | $2,400 (−2.0%) | 9 — Medium | 🔴 Excluded — flag |
-| Fabrikam Freight Lines | `████████░░` 79.6 | 95.5 · 90.0 | 3.8 | $2,470 (+0.8%) | 26 — High | 🟢 Recommended |
-| Contoso Cold Chain | `████████░░` 79.6 | 93.5 · 91.7 | 0.0 | $2,520 (+2.9%) | 31 — High | 🟢 Backup |
-| Trey Transport | `████████░░` 78.3 | 89.0 · 52.4 | 4.2 | $2,210 (−9.8%) | 24 — High | 🟠 Verify |
-| Woodgrove Carriers | `████████░░` 75.8 | 92.5 · 85.0 | 0.0 | $2,650 (+8.2%) | 15 — Medium | 🔴 Excluded — equipment |
+| Carrier | Score | On-time · Accept | Claims /100 | Quote vs bench | Loads (conf.) |
+| --- | --- | --- | --- | --- | --- |
+| Northwind Reefer | `█████████░` 91.0 | 97.5 · 95.7 | 0.0 | $2,380 (−2.9%) | 46 — High |
+| Wingtip Haulage | `█████████░` 88.5 | 100.0 · 100.0 | 0.0 | $2,450 (0.0%) | 3 — Low |
+| Proseware Express | `█████████░` 85.4 | 94.5 · 90.9 | 0.0 | $2,430 (−0.8%) | 18 — Medium |
+| Relecloud Logistics | `████████░░` 81.5 | 90.5 · 83.3 | 0.0 | $2,400 (−2.0%) | 9 — Medium |
+| Fabrikam Freight Lines | `████████░░` 79.6 | 95.5 · 90.0 | 3.8 | $2,470 (+0.8%) | 26 — High |
+| Contoso Cold Chain | `████████░░` 79.6 | 93.5 · 91.7 | 0.0 | $2,520 (+2.9%) | 31 — High |
+| Trey Transport | `████████░░` 78.3 | 89.0 · 52.4 | 4.2 | $2,210 (−9.8%) | 24 — High |
+| Woodgrove Carriers | `████████░░` 75.8 | 92.5 · 85.0 | 0.0 | $2,650 (+8.2%) | 15 — Medium |
 
 - Weights (default): On-time 30 · Acceptance 25 · Claims 15 · Cost 20 · Capacity/recency 10.
 - Fabrikam Freight Lines: (30 × 95.5 + 25 × 90.0 + 15 × 61.5 + 20 × 45.9 + 10 × 100) ÷ 100 = 79.6.

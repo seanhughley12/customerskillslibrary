@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Monthly: business day 5 savings-tracking refresh",
-    "data_source": "Cost-center export and savings tracker in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "Cost-center export and savings tracker in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -83,31 +82,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact calculations; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Benchmarks unavailable without user input",
-    "must not invent industry benchmarks"
+    "Reads CSV and XLSX exports (XLSX converted to CSV for the script);",
+    "The lever library covers opex patterns visible in a cost-center export and a contracts list",
+    "Capture rates are planning defaults, not industry benchmarks;",
+    "Prior-year comparisons assume flat activity unless you give drivers for both years",
+    "Savings are estimates until they show up in the ledger;",
+    "It never decides anything about people's jobs or pay, never contacts suppliers and never gives notice"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/cost-optimization-advisor.zip",
+    "file": "cost-optimization-advisor.zip",
+    "bytes": 53775,
+    "sha256": "6c48e17d58338e54c5ac8d6eeddd3a662b8b5e1c54e656677f246f870dd180d0",
+    "files": [
+      "SKILL.md",
+      "assets/sample-contracts.csv",
+      "assets/sample-cost-base.csv",
+      "assets/sample-cost-notes.md",
+      "assets/sample-savings-tracker.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/cost_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-contracts.csv",
+        "url": "samples/cost-optimization-advisor/sample-contracts.csv",
+        "bytes": 999
+      },
+      {
+        "name": "sample-cost-base.csv",
+        "url": "samples/cost-optimization-advisor/sample-cost-base.csv",
+        "bytes": 7684
+      },
+      {
+        "name": "sample-cost-notes.md",
+        "url": "samples/cost-optimization-advisor/sample-cost-notes.md",
+        "bytes": 1246
+      },
+      {
+        "name": "sample-savings-tracker.csv",
+        "url": "samples/cost-optimization-advisor/sample-savings-tracker.csv",
+        "bytes": 588
+      }
+    ],
+    "zip": {
+      "url": "samples/cost-optimization-advisor-samples.zip",
+      "file": "cost-optimization-advisor-samples.zip",
+      "bytes": 4375,
+      "sha256": "3b08460253bffb2ae58fd447145f06f867b711aaf403bd2e1ec3a6914d553266"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/cost-optimization-advisor/expected-output.md",
+    "scheduled": "assets/previews/cost-optimization-advisor/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/cost-optimization-advisor/savings-ramp-chart.png"
+    ],
+    "bottom_line": "Eight opportunities worth $113.3K a year run-rate (range $81.5K–$158.3K) cover 69.5% of the $163.0K target for $4.5K one-time plus an uncosted seasonal pool; first moves: Proseware eSign notice by 30 Jan 2027 and Contoso Canvas down to 71 seats, notice by 15 Feb 2027. The $49.7K gap needs a CFO decision at the 12 Feb budget review on contractors and professional fees (no lever in this data), and seasonal cover needs HR review because it changes hours and pay.",
+    "next_best_actions": [
+      "Build the savings pack: CFO deck + Excel tracker + Teams post",
+      "Draft the Proseware eSign exit request to Procurement",
+      "Show the plan if travel and agency reach the high case"
+    ],
+    "sample_invocation": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target.",
+    "scheduled_invocation": "Run Cost Optimization Advisor in scheduled mode on the sample. Monthly savings-tracking refresh: what changed since last month, which notice dates are coming up, and what needs a decision."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/cost-optimization-advisor/quick-start.md",
+    "what_it_does": "Finds and sizes savings across an opex cost base (G&A, back office, site overheads). It ties the cost base to the ledger, strips out what can't be saved, checks every line against a fixed lever library and gives each opportunity a low / base / high run-rate, one-time cost and payback — then quick wins vs structural moves, a staged plan around contract notice dates, a target check and KPIs. Not for invoice-level spend or supplier prices, budget variance, product cost or decisions about individual employees.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same lever library, formulas and capture rates every time — no invented benchmarks."
+      },
+      {
+        "title": "",
+        "text": "Ties to the ledger first; never counts one-offs, allocations, depreciation or lines already in your tracker."
+      },
+      {
+        "title": "",
+        "text": "Keeps run-rate, this year's savings and one-time cost apart, with payback."
+      },
+      {
+        "title": "",
+        "text": "Reads notice dates: which notices are due, and whether an exit fee beats waiting a year."
+      },
+      {
+        "title": "",
+        "text": "Tests owner notes against the data; routes people and supplier decisions to HR and Procurement."
+      },
+      {
+        "title": "",
+        "text": "A bundled script with a manual fallback, so totals tie."
+      }
+    ]
+  },
+  "sample_invocation": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target.",
+  "first_run": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target."
 }

@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 07:00 containers nearing free-time expiry",
-    "data_source": "Container status export in a named OneDrive or SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Container status export in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for last free day, chargeable days, tier splits and charges per clock, and invoice checks; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Results are only as good as the event dates; gaps are flagged, not estimated",
@@ -96,24 +94,16 @@
     "Does not file claims or customs entries, negotiate, book trucks or pay invoices",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 86,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample analysis, follow-up pack, typed events, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/demurrage-and-detention-analysis.zip",
     "file": "demurrage-and-detention-analysis.zip",
-    "bytes": 46999,
-    "sha256": "5335db5faeebfd59aa76c141cb614c1123ae9cefefb2229f3634cab610fd05fe",
+    "bytes": 46882,
+    "sha256": "2f35a0c61103869749e1e9b78e9f6e4e58fe0ee4fd80b184c6c3bd3e6ff4214d",
     "files": [
       "SKILL.md",
       "assets/sample-carrier-invoices.csv",

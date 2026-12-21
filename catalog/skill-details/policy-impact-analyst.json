@@ -61,8 +61,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a policy or regulation changes",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -76,31 +75,121 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Not used",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Users may treat output as legal advice",
-    "guardrails must be explicit"
+    "It is not legal advice and does not decide whether a policy is lawful, whether consultation or notice is required, or how tax applies",
+    "It sees only what it is given or can reach",
+    "The 28-day announcement notice is a planning default, not a legal notice period",
+    "Scores follow written anchors;",
+    "It cannot send, post, publish, book or update anything"
   ],
-  "wave": "Wave 4",
   "priority_score": 66,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "documents"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/policy-impact-analyst.zip",
+    "file": "policy-impact-analyst.zip",
+    "bytes": 33832,
+    "sha256": "757a465cce59a0f3e24a1dcdc67c15f43576b94194112b0c0976a16b20183cd3",
+    "files": [
+      "SKILL.md",
+      "assets/sample-current-policy.md",
+      "assets/sample-headcount.csv",
+      "assets/sample-prior-update.md",
+      "assets/sample-procedures.md",
+      "assets/sample-proposed-policy.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-current-policy.md",
+        "url": "samples/policy-impact-analyst/sample-current-policy.md",
+        "bytes": 1175
+      },
+      {
+        "name": "sample-headcount.csv",
+        "url": "samples/policy-impact-analyst/sample-headcount.csv",
+        "bytes": 1303
+      },
+      {
+        "name": "sample-prior-update.md",
+        "url": "samples/policy-impact-analyst/sample-prior-update.md",
+        "bytes": 476
+      },
+      {
+        "name": "sample-procedures.md",
+        "url": "samples/policy-impact-analyst/sample-procedures.md",
+        "bytes": 1138
+      },
+      {
+        "name": "sample-proposed-policy.md",
+        "url": "samples/policy-impact-analyst/sample-proposed-policy.md",
+        "bytes": 1708
+      }
+    ],
+    "zip": {
+      "url": "samples/policy-impact-analyst-samples.zip",
+      "file": "policy-impact-analyst-samples.zip",
+      "bytes": 4043,
+      "sha256": "154f6f16bd868614388c99f646f8621ab656aac29e4afd6169cf772f79dadb77"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/policy-impact-analyst/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "9 of 12 clause topics change for 1,260 people — 7 High, led by office days rising from 2 a week averaged monthly to 3, and 7 need HR/legal review before any announcement. The desk-booking check-in is 7 days late (Facilities), and the announcement is due Mon 1 Feb 2027 once approved, per the four-week notice promise; Needs your OK.",
+    "next_best_actions": [
+      "Draft the HR and legal review request for the 7 flagged clauses",
+      "What if the effective date moves to Mon 8 Mar 2027?",
+      "Build the change pack: FAQ doc + manager briefing deck + announcement email"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/policy-impact-analyst/quick-start.md",
+    "what_it_does": "before a policy change is announced, it compares the current and proposed text clause by clause (both quoted), scores each change, counts who is affected, dates the process, system and policy changes needed, finds the wording people will question, and drafts an FAQ starter, manager talking points and a communications plan. Legal points are marked ⚖️ for HR/legal review. It never gives legal advice and never sends anything.",
+    "when_to_use": "when a revised policy (hybrid work, travel, expenses, leave, overtime) or a new regulation lands, before anyone announces it.",
+    "advantages": [
+      {
+        "title": "Matches clauses by topic, not number",
+        "text": "— renumbered, merged and silently removed clauses are caught, and both versions are quoted."
+      },
+      {
+        "title": "Scores every change the same way",
+        "text": "Reach × Change + Effort, with written anchors, fixed bands and a stated sort order."
+      },
+      {
+        "title": "Checks the evidence first",
+        "text": "draft status, documents referred to but missing, headcount totals that don't add up, past announcements the draft contradicts, and procedures that conflict with the new rules."
+      },
+      {
+        "title": "Back-schedules the work",
+        "text": "from the effective date using your procedures' lead times, and shows what is already late."
+      },
+      {
+        "title": "Finds the questions early",
+        "text": "with a fixed sweep for vague words, undefined terms, missing transition rules and missing owners."
+      },
+      {
+        "title": "Guardrails built in",
+        "text": "no legal advice (⚖️ goes to HR/legal), no profiling by personal characteristics, no individual cases, drafts only."
+      }
+    ]
+  },
+  "sample_invocation": "Run Policy Impact Analyst on the sample data.",
+  "first_run": "Run Policy Impact Analyst on the sample data."
 }

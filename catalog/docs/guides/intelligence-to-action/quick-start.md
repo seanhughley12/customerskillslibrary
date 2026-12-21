@@ -15,7 +15,7 @@ New to it? Say **"Use the sample"** to see a full run on a fictional meeting, no
 ## What to give it
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A sentence or rough notes | Commitments, open issues and a short tracker; gaps marked "Not stated" |
 | 2 Bring your work | Transcript, recap, notes, deck or email thread | The full view, each point cited to a speaker, time or file |
 | 3 Connected (optional) | Nothing extra: Copilot finds the meeting and related mail it can already see, and says which it used | The same, plus what changed since |
@@ -57,7 +57,7 @@ Steps:
 3. Results appear in your Chats list, bolded with an icon.
 4. Manage it from the **Task** icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop only. **Whether a scheduled task uses an installed skill is not yet documented or tested.** If no transcripts or recaps are found, you get a three-line notice, never made-up results.
+Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop only. You can schedule this in Copilot; check the first scheduled run's output. If no transcripts or recaps are found, you get a three-line notice, never made-up results.
 
 ## Limits
 

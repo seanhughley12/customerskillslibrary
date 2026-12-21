@@ -47,7 +47,6 @@
   "expected_outputs": [
     "Baseline method and fit",
     "scenario table with driver assumptions",
-    "range and probabilities (optional simulation)",
     "triggers and leading indicators",
     "forecast accuracy vs prior"
   ],
@@ -65,8 +64,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Monthly: business day 5 after close, refresh scenarios with new actuals",
-    "data_source": "Actuals export in a named finance folder",
-    "status": "Not built"
+    "data_source": "Actuals export in a named finance folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -80,31 +78,115 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact numbers; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Short histories make method choice fragile",
-    "must state fit and uncertainty"
+    "The methods are simple and transparent by design",
+    "Short histories make method choice fragile: under 24 months there is no seasonal method, and under 9 months the fit is not tested",
+    "Scenarios are not probabilities",
+    "The script forecasts one additive measure with units and price per segment",
+    "Without Python, large data sets are computed exactly for the largest segment only, and the answer says so",
+    "A scheduled run can use only sources Copilot can reach unattended;"
   ],
-  "wave": "Wave 4",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/forecast-scenario-planner.zip",
+    "file": "forecast-scenario-planner.zip",
+    "bytes": 53791,
+    "sha256": "4d8c2d0e5d824a11dc0c23254f1bf75a8b70a481bdd317526a1df303dee2f7fe",
+    "files": [
+      "SKILL.md",
+      "assets/sample-known-events.csv",
+      "assets/sample-monthly-actuals.csv",
+      "assets/sample-planning-notes.md",
+      "assets/sample-prior-forecast.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/forecast_scenarios.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-known-events.csv",
+        "url": "samples/forecast-scenario-planner/sample-known-events.csv",
+        "bytes": 797
+      },
+      {
+        "name": "sample-monthly-actuals.csv",
+        "url": "samples/forecast-scenario-planner/sample-monthly-actuals.csv",
+        "bytes": 9282
+      },
+      {
+        "name": "sample-planning-notes.md",
+        "url": "samples/forecast-scenario-planner/sample-planning-notes.md",
+        "bytes": 2382
+      },
+      {
+        "name": "sample-prior-forecast.csv",
+        "url": "samples/forecast-scenario-planner/sample-prior-forecast.csv",
+        "bytes": 851
+      }
+    ],
+    "zip": {
+      "url": "samples/forecast-scenario-planner-samples.zip",
+      "file": "forecast-scenario-planner-samples.zip",
+      "bytes": 4206,
+      "sha256": "2365710ee2174464103ba41532c8858c2fbcd87ee0ad67e873fdef61180f3b14"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/forecast-scenario-planner/expected-output.md",
+    "scheduled": "assets/previews/forecast-scenario-planner/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/forecast-scenario-planner/scenario-fan.png"
+    ],
+    "bottom_line": "Base FY2027 net revenue is $4,558.2K (range $4,258.7K–$4,897.7K), +8.4% on a like-for-like last 12 months (−4.6% vs reported $4,779.6K). The $4,800.0K target is a stretch — it needs Alpine Ski House signed by June and wine club cases 2.8% above base; plan on base and confirm both, FP&A lead with the sales director (Needs your OK).",
+    "next_best_actions": [
+      "Build the forecast pack: scenario workbook + CFO email + review invite",
+      "Show a P10–P90 range from 5,000 random draws",
+      "Turn the decision memo into a one-page Word brief"
+    ],
+    "sample_invocation": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample.",
+    "scheduled_invocation": "Run Forecast Scenario Planner in scheduled mode on the sample. Refresh the forecast with the newest month and tell me what changed."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/forecast-scenario-planner/quick-start.md",
+    "what_it_does": "turns monthly actuals and the events your team has written down into a forecast you can defend — drivers with formulas, a tested baseline method, labelled base, downside and upside scenarios, what moves the result most, run-rate checks, what must be true to hit a target, triggers and a decision memo.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "",
+        "text": "Tests three methods on your last six months and keeps the best fit; seasonality only when the data shows it."
+      },
+      {
+        "title": "",
+        "text": "Places events by what was said (approved → base, at risk → downside, unsigned → upside); never invents one."
+      },
+      {
+        "title": "",
+        "text": "A bridge from last year to the forecast that ties to the dollar, plus run-rate checks and last forecast's accuracy."
+      },
+      {
+        "title": "",
+        "text": "Rates what your target needs against your own best growth and largest price rise."
+      },
+      {
+        "title": "",
+        "text": "Finds duplicates, gaps, lost customers, price steps and one-offs; tests the claims in your notes."
+      }
+    ]
+  },
+  "sample_invocation": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample.",
+  "first_run": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample."
 }

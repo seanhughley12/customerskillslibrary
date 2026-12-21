@@ -1,0 +1,13 @@
+data_label,snapshot_date,group,module,assigned,completed
+SYNTHETIC,2027-01-15,Inbound receiving,Working in zone teams (core),22,9
+SYNTHETIC,2027-01-15,Pick and pack,Working in zone teams (core),48,15
+SYNTHETIC,2027-01-15,Dispatch and loading,Working in zone teams (core),18,8
+SYNTHETIC,2027-01-15,Inventory control,Working in zone teams (core),10,6
+SYNTHETIC,2027-01-15,Team leads,Working in zone teams (core),7,3
+SYNTHETIC,2027-01-15,Team leads,Zone lead essentials,7,0
+SYNTHETIC,2027-02-05,Inbound receiving,Working in zone teams (core),22,19
+SYNTHETIC,2027-02-05,Pick and pack,Working in zone teams (core),48,22
+SYNTHETIC,2027-02-05,Dispatch and loading,Working in zone teams (core),18,14
+SYNTHETIC,2027-02-05,Inventory control,Working in zone teams (core),10,9
+SYNTHETIC,2027-02-05,Team leads,Working in zone teams (core),7,5
+SYNTHETIC,2027-02-05,Team leads,Zone lead essentials,7,1

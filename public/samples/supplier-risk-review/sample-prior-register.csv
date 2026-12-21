@@ -1,0 +1,40 @@
+data_label,as_of,supplier_id,supplier_name,tier,composite,credit_band
+SYNTHETIC,2027-01-04,S-001,Contoso Alloys,Monitor,1.55,A
+SYNTHETIC,2027-01-04,S-002,Woodgrove Alloy Supply,Monitor,1.50,A
+SYNTHETIC,2027-01-04,S-003,Fabrikam Composites,Watch,2.60,B
+SYNTHETIC,2027-01-04,S-004,Alpine Frameworks,Monitor,1.40,B
+SYNTHETIC,2027-01-04,S-005,Coho Packaging,Watch,1.90,B
+SYNTHETIC,2027-01-04,S-006,Northwind Bearings,Monitor,1.85,A
+SYNTHETIC,2027-01-04,S-007,Northwind Metals,Monitor,1.95,B
+SYNTHETIC,2027-01-04,S-008,Woodgrove Bearings,Monitor,1.70,
+SYNTHETIC,2027-01-04,S-009,Proseware Hydraulics,Watch,2.15,A
+SYNTHETIC,2027-01-04,S-010,Fabrikam Brake Systems,Monitor,1.50,A
+SYNTHETIC,2027-01-04,S-011,Contoso Wheels,Monitor,2.05,B
+SYNTHETIC,2027-01-04,S-012,Litware Rubber,Watch,2.50,B
+SYNTHETIC,2027-01-04,S-013,Tailspin Saddles,Monitor,1.50,B
+SYNTHETIC,2027-01-04,S-014,Fabrikam Grips,Monitor,1.22,
+SYNTHETIC,2027-01-04,S-015,Tailspin Precision,Watch,1.85,A
+SYNTHETIC,2027-01-04,S-016,Contoso Fasteners,Monitor,1.50,B
+SYNTHETIC,2027-01-04,S-017,Lamna Coatings,Monitor,1.70,A
+SYNTHETIC,2027-01-04,S-018,Coho Finishes,Monitor,1.55,B
+SYNTHETIC,2027-01-04,S-019,Contoso Packaging,Monitor,1.20,A
+SYNTHETIC,2027-01-04,S-020,Wide World Cartons,Monitor,1.14,
+SYNTHETIC,2027-01-04,S-021,Wingtip Chains,Act now,3.05,A
+SYNTHETIC,2027-01-04,S-022,Wingtip Gears,Monitor,1.55,A
+SYNTHETIC,2027-01-04,S-023,Litware Cranksets,Monitor,1.40,B
+SYNTHETIC,2027-01-04,S-024,Relecloud Sensors,Monitor,2.10,
+SYNTHETIC,2027-01-04,S-025,Wide World Frames,Monitor,1.80,B
+SYNTHETIC,2027-01-04,S-026,Contoso Extrusions,Monitor,1.20,A
+SYNTHETIC,2027-01-04,S-027,Trey Bearings,Monitor,1.20,A
+SYNTHETIC,2027-01-04,S-028,Trey Electronics Ltd,Monitor,1.80,B
+SYNTHETIC,2027-01-04,S-029,Fabrikam Rims,Monitor,1.25,B
+SYNTHETIC,2027-01-04,S-030,Alpine Spokes,Monitor,0.90,A
+SYNTHETIC,2027-01-04,S-031,Proseware Tire,Monitor,1.25,
+SYNTHETIC,2027-01-04,S-032,Wingtip Tubes,Monitor,1.30,A
+SYNTHETIC,2027-01-04,S-034,Contoso Rotors,Monitor,1.40,B
+SYNTHETIC,2027-01-04,S-035,Trey Drivetrain,Monitor,0.95,A
+SYNTHETIC,2027-01-04,S-036,Relecloud Batteries,Monitor,1.10,A
+SYNTHETIC,2027-01-04,S-037,Lamna Drive Units,Monitor,1.10,A
+SYNTHETIC,2027-01-04,S-038,Alpine Handlebars,Monitor,1.47,
+SYNTHETIC,2027-01-04,S-039,Woodgrove Hardware,Monitor,1.45,B
+SYNTHETIC,2027-01-04,S-040,Wide World Saddles,Monitor,1.07,

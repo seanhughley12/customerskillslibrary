@@ -5,7 +5,7 @@
 **Bottom line:** Ask Daniel to book a pilot-scoping workshop with Priya and Tomas before Fri 22 Jan, built around his new test: payback inside 12 months. Open by owning the security pack we promised for Fri 18 Dec, now 25 days overdue and still with legal, because Tomas made it a condition and procurement joins for the first time.
 
 | Room | Commitments | Objections | Since last call |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 4 customer · 1 new · 1 no reply | 3 ours · 2 theirs · 1 🔴 overdue | 1 raised · 2 anticipated | 1 new attendee · 1 priority changed · 1 competitor |
 
 **Objective:** Show the project can pass Daniel's 12-month payback test and agree how to prove it on the North site.
@@ -16,7 +16,7 @@
 ### 1 Who's in the room
 
 | Person, role | Since last call | Role in decision | Priority now | Last said |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Daniel, VP Operations | Returning · Accepted | Decides up to $100,000 a year (10:24); CFO above $100,000 — Not invited; $96,000 is under the limit | **Priority changed.** Was: "Our number one priority this year is on-time delivery." (17 Dec) → Now: "cost reduction is now the first filter… has to pay back inside 12 months" (8 Jan) | "We're at 88% and the board wants 95." |
 | Priya, Supply Chain Planning Manager | Returning · Accepted | Not stated (title). Hypothesis: champion (10:27) | Re-keying time (section 3) | "My planners spend about six hours a week each re-keying them into the ERP." |
 | Tomas, IT Director | Returning · **No response** | Not stated (title). Hypothesis: technical gate (security, integration) | Hypothesis: low upkeep (10:12) | "We've also had a demo from Trey Research." |
@@ -26,13 +26,13 @@ Our side: Maya (Account Executive, organizer) · Ravi (Solutions Engineer, accep
 
 ### 2 Commitments — both sides
 
-| # | Commitment | Side, owner | Due | Status |
-|---|---|---|---|---|
-| C1 | Security and data-handling pack | Ours · Maya | Fri 18 Dec (proposed: "by the end of this week") | 🔴 Overdue 25 days: with legal, no date (account note) |
-| C5 | Is ERP API access in the licence? | Theirs · Tomas | No date ("after the holidays") | 🟠 Unverified: only Ravi's second-hand "should be fine" |
-| C3 | Distribution reference call | Ours · Maya | No date — ask | ⚪ Open: no customer found yet |
-| C2 | One-site pilot scope | Ours · Ravi | Before this call (proposed) | 🟢 Done: sent 7 Jan; Daniel: "it's clear" |
-| C4 | Last quarter's order volumes | Theirs · Priya | Fri 8 Jan (proposed: "first full week of January") | 🟢 Done: sent 6 Jan |
+| # | Commitment | Side, owner | Due |
+| --- | --- | --- | --- |
+| C1 | Security and data-handling pack | Ours · Maya | Fri 18 Dec (proposed: "by the end of this week") |
+| C5 | Is ERP API access in the licence? | Theirs · Tomas | No date ("after the holidays") |
+| C3 | Distribution reference call | Ours · Maya | No date — ask |
+| C2 | One-site pilot scope | Ours · Ravi | Before this call (proposed) |
+| C4 | Last quarter's order volumes | Theirs · Priya | Fri 8 Jan (proposed: "first full week of January") |
 
 Days overdue: 12 Jan − 18 Dec = 25.
 
@@ -68,7 +68,7 @@ Cost of the problem: 6 h × 14 planners = 84 h/week × 46 weeks = **3,864 h/year
 ### 5 Discovery questions
 
 | # | Question | Ask | Unlocks | Score |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | "Is payback inside 12 months now the test, and what else must be true to approve a one-site pilot?" | Daniel | Workshop success criteria | 4+3+0+1 = 8 |
 | 2 | "Is ERP API access in your current licence, and who would own the connection?" | Tomas; if absent: email him or ask Priya | Pilot scope; the conflict | 4+3+0+1 = 8 |
 | 3 | "What does a planner hour cost you fully loaded?" | Priya | The payback figure | 4+0+2+1 = 7 |
@@ -80,7 +80,7 @@ Tie: Daniel (VP) before Tomas.
 ### 6 Agenda
 
 | Time | Item | Lead |
-|---|---|---|
+| --- | --- | --- |
 | 14:00 | Open: purpose, welcome Elena, the workshop goal | Maya |
 | 14:03 | Close the loop: security pack status; thanks for the order data | Maya |
 | 14:06 | Discovery: questions 1–3 | Maya; Ravi on 2 |

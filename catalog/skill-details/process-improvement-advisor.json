@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a process is reviewed",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -84,7 +83,6 @@
     "code_execution": "Optional: bundled Python analyzer (standard library) for cycle times, rework loops, the bottleneck and future-state scenarios from event logs; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Cycle times need start and end timestamps; notes-only answers are labelled qualitative",
@@ -93,25 +91,17 @@
     "Not for one-off incident root cause, daily exception management or workforce scheduling",
     "Recommends only; never changes systems, approvals or procedures"
   ],
-  "wave": "RC",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 4 cases (sample, notes only, kickoff pack follow-up, should-not-trigger); 0.9.1 fixes backlog sort order, claim checks and the worked example"
-  },
   "input_types": [
     "description",
     "notes"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/process-improvement-advisor.zip",
     "file": "process-improvement-advisor.zip",
-    "bytes": 51854,
-    "sha256": "70e85dd2c4660beb888fd273a3c5c51d0bcbeab4c6894698c08ac53ff3cfa12d",
+    "bytes": 51787,
+    "sha256": "16a1247fea2bc7307488e3b3fe0908b39da04cfa300bfcb3eceabcd6b6d4b8e7",
     "files": [
       "SKILL.md",
       "assets/sample-current-sop.md",

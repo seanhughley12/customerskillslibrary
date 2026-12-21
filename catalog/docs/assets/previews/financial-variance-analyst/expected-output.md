@@ -3,7 +3,7 @@
 **Bottom line:** October operating income was $655.4K, $120.7K (15.6%) below budget. Timing and one-time items net to +$41.4K — mainly the $248.8K marketing campaign moved to November and the $185.4K software true-up — so the underlying gap is −$162.1K a month, driven by the West customer loss, freight rates and Premium material costs, partly offset by price.
 
 | Metric | October actual | Δ vs budget | F/U | YTD Δ vs budget | F/U |
-|---|---:|---:|---|---:|---|
+| --- | ---: | ---: | --- | ---: | --- |
 | Revenue | $11.60M | −$390.0K (−3.3%) | U | −$653.6K (−0.6%) | U |
 | Gross margin % | 25.3% | −0.8 pts | U | −0.1 pts | U |
 | Opex | $2.28M | −$75.8K (−3.2%) | F | −$38.6K (−0.2%) | F |
@@ -18,7 +18,7 @@ Budget OI $776.1K + drivers −$120.7K = actual OI $655.4K (ties). Revenue: volu
 ### 2. What's driving it
 
 | Driver | Δ OI $K | F/U | Type | Since Sep | Confidence | Evidence |
-|---|---:|---|---|---|---|---|
+| --- | ---: | --- | --- | --- | --- | --- |
 | Volume — West customer loss | −519.2 | U | Run-rate | Continuing (3rd month) | High | West units −14.5% since August; Sales note |
 | Materials saved on lower volume | +412.8 | F | Follows volume | Continuing | High | Units × budget cost per unit |
 | Marketing campaign moved | +248.8 | F | Timing (Nov) | New | High | $151.2K vs $400.0K; Marketing note |
@@ -36,7 +36,7 @@ Underlying gap: −120.7 − 248.8 (marketing, timing) + 22.0 (warehouse labor, 
 ### 3. What it means for the full year
 
 | Lever (Nov–Dec) | Base assumption | FY effect $K |
-|---|---|---:|
+| --- | --- | ---: |
 | West loss and trade-down, net of materials | October level: −$216.6K a month | −433.2 |
 | Price realisation | Holds at +2.1% | +478.9 |
 | Premium material inflation | Continues; no surcharge | −175.1 |
@@ -54,7 +54,7 @@ Change any lever in one sentence.
 ### 4. Data checks and items for controller review
 
 | Check | Finding | Treatment |
-|---|---|---|
+| --- | --- | --- |
 | Offsetting pair — Controller review | Facilities: Sales-West +$92.3K, Operations −$91.6K | Possible misposting; excluded from drivers |
 | Owner note vs data | Logistics: "about 15%", "shipments in line". Data: +18.4% per shipment since June; shipments +3.0% on 4.3% fewer units | Data used; question below |
 | Exact duplicate | September T&E, Sales-Central, $23,167 | Excluded from YTD, disclosed |

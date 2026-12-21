@@ -1,6 +1,6 @@
 # Bill of Lading Review — quick start
 
-Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime
 
 ## What it does
 
@@ -19,7 +19,7 @@ Draft BL approval, final pre-issue checks, LC shipments. Not for issuing or rele
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Pasted text, a few values, or nothing (sample) | Check digits, comparison of what you gave, provisional call |
 | 2 Bring your work | Draft BL (PDF, scan, text) and SI; optional booking, invoice, packing list, LC terms, VGM | The full review |
 | 3 Optional | A SharePoint or OneDrive folder of drafts, or an enabled connector | Same review; needed for scheduled runs |
@@ -58,7 +58,7 @@ Task text (replace the folder), weekdays 08:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so keep drafts and SIs in the named folder. An unreachable folder gives a three-line notice (what was checked, what was missing, the fix); a quiet day gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so keep drafts and SIs in the named folder. An unreachable folder gives a three-line notice (what was checked, what was missing, the fix); a quiet day gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

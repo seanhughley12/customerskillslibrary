@@ -16,7 +16,7 @@ What changed since Thu 31 Dec: **Resolved 2** (K3 overtime approved; K5 board Th
 **Meetings**
 
 | Time | Meeting | Call | Why |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 08:00 | Exec staff | Keep | Board agenda |
 | 08:30 | Ops huddle | Shorten 30 → 15 | Status already in dashboard |
 | 09:00 | 1:1 Ivan | Keep | D2, capacity plan |
@@ -31,13 +31,13 @@ Time back: 15 + 60 + 30 + 60 = **165 min**. Drafts for Sam, Bea, Gil and Ravi ar
 
 **Overdue and at risk**
 
-| # | Commitment | Owner | Status |
-|---|---|---|---|
-| K2 | Q1 capacity plan | Ivan | 🔴 Overdue 5 days — offered Tue 09:00 |
-| K1 | Recovery plan to Northwind (yours) | Rosa | 🔴 Overdue 4 days — v3 ready |
-| C4 | Cost scenarios (yours) | Rosa | 🔴 At risk — clashes with C3 |
-| C3 | Board pre-read (yours) | Rosa | 🔴 At risk — waits on K2 |
-| C5 | Plant 3 live 15 Feb | Ivan | 🔴 At risk — tooling 22 Jan |
+| # | Commitment | Owner |
+| --- | --- | --- |
+| K2 | Q1 capacity plan | Ivan |
+| K1 | Recovery plan to Northwind (yours) | Rosa |
+| C4 | Cost scenarios (yours) | Rosa |
+| C3 | Board pre-read (yours) | Rosa |
+| C5 | Plant 3 live 15 Feb | Ivan |
 
 Needs your OK: the drafts when you ask for them; D1 (moves Malik's deadline, Lin's order); asking Ivan before his Tue 12:00.
 

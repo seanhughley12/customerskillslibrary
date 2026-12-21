@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Wordmark } from '../components/Wordmark.tsx';
-import { site, libraryVersion } from '../utilities/catalog.ts';
+import { site } from '../utilities/catalog.ts';
 import { asset } from '../utilities/paths.ts';
 import { formatDate } from '../utilities/format.ts';
 
@@ -61,28 +61,19 @@ export function SiteFooter() {
           </nav>
         ))}
         <div className="md:col-span-2">
-          <h2 className="t-meta font-semibold text-ink">Version</h2>
+          <h2 className="t-meta font-semibold text-ink">About</h2>
           <dl className="t-meta mt-3 space-y-2 text-subtle">
             <div>
-              <dt className="inline">Skills </dt>
-              <dd className="inline">{libraryVersion()}</dd>
-            </div>
-            <div>
-              <dt className="inline">Catalog </dt>
+              <dt className="inline">Updated </dt>
               <dd className="inline">{formatDate(site.catalog_generated)}</dd>
             </div>
-            <div>
-              <dt className="inline">Repository </dt>
-              <dd className="inline">
-                {site.repository_url ? (
-                  <a className="link-quiet" href={site.repository_url}>
-                    source
-                  </a>
-                ) : (
-                  'link pending approval'
-                )}
-              </dd>
-            </div>
+            {site.repository_url && (
+              <div>
+                <a className="link-quiet" href={site.repository_url}>
+                  Source code
+                </a>
+              </div>
+            )}
             <div>{site.license_note}</div>
           </dl>
         </div>
@@ -91,10 +82,8 @@ export function SiteFooter() {
         <div className="container-page flex flex-col gap-2 py-6 text-[12.5px] leading-relaxed text-muted md:flex-row md:justify-between">
           <p data-testid="affiliation">{site.affiliation}</p>
           <p>
-            {site.preview_notice}
             {site.image_credits && (
               <>
-                {' · '}
                 <a className="link-quiet" href={asset(site.image_credits)}>
                   Image credits
                 </a>

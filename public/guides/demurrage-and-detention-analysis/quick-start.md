@@ -1,6 +1,6 @@
 # Demurrage & Detention Analysis — quick start
 
-Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime
 
 ## What it does
 
@@ -19,7 +19,7 @@ Daily pick-up and return planning, checking a D&D invoice before payment, month-
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Typed dates, free days and rates for a few containers, or nothing (sample) | A calculation card per container, with today, tomorrow and 3-day costs |
 | 2 Bring your work | Container event export (CSV, XLSX), tariff (PDF, XLSX), invoices (PDF, CSV), optional holds log and notes | The full analysis |
 | 3 Optional | A OneDrive or SharePoint folder with the daily export, or an enabled TMS connector | Same analysis; needed for scheduled runs |
@@ -58,7 +58,7 @@ Task text (replace the folder), weekdays 07:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. Scheduled runs can't use uploads, so keep the export, tariff and holds log in the folder. An unreachable folder gives a three-line notice; a quiet day gives a short all-clear. Fridays cover through Monday. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. Scheduled runs can't use uploads, so keep the export, tariff and holds log in the folder. An unreachable folder gives a three-line notice; a quiet day gives a short all-clear. Fridays cover through Monday. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

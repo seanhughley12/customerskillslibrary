@@ -1,6 +1,6 @@
 # Employee Onboarding Planner — quick start
 
-Skill for Microsoft 365 Copilot Chat · Human Resources · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Human Resources
 
 ## What it does
 
@@ -19,7 +19,7 @@ Weekly new-starter checks, the days before a start date, or planning one hire fr
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Role, start date and site per hire, typed | Back-schedule from a default template (assumed lead times), first week, 30/60/90, welcome draft |
 | 2 Bring your work | Hire list; optional template, tracker and licence catalog (CSV or Excel) | The full readiness check |
 | 3 Optional | A tracker in SharePoint or OneDrive, or an HR or IT connector | The same; used by scheduled runs |
@@ -62,7 +62,7 @@ Good to know:
 - Needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web and desktop.
 - A scheduled run can't use uploads, so keep the tracker at the named location.
 - An unreachable tracker gives a three-line notice; a quiet week, a short all-clear.
-- Whether scheduled tasks use installed skills is not yet documented by Microsoft. Test T-S1 checks it.
+- You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

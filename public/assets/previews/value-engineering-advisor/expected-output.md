@@ -3,13 +3,13 @@
 **Bottom line:** Proceed with 8 of 12 ideas — $537.8K a year net of customer give-back, NPV $740.8K — and start VE-01's 30-week housing validation on Monday 11 January: it carries $5.1K of the $10.3K a week the Proceed list loses while it waits. Hold three for review (the VE-09 die quote is the biggest unlock — up to $300.8K of NPV at $2.1K a week) and stop VE-10, which can cost at most $46.3K to break even against its $105.0K.
 
 | Ideas (🟢/🟠/🔴) | Net savings $K/yr | NPV $K | Cost of delay $K/wk | One-time $K (Proceed) |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | 8 / 3 / 1 | 537.8 | 740.8 | 10.3 | 747.0 |
 
 ### 1. Ranking — Proceed ideas by weekly cost of delay
 
 | Rank | Idea | NPV $K | Payback mo | Net $K/yr | Cost of delay $K/wk | Why first |
-|---|---|---:|---:|---:|---:|---|
+| --- | --- | ---: | ---: | ---: | ---: | --- |
 | 1 | VE-01 Housing to glass-filled nylon | 321.5 | 19.0 | 264.6 | 5.1 | Biggest saving; 30-week validation, start now |
 | 2 | VE-06 Sensor bracket to stamped steel | 55.2 | 18.8 | 76.5 | 1.5 | Pays even after Proseware takes half |
 | 3 | VE-03 Anchor plate, HSLA steel | 93.1 | 18.0 | 55.4 | 1.1 | Shared part: volume ×2 |
@@ -26,7 +26,7 @@ Proceed: net $537.8K/yr = Σ the eight ideas; gross $767.7K − give-back $229.9
 ### 2. Review and Stop — what would change the verdict
 
 | Idea | Verdict | Reason | What changes it | Owner role |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | VE-09 Progressive die stamping | 🟠 Review | Tooling cost blank; die quote due 29 Jan | Die below $300.8K keeps NPV positive; it then takes the next free lane (WSJF 519, highest) | Purchasing |
 | VE-07 Cover trim, molded-in colour | 🟠 Review | Validation risk High; payback 27.3 months > 24 | Option B give-back (payback 16.5 months, NPV $81.6K) and a risk-reducing feasibility test | Validation lead; Commercial lead |
 | VE-08 Snap clip (Litware van) | 🟠 Review | Litware terms unresolved; NPV $1.9K at 50% assumed | Any share below 56.7% keeps NPV ≥ 0; at 0%, $15.7K | Commercial lead |
@@ -38,7 +38,7 @@ Proceed: net $537.8K/yr = Σ the eight ideas; gross $767.7K − give-back $229.9
 - **Proseware clause 11.4 halves VE-06:** gross $153.0K − 50% = $76.5K net a year.
 
 | Idea | Customer share | Give-back $K/yr | NPV A $K | NPV B $K | Break-even share |
-|---|---|---:|---:|---:|---:|
+| --- | --- | ---: | ---: | ---: | ---: |
 | VE-01 | Fabrikam 30% | 113.4 | 321.5 | 434.1 | 60.3% |
 | VE-06 | Proseware 50% | 76.5 | 55.2 | 111.4 | 65.8% |
 | VE-07 | Fabrikam 30%, Proseware 50% | 39.6 | 32.8 | 81.6 | 50.2% |
@@ -50,7 +50,7 @@ Litware is expected to ask for "at least half" (commercial note): 50% leaves VE-
 ### 4. Execution queue (2 lanes, WSJF)
 
 | Order | Idea | Lane | Start (week of) | Weeks | First saved part | Wait cost $K |
-|---|---|---|---|---:|---|---:|
+| --- | --- | --- | --- | ---: | --- | ---: |
 | — | VE-04, VE-05 | no lab | 11 Jan 2027 | 0 | now | 0.0 |
 | 1 | VE-01 | 1 | 11 Jan 2027 | 30 | 9 Aug 2027 | 0.0 |
 | 2 | VE-12 | 2 | 11 Jan 2027 | 6 | 22 Feb 2027 | 0.0 |
@@ -64,7 +64,7 @@ WSJF loses $49.0K to waiting for a lane; doing the short validations first would
 ### 5. Data checks and decisions
 
 | Check | Finding | Treatment |
-|---|---|---|
+| --- | --- | --- |
 | VE-03 note vs BOM | Note: "unique to FAB-A21"; BOM: also FAB-B34 × 2 | BOM used; question to the product engineer, chassis components |
 | VE-06 note vs data | Note: "saves $153K a year"; data: $153.0K gross, $76.5K net after Proseware 50% | Net used; question to the purchasing lead |
 | VE-09 tooling | Blank; quote expected 29 Jan | Review; break-even $300.8K |

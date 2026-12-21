@@ -23,12 +23,6 @@ export interface PlanOptions {
   includeSamples?: boolean;
 }
 
-export const STATUS_TEXT: Record<string, string> = {
-  pilot: 'Pilot – run in Copilot Chat by the library owner – formal verification pending',
-  'release-candidate': 'Release candidate – Chat verification pending',
-  'chat-verified': 'Verified in Copilot Chat',
-  planned: 'Planned',
-};
 
 const stripMd = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1');
 
@@ -39,8 +33,8 @@ export function readmeFor(opts: PlanOptions): string {
   lines.push('From The Skills Exchange — ready-to-use workflows for Microsoft 365 Copilot Chat. Less prompting. More doing.', '');
   lines.push('## What is in this download', '');
   for (const s of ready) {
-    lines.push(`- **${s.name}** ${s.version ? `${s.version} ` : ''}— ${s.description}`);
-    lines.push(`  - File: \`skills/${s.slug}.zip\` · ${STATUS_TEXT[s.availability] ?? s.availability}`);
+    lines.push(`- **${s.name}** — ${s.description}`);
+    lines.push(`  - File: \`skills/${s.slug}.zip\``);
   }
   lines.push('');
   lines.push('## Add a skill to Copilot (about 2 minutes each)', '');
@@ -61,8 +55,7 @@ export function readmeFor(opts: PlanOptions): string {
   lines.push('## Good to know', '');
   lines.push('- Needs a Microsoft Copilot (Premium) licence. Not available in Copilot Chat (Basic) or in tenants that use Microsoft Purview Information Barriers.');
   lines.push('- No connectors are required. Skills draft; they never send, post, book or update anything.');
-  lines.push('- Each person adds each skill they want. Organization-wide deployment (a Microsoft 365 app package): coming soon — not yet available or tested for this library.');
-  lines.push('- Preview release — not yet approved for external distribution.');
+  lines.push('- Each person adds each skill they want. Organization-wide deployment (a Microsoft 365 app package) is not available yet.');
   lines.push('');
   if (opts.libraryUrl) lines.push(`Browse every skill, see example outputs and full instructions: ${opts.libraryUrl}`, '');
   lines.push(`Generated ${opts.generated}. Independent library of workflows for Microsoft 365 Copilot. Not an official Microsoft product.`, '');

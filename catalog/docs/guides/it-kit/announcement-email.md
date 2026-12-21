@@ -10,7 +10,7 @@
 
 Hi everyone,
 
-[Your company] is piloting **The Skills Exchange** — a library of skills for Microsoft 365 Copilot Chat. *Less prompting. More doing.*
+[Your company] is introducing **The Skills Exchange** — a library of skills for Microsoft 365 Copilot Chat. *Less prompting. More doing.*
 
 A skill is a ready-made workflow you add to Copilot once. Instead of writing a long prompt, you ask for the outcome — "what did we commit to in that meeting?", "why are we off budget?", "which orders will slip this week?" — and the skill applies the same method and checks every time.
 

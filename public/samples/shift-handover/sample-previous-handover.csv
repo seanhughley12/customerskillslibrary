@@ -1,0 +1,7 @@
+data_label,item_ref,line,category,item,status,condition,owner_role,next_step,due,first_seen,count
+SYNTHETIC,SC-07,Mezzanine above Line 4,Safety,Handrail section off above Line 4; barricade in place; permit WP-0412 open,Open,Yes,Maintenance supervisor,Refit handrail and close permit WP-0412,2027-03-11,2027-03-09 15:10,1
+SYNTHETIC,EQ-301,Line 3,Equipment,Case packer infeed jams; cleared each time,Monitoring,No,Not stated,Not stated,,2027-03-09 22:40,6
+SYNTHETIC,QH-118,Line 1,Quality,"Batch 2703-L1-14 on hold, 12 pallets (1,440 cases), lane 4; retest due 23:00",On hold,Yes,Quality technician,Retest 5 samples; QA decides release,2027-03-10 23:00,2027-03-10 09:20,1
+SYNTHETIC,L4-GLUE,Line 4,Equipment,Glue pot temperature about 5°C high,Monitoring,No,Not stated,Check glue pot temperature each hour,,2027-03-10 07:30,1
+SYNTHETIC,L4-LBL,Line 4,Equipment,Label printer misprinting batch codes,Open,No,Maintenance technician,Replace print head,,2027-03-10 11:05,1
+SYNTHETIC,PAL-03,Palletiser,Safety,Hydraulic oil leak under palletiser ram; area coned off,Open,Yes,Maintenance technician,Replace ram seal,,2027-03-10 12:40,1

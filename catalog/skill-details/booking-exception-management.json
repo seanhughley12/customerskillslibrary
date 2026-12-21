@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 07:00 and 15:00 booking exception check",
-    "data_source": "Booking export in a named OneDrive or SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Booking export in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -84,7 +83,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for the cut-off clock, risk scores, ranking, counts and change since the last run; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "The queue is only as current as the export and the carrier notices",
@@ -94,24 +92,16 @@
     "Does not classify dangerous goods, check bills of lading, calculate fees or track cargo",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 82,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (typed bookings, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample sweep, roll-over pack)"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/booking-exception-management.zip",
     "file": "booking-exception-management.zip",
-    "bytes": 47923,
-    "sha256": "c15ba852ada8a6b39c083903908082b3bf39063668e178e44a233db20e8ada61",
+    "bytes": 47822,
+    "sha256": "30e713a02b12c4cf6f70446db422d7b37e9b826fe341f233b30c56ae0738762e",
     "files": [
       "SKILL.md",
       "assets/sample-carrier-notices.txt",

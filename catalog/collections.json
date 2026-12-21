@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "count": 11,
   "collections": [
     {
@@ -18,11 +18,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 2,
-        "pilot": 1,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 3,
+        "available": 5,
+        "planned": 0,
         "schedulable": 2
       }
     },
@@ -41,11 +38,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 2,
-        "pilot": 0,
-        "release_candidate": 2,
-        "chat_verified": 0,
-        "planned": 3,
+        "available": 5,
+        "planned": 0,
         "schedulable": 1
       }
     },
@@ -64,11 +58,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 2,
-        "pilot": 1,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 3,
+        "available": 5,
+        "planned": 0,
         "schedulable": 2
       }
     },
@@ -87,11 +78,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 1,
-        "pilot": 0,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 4,
+        "available": 5,
+        "planned": 0,
         "schedulable": 0
       }
     },
@@ -110,11 +98,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 2,
-        "pilot": 1,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 3,
+        "available": 5,
+        "planned": 0,
         "schedulable": 2
       }
     },
@@ -133,11 +118,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 1,
-        "pilot": 0,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 4,
+        "available": 5,
+        "planned": 0,
         "schedulable": 0
       }
     },
@@ -156,11 +138,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 1,
-        "pilot": 0,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 4,
+        "available": 5,
+        "planned": 0,
         "schedulable": 3
       }
     },
@@ -179,11 +158,8 @@
       ],
       "counts": {
         "total": 5,
-        "available": 1,
-        "pilot": 0,
-        "release_candidate": 1,
-        "chat_verified": 0,
-        "planned": 4,
+        "available": 5,
+        "planned": 0,
         "schedulable": 1
       }
     },
@@ -203,9 +179,6 @@
       "counts": {
         "total": 5,
         "available": 5,
-        "pilot": 0,
-        "release_candidate": 5,
-        "chat_verified": 0,
         "planned": 0,
         "schedulable": 3
       }
@@ -226,9 +199,6 @@
       "counts": {
         "total": 5,
         "available": 5,
-        "pilot": 0,
-        "release_candidate": 5,
-        "chat_verified": 0,
         "planned": 0,
         "schedulable": 1
       }
@@ -249,9 +219,6 @@
       "counts": {
         "total": 5,
         "available": 5,
-        "pilot": 0,
-        "release_candidate": 5,
-        "chat_verified": 0,
         "planned": 0,
         "schedulable": 2
       }

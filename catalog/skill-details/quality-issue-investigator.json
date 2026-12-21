@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a defect is found",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,30 +78,116 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the suspect count, the containment tie and repeat matching; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Overlaps Production Quality Investigator unless scoped to point of detection"
+    "It is only as good as what the finder reports",
+    "The repeat check finds what the log recorded",
+    "Severity cues read words",
+    "Quick checks are starting points from a general library;",
+    "It never decides disposition, release, restart, escapes or customer notification, and it does not do an 8D, SPC or capability study"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/quality-issue-investigator.zip",
+    "file": "quality-issue-investigator.zip",
+    "bytes": 49009,
+    "sha256": "3f8d48199b15a511598c75cf8281771a9c75d9cd2c11f5e5b3ebb6a9fd7625c7",
+    "files": [
+      "SKILL.md",
+      "assets/sample-defect-log.csv",
+      "assets/sample-inspection-checks.csv",
+      "assets/sample-issue-report.md",
+      "assets/sample-production-counts.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/qi_check.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-defect-log.csv",
+        "url": "samples/quality-issue-investigator/sample-defect-log.csv",
+        "bytes": 16276
+      },
+      {
+        "name": "sample-inspection-checks.csv",
+        "url": "samples/quality-issue-investigator/sample-inspection-checks.csv",
+        "bytes": 1416
+      },
+      {
+        "name": "sample-issue-report.md",
+        "url": "samples/quality-issue-investigator/sample-issue-report.md",
+        "bytes": 1704
+      },
+      {
+        "name": "sample-production-counts.csv",
+        "url": "samples/quality-issue-investigator/sample-production-counts.csv",
+        "bytes": 2861
+      }
+    ],
+    "zip": {
+      "url": "samples/quality-issue-investigator-samples.zip",
+      "file": "quality-issue-investigator-samples.zip",
+      "bytes": 4785,
+      "sha256": "7d369b9b7bce152d459b325b5f006f676fa00976b3a36cfad861c09c1d0e7241"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/quality-issue-investigator/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "🔴 Critical — hold the 2 pallets in FG lane 4 from the 06:00 truck and sweep Line A and WIP rack B, because 1,092 suspect parts are still to locate. Shift production manager: call now; on-call quality engineer by 03:40; quality manager by 04:10; the shipment hold needs your OK.",
+    "next_best_actions": [
+      "Build the HSG-2210 containment pack: hold tracker + Teams notice + shipping email",
+      "Turn this into a D1–D3 containment sheet in Word",
+      "Show every short shot on Press 7 in the last 90 days"
+    ],
+    "sample_invocation": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before.",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/quality-issue-investigator/quick-start.md",
+    "what_it_does": "the first response when someone finds a bad part. From a sentence or a few files it gives you a phone-sized card: severity from fixed rules, what to do now (an eight-step containment checklist), how much product is suspect and how much is still to find, who to call by what time, whether the defect has happened before, two or three quick checks, and a hand-off draft for the quality engineer.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "Severity from written rules",
+        "text": ", never lowered: special or safety characteristics, escapes, function defects, staged product, a 2% rate, repeats and a running line each have a rule."
+      },
+      {
+        "title": "A defensible suspect window",
+        "text": "it starts at the last passed check that covered the affected cavity or station, and a tie line shows suspect − held = still to locate."
+      },
+      {
+        "title": "A real repeat check",
+        "text": "spelling variants grouped, duplicates removed, Exact vs Related matches, \"previous fix did not hold\" and a rule for when an 8D is needed."
+      },
+      {
+        "title": "Claims tested",
+        "text": "\"only station 4\", \"just cosmetic\", \"the first-off was fine\" are checked against your records."
+      },
+      {
+        "title": "Scored quick checks",
+        "text": "from changes, the stream pattern and history — never a guessed root cause."
+      },
+      {
+        "title": "Exact numbers",
+        "text": "from a bundled script, or the same result by hand."
+      }
+    ]
+  },
+  "sample_invocation": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before.",
+  "first_run": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before."
 }

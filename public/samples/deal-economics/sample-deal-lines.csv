@@ -1,0 +1,4 @@
+data_label,line_id,item,kind,unit,list_price,qty_y1,qty_y2,qty_y3,current_price,current_qty,unit_cost,cost_status,cost_low,cost_high,tier_group,source
+SYNTHETIC,L1,Store Insight platform subscription,recurring,store-year,2400,90,105,120,2150,84,760,Confirmed,,,L1,"2027 price list; quantities = customer forecast (procurement call 11 Jan 2027); cost = FY2027 cost sheet (Finance)"
+SYNTHETIC,L2,Premium support,recurring,store-year,360,90,105,120,330,84,150,Assumption,120,190,,"2027 price list; quantities = customer forecast; cost = Support Operations estimate (not validated)"
+SYNTHETIC,L3,Data migration and onboarding,one_time,project,36000,1,0,0,,,24000,Confirmed,,,,"2027 services rate card; cost = statement of work estimate (160 hours)"

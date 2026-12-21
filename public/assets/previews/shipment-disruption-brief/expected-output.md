@@ -3,13 +3,13 @@
 **Bottom line:** 22 of 70 open shipments (33 containers, $4.9M) are exposed: 8 miss need-by if Savannah reopens Wed 20 Jan as announced, 18 if it slips to Sun 24 Jan, led by Contoso's production-critical SH-1012 (stock runs out Thu 21 Jan). Approve the Contoso air replacement ($11,520) before 17:00 today and make Tier 1 calls by noon; an official estimate later than Thu 21 Jan turns more shipments late.
 
 | Affected (containers) | Value affected | Late vs need-by A / B | Tier 1 customers hit | Cannot assess |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | 22 (33) | $4.9M | 8 / 18 | 2 | 1 |
 
 ### 1. What we know and don't know
 
 | Fact | Source (type) | Issued | Label |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Reopening estimate revised to Wed 20 Jan, "subject to change"; gates and vessel operations restart together | Port of Savannah notice SDB-N3 (Official) | Thu 14 Jan 20:00 | Estimate |
 | Vessels wait at anchorage; diversion to Charleston under review (USD 400 per container if offered); no free-time extension | Fabrikam Ocean Line advisory SDB-N2 (Carrier) | Thu 14 Jan 12:00 | Confirmed as stated |
 | All terminals closed (vessels and gates) from Wed 13 Jan 18:00 after a substation fire; was 18 Jan, revised — late under A 4 → 8; Contoso stock gap 0 → 2 | Port of Savannah notice SDB-N1 (Official) | Wed 13 Jan 21:00 | Estimate superseded |
@@ -25,7 +25,7 @@ Scenario B — slips 4 days (50% of 7 closure days, Assumption) to Sun 24 Jan; +
 ### 2. Affected shipments by exposure
 
 | Shipment | Customer (tier) | Ctr | Value ($K) | Delivery A / B | Late A / B (days) | Band |
-|---|---|---:|---:|---|---|---|
+| --- | --- | ---: | ---: | --- | --- | --- |
 | SH-1012 | Contoso (1) | 3 | 1,480 | 23 Jan / 29 Jan | 4 / 10 | 🔴 Critical |
 | SH-1005 (in terminal) | Northwind Traders (1) | 2 | 340 | 23 Jan / 29 Jan | 5 / 11 | 🔴 Critical |
 | SH-1009 | Contoso (1) | 2 | 310 | 23 Jan / 29 Jan | 0 / 2 | 🟠 High |
@@ -45,7 +45,7 @@ Scenario B — slips 4 days (50% of 7 closure days, Assumption) to Sun 24 Jan; +
 ### 3. Options and decisions
 
 | Segment | Option | Rescues | Extra cost | Delivers | Availability |
-|---|---|---|---:|---|---|
+| --- | --- | --- | ---: | --- | --- |
 | Critical items | Air replacement, 1,800 kg (OPT-5) | SH-1012 | $11,520 | 19 Jan | Quoted; decide by 17:00 today |
 | On water | Wait | 0 of 6 late | $0 | 23–24 Jan | Available |
 | On water | Diversion + transload, Charleston (OPT-3) | 5 of 6 (7 ctr) | $6,440 | 20–23 Jan | Conditional — not offered |
@@ -68,7 +68,7 @@ Scenario B — slips 4 days (50% of 7 closure days, Assumption) to Sun 24 Jan; +
 ### 5. Customer communications by tier
 
 | Tier | Customers (shipments) | Owner | Channel | By when |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | Contoso (SH-1012, SH-1009); Northwind Traders (SH-1005, SH-1015, SH-1046) | Account manager | Call, then email | Today 12:00 |
 | 2 | Adventure Works, Alpine Ski House, Wingtip Toys, Tailspin Toys | Customer service lead | Email per customer | Today |
 | 3 | Fourth Coffee, Lamna Healthcare, Coho Winery, Trey Research; Litware on request (on time) | Customer service | Standard advisory | Mon 18 Jan 08:00 |

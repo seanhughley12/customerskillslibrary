@@ -3,28 +3,28 @@
 **Bottom line:** 🔴 Needs review — 1 review trigger and 3 info gaps: the two containers ready 8 Feb fall after the tariff expires on 31 Jan, the term mixes CIF Rotterdam with delivery to Tilburg, the HS code is missing and the weight is 98.0% of the haulage limit. Lot 1 (4 × 40HC) is quotable now at USD 19,995 (CIF Rotterdam) or USD 23,995 (DAP Tilburg): send the reply with three questions and ask pricing for February rates (Needs your OK).
 
 | Call | Review triggers | Info gaps | Containers (quotable / indicative) | Quotable now |
-|---|---:|---:|---|---|
+| --- | ---: | ---: | --- | --- |
 | 🔴 Needs review | 1 | 3 | 6 (4 / 2) | USD 19,995 (CIF) – USD 23,995 (DAP) |
 
 ### 1. Quote record
 
-| Field | Value | Evidence | Status |
-|---|---|---|---|
-| Customer and role | Coho Winery, seller; buyer Northwind Traders Benelux B.V. | "to our customer Northwind Traders Benelux B.V." | Confirmed |
-| Route | Sonoma, CA → Oakland → Rotterdam → Tilburg (postcode area 5048) | "via Oakland"; "their warehouse in Tilburg" | Confirmed |
-| Incoterm | CIF Rotterdam as written; delivery asked to Tilburg | "CIF Rotterdam, but … get the containers to their warehouse" | 🟠 Unclear |
-| Commodity | Bottled wine, red and white, 750 ml, 12 per case, 13.5–14.5% alcohol | "bottled wine (red and white, 750 ml bottles" | Confirmed |
-| HS code | Not stated | "will come from our customs broker" | 🟠 Not stated |
-| Equipment and count | 40HC × 6: lot 1 × 4, lot 2 × 2 | "six 40' high cube containers" | Confirmed |
-| Weight per container | About 19,600 kg gross | "about 19,600 kg gross (1,120 cases on 20 pallets)" | Confirmed (approximate) |
-| Cargo ready | Lot 1 Mon 18 Jan 2027; lot 2 Mon 8 Feb 2027 | "Four … Monday 18 January"; "last two … Monday 8 February" | Confirmed |
-| Special cargo | DG none; reefer no; OOG none | "No reefer needed" | Confirmed |
-| Reply due | Wed 13 Jan 2027 | "by Wednesday" | Assumption (sample clock) |
+| Field | Value | Evidence |
+| --- | --- | --- |
+| Customer and role | Coho Winery, seller; buyer Northwind Traders Benelux B.V. | "to our customer Northwind Traders Benelux B.V." |
+| Route | Sonoma, CA → Oakland → Rotterdam → Tilburg (postcode area 5048) | "via Oakland"; "their warehouse in Tilburg" |
+| Incoterm | CIF Rotterdam as written; delivery asked to Tilburg | "CIF Rotterdam, but … get the containers to their warehouse" |
+| Commodity | Bottled wine, red and white, 750 ml, 12 per case, 13.5–14.5% alcohol | "bottled wine (red and white, 750 ml bottles" |
+| HS code | Not stated | "will come from our customs broker" |
+| Equipment and count | 40HC × 6: lot 1 × 4, lot 2 × 2 | "six 40' high cube containers" |
+| Weight per container | About 19,600 kg gross | "about 19,600 kg gross (1,120 cases on 20 pallets)" |
+| Cargo ready | Lot 1 Mon 18 Jan 2027; lot 2 Mon 8 Feb 2027 | "Four … Monday 18 January"; "last two … Monday 8 February" |
+| Special cargo | DG none; reefer no; OOG none | "No reefer needed" |
+| Reply due | Wed 13 Jan 2027 | "by Wednesday" |
 
 ### 2. Readiness checks
 
 | # | Check | Finding | Type | Route to or ask |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | R5 Tariff validity | Lot 2 ready Mon 8 Feb vs tariff expiry Sun 31 Jan: 8 days after | 🔴 Review trigger | Pricing desk: rates for lot 2 (Needs your OK) |
 | 2 | I1 Incoterm | "CIF Rotterdam" vs delivery asked to Tilburg; version not stated | 🟠 Info gap | Ask: CIF Rotterdam or DAP Tilburg? |
 | 3 | I2 HS code | Not stated; the tariff has an HS 2204 commodity rate | 🟠 Info gap | Ask for the 6-digit code |
@@ -36,7 +36,7 @@ Sweeps clear: DG (wine at 13.5–14.5% is below the 24% cue), OOG, compliance, s
 ### 3. Who pays which leg
 
 | Leg | CIF Rotterdam (as written) | DAP Tilburg (as requested) | Priced from tariff |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Haulage Sonoma → Oakland | Seller | Seller | Yes |
 | Export clearance | Seller | Seller | No — not a tariff line |
 | Oakland THC | Seller | Seller | Yes |
@@ -52,7 +52,7 @@ Coho Winery pays origin haulage, Oakland THC, the BL fee and ocean freight under
 ### 4. Charge build-up
 
 | Leg | Charge (code) | Basis | Rate (USD) | Lot 1 (4 × 40HC, ready 18 Jan) | Lot 2 (2 × 40HC, ready 8 Feb) — indicative |
-|---|---|---|---:|---|---|
+| --- | --- | --- | ---: | --- | --- |
 | O-INL | Haulage Sonoma → Oakland (O-INL) | per container | 925 | 925 × 4 = 3,700 | 925 × 2 = 1,850 |
 | O-THC | Oakland THC (O-THC) | per container | 495 | 495 × 4 = 1,980 | 495 × 2 = 990 |
 | DOC | Export BL fee (DOC) | per BL | 75 | 75 × 1 = 75 | 75 × 1 = 75 |

@@ -14,7 +14,7 @@
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | A sentence or a pasted status list | A triage view with stated assumptions and the three data items that would sharpen it |
 | 2 — Bring your work | An export with ID, due date, status (plus value, customer tier, site/line, carrier, last update, exception code if you have them); optional KPI targets, event or downtime log, daily KPIs, shift notes, yesterday's export | The full control tower with exact numbers and change since yesterday |
 | 3 — Connect (optional) | A shared ops workbook or Teams handover notes Copilot can reach, or an enabled operations connector | The same, without uploading; sources named |
@@ -61,7 +61,7 @@ Steps:
 3. Results appear in your Chats list, bolded with an icon.
 4. Manage it from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; available in Copilot Chat and Microsoft Copilot on web or desktop (not Teams, Outlook or mobile yet). A scheduled run cannot use uploaded files — keep the export in the named folder. If the file is missing or older than a day, you get a three-line notice instead of a report. **Not yet documented by Microsoft: whether a scheduled task uses an installed skill.** We check this with test T-S1; until it passes, treat scheduled mode as a pilot.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; available in Copilot Chat and Microsoft Copilot on web or desktop (not Teams, Outlook or mobile yet). A scheduled run cannot use uploaded files — keep the export in the named folder. If the file is missing or older than a day, you get a three-line notice instead of a report. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Tips
 

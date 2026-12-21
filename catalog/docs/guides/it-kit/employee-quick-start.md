@@ -26,7 +26,7 @@ The sample is fictional, so it's a safe first try. Select the skill (or just ask
 ## Use your own information
 
 | Level | What you do | What you get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | Type a sentence or paste notes or numbers | A useful first view, with gaps clearly marked |
 | 2 — Bring your work | Attach a file: a transcript, an export, a spreadsheet | The full result, with sources cited |
 | 3 — Connect (optional) | Name a file or folder in OneDrive or SharePoint, or let Copilot find your meetings and mail | The same result without uploading. It sees only what Copilot can already see for you |
@@ -38,7 +38,7 @@ Every answer ends with three **next best actions** — one-line follow-ups that 
 ## Good to know
 
 - Check the result before you share it. The skill marks what it could not find.
-- These are pilot and release-candidate versions, not yet formally verified. Tell us what works and what doesn't.
+- Tell us what works and what doesn't.
 - Not available in Copilot Chat (Basic).
 - After an update, remove the older version and start a new chat.
 

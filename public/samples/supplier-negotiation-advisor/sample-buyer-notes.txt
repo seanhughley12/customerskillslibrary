@@ -1,0 +1,41 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Document: Buyer negotiation notes — HD-5502 resin renewal
+As of: Wed 10 Feb 2027 (sample clock — read every date against this, not today)
+Buyer: Fabrikam, Inc. — category manager, resins and polymers (author)
+Supplier: Northwind Polymers Ltd — incumbent and sole source for HD-5502 since Mon 1 Jul 2024
+Item: HD-5502 blow-moulding HDPE compound, priced in USD per kg, delivered DAP Fabrikam plant
+Contract: FAB-RS-24-25, current price USD 1.850 per kg since Tue 1 Jul 2025; contract ends Wed 31 Mar 2027
+Supplier request: +9.0% from Thu 1 Apr 2027 (letter NWP-PI-27-778, received Mon 1 Feb 2027; reply asked by Mon 15 Mar 2027)
+Meeting: Thu 18 Feb 2027, 10:00-11:00, Teams, with the supplier's account manager and commercial director
+Proposed renewal term: 24 months
+
+Volume
+- 2026: about 2,450 t (my estimate from the monthly report).
+- 2027 forecast: 2,880 t, from S&OP (new bottle line from Q2).
+- System figures are in sample-negotiation-lines.csv (ERP receipts and S&OP).
+
+Supplier position
+- Northwind Polymers revenue about USD 38.0M (2025 published accounts).
+- We buy all our HD-5502 from them.
+- 2026 performance: on-time-in-full 98.6%, no quality complaints. We want to keep them.
+- Open-book cost breakdown from the 2025 renewal: resin 60%, energy 10%, labour 15%, fixed overhead 10%, margin 5%.
+
+Alternatives
+- Proseware Resins: qualified for HD-5502 in 2026 trials; quote PSR-Q-27-7425 dated Thu 28 Jan 2027, USD 1.950 per kg DAP,
+  valid until Wed 31 Mar 2027. Switching takes 16 weeks (final line trials, customer notification)
+  and costs about USD 110,000 one-time (trials, scrap, mould re-validation).
+- Trey Research Materials: indicative USD 1.890 per kg, not qualified; qualification would take about 26 weeks.
+
+Finance inputs
+- Payment terms today: net 60. Cost of money 8.0% a year (finance planning rate). Inventory carrying cost 18% a year.
+
+Approval limits
+- Category manager may agree up to +4.0% and terms up to 12 months.
+- Above +4.0%, any term over 12 months, any volume commitment or any payment-term change needs the Head of Procurement's approval.
+
+Ideas we could trade
+- Offer: 24-month term with 2,600 t a year commitment; net 45 instead of net 60; monthly rolling 3-month forecast, first month firm;
+  not pursuing a credit for the July 2025 increase.
+- Ask: quarterly index clause both ways; 14 days of consignment stock at their cost; price hold for the term.
+
+Indices, should-cost build-up and price history: see sample-negotiation-lines.csv.

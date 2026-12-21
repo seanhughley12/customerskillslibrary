@@ -12,10 +12,9 @@ import { SkillGrid } from '../components/SkillGrid.tsx';
 import { NotFoundPage } from './NotFoundPage.tsx';
 import { usePageMeta } from '../hooks/usePageMeta.ts';
 import { useDoc } from '../hooks/useDoc.ts';
-import { getSkill, getCollection, collectionSkills, collectionPath, site, upload, rank, loadSkillDetail } from '../utilities/catalog.ts';
+import { getSkill, getCollection, collectionSkills, collectionPath, site, upload, rank, loadSkillDetail, roleNamesFor } from '../utilities/catalog.ts';
 import { asset } from '../utilities/paths.ts';
-import { formatBytes, formatDate, sentenceCase } from '../utilities/format.ts';
-import { STATUS } from '../config/status.ts';
+import { formatBytes, sentenceCase } from '../utilities/format.ts';
 import type { Skill } from '../utilities/types.ts';
 
 function Glance({ skill }: { skill: Skill }) {
@@ -25,7 +24,6 @@ function Glance({ skill }: { skill: Skill }) {
     ['Licence', skill.runtime?.licence],
     ['Connectors', skill.runtime?.connectors_required === 'None' ? 'None required' : skill.runtime?.connectors_required],
     ['Schedule', skill.schedule?.schedulable ? (/^yes/i.test(skill.schedule.schedulable) ? 'Can run on a schedule' : skill.schedule.schedulable === 'Optional' ? 'Optional' : 'On demand') : undefined],
-    ['Version', skill.version ?? undefined],
   ];
   return (
     <aside aria-label="At a glance" className="rounded-[var(--radius-card)] border border-line bg-white p-6">
@@ -92,37 +90,78 @@ export function SkillPage() {
   const nba = skill.preview?.next_best_actions ?? [];
   const qs = skill.quick_start;
 
-  return (
-    <article>
-      <div className="container-page pt-8 sm:pt-10">
-        <Breadcrumbs items={[{ label: 'Explore', to: '/skills' }, ...(col ? [{ label: col.name, to: collectionPath(col) }] : []), { label: skill.name }]} />
-      </div>
+  const crumbs = (
+    <div className="container-page pt-8 sm:pt-10">
+      <Breadcrumbs items={[{ label: 'Explore', to: '/skills' }, ...(col ? [{ label: col.name, to: collectionPath(col) }] : []), { label: skill.name }]} />
+    </div>
+  );
 
-      <header className="container-page grid gap-10 pb-12 pt-8 lg:grid-cols-12 lg:gap-12 lg:pb-16 lg:pt-10">
-        <div className="lg:col-span-7">
-          <StatusLabel availability={skill.availability} detailed />
-          <h1 className="t-detail mt-4 text-ink">{skill.name}</h1>
-          <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-subtle sm:text-lg">{skill.business_outcome}</p>
-
-          {available ? (
-            <div className="mt-8" data-testid="skill-actions">
-              <DownloadButton skill={summary} size="lg" />
-              {ask && (
-                <p className="mt-6 max-w-2xl text-[15.5px] leading-relaxed text-ink" data-testid="then-just-ask">
-                  <span className="font-semibold">Then just ask:</span> “{ask}”
-                </p>
+  // Coming soon: name, one-line description, roles and industries only.
+  if (!available) {
+    const roleNames = roleNamesFor(skill.id);
+    return (
+      <article>
+        {crumbs}
+        <header className="container-page pb-16 pt-8 lg:pb-20 lg:pt-10">
+          <div className="max-w-3xl">
+            <StatusLabel availability={skill.availability} />
+            <h1 className="t-detail mt-4 text-ink">{skill.name}</h1>
+            <p className="mt-5 text-[17px] leading-relaxed text-subtle sm:text-lg">{skill.description}</p>
+            <dl className="mt-8 space-y-3 text-[15px]">
+              {(roleNames.length > 0 || skill.roles.length > 0) && (
+                <div>
+                  <dt className="t-meta font-semibold text-ink">For</dt>
+                  <dd className="mt-1 text-subtle">{(roleNames.length ? roleNames : skill.roles).join(' · ')}</dd>
+                </div>
               )}
-              <p className="t-meta mt-2 text-muted">No files needed to start — the skill carries a fictional sample. Add your own notes, exports or files whenever you're ready.</p>
-            </div>
-          ) : (
+              {skill.industries.length > 0 && (
+                <div>
+                  <dt className="t-meta font-semibold text-ink">Industries</dt>
+                  <dd className="mt-1 text-subtle">{skill.industries.join(' · ')}</dd>
+                </div>
+              )}
+            </dl>
             <div className="mt-8 rounded-xl border border-dashed border-line-strong bg-white/60 p-5" data-testid="planned-notice">
-              <p className="font-medium text-ink">Planned — not yet available to download.</p>
-              <p className="mt-1 text-[15px] text-subtle">This page describes what the skill will do. Ready-to-use skills are marked with a download button.</p>
-              <Link to="/skills?availability=ready" className="link mt-3 inline-flex min-h-11 items-center gap-1.5">
+              <p className="font-medium text-ink">Coming soon — not yet available to download.</p>
+              <Link to="/skills?availability=ready" className="link mt-2 inline-flex min-h-11 items-center gap-1.5">
                 See skills you can use today <ArrowRight className="size-4" aria-hidden="true" />
               </Link>
             </div>
-          )}
+          </div>
+        </header>
+        {related.length > 0 && col && (
+          <section className="border-t border-line py-12 lg:py-16" aria-labelledby="related-title">
+            <div className="container-page">
+              <h2 id="related-title" className="mb-6 text-xl font-semibold tracking-tight text-ink">
+                More in {col.name}
+              </h2>
+              <SkillGrid skills={related} />
+            </div>
+          </section>
+        )}
+      </article>
+    );
+  }
+
+  return (
+    <article>
+      {crumbs}
+
+      <header className="container-page grid gap-10 pb-12 pt-8 lg:grid-cols-12 lg:gap-12 lg:pb-16 lg:pt-10">
+        <div className="lg:col-span-7">
+          <StatusLabel availability={skill.availability} />
+          <h1 className="t-detail mt-4 text-ink">{skill.name}</h1>
+          <p className="mt-5 max-w-2xl text-[17px] leading-relaxed text-subtle sm:text-lg">{skill.business_outcome}</p>
+
+          <div className="mt-8" data-testid="skill-actions">
+            <DownloadButton skill={summary} size="lg" />
+            {ask && (
+              <p className="mt-6 max-w-2xl text-[15.5px] leading-relaxed text-ink" data-testid="then-just-ask">
+                <span className="font-semibold">Then just ask:</span> “{ask}”
+              </p>
+            )}
+            <p className="t-meta mt-2 text-muted">No files needed to start — the skill carries a fictional sample. Add your own notes, exports or files whenever you're ready.</p>
+          </div>
         </div>
         <div className="lg:col-span-5 lg:pt-10">
           <Glance skill={skill} />
@@ -140,7 +179,7 @@ export function SkillPage() {
           {skill.preview ? (
             <OutputPreview skill={skill} />
           ) : (
-            <p className="text-subtle">{available ? 'An example output will be published with this skill.' : 'An example output will be published when this skill is built.'}</p>
+            <p className="text-subtle">An example output will be published with this skill.</p>
           )}
         </div>
       </section>
@@ -259,7 +298,6 @@ export function SkillPage() {
                     </ul>
                   </>
                 )}
-                {site.install.status_note && <p className="t-meta mt-4 text-muted">Install guide status: {site.install.status_note}</p>}
               </Disclosure>
             )}
 
@@ -272,11 +310,8 @@ export function SkillPage() {
                     {skill.schedule.data_source}
                   </p>
                 )}
-                {skill.schedule.status && (
-                  <p className="mt-2">
-                    <span className="font-medium text-ink">Status: </span>
-                    {skill.schedule.status}
-                  </p>
+                {/^(yes|optional)/i.test(skill.schedule.schedulable ?? '') && (
+                  <p className="mt-2">You can schedule this in Copilot. Check the output of the first scheduled run before you rely on it.</p>
                 )}
                 {skill.runtime?.scheduling && <p className="t-meta mt-3 text-muted">{skill.runtime.scheduling}</p>}
               </Disclosure>
@@ -304,26 +339,6 @@ export function SkillPage() {
                   <div>
                     <dt className="inline font-medium text-ink">Code execution: </dt>
                     <dd className="inline">{skill.runtime.code_execution}</dd>
-                  </div>
-                )}
-                <div>
-                  <dt className="inline font-medium text-ink">Status: </dt>
-                  <dd className="inline">
-                    {STATUS[skill.availability].label} · {STATUS[skill.availability].detail}
-                  </dd>
-                </div>
-                {skill.compatibility.static_validation && (
-                  <div>
-                    <dt className="inline font-medium text-ink">Package checks: </dt>
-                    <dd className="inline">
-                      {skill.compatibility.static_validation} ({formatDate(skill.compatibility.static_validation_date)})
-                    </dd>
-                  </div>
-                )}
-                {skill.compatibility.simulation && (
-                  <div>
-                    <dt className="inline font-medium text-ink">Simulated runs: </dt>
-                    <dd className="inline">{skill.compatibility.simulation}</dd>
                   </div>
                 )}
               </dl>

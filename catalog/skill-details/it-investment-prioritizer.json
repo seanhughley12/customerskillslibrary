@@ -65,8 +65,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Quarterly: portfolio re-rank on the first business day of the quarter",
-    "data_source": "Demand register export in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "Demand register export in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -80,30 +79,109 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for scoring, the funding walk; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Value estimates are often inconsistent across requests"
+    "Scores are judgements",
+    "Costs are point estimates for one plan period",
+    "Capacity is days per team for the whole period, not a week-by-week schedule;",
+    "Dependencies are found from the dependency column and from descriptions that name another demand by ID or full title;",
+    "It does not compare technology options or vendors, decide a single investment on its own merits, or assign named people",
+    "Scheduled mode depends on Copilot reaching the named folder with no one present"
   ],
-  "wave": "Wave 4",
   "priority_score": 68,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/it-investment-prioritizer.zip",
+    "file": "it-investment-prioritizer.zip",
+    "bytes": 47647,
+    "sha256": "fea530dc611b06e92a4e316dd79b1fdbc2c0abd39577b84f654f1248082adf77",
+    "files": [
+      "SKILL.md",
+      "assets/sample-demand-register.csv",
+      "assets/sample-planning-notes.md",
+      "assets/sample-team-capacity.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/portfolio_rank.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-demand-register.csv",
+        "url": "samples/it-investment-prioritizer/sample-demand-register.csv",
+        "bytes": 5572
+      },
+      {
+        "name": "sample-planning-notes.md",
+        "url": "samples/it-investment-prioritizer/sample-planning-notes.md",
+        "bytes": 1343
+      },
+      {
+        "name": "sample-team-capacity.csv",
+        "url": "samples/it-investment-prioritizer/sample-team-capacity.csv",
+        "bytes": 406
+      }
+    ],
+    "zip": {
+      "url": "samples/it-investment-prioritizer-samples.zip",
+      "file": "it-investment-prioritizer-samples.zip",
+      "bytes": 3871,
+      "sha256": "0b17853d0000ac93d4e8661fa353648a978a0af2912f1cecf38281025c1019ff"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/it-investment-prioritizer/expected-output.md",
+    "scheduled": "assets/previews/it-investment-prioritizer/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/it-investment-prioritizer/cut-line-chart.png"
+    ],
+    "bottom_line": "Fund 10 of 22 demands (1 duplicate merged) for $3,930.0K of $4,000.0K (mandatory $950.0K first); the cut line falls at rank 5 D-14 Customer self-service portal and Data & Integration is the binding constraint (900/900 days). Defer 8, stop D-19 and D-22, and decide whether to buy Data & Integration days, because a 10% larger budget funds only D-10.",
+    "next_best_actions": [
+      "Build the steering pack: deck + portfolio workbook + sponsor email drafts",
+      "Add 150 Data & Integration days and 10% budget — what moves?",
+      "Which projects should we stop to fund D-14?"
+    ],
+    "sample_invocation": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes.",
+    "scheduled_invocation": "Run IT Investment Prioritizer in scheduled mode on the sample. Quarterly re-rank: what changed since the last decisions, where the cut line sits now, and what the steering committee must decide."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/it-investment-prioritizer/quick-start.md",
+    "what_it_does": "Ranks your IT demands inside a fixed budget and your teams' capacity: verified mandatory items first, everything else scored on a stated 1-5 rubric, hidden dependencies found, and the ranking walked into the money and the team days. You get a cut line, why each demand is funded, deferred or stopped, the limit that really binds, and what moves if the budget changes. Not for choosing technology options or vendors, deciding one investment, or building a business case.",
+    "when_to_use": "Portfolio planning with more requests than money or people, or \"what if the budget is cut 10%?\".",
+    "advantages": [
+      {
+        "title": "",
+        "text": "A fixed rubric and weights that must sum to 100%: same register, same cut line."
+      },
+      {
+        "title": "",
+        "text": "Tests \"mandatory\" claims and caps value scores with no stated benefit."
+      },
+      {
+        "title": "",
+        "text": "Finds hidden dependencies; never funds a project without its prerequisite."
+      },
+      {
+        "title": "",
+        "text": "Checks team days as well as money, so it shows when a team is the real limit."
+      },
+      {
+        "title": "",
+        "text": "A bundled script with a manual fallback; tie lines must add up."
+      }
+    ]
+  },
+  "sample_invocation": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes.",
+  "first_run": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes."
 }

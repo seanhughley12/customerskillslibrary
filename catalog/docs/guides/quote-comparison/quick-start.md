@@ -1,6 +1,6 @@
 # Quote Comparison — quick start
 
-Skill for Microsoft 365 Copilot Chat · Procurement · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Procurement
 
 ## What it does
 
@@ -26,7 +26,7 @@ When two or more quotes for the same need have arrived and differ in currency, u
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Typed or pasted quote figures, or nothing (sample) | Provisional comparison and the list of what would complete it |
 | 2 Bring your work | Quotes (PDF, Word, Excel, CSV, email text) and the RFQ or requirement list; your FX rate and date, need date, decision date, horizon and weights if you have them | The full comparison |
 | 3 Optional | A SharePoint or OneDrive RFQ folder, a supplier mail thread, or an enabled connector | Same comparison, with the source named |

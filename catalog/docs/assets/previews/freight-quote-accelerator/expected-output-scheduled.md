@@ -2,13 +2,13 @@
 
 **Bottom line:** 1 ready to quote, 2 need customer answers, 2 need review; WWI-RQ-104 (52,801 lb, overweight) picks up tomorrow, Wed 13 Jan, and needs a load plan this morning.
 
-| Request (age) | Lane | Pickup | Status | Next step | Proposed price |
-|---|---|---|---|---|---|
-| WWI-RQ-104 (1 h) | Long Beach, CA → Phoenix, AZ | Wed 13 Jan | 🔴 Needs human review | Overweight — load plan | — |
-| WWI-RQ-101 (18 h) | Houston, TX → Memphis, TN | Thu 14 Jan | 🔴 Needs human review | Hazmat review (UN1760, Class 8) | Indicative $2,350 |
-| WWI-RQ-105 (<1 h) | Atlanta, GA → Columbus, OH | Thu 14 Jan | 🟢 Ready | Approve quote | $2,150 (16.0%, below target) |
-| WWI-RQ-103 (15 h) | Dallas, TX → Denver, CO | Fri 15 Jan | 🟠 Needs info | Dry van or reefer? | Indicative $2,475 van / $2,850 reefer |
-| WWI-RQ-102 (24 h) | Savannah, GA → Charlotte, NC | ❌ Not stated | 🟠 Needs info | Pickup date; rate source needed | — |
+| Request (age) | Lane | Pickup | Next step | Proposed price |
+| --- | --- | --- | --- | --- |
+| WWI-RQ-104 (1 h) | Long Beach, CA → Phoenix, AZ | Wed 13 Jan | Overweight — load plan | — |
+| WWI-RQ-101 (18 h) | Houston, TX → Memphis, TN | Thu 14 Jan | Hazmat review (UN1760, Class 8) | Indicative $2,350 |
+| WWI-RQ-105 (<1 h) | Atlanta, GA → Columbus, OH | Thu 14 Jan | Approve quote | $2,150 (16.0%, below target) |
+| WWI-RQ-103 (15 h) | Dallas, TX → Denver, CO | Fri 15 Jan | Dry van or reefer? | Indicative $2,475 van / $2,850 reefer |
+| WWI-RQ-102 (24 h) | Savannah, GA → Charlotte, NC | ❌ Not stated | Pickup date; rate source needed | — |
 
 **What changed since last run** — New 4 (WWI-RQ-101, 103, 104, 105) · Carried over 1 (WWI-RQ-102, received Mon 07:52; reply status not visible) · Answered since last run 0
 

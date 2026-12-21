@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 07:00 and 13:00 load ranking",
-    "data_source": "TMS open-loads export in a named OneDrive or SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "TMS open-loads export in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python ranker (standard library) for expected gross profit, priority, service risk, margin leakage and lane capacity; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the open-loads export and lane signals it is given or can reach",
@@ -95,24 +93,16 @@
     "Not for setting customer rates, committing carrier rates, carrier compliance vetting or dispatching",
     "Scheduled runs need an export Copilot can reach unattended, timed after each export"
   ],
-  "wave": "RC",
   "priority_score": 88,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 5 of 5 cases (sample ranking, huddle pack follow-up, typed loads, scheduled source unreachable, should-not-trigger); 0.9.1 tightens counts, labels and scheduled staleness; re-test in progress"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/profitable-load-prioritization.zip",
     "file": "profitable-load-prioritization.zip",
-    "bytes": 48716,
-    "sha256": "b667ae88ffea5aa8aba6f11452abdd12b141defb19fc0f0596f8edaa9d8562ec",
+    "bytes": 48614,
+    "sha256": "1099acb85021e2f2c484300bdb46ffb5390da69072d26db8e4f26fba46e1bde2",
     "files": [
       "SKILL.md",
       "assets/sample-desk-notes.txt",

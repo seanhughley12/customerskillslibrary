@@ -1,0 +1,14 @@
+data_label,kpi_id,kpi_name,function,unit,direction,tolerance,owner_role,role,numerator,denominator,definition
+SYNTHETIC,S1,Recordable injuries,Safety,count,lower,0,EHS manager,kpi,,,Recordable injuries in the week
+SYNTHETIC,S2,Near-miss reports,Safety,count,higher,2,EHS manager,kpi,,,Near misses reported in the week (leading indicator)
+SYNTHETIC,Q1,First-pass yield,Quality,%,higher,1.0,Quality manager,kpi,,,Good units first time / units started
+SYNTHETIC,Q2,Customer complaints,Quality,count,lower,1,Quality manager,kpi,,,Customer complaints logged in the week
+SYNTHETIC,D1,OTIF,Delivery,%,higher,2.0,Logistics lead,kpi,,,Order lines shipped on time and in full / order lines due
+SYNTHETIC,D2,Schedule adherence,Delivery,%,higher,3.0,Production manager,kpi,,,Jobs completed in their planned week / jobs planned
+SYNTHETIC,C1,Conversion cost per unit,Cost,$,lower,2.00,Plant manager,kpi,V3,V1,Conversion cost / units produced
+SYNTHETIC,C2,Scrap cost,Cost,$K,lower,2.0,Quality manager,kpi,,,Scrapped material and labour at standard cost
+SYNTHETIC,P1,Units per labour hour,People,units/h,higher,0.30,Production manager,kpi,V1,V2,Units produced / direct labour hours
+SYNTHETIC,P2,Absenteeism,People,%,lower,1.0,HR business partner,kpi,,,Unplanned absence hours / scheduled hours
+SYNTHETIC,V1,Units produced,Volume,units,higher,,Production planning,volume,,,Good units produced in the week
+SYNTHETIC,V2,Labour hours,Context,h,,,Production manager,context,,,"Direct labour hours paid, including overtime"
+SYNTHETIC,V3,Conversion cost,Context,$,,,Plant controller,context,,,"Labour, overhead and energy cost of conversion"

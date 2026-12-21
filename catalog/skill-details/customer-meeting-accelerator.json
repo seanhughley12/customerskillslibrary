@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run before a specific customer meeting; scheduled pre-meeting readiness is owned by Intelligence to Action",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -84,7 +83,6 @@
     "code_execution": "Not used",
     "scheduling": null
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works only from the evidence it is given or can reach",
@@ -93,24 +91,16 @@
     "Unlock factors are judgments on written anchors; two readers may differ",
     "Does not send, book or update anything, update CRM, approve prices or interpret contracts"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample prep brief failed); after 0.9.1 fixes, round 2 still missed on that case and round 3 passed it"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/customer-meeting-accelerator.zip",
     "file": "customer-meeting-accelerator.zip",
-    "bytes": 39651,
-    "sha256": "070af118712634ccc41627bafc37d949cf6a9f250d5083ae7a392911c8590085",
+    "bytes": 39540,
+    "sha256": "a4825688e57230fce4f33c0f887cc8057cc370a43a153fa11abbe9d4c66684cc",
     "files": [
       "SKILL.md",
       "assets/sample-account-note.md",

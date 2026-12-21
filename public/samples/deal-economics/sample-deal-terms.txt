@@ -1,0 +1,28 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Litware, Inc. — commercial policy and standard terms (extract for the Wingtip Toys renewal). As of Tuesday 12 January 2027.
+Policy note from Finance: approvals use the effective discount = 1 − pocket value ÷ standard value over the term.
+Standard value = list after earned volume tiers and the standard uplift. Pocket value deducts on-invoice discounts,
+tiers beyond those earned, waived uplift, credits, free months and the financing cost of payment days beyond standard.
+Standard volume tiers are not discounts for approval purposes.
+
+Seller: Litware, Inc.
+Customer: Wingtip Toys
+Deal: Store Insight renewal, 3 years from 1 Feb 2027
+Deal type: Renewal
+As of: 2027-01-12
+Currency: USD
+Term years: 3
+Billing: annual in advance
+Standard payment days: 30
+Standard annual uplift %: 3
+Cost of capital %: 9
+Margin floor %: 58
+Tier L1: 1-49 0%; 50-99 5%; 100+ 8%
+Approval: effective discount > 10% -> Sales Director
+Approval: effective discount > 15% -> VP Sales
+Approval: effective discount > 25% -> CFO
+Approval: pocket margin < 58% -> CFO
+Approval: payment days > 45 -> Finance Controller
+Approval: uplift < 3% -> Deal Desk
+Default approver: Account Executive
+Approve without escalation: Account Executive, Sales Director

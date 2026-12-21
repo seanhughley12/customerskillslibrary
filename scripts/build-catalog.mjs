@@ -19,6 +19,8 @@ import {
   emptyDir, listFiles, sha256, fileInfo, scrubText, log, warn,
 } from './lib/common.mjs';
 import { buildRoles } from '../src/utilities/roles.ts';
+import { publicText, bannedIn } from '../src/utilities/public-text.ts';
+import { testIdPattern } from './lib/test-refs.mjs';
 
 const ZIP_MTIME = new Date('2026-01-01T00:00:00Z');
 const problems = [];
@@ -48,8 +50,14 @@ emptyDir(path.join(CATALOG_DIR, 'docs'));
 
 // Markdown is written twice: to public/ (downloadable, linkable) and to catalog/docs/ (bundled into the
 // app so pages render without fetching — required for the portable file:// build).
-function publishDoc(relPath, raw) {
-  const text = copilotOnly(raw);
+// Customer-facing text only: library documents get the strict wording rules; example outputs tell a
+// fictional customer story, so ordinary business words there ("a one-site pilot") are kept.
+// Test-case IDs (from the content workspace's test plans) never reach the site either.
+const TEST_IDS = testIdPattern(CONTENT_ROOT);
+function publishDoc(relPath, raw, { story = false } = {}) {
+  const text = publicText(copilotOnly(raw), undefined, { story, extra: TEST_IDS ?? undefined });
+  const left = [...bannedIn(text, { story }), ...(TEST_IDS && TEST_IDS.test(text) ? [text.match(TEST_IDS)[0]] : [])];
+  if (left.length) problem(`${relPath}: internal wording left after cleanup: ${[...new Set(left)].join(', ')}`);
   writeFile(path.join(PUBLIC_DIR, relPath), text);
   writeFile(path.join(CATALOG_DIR, 'docs', relPath), text);
 }
@@ -147,12 +155,12 @@ const firstHeading = (md) => (md.match(/^#\s+(.+)$/m) ?? [])[1]?.trim() ?? null;
 
 /** Keeps only the part of an expected-output file that Chat would render. */
 function chatPart(md) {
-  // Explicit markers win: <!-- ANSWER START --> … <!-- ANSWER END -->.
-  const start = md.indexOf('<!-- ANSWER START -->');
-  const end = md.indexOf('<!-- ANSWER END -->');
-  if (start >= 0 && end > start) {
-    const body = md.slice(start + '<!-- ANSWER START -->'.length, end).replace(/<!--[\s\S]*?-->/g, '');
-    return { preamble: md.slice(0, start), body: body.trim() + '\n' };
+  // Explicit markers win: <!-- ANSWER START --> … <!-- ANSWER END --> (any case, space or hyphen).
+  const sm = md.match(/<!--\s*answer[\s_:-]*start\s*-->/i);
+  const em = md.match(/<!--\s*answer[\s_:-]*end\s*-->/i);
+  if (sm && em && em.index > sm.index) {
+    const body = md.slice(sm.index + sm[0].length, em.index).replace(/<!--[\s\S]*?-->/g, '');
+    return { preamble: md.slice(0, sm.index), body: body.split(/^## Appendix\b/m)[0].trim() + '\n' };
   }
   const noComments = md.replace(/<!--[\s\S]*?-->/g, '');
   const lines = noComments.split('\n');
@@ -202,12 +210,8 @@ function inputTypes(skill) {
 }
 
 // ---------- availability ----------
-function availabilityOf(skill, built) {
-  if (!built) return 'planned';
-  if (/^chat-verified/i.test(skill.compatibility?.status ?? '')) return 'chat-verified';
-  if (skill.wave === 'Pilot' || /^pilot/i.test(skill.release_status ?? '')) return 'pilot';
-  return 'release-candidate';
-}
+// Public statuses are exactly two. Release stage, waves and test status stay in the content catalog.
+const availabilityOf = (built) => (built ? 'available' : 'planned');
 
 // ---------- guides ----------
 const guideRoot = contentPath('05-guides-and-enablement');
@@ -215,7 +219,7 @@ const guides = [];
 function publishGuide(srcRel, destRel, group, order = 50) {
   const src = contentPath('05-guides-and-enablement', srcRel);
   if (!exists(src)) return null;
-  const md = copilotOnly(readText(src));
+  const md = publicText(copilotOnly(readText(src)), undefined, { extra: TEST_IDS ?? undefined });
   publishDoc(`guides/${destRel}`, md);
   const id = destRel.replace(/\.md$/, '').replace(/\//g, '--');
   const g = { id, title: firstHeading(md) ?? destRel, url: `guides/${destRel}`, group, order, bytes: Buffer.byteLength(md) };
@@ -238,7 +242,7 @@ for (const f of listFiles(path.join(guideRoot, 'it-kit')).filter((f) => f.endsWi
 const install = { status_note: null, steps: [], before_you_start: [], first_run: {}, schedule_steps: [] };
 if (installGuide) {
   const md = installGuide.md;
-  install.status_note = (md.match(/^Status:\s*(.+)$/m) ?? [])[1] ?? null;
+  install.status_note = null;
   install.steps = bullets(section(md, /^##\s+Install/i));
   install.before_you_start = tableRows(section(md, /Before you start/i)).slice(1).map(([need, why]) => ({ need, why }));
   for (const [name, say] of tableRows(section(md, /First run/i)).slice(1)) {
@@ -255,8 +259,19 @@ const PUBLIC_FIELDS = [
   'id', 'slug', 'name', 'collection_id', 'collection', 'order_in_collection', 'description', 'business_outcome',
   'audience', 'roles', 'industries', 'functions', 'keywords', 'example_invocations', 'min_information',
   'optional_enrichment', 'expected_outputs', 'beyond_a_prompt', 'schedule', 'data_levels', 'runtime',
-  'release_status', 'version', 'known_limitations', 'wave', 'priority_score',
+  'version', 'known_limitations', 'priority_score',
 ];
+// Coming-soon skills publish only what identifies them (plus fields search and filters use).
+const PLANNED_FIELDS = ['id', 'slug', 'name', 'collection_id', 'collection', 'order_in_collection', 'description',
+  'roles', 'industries', 'functions', 'keywords', 'priority_score'];
+
+/** Applies the customer wording rules to every string in a catalog value; emptied list items are dropped. */
+function publicValue(v) {
+  if (typeof v === 'string') return publicText(v, undefined, { extra: TEST_IDS ?? undefined });
+  if (Array.isArray(v)) return v.map(publicValue).filter((x) => x !== '' && x != null);
+  if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, publicValue(x)]));
+  return v;
+}
 
 const skills = [];
 const seen = { id: new Set(), slug: new Set(), name: new Set() };
@@ -273,23 +288,18 @@ for (const raw of skillsDoc.skills) {
   }
   if ((raw.description ?? '').length > 160) problem(`${raw.slug}: description over 160 characters`);
 
-  const s = {};
-  for (const k of PUBLIC_FIELDS) if (raw[k] !== undefined) s[k] = raw[k];
-  s.compatibility = {
-    status: raw.compatibility?.status ?? null,
-    static_validation: raw.compatibility?.static_validation ?? null,
-    static_validation_date: raw.compatibility?.static_validation_date ?? null,
-    chat_validation_date: raw.compatibility?.chat_validation_date ?? null,
-    simulation: copilotOnly(scrubText(raw.compatibility?.simulation ?? raw.compatibility?.cowork_simulation ?? null)),
-  };
-  s.example_invocations = (s.example_invocations ?? []).map(scrubText);
-  s.input_types = inputTypes(raw);
-
-  // Package
   const slug = raw.slug;
   const zipSrc = contentPath('02-skill-packages', 'dist', `${slug}.zip`);
   const built = exists(zipSrc);
-  s.availability = availabilityOf(raw, built);
+  const s = {};
+  for (const k of built ? PUBLIC_FIELDS : PLANNED_FIELDS) if (raw[k] !== undefined) s[k] = publicValue(copilotOnly(raw[k]));
+  if (s.schedule) delete s.schedule.status;
+  if (built) s.example_invocations = (s.example_invocations ?? []).map(scrubText);
+  else Object.assign(s, { business_outcome: s.description, example_invocations: [], expected_outputs: [], min_information: [], optional_enrichment: [], beyond_a_prompt: [], known_limitations: [] });
+  s.input_types = built ? inputTypes(raw) : [];
+
+  // Package
+  s.availability = availabilityOf(built);
   s.download = null;
   if (built) {
     const dest = path.join(PUBLIC_DIR, 'skills', `${slug}.zip`);
@@ -335,7 +345,7 @@ for (const raw of skillsDoc.skills) {
   // Previews
   s.preview = null;
   const pvDir = contentPath('04-output-previews', slug);
-  if (exists(pvDir)) {
+  if (built && exists(pvDir)) {
     const out = path.join(PUBLIC_DIR, 'assets', 'previews', slug);
     const pv = { main: null, scheduled: null, images: [], bottom_line: null, next_best_actions: [], sample_invocation: null, scheduled_invocation: null };
     for (const [key, file] of [['main', 'expected-output.md'], ['scheduled', 'expected-output-scheduled.md']]) {
@@ -343,13 +353,13 @@ for (const raw of skillsDoc.skills) {
       if (!exists(p)) continue;
       const { preamble, body } = chatPart(readText(p));
       if (/answer-key|\d\d-[a-z-]+\//.test(body)) problem(`${slug}/${file}: rendered part references internal files`);
-      publishDoc(`assets/previews/${slug}/${file}`, body);
+      publishDoc(`assets/previews/${slug}/${file}`, body, { story: true });
       pv[key] = `assets/previews/${slug}/${file}`;
       const prompt = promptFrom(preamble);
       if (key === 'main') {
         pv.sample_invocation = prompt;
-        pv.bottom_line = (body.match(/\*\*Bottom line:\*\*\s*(.+)/) ?? [])[1]?.trim() ?? null;
-        pv.next_best_actions = nextBestActions(body);
+        pv.bottom_line = publicText((body.match(/\*\*Bottom line:\*\*\s*(.+)/) ?? [])[1]?.trim() ?? '', undefined, { story: true, extra: TEST_IDS ?? undefined }) || null;
+        pv.next_best_actions = nextBestActions(publicText(body, undefined, { story: true, extra: TEST_IDS ?? undefined }));
         pv._body = body;
       } else pv.scheduled_invocation = prompt;
     }
@@ -364,7 +374,7 @@ for (const raw of skillsDoc.skills) {
   // Interactive preview (app-authored data, verified against the expected output)
   s.interactive = null;
   const ipPath = path.join(CONTENT_DIR, 'previews', `${slug}.json`);
-  if (exists(ipPath)) {
+  if (built && exists(ipPath)) {
     const ip = JSON.parse(fs.readFileSync(ipPath, 'utf8'));
     const body = s.preview?._body ?? '';
     const missing = (ip.checks ?? []).filter((c) => !body.includes(c));
@@ -376,8 +386,8 @@ for (const raw of skillsDoc.skills) {
   // Quick-start
   s.quick_start = null;
   const qsSrc = contentPath('05-guides-and-enablement', slug, 'quick-start.md');
-  if (exists(qsSrc)) {
-    const md = copilotOnly(readText(qsSrc));
+  if (built && exists(qsSrc)) {
+    const md = publicText(copilotOnly(readText(qsSrc)), undefined, { extra: TEST_IDS ?? undefined });
     publishDoc(`guides/${slug}/quick-start.md`, md);
     const adv = bullets(section(md, /prompt can.t/i)).map(leadSplit);
     s.quick_start = {
@@ -418,7 +428,6 @@ for (const c of collectionsDoc.collections) {
     counts: {
       total: members.length,
       available: members.filter((s) => s.download).length,
-      pilot: count('pilot'), release_candidate: count('release-candidate'), chat_verified: count('chat-verified'),
       planned: count('planned'),
       schedulable: members.filter((s) => /^yes/i.test(s.schedule?.schedulable ?? '')).length,
     },
@@ -507,9 +516,6 @@ const site = {
   counts: {
     skills: skills.length,
     available: available.length,
-    pilot: skills.filter((s) => s.availability === 'pilot').length,
-    release_candidate: skills.filter((s) => s.availability === 'release-candidate').length,
-    chat_verified: skills.filter((s) => s.availability === 'chat-verified').length,
     planned: skills.filter((s) => s.availability === 'planned').length,
     collections: collections.length,
   },

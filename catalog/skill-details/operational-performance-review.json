@@ -63,8 +63,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Weekly + Monthly: Monday 07:00 weekly review; business day 3 monthly review",
-    "data_source": "KPI workbook and action tracker in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "KPI workbook and action tracker in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -78,31 +77,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the calculations; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
     "KPI definitions differ by company",
-    "the skill must read definitions from the data or ask once"
+    "The volume decomposition needs the KPI's numerator and denominator (for example conversion cost and units, units and labour hours)",
+    "Causes are only as good as the evidence: an untested cause is labelled Hypothesis",
+    "It reviews performance;",
+    "Trends need five periods;",
+    "Scheduled mode depends on Copilot reaching the named folder with no one present"
   ],
-  "wave": "Wave 3",
   "priority_score": 84,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/operational-performance-review.zip",
+    "file": "operational-performance-review.zip",
+    "bytes": 53093,
+    "sha256": "bd019d346ee6e0fc412c11523ebfa920d3e82cf6ac18310648bef795ca754d98",
+    "files": [
+      "SKILL.md",
+      "assets/sample-action-tracker.csv",
+      "assets/sample-kpi-definitions.csv",
+      "assets/sample-kpi-weekly.csv",
+      "assets/sample-review-notes.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/ops_review.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-action-tracker.csv",
+        "url": "samples/operational-performance-review/sample-action-tracker.csv",
+        "bytes": 739
+      },
+      {
+        "name": "sample-kpi-definitions.csv",
+        "url": "samples/operational-performance-review/sample-kpi-definitions.csv",
+        "bytes": 1619
+      },
+      {
+        "name": "sample-kpi-weekly.csv",
+        "url": "samples/operational-performance-review/sample-kpi-weekly.csv",
+        "bytes": 6846
+      },
+      {
+        "name": "sample-review-notes.md",
+        "url": "samples/operational-performance-review/sample-review-notes.md",
+        "bytes": 1120
+      }
+    ],
+    "zip": {
+      "url": "samples/operational-performance-review-samples.zip",
+      "file": "operational-performance-review-samples.zip",
+      "bytes": 3482,
+      "sha256": "bd717f2cfbda44104587d5e3b675b0d8bda747951f87bb9b95aca9c17d72d242"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/operational-performance-review/expected-output.md",
+    "scheduled": "assets/previews/operational-performance-review/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/operational-performance-review/kpi-trends.png"
+    ],
+    "bottom_line": "Week ending 6 Dec 2026 misses 6 of 10 KPI targets (4 🔴 Off target, 2 🟠 Watch) with 5 deteriorating; the Conversion cost per unit and Units per labour hour misses are volume-driven — Units produced −16.2% vs the 4-period baseline while Conversion cost moved −4.4% and Labour hours −2.8%. The largest issues are Conversion cost per unit and Units per labour hour (volume-driven; Plant manager owes a flex plan for conversion cost and labour hours at the new volume, with planning's volume outlook) and First-pass yield and Scrap cost (A-14 overdue 10 days; Maintenance manager owes a new committed date for A-14 and containment until then), by Mon 14 Dec 2026.",
+    "next_best_actions": [
+      "Build the review pack: 5-slide deck + action tracker + Teams post",
+      "Draft the follow-up to the owner of A-14",
+      "Show the volume-adjusted scorecard for C1 and P1"
+    ],
+    "sample_invocation": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?",
+    "scheduled_invocation": "Run Operational Performance Review in scheduled mode on the sample. Weekly review: what changed since last week, the top 3 issues, overdue actions and what needs a decision before the review."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/operational-performance-review/quick-start.md",
+    "what_it_does": "Runs your weekly or monthly operations KPI review the same way every time: a scorecard with fixed status and trend rules, what changed, a volume check (real miss or just volume?), action follow-through, the top 3 issues with owner roles and the decisions for the meeting.",
+    "when_to_use": "Weekly or monthly site, plant, warehouse or service reviews. Not for today's exceptions or at-risk orders, OEE loss analysis, the daily huddle brief, financial statement reviews or judging individual people.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "One status rule, one trend rule and one issue ranking every time, with evidence."
+      },
+      {
+        "title": "",
+        "text": "Splits cost per unit or units per hour into a volume effect and a spend or hours effect that add up exactly."
+      },
+      {
+        "title": "",
+        "text": "Tests every claim in your notes against the data and the tracker."
+      },
+      {
+        "title": "",
+        "text": "Computes overdue days and checks whether done actions moved the KPI."
+      },
+      {
+        "title": "",
+        "text": "Shows a lowered target on both targets, so it never looks like a fix."
+      },
+      {
+        "title": "",
+        "text": "Never judges individuals; changes to others' work are marked \"Needs your OK\"."
+      }
+    ]
+  },
+  "sample_invocation": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?",
+  "first_run": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?"
 }

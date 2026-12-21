@@ -1,0 +1,42 @@
+data_label,as_of,supplier_id,supplier_name,category,site_city,country,region_hazard,transit_days,annual_spend_usd,credit_band,cert_type,cert_expiry,contract_end
+SYNTHETIC,2027-02-01,S-001,Contoso Alloys,Frames & forks,Porto,Portugal,None,24,5200000,A,ISO 9001,2028-03-31,2028-06-30
+SYNTHETIC,2027-02-01,S-002,Woodgrove Alloy Supply,Raw materials,Chicago,United States,None,4,3100000,A,ISO 9001,2027-10-15,2027-12-31
+SYNTHETIC,2027-02-01,S-003,Fabrikam Composites,Frames & forks,Taichung,Taiwan,Medium,28,3600000,B,ISO 9001,2027-09-30,2028-03-31
+SYNTHETIC,2027-02-01,S-004,Alpine Frameworks,Frames & forks,Brno,Czechia,None,26,2400000,B,ISO 9001,2028-01-31,2027-11-30
+SYNTHETIC,2027-02-01,S-005,Coho Packaging,Packaging,Portland,United States,None,3,700000,B,,,2026-12-31
+SYNTHETIC,2027-02-01,S-006,Northwind Bearings,Bearings,Osaka,Japan,Medium,26,1100000,A,ISO 9001,2027-08-31,2028-02-29
+SYNTHETIC,2027-02-01,S-007,Northwind Metals,Raw materials,Kraków,Poland,None,26,4200000,C,ISO 9001,2027-11-30,2027-04-12
+SYNTHETIC,2027-02-01,S-008,Woodgrove Bearings,Bearings,Pune,India,None,34,800000,,ISO 9001,2027-12-31,2027-10-31
+SYNTHETIC,2027-02-01,S-009,Proseware Hydraulics,Brakes,Osaka,Japan,Medium,26,3300000,A,ISO 9001,2027-03-12,2028-05-31
+SYNTHETIC,2027-02-01,S-010,Fabrikam Brake Systems,Brakes,Stuttgart,Germany,None,24,2000000,A,ISO 9001,2028-02-28,2027-12-31
+SYNTHETIC,2027-02-01,S-011,Contoso Wheels,Wheels,Monterrey,Mexico,None,5,2900000,B,ISO 9001,2027-09-30,2027-12-31
+SYNTHETIC,2027-02-01,S-012,Litware Rubber,Tires & tubes,Ayutthaya,Thailand,High,35,2600000,B,ISO 9001,2027-10-31,2028-01-31
+SYNTHETIC,2027-02-01,S-013,Tailspin Saddles,Cockpit & saddles,Milan,Italy,None,25,800000,B,ISO 9001,2027-12-31,2027-09-30
+SYNTHETIC,2027-02-01,S-014,Fabrikam Grips,Cockpit & saddles,Ho Chi Minh City,Vietnam,Medium,30,600000,,ISO 9001,2027-08-31,2027-10-31
+SYNTHETIC,2027-02-01,S-015,Tailspin Precision,Fasteners & hardware,Milwaukee,United States,None,4,800000,A,ISO 9001,2027-01-22,2028-04-30
+SYNTHETIC,2027-02-01,S-016,Contoso Fasteners,Fasteners & hardware,Monterrey,Mexico,None,5,700000,B,ISO 9001,2027-11-30,2027-12-31
+SYNTHETIC,2027-02-01,S-017,Lamna Coatings,Paint & coatings,Milan,Italy,None,25,900000,A,ISO 9001,2028-02-29,2027-12-31
+SYNTHETIC,2027-02-01,S-018,Coho Finishes,Paint & coatings,Portland,United States,None,3,600000,B,ISO 9001,2027-05-14,2027-10-31
+SYNTHETIC,2027-02-01,S-019,Contoso Packaging,Packaging,Chicago,United States,None,4,500000,A,,,2027-12-31
+SYNTHETIC,2027-02-01,S-020,Wide World Cartons,Packaging,Guadalajara,Mexico,None,6,400000,,,,2027-09-30
+SYNTHETIC,2027-02-01,S-021,Wingtip Chains,Drivetrain,Taichung,Taiwan,Medium,28,1900000,A,ISO 9001,2027-10-31,2028-01-31
+SYNTHETIC,2027-02-01,S-022,Wingtip Gears,Drivetrain,Osaka,Japan,Medium,26,2200000,A,ISO 9001,2027-12-31,2028-03-31
+SYNTHETIC,2027-02-01,S-023,Litware Cranksets,Drivetrain,Porto,Portugal,None,24,1500000,B,ISO 9001,2027-09-30,2027-11-30
+SYNTHETIC,2027-02-01,S-024,Relecloud Sensors,Electronics,Shenzhen,China,Medium,32,1800000,,ISO 9001,2027-12-31,2027-12-31
+SYNTHETIC,2027-02-01,S-025,Wide World Frames,Frames & forks,Ho Chi Minh City,Vietnam,Medium,30,2900000,B,ISO 9001,2027-11-30,2028-02-29
+SYNTHETIC,2027-02-01,S-026,Contoso Extrusions,Raw materials,Monterrey,Mexico,None,5,2300000,A,ISO 9001,2028-04-30,2027-10-31
+SYNTHETIC,2027-02-01,S-027,Trey Bearings,Bearings,Stuttgart,Germany,None,24,600000,A,ISO 9001,2027-09-30,2027-12-31
+SYNTHETIC,2027-02-01,S-028,Trey Electronics Ltd,Electronics,Shenzhen,China,Medium,32,1500000,B,ISO 9001,2027-10-31,2027-12-31
+SYNTHETIC,2027-02-01,S-029,Fabrikam Rims,Wheels,Guadalajara,Mexico,None,6,1300000,B,ISO 9001,2027-12-31,2027-11-30
+SYNTHETIC,2027-02-01,S-030,Alpine Spokes,Wheels,Milan,Italy,None,25,1100000,A,ISO 9001,2028-01-31,2027-12-31
+SYNTHETIC,2027-02-01,S-031,Proseware Tire,Tires & tubes,Pune,India,None,34,1200000,,ISO 9001,2027-11-30,2027-10-31
+SYNTHETIC,2027-02-01,S-032,Wingtip Tubes,Tires & tubes,Milwaukee,United States,None,4,900000,A,ISO 9001,2027-08-31,2027-12-31
+SYNTHETIC,2027-02-01,S-033,Relecloud Lighting,Electronics,Shenzhen,China,Medium,32,150000,,ISO 9001,2027-11-30,2027-12-01
+SYNTHETIC,2027-02-01,S-034,Contoso Rotors,Brakes,Ningbo,China,Medium,31,900000,B,ISO 9001,2027-10-31,2027-09-30
+SYNTHETIC,2027-02-01,S-035,Trey Drivetrain,Drivetrain,Kraków,Poland,None,26,1000000,A,ISO 9001,2027-12-31,2028-01-31
+SYNTHETIC,2027-02-01,S-036,Relecloud Batteries,Electronics,Brno,Czechia,None,26,2600000,A,ISO 9001,2028-03-31,2028-06-30
+SYNTHETIC,2027-02-01,S-037,Lamna Drive Units,Electronics,Stuttgart,Germany,None,24,2400000,A,ISO 9001,2027-12-31,2028-03-31
+SYNTHETIC,2027-02-01,S-038,Alpine Handlebars,Cockpit & saddles,Portland,United States,None,3,1000000,,ISO 9001,2027-09-30,2027-12-31
+SYNTHETIC,2027-02-01,S-039,Woodgrove Hardware,Fasteners & hardware,Chicago,United States,None,4,500000,B,ISO 9001,2027-10-31,2027-11-30
+SYNTHETIC,2027-02-01,S-040,Wide World Saddles,Cockpit & saddles,Ho Chi Minh City,Vietnam,Medium,30,700000,,ISO 9001,2027-12-31,2028-02-29
+SYNTHETIC,2027-02-01,S-041,Trey Electronics Limited,Electronics,Shenzhen,China,Medium,32,900000,B,ISO 9001,2027-10-31,2027-12-31

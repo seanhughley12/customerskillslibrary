@@ -3,7 +3,7 @@ _Synthetic sample data — fictional company · Adventure Works Manufacturing ·
 **Bottom line:** $858.5K across 70 orders (14 Tier A) is past due or will miss its promise in the next 72 h; Line 3's bearing failure ($409.9K) and Contoso Express's missed pickups at DC East ($184.6K) are 69.2% of it. Approve two moves by 10:00 — Line 3's AX-100 work to Lines 1–2 and Northwind Freight's extra trucks — to put $217.6K back on time; quality rules on lot 4471 (7 orders, $95.8K) at 10:00.
 
 | OTIF 7-day | Past-due orders | Throughput vs plan | Quality holds | At-risk value (72 h) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 🔴 Off track 88.6% | 🔴 Off track 23 | 🟠 Watch 91.0% | 🟠 Watch 7 | 🔴 Off track $858.5K |
 | ≥ 95% · week before 95.8% | ≤ 5 · yesterday 19 | ≥ 95% · L3 70.0%, L4 84.3% | ≤ 2 · yesterday 0 | ≤ $100K · yesterday $410.9K |
 
@@ -14,7 +14,7 @@ OTIF = 310 ÷ 350 shipped (7–13 Dec); throughput = 9,555 ÷ 10,500 units. Due 
 9 P1 · 47 P2 · 14 P3. All P1, then the top P2; full list on request.
 
 | Order | Customer (tier) | Due | Value | Blocker · score | Action (**Proposed**) |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | SO-42531 | Wide World Importers (A) | Sat 12 Dec · late | $26,450 | Line 3, DX-400 · 12 | Re-promise; earliest ship Thu 17 Dec |
 | SO-46865 | Wide World Importers (A) | Mon 14 Dec | $35,600 | Line 3, DX-400 · 12 | Re-promise; earliest ship Thu 17 Dec |
 | SO-44625 | Northwind Traders (A) | Mon 14 Dec | $30,000 | Lot 4471 hold · 12 | Ships today if released at 10:00 |
@@ -33,20 +33,20 @@ Score = value + tier + urgency + penalty points, e.g. SO-42531 = 3 + 3 + 4 + 2.
 ![What's driving the risk — at-risk value by cause with cumulative share](pareto-chart.png)
 
 | Cause (source) | Orders | At-risk value | Already missed | Tier A | Cumulative |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Line 3 down, bearing (EV-2041) | 28 | $409.9K | $73.1K | 9 | 47.7% |
 | Contoso Express no-shows, DC East (EV-2038) | 19 | $184.6K | $85.3K | 2 | 69.2% |
 | HX-200 castings short (EV-2033) | 11 | $129.8K | $38.2K | 1 | 84.4% |
 | Quality hold lot 4471 (EV-2042) | 7 | $95.8K | $14.6K | 2 | 95.5% |
 | No blocker recorded | 5 | $38.5K | $33.7K | 0 | 100.0% |
-| **Total** | **70** | **$858.5K** | **$244.8K** | **14** | |
+| **Total** | **70** | **$858.5K** | **$244.8K** | **14** |  |
 
 Values rounded; totals tie on exact values. **Hypothesis:** Line 3 was failing before 02:10 — it ran 70.0% of plan last week after a vibration alarm on Thu 10 Dec (EV-2036). Root cause is outside this skill.
 
 ### 3. Recommended interventions
 
 | Cause | Recommended move (**Proposed**) | Trade-off: time · cost · risk | Owner · by when | Value protected |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Line 3 | Move the 7 AX-100 orders due Tue–Wed to L1/2: 1,285 of ~1,500 frames. Re-promise 7 DX-400 orders ($106.6K; DX-400 runs only on L3) and 14 late or Monday orders ($185.1K). | Today · L2 2nd-shift overtime (rate not stated); AX-100 work due Fri+ slips · needs the 12% absence backfilled | Production planner; plant manager approves · 09:00 | $118.2K, 7 orders (2 P1) |
 | Contoso Express | Northwind Freight: 2 trucks Mon (13 orders), 2 Tue (6 orders); 19 of ~40 slots. Contoso gives no recovery date. | Same day · +12% on standard rate (base not stated) · new carrier | DC East dispatcher; logistics manager approves · 10:00 | $99.4K, 11 orders; $85.3K late orders recovered |
 | HX-200 castings | Tuesday's ~734 castings (60% of 1,224; ready Wed 10:00): first the 6 orders still savable (496), then SO-48949 and SO-42643. 7 orders wait for Friday → re-promise Sat 19 Dec. | Tuesday · no added cost · relies on Friday's delivery | Materials planner · 12:00 | $29.3K, 2 orders (+$39.3K due Thu–Fri); $32.3K ships Wed, late |
@@ -64,7 +64,7 @@ Together: $246.8K of the $613.7K not yet due goes back on time. Rejected: waitin
 ### 5. Next 72 hours, what changed, what's working
 
 | Day | Open due | At risk | At-risk value | Main drivers |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Past due | 23 | 23 | $244.8K | Contoso 8, Line 3 6, HX-200 4, no blocker 4 |
 | Mon 14 Dec | 30 | 20 | $239.6K | Line 3 8, Contoso 5, QA 3, HX-200 3 |
 | Tue 15 Dec | 30 | 16 | $211.3K | Line 3 8, Contoso 4, QA 2, HX-200 2 |

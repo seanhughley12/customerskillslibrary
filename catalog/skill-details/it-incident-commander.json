@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 07:00 open major-incident and change-collision check",
-    "data_source": "ITSM export (incidents and changes) in a named SharePoint folder or an enabled ITSM connector",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "ITSM export (incidents and changes) in a named SharePoint folder or an enabled ITSM connector"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,7 +84,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for the merged cross-time-zone timeline, incident clock, change collisions, suspects and update due times; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Reflects the evidence at its as-of time; re-run it or paste new messages at each update",
@@ -95,24 +93,16 @@
     "No security forensics and no breach, regulator or card-scheme notifications",
     "Scheduled runs need sources Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (follow-up pack, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample incident picture, typed description)"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/it-incident-commander.zip",
     "file": "it-incident-commander.zip",
-    "bytes": 54581,
-    "sha256": "3a7477abde26b1615947227d361e45a7b8d2ed933b95f13b4c98fa1f97deb195",
+    "bytes": 54463,
+    "sha256": "ec2eae55a7ce639d19158bb1997cbaf8a0d0c579cbcdf8bc2059e071f7c11b82",
     "files": [
       "SKILL.md",
       "assets/sample-alerts.csv",

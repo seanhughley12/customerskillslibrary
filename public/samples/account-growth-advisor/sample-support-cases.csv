@@ -1,0 +1,5 @@
+data_label,case_id,opened,closed,product,site,severity,status,summary
+SYNTHETIC,CS-2050,2026-11-10,2026-11-18,Plan,Seattle,Sev 4,Closed,Report export formatting
+SYNTHETIC,CS-2093,2027-01-20,2027-02-23,Service,Seattle,Sev 3,Closed,Slow ticket search
+SYNTHETIC,CS-2101,2027-02-11,,Service,Seattle,Sev 3,Open,Email-to-ticket delays
+SYNTHETIC,CS-2107,2027-02-25,,Service,Seattle,Sev 2,Open,Sync failure; agents logging tickets by hand

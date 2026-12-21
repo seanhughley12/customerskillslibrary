@@ -3,22 +3,22 @@
 **Bottom line:** Exposure is $11,580 today and running clocks grow from $5,750 to $11,120 by Fri 15 Jan if nothing moves; return LTWU5710050 and pick up LTWU3258357 and LTWU9885375 first ($2,180 avoided over 3 days), then move the three containers whose free time ends by Wed 13 Jan. Dispute $860 on LL-DD-27-0102 and LL-DD-27-0103 by Fri 5 Feb 2027, while $980 of hold-window charges ($320 billed, $660 on the open hold) and $910 that cannot be verified go to a reviewer.
 
 | Exposure today | Running clocks: today → in 3 days | Free time ends ≤ 48 h | Dispute (Confirmed) | For review |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | $11,580 | $5,750 → $11,120 | 3 containers | $860 on 2 invoices | $320 hold + $660 open hold + $910 unverified |
 
 ### 1. Move first — pick-ups and returns
 
-| # | Container | Move | Last free day | Today → tomorrow → in 3 days | Waiting adds | Status |
-|---|---|---|---|---|---|---|
-| 1 | LTWU5710050 (40') | Return empty | Sun 3 Jan | $1,520 → $1,820 → $2,420 | +$900 | 🔴 Accruing |
-| 2 | LTWU3258357 (20') | Pick up | Sat 9 Jan | $480 → $640 → $1,120 | +$640 | 🔴 Accruing |
-| 3 | LTWU9885375 (20') | Pick up | Sat 9 Jan | $480 → $640 → $1,120 | +$640 | 🔴 Accruing |
-| 4 | LTWU6067863 (20') | Return empty | Thu 31 Dec | $1,690 → $1,900 → $2,320 | +$630 | 🔴 Accruing |
-| 5 | LTWU9355143 (20') | Return empty | Mon 4 Jan | $920 → $1,060 → $1,480 | +$560 | 🔴 Accruing |
-| 6 | LTWU5241538 (40') | Pick up | Wed 13 Jan | $0 → $0 → $440 | +$440 | 🟠 At risk |
-| 7 | LTWU4925475 (20') | Pick up | Wed 13 Jan | $0 → $0 → $320 | +$320 | 🟠 At risk |
-| 8 | LTWU3850026 (20') | Return empty | Tue 12 Jan | $0 → $90 → $270 | +$270 | 🟠 At risk |
-| 9 | LTWU4550321 (40') | Cannot move — customs hold | Sat 9 Jan | $660 → $880 → $1,540 | +$880 | ⛔ Blocked |
+| # | Container | Move | Last free day | Today → tomorrow → in 3 days | Waiting adds |
+| --- | --- | --- | --- | --- | --- |
+| 1 | LTWU5710050 (40') | Return empty | Sun 3 Jan | $1,520 → $1,820 → $2,420 | +$900 |
+| 2 | LTWU3258357 (20') | Pick up | Sat 9 Jan | $480 → $640 → $1,120 | +$640 |
+| 3 | LTWU9885375 (20') | Pick up | Sat 9 Jan | $480 → $640 → $1,120 | +$640 |
+| 4 | LTWU6067863 (20') | Return empty | Thu 31 Dec | $1,690 → $1,900 → $2,320 | +$630 |
+| 5 | LTWU9355143 (20') | Return empty | Mon 4 Jan | $920 → $1,060 → $1,480 | +$560 |
+| 6 | LTWU5241538 (40') | Pick up | Wed 13 Jan | $0 → $0 → $440 | +$440 |
+| 7 | LTWU4925475 (20') | Pick up | Wed 13 Jan | $0 → $0 → $320 | +$320 |
+| 8 | LTWU3850026 (20') | Return empty | Tue 12 Jan | $0 → $90 → $270 | +$270 |
+| 9 | LTWU4550321 (40') | Cannot move — customs hold | Sat 9 Jan | $660 → $880 → $1,540 | +$880 |
 
 - Top row: gate-out Sun 27 Dec → LFD Sun 3 Jan → 9 chargeable days to Tue 12 Jan = 4 d × $130 (T1) + 5 d × $200 (T2) = $1,520; it enters T3 ($300 a day) tomorrow.
 - Free time ends within 48 h: 3 — LTWU3850026 (DET, LFD today), LTWU4925475 and LTWU5241538 (DEM, LFD Wed 13 Jan).
@@ -28,7 +28,7 @@
 ### 2. Invoice audit — line by line
 
 | Invoice | Container | Charge | Billed | Tariff (formula) | Δ | Result |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | LL-DD-27-0102 | LTWU3150167 (40') | DEM | 20–25 Dec, 6 d = $1,540 | Gate-out Wed 23 Dec → 4 d × $220 (T1) = $880 | +$660 | 🔴 Over-billed days |
 | LL-DD-27-0103 | LTWU2945087 (20') | DET | 7 d × $140 (T2) = $980 | 4 d × $90 (T1) + 3 d × $140 (T2) = $780 | +$200 | 🔴 Wrong tier |
 | LL-DD-27-0102 | LTWU9472659 (20') | DEM | 3 d × $160 = $480 | 3 d × $160 (T1) = $480 | $0 | 🟠 For review (hold) |
@@ -50,7 +50,7 @@
 ### 4. Where the money goes
 
 | Charge type | Drayage provider | Containers | Days | Amount | Share |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | DET | Fabrikam Haulage | 6 | 41 | $5,440 | 47.0% |
 | DEM | Proseware Drayage | 8 | 23 | $4,100 | 35.4% |
 | DEM | Fabrikam Haulage | 4 | 9 | $1,680 | 14.5% |

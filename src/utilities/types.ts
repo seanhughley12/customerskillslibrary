@@ -1,4 +1,4 @@
-export type Availability = 'pilot' | 'release-candidate' | 'chat-verified' | 'planned';
+export type Availability = 'available' | 'planned';
 
 export interface FileRef {
   url: string;
@@ -36,17 +36,8 @@ export interface Skill {
     code_execution?: string;
     scheduling?: string;
   };
-  compatibility: {
-    status: string | null;
-    static_validation: string | null;
-    static_validation_date: string | null;
-    chat_validation_date: string | null;
-    simulation: string | null;
-  };
-  release_status?: string;
   version: string | null;
   known_limitations: string[];
-  wave?: string;
   priority_score?: number;
   input_types: string[];
   availability: Availability;
@@ -82,9 +73,6 @@ export interface Collection {
   counts: {
     total: number;
     available: number;
-    pilot: number;
-    release_candidate: number;
-    chat_verified: number;
     planned: number;
     schedulable: number;
   };
@@ -124,7 +112,6 @@ export interface Site {
   name: string;
   tagline: string;
   supporting: string;
-  preview_notice: string;
   affiliation: string;
   repository_url: string | null;
   site_url?: string | null;
@@ -135,9 +122,6 @@ export interface Site {
   counts: {
     skills: number;
     available: number;
-    pilot: number;
-    release_candidate: number;
-    chat_verified: number;
     planned: number;
     collections: number;
   };

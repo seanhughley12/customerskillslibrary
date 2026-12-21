@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: at each shift change (for example 05:45, 13:45, 21:45)",
-    "data_source": "Shift log (SharePoint list or Excel) or the shift Teams channel",
-    "status": "Not built"
+    "data_source": "Shift log (SharePoint list or Excel) or the shift Teams channel"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -81,32 +80,113 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for ageing, change and tie lines; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Many frontline workers lack Microsoft Copilot (Premium)",
-    "target supervisors",
-    "scheduled tasks not yet in Teams or mobile"
+    "The rules read words",
+    "Ages need times",
+    "\"What changed\" needs the previous handover, or a log that covers the previous shift",
+    "Output vs plan needs line status with planned and actual units;",
+    "It never releases a hold, approves a restart, closes a permit, classifies a safety event or makes a staffing decision",
+    "Scheduled mode depends on Copilot reaching the named log with no one present;"
   ],
-  "wave": "Wave 4",
   "priority_score": 76,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "notes"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/shift-handover.zip",
+    "file": "shift-handover.zip",
+    "bytes": 51556,
+    "sha256": "db573e530653a5b747ecdb499d0e957cbbd870500886644376dd711e8097edbb",
+    "files": [
+      "SKILL.md",
+      "assets/sample-handover-context.md",
+      "assets/sample-line-status.csv",
+      "assets/sample-previous-handover.csv",
+      "assets/sample-shift-log.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/handover_check.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-handover-context.md",
+        "url": "samples/shift-handover/sample-handover-context.md",
+        "bytes": 1893
+      },
+      {
+        "name": "sample-line-status.csv",
+        "url": "samples/shift-handover/sample-line-status.csv",
+        "bytes": 478
+      },
+      {
+        "name": "sample-previous-handover.csv",
+        "url": "samples/shift-handover/sample-previous-handover.csv",
+        "bytes": 1125
+      },
+      {
+        "name": "sample-shift-log.csv",
+        "url": "samples/shift-handover/sample-shift-log.csv",
+        "bytes": 4556
+      }
+    ],
+    "zip": {
+      "url": "samples/shift-handover-samples.zip",
+      "file": "shift-handover-samples.zip",
+      "bytes": 4175,
+      "sha256": "eb4a44a11c7d5b572efdc9b3c64ed786960a3fd669c976c877c6d647424cd5c9"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/shift-handover/expected-output.md",
+    "scheduled": "assets/previews/shift-handover/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "Three conditions carry into the Night shift, led by the open handrail and permit above Line 4 (SC-07), dropped from the Late notes, and held batch QH-118, although a note says it can go. The Night shift lead checks SC-07 and the Line 2 lockout on the floor, keeps the 12 held pallets in lane 4 until the Quality technician releases them, and assigns owners to EQ-301, L4-GLUE and UT-04 (Needs your OK).",
+    "next_best_actions": [
+      "Build the shift-start pack: handover sheet + carry-over register + Teams post",
+      "Draft the clarification asks for the 4 vague notes",
+      "Show the EQ-301 history across the last three shifts"
+    ],
+    "sample_invocation": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge.",
+    "scheduled_invocation": "Run Shift Handover in scheduled mode on the sample. Late → Night handover: what carries over, what changed since the last handover, and what the Night shift lead must acknowledge."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/shift-handover/quick-start.md",
+    "what_it_does": "Turns the outgoing shift's notes and log into a handover the incoming lead can act on and sign: status by line, carry-over conditions that are never dropped (lockouts, removed guards, open permits, leaks, quality holds), open issues with owner and next step, what changed since the last handover, what to acknowledge, and a six-question read-back. Vague notes such as \"keep an eye on it\" become specific asks. Everything is a draft; people are roles, never names.",
+    "when_to_use": "At every shift change, to check your own notes before you leave, or to see what is still open. Not for the daily KPI brief, classifying safety observations, or releasing holds and restarting equipment.",
+    "advantages": [
+      {
+        "title": "Never dropped",
+        "text": "a condition open at the last handover stays listed until closed with evidence; if tonight's notes forget it, it is flagged \"Dropped — carried forward\"."
+      },
+      {
+        "title": "Hold rule",
+        "text": "only the quality role releases a hold; \"I think it can go\" from anyone else is a conflict and the hold stands."
+      },
+      {
+        "title": "",
+        "text": "Fixed cue lists for eight condition types, each with a \"clears only when\" line, and a vague-word sweep with a four-point test: owner, next step, by when, limit."
+      },
+      {
+        "title": "",
+        "text": "Ages in shifts and hours, and New · Resolved · Worse · Dropped with tie lines that must add up."
+      },
+      {
+        "title": "",
+        "text": "The same layout every shift, and a carry-over register that feeds the next handover."
+      }
+    ]
+  },
+  "sample_invocation": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge.",
+  "first_run": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge."
 }

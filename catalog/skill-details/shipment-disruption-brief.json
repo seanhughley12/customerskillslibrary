@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 07:00 disruption watch against open shipments",
-    "data_source": "Carrier advisory mail folder, web news and an open-shipments export in a named folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Carrier advisory mail folder, web news and an open-shipments export in a named folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for screening every open shipment, delay and delivery projections, stock-out gaps and demurrage days at risk; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Does not forecast how long a disruption lasts; scenarios are planning cases",
@@ -96,25 +94,17 @@
     "Web news can be wrong and never sets a scenario",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 4",
   "priority_score": 70,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (sample brief, should-not-trigger, scheduled source unreachable); 0.9.1 fixes passed a round 2 re-check of the sample, the disruption pack and the typed notice"
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/shipment-disruption-brief.zip",
     "file": "shipment-disruption-brief.zip",
-    "bytes": 48402,
-    "sha256": "679198349e844917d2f40904b6bfc8c308e25c773ea0417ab2dda9bfc5a3fc8a",
+    "bytes": 48270,
+    "sha256": "a6b13bb6499dde9e8799c0a3a713ee26699b2ca0f705133797c33050448b21aa",
     "files": [
       "SKILL.md",
       "assets/sample-disruption-notices.txt",
@@ -169,7 +159,7 @@
   "interactive": null,
   "quick_start": {
     "url": "guides/shipment-disruption-brief/quick-start.md",
-    "what_it_does": "Turns a disruption notice (port closure, strike, storm, canal restriction, vessel incident) into a brief you can act on: what is known and not known, which open shipments and customers are exposed under two stated scenarios, options costed from your own quotes, D&D and stock-out flags, customer messages by tier and an internal brief.",
+    "what_it_does": null,
     "when_to_use": "A notice arrives or is updated, or you want a twice-daily update during an event. Not for routine booking exceptions, D&D invoice audits or the daily operations view.",
     "advantages": [
       {

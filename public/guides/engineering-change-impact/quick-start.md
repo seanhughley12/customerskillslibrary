@@ -1,6 +1,6 @@
 # Engineering Change Impact — quick start
 
-Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering
 
 ## What it does
 
@@ -19,7 +19,7 @@ Before a change board, or when someone asks "where is this part used?". Not for 
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | The change and part number, a few quantities, or nothing (sample) | A provisional assessment and what to add |
 | 2 Bring your work | Change request and BOM export; optional inventory, build plan, suppliers, document register | The full assessment |
 | 3 Optional | Exports in SharePoint or OneDrive, or an enabled PLM, ERP or quality connector | The same assessment; needed for scheduled runs |
@@ -58,7 +58,7 @@ Task text (replace the location), weekly on Wednesday at 09:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. A scheduled run can't use uploaded files, so save the weekly export to the named folder; if it is unreachable or stale you get a three-line notice. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. A scheduled run can't use uploaded files, so save the weekly export to the named folder; if it is unreachable or stale you get a three-line notice. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

@@ -61,8 +61,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Tuesday 09:00 re-engagement candidates (drafts only)",
-    "data_source": "Sent mail awaiting replies and a target list file in OneDrive",
-    "status": "Not built"
+    "data_source": "Sent mail awaiting replies and a target list file in OneDrive"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -76,31 +75,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact scores and dates; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Most prompt-grade item in Sales",
-    "Copilot drafting already covers single emails"
+    "Works only from the evidence it is given or can reach",
+    "The default policy is a starting point, not legal advice",
+    "Role fit and influence come from stated roles and influence;",
+    "It never sends, schedules sends, books, or updates a CRM;",
+    "Cold prospecting (people who never replied, bought lists) is out of scope by design",
+    "Scheduled mode cannot use uploaded files or ask questions;"
   ],
-  "wave": "Wave 4",
   "priority_score": 72,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/strategic-outreach-builder.zip",
+    "file": "strategic-outreach-builder.zip",
+    "bytes": 45120,
+    "sha256": "f9f7de2ce505ff6a075e704085c7c075f4fc5d79d2c8ce9777aada394ee8d40f",
+    "files": [
+      "SKILL.md",
+      "assets/sample-campaign-brief.md",
+      "assets/sample-contact-policy.md",
+      "assets/sample-correspondence.md",
+      "assets/sample-signals.csv",
+      "assets/sample-target-list.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/outreach_plan.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-campaign-brief.md",
+        "url": "samples/strategic-outreach-builder/sample-campaign-brief.md",
+        "bytes": 1656
+      },
+      {
+        "name": "sample-contact-policy.md",
+        "url": "samples/strategic-outreach-builder/sample-contact-policy.md",
+        "bytes": 1380
+      },
+      {
+        "name": "sample-correspondence.md",
+        "url": "samples/strategic-outreach-builder/sample-correspondence.md",
+        "bytes": 1661
+      },
+      {
+        "name": "sample-signals.csv",
+        "url": "samples/strategic-outreach-builder/sample-signals.csv",
+        "bytes": 876
+      },
+      {
+        "name": "sample-target-list.csv",
+        "url": "samples/strategic-outreach-builder/sample-target-list.csv",
+        "bytes": 2341
+      }
+    ],
+    "zip": {
+      "url": "samples/strategic-outreach-builder-samples.zip",
+      "file": "strategic-outreach-builder-samples.zip",
+      "bytes": 4845,
+      "sha256": "3079ac75ecbb2758cb4baeb88f1c778ba9c86cf12dc957fc4339e2e3d3513d10"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/strategic-outreach-builder/expected-output.md",
+    "scheduled": "assets/previews/strategic-outreach-builder/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "8 of 16 people pass the contact-policy gate: start with Ines, IT Operations Manager, Northwind Traders on Wed 13 Jan because Ines asked to pick things up in January and Northwind Traders has just named a new CIO. 4 are skipped and 4 held; Noor at Lamna Healthcare needs a reply in the live thread, not a sequence, because Noor asked a question on 6 Jan.",
+    "next_best_actions": [
+      "Draft all three touches for Ines at Northwind Traders",
+      "Build the outreach kit: tracker + touch-1 drafts + Teams update",
+      "What if the quiet threshold is 90 days?"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": "Run Strategic Outreach Builder in scheduled mode on the sample: this week's re-engagement candidates."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/strategic-outreach-builder/quick-start.md",
+    "what_it_does": "turns a target list and a reason to reach out into an outreach plan: who you may contact under your contact policy (and who not, with the rule), who first and why now, the angle for each role, dated multi-touch sequences that never crowd one account, and first-touch drafts where every claim about the prospect has a source. Nothing is sent.",
+    "when_to_use": "re-engaging quiet contacts, acting on news at your accounts (a new leader, an acquisition, a new site), or reaching several people at one account.",
+    "advantages": [
+      {
+        "title": "Permission first",
+        "text": "fixed Skip / Hold / Review rules — opt-outs are never worked around, \"via\" routes are respected, sensitive news pauses contact, silence is never consent."
+      },
+      {
+        "title": "A visible score",
+        "text": "trigger strength, role fit, relationship and influence, with the arithmetic and a stated tie-break."
+      },
+      {
+        "title": "Checkable why-now",
+        "text": "every reason cites a dated signal or the customer's own words; stale and second-hand news stays out of drafts."
+      },
+      {
+        "title": "Real dates",
+        "text": "business-day gaps, waits after your last email, a stagger within each account."
+      },
+      {
+        "title": "Claim maps",
+        "text": "each draft lists the source of every statement; anything unsourced is cut."
+      }
+    ]
+  },
+  "sample_invocation": "Run Strategic Outreach Builder on the sample data.",
+  "first_run": "Run Strategic Outreach Builder on the sample data."
 }

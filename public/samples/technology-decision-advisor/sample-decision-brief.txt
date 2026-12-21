@@ -1,0 +1,16 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Litware, Inc. — field service platform decision brief (IT strategy office)
+As of: Wed 13 Jan 2027 10:00
+Company: Litware, Inc. (fictional)
+Decision: Choose the field service platform for scheduling, dispatch and mobile work for 250 technicians serving EU and UK customers
+Options: Fabrikam FieldOps (SaaS) · Proseware ServiceHub (SaaS) · Relecloud Field Suite (SaaS) · Build in-house on Litware's existing cloud platform
+Decision owner: Steering committee, chaired by the CIO
+Decision date: Wed 27 Jan 2027
+Need-by: Wed 1 Sep 2027 (go-live in all regions before the autumn service peak)
+Horizon years: 5
+Renewal uplift: 8% a year after any quoted term (Finance planning assumption)
+Internal FTE loaded cost: $135,000 a year
+Weights: Functional 30, Architecture 15, Security 15, TCO 20, Delivery 10, Exit 10 (agreed by the steering committee on Mon 7 Dec 2026, before vendor demos)
+Requirement weights: Must 3, Should 2, Could 1
+Quote validity: Fabrikam until Sun 31 Jan 2027 · Proseware until Mon 15 Feb 2027 · Relecloud until Fri 26 Feb 2027
+Files: sample-requirements.csv (14 requirements x 4 options) · sample-costs.csv (cost lines) · sample-stakeholder-notes.txt

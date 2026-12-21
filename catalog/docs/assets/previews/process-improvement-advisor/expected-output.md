@@ -3,13 +3,13 @@ _Synthetic sample data — fictional company · Return request → refund paid �
 **Bottom line:** A refund takes a median 17.1 days from request and 10.2 days after the item arrives — not the 3 days the team believes — and the largest block (41.9%) is waiting for the twice-weekly refund approval, where 17 refunds sit now. Approve refunds daily first (−6.4 days per case); with portal RMA checks and the hold-shelf loop closed, median lead time halves to about 8.5 days (Scenario).
 
 | Lead time, request → paid | Item received → refund paid | SOP target: 5 business days | Re-inspected | Refund-approval queue |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 17.1 days median · p85 22.0 | 10.2 days median · notes say 3 | 🔴 Not met · 18 of 48 (37.5%) | 🟠 Watch · 12 of 65 (18.5%) | 🔴 17 cases · $1,255 · oldest 24.8 days |
 
 ### 1. Current-state map
 
 | # | Step | Lane | Wait before (median) | Touch (median) | What happens |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | Return requested | Customer (portal) | — | — | Web form |
 | 2 | RMA approval | ⇄ Customer service | 1.6 days | 10 min | 80 of 80 approved |
 | 3 | Label issued | Customer service | 3.2 h | 7 min | Made by hand |
@@ -23,7 +23,7 @@ Handoffs: 4. Of 48 closed cases 41 go straight through, 6 loop at inspection, 1 
 ### 2. Where time and cost are lost
 
 | Waste | Where | Evidence | Size | Label |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Waiting | Before refund approval | Tue/Thu batches, max 5; sessions skipped | 8.3 days median; 41.9% of lead time | Confirmed |
 | Approvals | RMA approval | 80 of 80 approved | 1.6 days median; 9.6% | Confirmed |
 | Rework, motion/search | Inspection (hold shelf) | 12 of 65 inspected twice | +3.3 days per case (2.5% of lead time); 4.6 h touch | Confirmed |
@@ -53,7 +53,7 @@ Chart: share of lead time waiting before each step — included in the improveme
 ### 4. Ranked improvement backlog
 
 | # | Improvement (**Proposed**) | Waste removed | Impact · Effort · Risk | Score | Type | Owner role |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | ! | Block payments without an approval ID; review RT-10015 | Control gap | Must fix | — | — | Finance controller |
 | 1 | Approve refunds daily (about 20 min); clear the 17 queued | Waiting | 5 (−6.4 days, 36.5%) · 1 · Low | 25 | Quick win | Finance supervisor (after OK) |
 | 2 | Portal runs the three RMA checks and issues the label | Approvals, over-processing | 3 (−1.9 days, 11.1%) · 3 · Medium | 8 | Project | E-commerce operations manager |
@@ -66,7 +66,7 @@ Sorted by Score, then Impact, then Effort. Start item 1 this week after the OK, 
 ### 5. Future state and controls to keep
 
 | # | Step | Lane | Change |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 1 | Return requested; portal applies the three SOP rules | Customer (portal) | RMA and label automatic; exceptions to customer service |
 | 2 | Item received; RMA barcode scanned | Returns warehouse | No order search |
 | 3 | Inspection and grade | Returns warehouse | Hold shelf owned, cleared daily |
@@ -79,7 +79,7 @@ Sorted by Score, then Impact, then Effort. Start item 1 this week after the OK, 
 ### 6. RACI (future state)
 
 | Activity | E-commerce ops manager | Customer service lead | Warehouse lead | Finance supervisor | AP lead | Finance controller |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Portal rules and RMA exceptions | A | R | I | – | – | C |
 | Receipt scan and hold shelf | I | C | A/R | – | – | – |
 | Daily refund approval | I | – | – | A/R | I | C |
@@ -89,7 +89,7 @@ Sorted by Score, then Impact, then Effort. Start item 1 this week after the OK, 
 **Claims tested**
 
 | Claim (source) | Data | Verdict |
-|---|---|---|
+| --- | --- | --- |
 | Refunds take 3 days once the item is back (process owner) | Median 10.2 days; 4 of 48 within 3 | Not supported |
 | RMA approval catches the bad ones (customer service lead) | 80 of 80 approved | Not supported |
 | We inspect the same day (warehouse lead) | 23.9 h median wait | Not supported |

@@ -5,7 +5,7 @@
 **Bottom line:** Proseware stays 🟠 Stalled — recoverable, and this week decides it. Get the security pack to Ravi (38 days overdue) and a meeting with Helen before the committee pack closes on Fri 15 Jan.
 
 | Deal | Verdict (last week → now) | Value · close | What changed | Move this week |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Proseware — ERP replacement | 🟠 → 🟠 Stalled — recoverable | $480.0K · Wed 31 Mar 2027 | Positive signal; close pushed again | Security pack to Ravi by Tue 12 Jan |
 
 **Proseware** — Since Mon 4 Jan:

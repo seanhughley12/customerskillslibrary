@@ -5,3 +5,6 @@ dist-portable
 qa/scratch
 *.log
 dist-single/
+# Working documents kept in the build workspace, not in the public repository
+qa/
+SCOUT-HANDOFF.md

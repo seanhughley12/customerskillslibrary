@@ -10,7 +10,7 @@ import type { VarianceData } from './previews/VariancePreview.tsx';
 import { TrackerPreview } from './previews/TrackerPreview.tsx';
 import type { TrackerData } from './previews/TrackerPreview.tsx';
 
-export const ILLUSTRATIVE = 'Illustrative output from a validated test run with fictional data — not a Copilot Chat screenshot.';
+export const ILLUSTRATIVE = 'Example output on fictional data — not a Copilot Chat screenshot.';
 
 type Tab = 'interactive' | 'answer' | 'scheduled';
 

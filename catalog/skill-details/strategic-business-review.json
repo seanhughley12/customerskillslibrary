@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Monthly: business day 6 after close; quarterly variant",
-    "data_source": "Named SharePoint folder holding the KPI workbook and initiative tracker",
-    "status": "Not built"
+    "data_source": "Named SharePoint folder holding the KPI workbook and initiative tracker"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -83,31 +82,124 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for scoring; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Overlap with Financial Performance Review and Operational Performance Review - separate by audience and KPI set"
+    "Works only from the evidence it is given or can reach",
+    "Pace is a straight line over recent periods;",
+    "Thresholds (status bands, coverage bands, health ratios, funding-fit lines) are defaults",
+    "Benefit figures follow each initiative's own business case;",
+    "It recommends;",
+    "It judges KPIs and initiatives, never people"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/strategic-business-review.zip",
+    "file": "strategic-business-review.zip",
+    "bytes": 48245,
+    "sha256": "da2d193a9b98216e9715cc95b6b56543d7f5608a6d3a20f508c4380852a2995e",
+    "files": [
+      "SKILL.md",
+      "assets/sample-initiatives.csv",
+      "assets/sample-kpis.csv",
+      "assets/sample-market-signals.md",
+      "assets/sample-strategy.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/sbr_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-initiatives.csv",
+        "url": "samples/strategic-business-review/sample-initiatives.csv",
+        "bytes": 1314
+      },
+      {
+        "name": "sample-kpis.csv",
+        "url": "samples/strategic-business-review/sample-kpis.csv",
+        "bytes": 1537
+      },
+      {
+        "name": "sample-market-signals.md",
+        "url": "samples/strategic-business-review/sample-market-signals.md",
+        "bytes": 1554
+      },
+      {
+        "name": "sample-strategy.md",
+        "url": "samples/strategic-business-review/sample-strategy.md",
+        "bytes": 3317
+      }
+    ],
+    "zip": {
+      "url": "samples/strategic-business-review-samples.zip",
+      "file": "strategic-business-review-samples.zip",
+      "bytes": 4582,
+      "sha256": "7ec0cd6479ea726ad40e8a535aeb85946eb75bc985485fd667037f52fc174099"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/strategic-business-review/expected-output.md",
+    "scheduled": "assets/previews/strategic-business-review/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/strategic-business-review/course-chart.png"
+    ],
+    "bottom_line": "On course for 2028Q4: 1 of 4 objectives; the biggest gap is specialty revenue, 5.7% below its approved target and hidden by an unapproved reset. Decide the price response to Fabrikam Foods (executive team, by Mon 2 Nov), then the warehouse automation Stage 2 reshape and the revenue target reset (board, Thu 5 Nov).",
+    "next_best_actions": [
+      "Build the board pack: 5 slides + pre-read email + decision log",
+      "What if Stage 2 pauses and 2.9 $M funds O1 and O3?",
+      "Prepare me for the 5 Nov board meeting"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/strategic-business-review/quick-start.md",
+    "what_it_does": "a strategy review your leadership team can decide from: each objective checked against this period's target and the pace needed to reach the end-of-strategy goal, the gaps that matter ranked, initiatives' real health, money vs priorities, your strategy's assumptions tested against the market news you give it, and the three decisions to make — options, trade-offs, a proposal, who decides, by when. Nothing is sent.",
+    "when_to_use": "before a monthly or quarterly business review or a board pre-read, or when a competitor move makes you ask \"does our strategy still hold?\"",
+    "advantages": [
+      {
+        "title": "This period vs the end goal",
+        "text": "pace, the pace needed and a coverage ratio for every KPI, so \"green this quarter, off course for 2028\" is caught."
+      },
+      {
+        "title": "A visible ranking",
+        "text": "an Attention score (status + course + worsening, weighted by priority) with a stated tie-break."
+      },
+      {
+        "title": "No silent target resets",
+        "text": "a lowered target without approval is scored against the approved one, shown both ways and sent for decision."
+      },
+      {
+        "title": "Computed, not reported, initiative health",
+        "text": "schedule, cost and benefit ratios with fixed thresholds; \"reported Green, computed Red\" is flagged."
+      },
+      {
+        "title": "Money vs priorities",
+        "text": "budget share against priority share flags under-funded and over-weighted objectives."
+      },
+      {
+        "title": "Evidence rules for market news",
+        "text": "source strength and a Holds / Weakened / Broken test; rumours stay on a watch line."
+      },
+      {
+        "title": "Decisions with authority",
+        "text": "six triggers, a Stakes × Urgency ranking, the approver from your decision rights."
+      }
+    ]
+  },
+  "sample_invocation": "Run Strategic Business Review on the sample data.",
+  "first_run": "Run Strategic Business Review on the sample data."
 }

@@ -4,29 +4,10 @@ Checked against: Microsoft Learn "Build skills for Microsoft 365 Copilot Chat" (
 
 **One skill = one ZIP = one upload.** Copilot Chat takes one skill per upload. Download the skills you want and add each one separately.
 
-## The skills
-
-No skill is formally verified in Copilot Chat yet. None is approved for release.
-
-| Skill | ZIP | Version | Status |
-|---|---|---|---|
-| Intelligence to Action | `intelligence-to-action.zip` | 0.9.1 | Pilot — run in Copilot Chat by the library owner; formal verification pending |
-| Financial Variance Analyst | `financial-variance-analyst.zip` | 0.9.1 | Pilot — run in Copilot Chat by the library owner; formal verification pending |
-| Operational Control Tower | `operational-control-tower.zip` | 0.9.1 | Pilot — run in Copilot Chat by the library owner; formal verification pending |
-| Daily Chief of Staff | `daily-chief-of-staff.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Bill of Lading Review | `bill-of-lading-review.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Value Engineering Advisor | `value-engineering-advisor.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Process Improvement Advisor | `process-improvement-advisor.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Business Case Builder | `business-case-builder.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Profitable Load Prioritization | `profitable-load-prioritization.zip` | 0.9.1 | Release candidate — Chat verification pending |
-| Opportunity Strategist | `opportunity-strategist.zip` | 0.9.1 | Release candidate — Chat verification pending |
-
-The pilots were run in Copilot Chat on version 0.9.0. Release candidates have only been tested outside Copilot Chat so far.
-
 ## Before you start
 
 | You need | Why |
-|---|---|
+| --- | --- |
 | Microsoft Copilot (Premium) licence | Skills in Copilot Chat are not available to Copilot Chat (Basic) users |
 | A tenant without Microsoft Purview Information Barriers | Skills are not supported in Copilot Chat in tenants that use Information Barriers |
 | Permission to open Agents & Skills (or Plugins) | Your admin can restrict it |
@@ -48,7 +29,7 @@ Want more than one skill? Repeat steps 1–6 for each ZIP. Do not combine skills
 ## First run (no data needed)
 
 | Skill | Say this |
-|---|---|
+| --- | --- |
 | Intelligence to Action | "Run Intelligence to Action on the sample meeting. We meet again Friday." |
 | Financial Variance Analyst | "Run Financial Variance Analyst on the sample — explain October vs budget." |
 | Operational Control Tower | "Run the control tower on the sample — what needs my attention in the next 72 hours?" |
@@ -77,7 +58,7 @@ Scheduled prompts are now called scheduled tasks. Business Case Builder and Proc
 3. Choose when and how often it runs, then **Save**.
 4. Results appear in your Chats list, in bold with a task icon. Manage tasks from the **Task** icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Limits and notes: needs a Microsoft Copilot licence; up to 10 active and 50 total scheduled tasks per user; first release covers Copilot Chat and Microsoft Copilot on web and desktop (not Teams, Outlook or mobile yet). A scheduled run can only read data Copilot can reach without you — a named OneDrive or SharePoint file or folder, your meetings, mail or Teams — because nobody is there to upload a file. **Microsoft does not yet document whether a scheduled task uses an installed skill. Our test for this (T-S1) has not run yet.** Treat scheduled mode as experimental until it does.
+Limits and notes: needs a Microsoft Copilot licence; up to 10 active and 50 total scheduled tasks per user; first release covers Copilot Chat and Microsoft Copilot on web and desktop (not Teams, Outlook or mobile yet). A scheduled run can only read data Copilot can reach without you — a named OneDrive or SharePoint file or folder, your meetings, mail or Teams — because nobody is there to upload a file. **Microsoft does not yet document whether a scheduled task uses an installed skill.
 
 ## Update or remove a skill
 
@@ -88,7 +69,7 @@ Limits and notes: needs a Microsoft Copilot licence; up to 10 active and 50 tota
 ## If the skill doesn't appear or doesn't load
 
 | What you see | Likely cause | Fix |
-|---|---|---|
+| --- | --- | --- |
 | Upload rejected | ZIP has an extra folder above SKILL.md, was unzipped and re-zipped, or holds more than one skill | Upload the original single-skill ZIP from the library |
 | Skill saved but never used | Automatic use is off, or the request didn't match the description | Select the skill explicitly, or use the "Say this" examples |
 | Old behaviour after an update | An earlier version is still installed, or the chat was already open | Remove the older version and start a new chat |

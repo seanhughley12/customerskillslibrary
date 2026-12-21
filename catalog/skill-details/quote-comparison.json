@@ -61,8 +61,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when quotes arrive",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,7 +78,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for currency and unit normalization, total cost of ownership, cost of money, break-even values and the weighted scorecard (chart optional); full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Quote PDFs with complex tables may extract poorly; unread lines are listed, never guessed",
@@ -89,24 +87,16 @@
     "Does not review contracts, screen suppliers or sanctions, negotiate or place orders",
     "Rankings stay provisional when no quote prices a missing item"
   ],
-  "wave": "Wave 3",
   "priority_score": 88,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 2 of 4 cases (follow-up award pack, should-not-trigger); 0.9.1 fixes passed a round 2 re-check of the 2 failed cases (sample comparison, typed figures with no FX rate)"
-  },
   "input_types": [
     "documents"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/quote-comparison.zip",
     "file": "quote-comparison.zip",
-    "bytes": 53248,
-    "sha256": "86b1bf513a1940b78ee87ed4e9dad9a77b10029e979f27fb180b9b79683f917d",
+    "bytes": 53120,
+    "sha256": "a71ffbbc59993e328407a2563eaa66abd7c85c87f06927a6e2ca461c20d72ab2",
     "files": [
       "SKILL.md",
       "assets/sample-quote-contoso.txt",

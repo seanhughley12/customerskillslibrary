@@ -15,7 +15,7 @@ New to it? Say **"Use the sample"** for a full review of a fictional deal.
 ## What to give it
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A few sentences: stage, value, close date, who's involved, what happened last | A provisional verdict, likely causes with the question that settles each, first moves |
 | 2 Bring your work | The email thread, meeting notes, a CRM export (snapshots show close-date pushes), competitor notes | The full review, cited to dated messages and records |
 | 3 Connected (optional) | Nothing extra — Copilot uses mail, recaps, a pipeline export or an enabled CRM connector it can reach, and names each source | The same, plus what changed since last week |
@@ -51,7 +51,7 @@ Ready-to-paste task text — **Mondays 08:00:** "Run Opportunity Strategist in s
 3. Results appear in your Chats list, bolded with an icon.
 4. Manage it from the **Task** icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop only (not Teams, Outlook or mobile yet). **Whether a scheduled task uses an installed skill is not yet documented by Microsoft; test T-S1 checks it.** A missing or week-old export gets a three-line notice, never made-up results.
+Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop only (not Teams, Outlook or mobile yet). You can schedule this in Copilot; check the first scheduled run's output. A missing or week-old export gets a three-line notice, never made-up results.
 
 ## Limits
 

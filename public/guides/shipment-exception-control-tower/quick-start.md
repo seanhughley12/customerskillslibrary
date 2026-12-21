@@ -1,6 +1,6 @@
 # Shipment Exception Control Tower — quick start
 
-Skill for Microsoft 365 Copilot Chat · Freight Brokerage & 3PL · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Freight Brokerage & 3PL
 
 ## What it does
 
@@ -19,7 +19,7 @@ Exception sweeps, customer delay calls, carrier delay reviews. Not for rating lo
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | One sentence or a few pasted loads, or nothing (sample) | Provisional score, recovery menu, one customer update |
 | 2 Bring your work | In-transit export (CSV or XLSX) with appointments and ETAs; check-call notes; optional earlier export | The full sweep, with change since the earlier export |
 | 3 Optional | A OneDrive or SharePoint export folder, or an enabled TMS connector | Same sweep; needed for scheduled runs |
@@ -58,7 +58,7 @@ Task text (replace the folder), weekdays 07:00 and 13:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so save each export to the named folder. If the folder can't be reached or has no new export, you get a three-line notice (what was checked, what was missing, the fix); a quiet sweep gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so save each export to the named folder. If the folder can't be reached or has no new export, you get a three-line notice (what was checked, what was missing, the fix); a quiet sweep gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

@@ -3,7 +3,6 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import { Menu, X } from 'lucide-react';
 import { Wordmark } from '../components/Wordmark.tsx';
 import { SiteFooter } from './SiteFooter.tsx';
-import { site } from '../utilities/catalog.ts';
 
 export const NAV = [
   { to: '/', label: 'Home', end: true },
@@ -62,9 +61,6 @@ export function SiteLayout() {
         Skip to content
       </a>
       <ScrollManager />
-      <p className="bg-canvas py-1.5 text-center text-[12px] leading-snug text-muted" data-testid="preview-notice">
-        {site.preview_notice}
-      </p>
       <header
         className={`sticky top-0 z-40 border-b transition-[background-color,border-color] duration-200 ${
           scrolled || open ? 'border-line bg-white/90 backdrop-blur-md' : 'border-transparent bg-canvas'

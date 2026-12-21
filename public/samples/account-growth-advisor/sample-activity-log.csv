@@ -1,0 +1,18 @@
+data_label,entry_id,date,channel,contact,from_role,side,first_hand,product,site,event_date,text
+SYNTHETIC,E01,2026-11-20,meeting,Marcus,Chief Operating Officer,customer,yes,Track,All,,Quarterly review: Marcus wants one shop-floor tracking tool across all plants next year.
+SYNTHETIC,E02,2026-12-14,meeting,Sven,"Site manager, Rotterdam",customer,yes,Track,Rotterdam,,Site visit: Track is running well in the warehouse; no changes planned before summer.
+SYNTHETIC,E03,2027-01-12,meeting,Owen,Director of Customer Service,customer,yes,Service,Seattle,,Service review: agents like the new queue rules and ticket volume is steady.
+SYNTHETIC,E04,2027-01-15,email,Dana,Chief Information Officer,customer,yes,All,All,2027-02-08,Marcus has left the company. Elena joins as VP Operations on 8 February and will own the plants.
+SYNTHETIC,E05,2027-01-20,note,,Account manager (us),us,yes,Plan,All,,"Tailspin is fully deployed on Plan, so there is no more room there."
+SYNTHETIC,E06,2027-02-08,email,Dana,Chief Information Officer,customer,yes,All,All,,Elena started today. Please route any vendor contact with her through my office for her first 90 days.
+SYNTHETIC,E07,2027-02-10,note,,Customer success manager (us),us,yes,Track,Denver,,Denver seats are maxed out and supervisors share log-ins.
+SYNTHETIC,E08,2027-02-12,note,,Customer success manager (us),us,yes,Track,Rotterdam,,Track usage is collapsing in Rotterdam; expect them to cut seats at renewal.
+SYNTHETIC,E09,2027-02-17,email,Luis,"Plant director, Monterrey",customer,yes,Track,Monterrey,2027-04-05,We start a second shift on 5 April and need shop-floor tracking like Denver for all 610 operators.
+SYNTHETIC,E10,2027-02-19,news,,Public news item,public,no,,Monterrey,2027-04-05,"Tailspin Toys announces a second shift at its Monterrey plant from April, adding 150 jobs."
+SYNTHETIC,E11,2027-02-22,meeting,Grace,"Planning manager, Seattle",customer,yes,Plan,Seattle,,Plan is now used in every planning meeting and the team likes the new forecast view.
+SYNTHETIC,E12,2027-02-24,meeting,Hannah,"Operations manager, Denver",customer,yes,Track,Denver,2027-03-15,Spring peak starts 15 March. We need about 120 more Track seats; supervisors are sharing log-ins now.
+SYNTHETIC,E13,2027-02-24,news,,Public news item,public,no,All,All,2027-02-24,"Tailspin Toys appoints Priya as Chief Financial Officer, effective 24 February."
+SYNTHETIC,E14,2027-02-25,email,Jun,Service desk administrator,customer,yes,Service,Seattle,,"Sync failure since this morning; agents are logging tickets by hand. Raised as case CS-2107, Sev 2."
+SYNTHETIC,E15,2027-02-25,email,Jun,Service desk administrator,customer,no,Service,Toronto,,I heard the Toronto team is trialling another vendor's service desk tool.
+SYNTHETIC,E16,2027-02-26,email,Tom,Procurement manager,customer,yes,All,All,,Our new CFO is reviewing every software renewal over $250K before anything is signed.
+SYNTHETIC,E17,,note,,Account manager (us),us,no,Service,Seattle,,Owen mentioned a budget line for a customer portal.

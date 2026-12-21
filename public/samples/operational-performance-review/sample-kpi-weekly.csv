@@ -1,0 +1,105 @@
+data_label,site,week_ending,kpi_id,kpi_name,actual,target
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,S2,Near-miss reports,11,10
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,Q1,First-pass yield,97.5,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,Q2,Customer complaints,1,2
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,D1,OTIF,95.8,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,D2,Schedule adherence,93.1,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,C1,Conversion cost per unit,41.18,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,C2,Scrap cost,16.8,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,P1,Units per labour hour,5.96,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,P2,Absenteeism,3.8,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,V1,Units produced,19550,
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,V2,Labour hours,3280,
+SYNTHETIC,Fabrikam Plant 2,2026-10-18,V3,Conversion cost,805000,
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,S2,Near-miss reports,12,10
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,Q1,First-pass yield,97.3,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,Q2,Customer complaints,2,2
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,D1,OTIF,95.1,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,D2,Schedule adherence,92.4,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,C1,Conversion cost per unit,41.03,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,C2,Scrap cost,17.2,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,P1,Units per labour hour,5.93,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,P2,Absenteeism,4.1,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,V1,Units produced,19500,
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,V2,Labour hours,3290,
+SYNTHETIC,Fabrikam Plant 2,2026-10-25,V3,Conversion cost,800000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,S1,Recordable injuries,1,0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,S2,Near-miss reports,10,10
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,Q1,First-pass yield,97.1,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,Q2,Customer complaints,1,2
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,D1,OTIF,94.6,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,D2,Schedule adherence,91.8,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,C1,Conversion cost per unit,40.92,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,C2,Scrap cost,17.0,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,P1,Units per labour hour,5.94,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,P2,Absenteeism,3.9,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,V1,Units produced,19550,
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,V2,Labour hours,3290,
+SYNTHETIC,Fabrikam Plant 2,2026-11-01,V3,Conversion cost,800000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,S2,Near-miss reports,13,10
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,Q1,First-pass yield,96.8,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,Q2,Customer complaints,2,2
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,D1,OTIF,92.6,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,D2,Schedule adherence,92.6,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,C1,Conversion cost per unit,40.7,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,C2,Scrap cost,17.9,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,P1,Units per labour hour,6.01,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,P2,Absenteeism,,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,V1,Units produced,19900,
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,V2,Labour hours,3310,
+SYNTHETIC,Fabrikam Plant 2,2026-11-08,V3,Conversion cost,810000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,S2,Near-miss reports,12,10
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,Q1,First-pass yield,96.4,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,Q2,Customer complaints,3,2
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,D1,OTIF,92.1,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,D2,Schedule adherence,91.2,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,C1,Conversion cost per unit,40.69,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,C2,Scrap cost,18.6,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,P1,Units per labour hour,6.05,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,P2,Absenteeism,4.4,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,V1,Units produced,20200,
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,V2,Labour hours,3340,
+SYNTHETIC,Fabrikam Plant 2,2026-11-15,V3,Conversion cost,822000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,S2,Near-miss reports,11,10
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,Q1,First-pass yield,96.0,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,Q2,Customer complaints,2,2
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,D1,OTIF,93.0,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,D2,Schedule adherence,90.4,92.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,C1,Conversion cost per unit,41.02,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,C2,Scrap cost,19.4,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,P1,Units per labour hour,5.97,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,P2,Absenteeism,4.6,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,V1,Units produced,19700,
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,V2,Labour hours,3300,
+SYNTHETIC,Fabrikam Plant 2,2026-11-22,V3,Conversion cost,808000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,S2,Near-miss reports,12,10
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,Q1,First-pass yield,95.7,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,Q2,Customer complaints,2,2
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,D1,OTIF,94.3,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,D2,Schedule adherence,89.0,88.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,C1,Conversion cost per unit,43.89,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,C2,Scrap cost,19.9,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,P1,Units per labour hour,5.52,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,P2,Absenteeism,4.9,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,V1,Units produced,18000,
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,V2,Labour hours,3260,
+SYNTHETIC,Fabrikam Plant 2,2026-11-29,V3,Conversion cost,790000,
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,S1,Recordable injuries,0,0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,S2,Near-miss reports,14,10
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,Q1,First-pass yield,95.3,97.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,Q2,Customer complaints,3,2
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,D1,OTIF,96.2,95.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,D2,Schedule adherence,89.5,88.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,C1,Conversion cost per unit,47.36,41.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,C2,Scrap cost,21.1,18.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,P1,Units per labour hour,5.08,6.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,P2,Absenteeism,4.8,4.0
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,V1,Units produced,16300,
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,V2,Labour hours,3210,
+SYNTHETIC,Fabrikam Plant 2,2026-12-06,V3,Conversion cost,772000,

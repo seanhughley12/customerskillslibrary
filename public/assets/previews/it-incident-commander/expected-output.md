@@ -5,7 +5,7 @@
 **Bottom line:** Proposed: approve the rollback of CHG-4471 to v2.13.2 now — it completed at 09:05 UTC, 40 min before the first alert, it explains the us-west-only pool exhaustion, and the tested 15-minute rollback is staged. Raise it to Sev1, send the three overdue updates, and give the CHG-4473 hold an owner before it starts at 11:00 UTC.
 
 | Severity | Impact now | Impact so far | Time to detect | Updates overdue |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Sev2 declared → **Sev1 Proposed** | 31.5% us-west (A-108); 12% all regions (Marco) | 60 min since 09:40 | 5 min | 3 of 3 |
 
 **Signal conflict:** "deploy at 01:05, more than 8 hours before the alerts" (Marco 09:58) vs change log 01:05 PT = 09:05 UTC, 40 min before the first alert. Used 09:05 UTC; 5 min lost.
@@ -14,7 +14,7 @@
 ### 1 Decision needed now
 
 | Option | What it does | Time to effect | Risk | Criteria |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | **A Roll back** (Proposed) | Redeploy v2.13.2, undoing CHG-4471 | ~15 min (Tomas 10:09); staged 10:27 | Loses v2.14 changes; their need Not stated | R1 ✓ R2 ✓ R3 ✓ R4 ✓ — tested 12 Jan, no DB migration |
 | B Fix forward | Hotfix the pool maximum back to 200 | ~45 min with review | Not tested; keeps 3 retries per call | — |
 
@@ -32,11 +32,11 @@ Risks (ROAM): CHG-4473 lands on orders-db at 11:00 — 🔴 Not ROAMed · rollba
 
 ### 3 Hypotheses
 
-| # | Hypothesis | For | Against | T·S·E·C | Score | Status |
-|---|---|---|---|---|---|---|
-| H1 | CHG-4471 pool and retry change exhausts connections | Done 35 min before impact; us-west only; pool 50 of 50 (A-105); max cut 200 → 50 plus 3 retries (Tomas 10:09) | None | 3·3·3·0 | 9 | Leading |
-| H2 | Woodgrove processor outage (raised first, 09:50) | Upstream timeouts 312/min (A-107) | eu-west check via the same gateway passes (A-106); Woodgrove status normal (Aisha 10:08) | 1·0·2·2 | −1 | Weakened |
-| H3 | orders-db slowdown | Latency 620 ms (A-104) | Starts 09:56, after impact; CPU normal, retry connections (Kenji 10:06) | 0·1·2·2 | −1 | Effect |
+| # | Hypothesis | For | Against | T·S·E·C | Score |
+| --- | --- | --- | --- | --- | --- |
+| H1 | CHG-4471 pool and retry change exhausts connections | Done 35 min before impact; us-west only; pool 50 of 50 (A-105); max cut 200 → 50 plus 3 retries (Tomas 10:09) | None | 3·3·3·0 | 9 |
+| H2 | Woodgrove processor outage (raised first, 09:50) | Upstream timeouts 312/min (A-107) | eu-west check via the same gateway passes (A-106); Woodgrove status normal (Aisha 10:08) | 1·0·2·2 | −1 |
+| H3 | orders-db slowdown | Latency 620 ms (A-104) | Starts 09:56, after impact; CPU normal, retry connections (Kenji 10:06) | 0·1·2·2 | −1 |
 
 Suspect change: CHG-4471 completed 01:05 PT = 09:05 UTC = 35 min before impact start, 40 min before the first alert · touches payment-service and card-processor-client in us-west · rollback: v2.13.2, tested · DB migration: None.
 Also checked: CHG-4469 (415 min before impact start, eu-west only — other region).
@@ -45,7 +45,7 @@ Ties: H2 and H3 at −1; status order puts Weakened before Effect.
 ### 4 Timeline
 
 | Time (UTC) | Source | Event |
-|---|---|---|
+| --- | --- | --- |
 | 09:05 | Change log | CHG-4471 v2.14.0 completes (01:05 PT) |
 | 09:40 | A-101 | Impact start: card error breach begins |
 | 09:45 | A-101 | First alert: card errors 7.8% |
@@ -61,16 +61,16 @@ Clock: TTD = 09:45 − 09:40 = **5 min** · time to declare = 09:55 − 09:45 = 
 
 ### 5 Actions and roles
 
-| # | Action | Owner | Due | Status |
-|---|---|---|---|---|
-| 1 | Approve the status page text | Proposed: Dana | Now | 🔴 Unowned (Leah 10:24) |
-| 2 | Hold CHG-4473 orders-db index rebuild (03:00 PT = 11:00 UTC) | Proposed: Kenji holds, Dana approves | Before 11:00 | 🔴 Unowned (Kenji 10:10) |
-| 3 | Route the regulator and card-scheme question | Proposed: Omar with compliance | Not stated | 🔴 Unowned (Omar 10:21) |
-| 4 | Send the exec one-liner | Leah | 10:10 | 🔴 Overdue 30 min |
-| 5 | Post the status page | Leah | 10:25 | 🔴 Overdue 15 min |
-| 6 | Post the bridge update | Leah | 10:30 | 🔴 Overdue 10 min |
-| 7 | Give Tomas the rollback go | Dana | Now | 🟠 Waiting for decision |
-| 8 | Confirm the impact figure (40% vs 12%, us-west share) | Proposed: Marco | Not stated | 🟠 Open |
+| # | Action | Owner | Due |
+| --- | --- | --- | --- |
+| 1 | Approve the status page text | Proposed: Dana | Now |
+| 2 | Hold CHG-4473 orders-db index rebuild (03:00 PT = 11:00 UTC) | Proposed: Kenji holds, Dana approves | Before 11:00 |
+| 3 | Route the regulator and card-scheme question | Proposed: Omar with compliance | Not stated |
+| 4 | Send the exec one-liner | Leah | 10:10 |
+| 5 | Post the status page | Leah | 10:25 |
+| 6 | Post the bridge update | Leah | 10:30 |
+| 7 | Give Tomas the rollback go | Dana | Now |
+| 8 | Confirm the impact figure (40% vs 12%, us-west share) | Proposed: Marco | Not stated |
 
 Accepted / done: pool and retry metrics (Kenji, accepted 10:32) · Woodgrove ticket WG-55821, low priority (Marco, done 10:36).
 

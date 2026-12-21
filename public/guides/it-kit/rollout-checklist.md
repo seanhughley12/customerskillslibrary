@@ -4,18 +4,17 @@ Department: [name] · Sponsor: [name] · IT owner: [IT contact] · Start date: [
 
 ## 1. Check readiness (week −2)
 
-- [ ] Pilot users have **Microsoft Copilot (Premium)**. Copilot Chat (Basic) users cannot install skills.
+- [ ] First users have **Microsoft Copilot (Premium)**. Copilot Chat (Basic) users cannot install skills.
 - [ ] Tenant does **not** use Microsoft Purview Information Barriers.
-- [ ] Pilot users can open **Agents & Skills** (or **Plugins**) and see **Upload**.
+- [ ] First users can open **Agents & Skills** (or **Plugins**) and see **Upload**.
 - [ ] Security review done with `data-and-security.md`; approved versions recorded.
 
 ## 2. Choose the collection and skills (week −2)
 
 - [ ] Pick the department's collection and 1–2 skills that match a recurring task (month-end, morning review, weekly deal review).
-- [ ] Prefer the pilot skills first; add release candidates once they have been run in Copilot Chat.
 - [ ] Publish the individual ZIPs at [link to the library]. One ZIP per skill — each person uploads each skill on its own.
 
-## 3. Form the pilot group (week −1)
+## 3. Form the first group (week −1)
 
 - [ ] 10–25 people, including one team lead and one sceptic.
 - [ ] Record a baseline for one outcome per skill (see `adoption-measurement.md`).
@@ -40,7 +39,6 @@ Department: [name] · Sponsor: [name] · IT owner: [IT contact] · Start date: [
 ## 7. Feedback loop (ongoing)
 
 - [ ] Review form responses weekly. Tag each: install, licence, data, output quality, idea.
-- [ ] Send output-quality issues, with an example and the skill version, to the library owner: [library owner contact].
 - [ ] Run the pulse survey at day 60 and day 90.
 
 ## 8. Updates

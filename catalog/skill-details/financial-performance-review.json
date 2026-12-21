@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Monthly: business day 5 after close; quarterly variant",
-    "data_source": "Named finance folder with statements export",
-    "status": "Not built"
+    "data_source": "Named finance folder with statements export"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,30 +78,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the scorecard, trend rule, cash bridge, issue ranking; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Boundary with Financial Variance Analyst must be explicit (trend and health vs single-period bridge)"
+    "Works only from the statements it is given or can reach;",
+    "Targets and tolerances drive the colours;",
+    "One-off classification and segment allocation are accounting judgments: the skill flags them for the controller",
+    "$ at stake is a ranking aid (annual EBITDA or one-time cash), not a forecast",
+    "Causes beyond the data (pricing, cost inflation, customer behaviour) are hypotheses to confirm",
+    "Scheduled mode cannot use uploaded files or ask questions, and needs the statements file to include the month just closed"
   ],
-  "wave": "Wave 4",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/financial-performance-review.zip",
+    "file": "financial-performance-review.zip",
+    "bytes": 54194,
+    "sha256": "d57352aa7b4bded79fc0cfee18b2dd082cf9959f3576d138ddbafd65370ac283",
+    "files": [
+      "SKILL.md",
+      "assets/sample-management-notes.md",
+      "assets/sample-segments.csv",
+      "assets/sample-statements.csv",
+      "assets/sample-targets.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/perf_review.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-management-notes.md",
+        "url": "samples/financial-performance-review/sample-management-notes.md",
+        "bytes": 1021
+      },
+      {
+        "name": "sample-segments.csv",
+        "url": "samples/financial-performance-review/sample-segments.csv",
+        "bytes": 2400
+      },
+      {
+        "name": "sample-statements.csv",
+        "url": "samples/financial-performance-review/sample-statements.csv",
+        "bytes": 5123
+      },
+      {
+        "name": "sample-targets.csv",
+        "url": "samples/financial-performance-review/sample-targets.csv",
+        "bytes": 533
+      }
+    ],
+    "zip": {
+      "url": "samples/financial-performance-review-samples.zip",
+      "file": "financial-performance-review-samples.zip",
+      "bytes": 4927,
+      "sha256": "fe5c48749c8a6f121a0fd307789f32678ff814db59e1c2cf51d9137e96951b8a"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/financial-performance-review/expected-output.md",
+    "scheduled": "assets/previews/financial-performance-review/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/financial-performance-review/cash-bridge.png"
+    ],
+    "bottom_line": "Oct–Dec 2026 misses 6 of 9 KPI targets with 5 deteriorating: underlying EBITDA margin is 13.1% (target 17.0%, last year 17.4%), and the reported 18.3% is up only because of a $1,450.0K one-off gain on the lab sale. The largest issue is gross margin at 42.5% (Instruments down from 48.0% to 42.6%, $2.8M a year of EBITDA at stake), followed by Services collections tying up $2.6M of cash — the chief operating officer and Instruments general manager owe a margin recovery plan by Fri 5 Feb 2027 (Proposed — Needs your OK).",
+    "next_best_actions": [
+      "Build the month-end pack: 5-slide deck + CFO email + issue tracker",
+      "What if Services DSO returned to 57.4 days?",
+      "Drill into Instruments gross margin month by month"
+    ],
+    "sample_invocation": "Run a financial performance review on the sample.",
+    "scheduled_invocation": "Run Financial Performance Review in scheduled mode on the sample: monthly review. Tell me what changed since last month and what needs a decision."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/financial-performance-review/quick-start.md",
+    "what_it_does": "turns period financial statements into a management review pack: a KPI scorecard with formulas and RAG status, which ratios are worsening (by one written rule), one-offs that flatter results, the segment behind each problem, a cash bridge that ties, the top 3 issues with owner roles, and a leadership narrative. Nothing is sent.",
+    "when_to_use": "month-end or quarter-end reviews and board health checks. For one month against budget, line by line, use Financial Variance Analyst.",
+    "advantages": [
+      {
+        "title": "The maths is shown",
+        "text": "nine KPIs with formulas, a stated window, targets and tolerances, one RAG rule."
+      },
+      {
+        "title": "A trend rule",
+        "text": "\"deteriorating\" means 3 of the last 4 moves went the wrong way and the net move cleared the tolerance, or a sharp break — with the evidence printed."
+      },
+      {
+        "title": "Finds what flatters results",
+        "text": "one-off gains by name or by a spike test; reported and underlying EBITDA side by side."
+      },
+      {
+        "title": "Ties out",
+        "text": "margin tie line by segment; cash bridge to closing cash."
+      },
+      {
+        "title": "Checks what people say",
+        "text": "every note with a number or direction is tested against the data."
+      },
+      {
+        "title": "Ranks by money",
+        "text": "issues by $ at stake with tiers, owner roles and dated asks."
+      }
+    ]
+  },
+  "sample_invocation": "Run a financial performance review on the sample.",
+  "first_run": "Run a financial performance review on the sample."
 }

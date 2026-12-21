@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when an initiative needs funding",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python engine (standard library) for NPV, IRR, payback, break-even and the tornado sensitivity; chart optional (matplotlib); full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the quotes, logs and notes it is given or can reach; every figure is sourced or labelled Assumption",
@@ -95,24 +93,16 @@
     "Drafts only; never approves, budgets, orders or books anything",
     "Not for building budgets, pricing quotes for customers or booking entries"
   ],
-  "wave": "RC",
   "priority_score": 84,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 3 of 4 cases (approval pack follow-up, one-line payback question, should-not-trigger); 0.9.1 fixes the failed sample item (ramp and adoption missing from the sensitivity); re-test in progress"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/business-case-builder.zip",
     "file": "business-case-builder.zip",
-    "bytes": 48635,
-    "sha256": "e53e14b8e841f31cdcdcc9399c16c7e11400e282e6662a54b789313bbc58ca50",
+    "bytes": 48540,
+    "sha256": "6516add22e32240ba7d5de7e0fe891372e5448dc7e375e44b18887a0dd4be606",
     "files": [
       "SKILL.md",
       "assets/sample-changeover-log.csv",

@@ -14,7 +14,7 @@
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | A few loads typed or pasted: ID, rate and carrier cost (or margin), pickup time | A quick ranking with stated assumptions and the first three moves |
 | 2 — Bring your work | An open-loads export (CSV or XLSX); optional lane signals (market buy, win and cover rates, trucks available), tiers, desk notes, yesterday's export | The full ranking, exact numbers, change since the last run |
 | 3 — Connect (optional) | An export folder in OneDrive or SharePoint, or an enabled transportation-management connector | The same, without uploading |
@@ -48,7 +48,7 @@ Everything is a draft; nothing is sent or booked unless you confirm it.
 
 Steps: run the prompt once → hover over it and select **Schedule this** → choose when and how often → **Save**. Results appear in your Chats list; manage them from the Task icon → **Scheduled** tab (Run now, Edit schedule, Pause, Delete).
 
-Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop. Scheduled runs cannot use uploads — keep the export in the named folder. Schedule 15 minutes after each export lands; a missing or out-of-date export returns a three-line notice. **Not yet documented: whether a scheduled task uses an installed skill** — test T-S1 checks it; until then treat scheduled mode as a pilot.
+Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop. Scheduled runs cannot use uploads — keep the export in the named folder. Schedule 15 minutes after each export lands; a missing or out-of-date export returns a three-line notice. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

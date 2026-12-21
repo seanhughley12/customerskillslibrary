@@ -57,8 +57,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (ad hoc): no natural cadence",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -72,31 +71,129 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for gap scoring, cohort costing; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Low data availability",
-    "prompt-grade"
+    "A plan is only as good as the ratings",
+    "It plans at team and role level",
+    "Prices, lead times and course levels come only from your catalogue",
+    "Business measures and baselines come only from your data",
+    "Change since the last review needs last year's review file;",
+    "It adds training hours but does not plan capacity;"
   ],
-  "wave": "Deferred",
   "priority_score": 52,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/learning-and-development-planner.zip",
+    "file": "learning-and-development-planner.zip",
+    "bytes": 44927,
+    "sha256": "074649d68aeeefa2b6a23f2b27e539298571ad5cfe4b08db028426f626e451eb",
+    "files": [
+      "SKILL.md",
+      "assets/sample-planning-notes.md",
+      "assets/sample-prior-review.csv",
+      "assets/sample-role-requirements.csv",
+      "assets/sample-skills-matrix.csv",
+      "assets/sample-training-catalogue.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/ld_gap_plan.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-planning-notes.md",
+        "url": "samples/learning-and-development-planner/sample-planning-notes.md",
+        "bytes": 1204
+      },
+      {
+        "name": "sample-prior-review.csv",
+        "url": "samples/learning-and-development-planner/sample-prior-review.csv",
+        "bytes": 848
+      },
+      {
+        "name": "sample-role-requirements.csv",
+        "url": "samples/learning-and-development-planner/sample-role-requirements.csv",
+        "bytes": 2377
+      },
+      {
+        "name": "sample-skills-matrix.csv",
+        "url": "samples/learning-and-development-planner/sample-skills-matrix.csv",
+        "bytes": 10467
+      },
+      {
+        "name": "sample-training-catalogue.csv",
+        "url": "samples/learning-and-development-planner/sample-training-catalogue.csv",
+        "bytes": 1295
+      }
+    ],
+    "zip": {
+      "url": "samples/learning-and-development-planner-samples.zip",
+      "file": "learning-and-development-planner-samples.zip",
+      "bytes": 4455,
+      "sha256": "b15650fa07f2b0920d34150dde3c7da3215118ff4a78388ffe68eb3c9a63b083"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/learning-and-development-planner/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/learning-and-development-planner/skills-gap-heatmap-sample.png"
+    ],
+    "bottom_line": "12 of 17 role-skill pairs have a gap and 4 are Close first, led by PLC troubleshooting for maintenance technicians (8 of 9 below level 3, cover risk), and vision system calibration for quality technicians rests on 1 of 2 people. Proposed plan (Needs your OK): 4 courses, plus peer coaching, for 33 learners at $23.7K of the $25.0K budget, with HYD-201 held and VIS-300 awaiting a quote; the first decision is CMMS-E for maintenance technicians — Late by 1 week, enrol now.",
+    "next_best_actions": [
+      "Build the training pack: plan workbook + managers email + Teams post",
+      "Draft the quote request for VIS-300",
+      "Re-run the plan with a $30,000 budget"
+    ],
+    "sample_invocation": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/learning-and-development-planner/quick-start.md",
+    "what_it_does": "Turns a skills matrix into a training plan by role and cohort: a gap heatmap, gaps ranked by a fixed score, skills that rest on one person, courses from your own catalogue with cohorts, cost and decide-by dates, a plan funded against your budget, and measures to show it worked — all marked **Needs your OK**. Team and role level only: no one is named, rated or ranked.",
+    "when_to_use": "When a budget must be split across training requests, a new line or system needs skills by a date, or you want to know if last year's training worked. Not for performance reviews, individual development plans, choosing who attends, onboarding new hires (Employee Onboarding Planner), staffing hours or hiring (Workforce Capacity Planner), or pay.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "A fixed gap score (mean levels short × criticality × urgency) and stated bands: the same matrix gives the same priorities every time."
+      },
+      {
+        "title": "",
+        "text": "A cover-risk rule for critical skills held by one person or nobody."
+      },
+      {
+        "title": "",
+        "text": "Courses only from your catalogue; no price means \"Quote needed\", never a guess."
+      },
+      {
+        "title": "",
+        "text": "Decide-by dates back-scheduled from lead times, with late decisions flagged."
+      },
+      {
+        "title": "",
+        "text": "A budget walk in priority order that ties to the total."
+      },
+      {
+        "title": "",
+        "text": "Claims such as \"everyone already knows the new system\" tested against the ratings."
+      },
+      {
+        "title": "",
+        "text": "A bundled engine with a manual method, and privacy rules built in."
+      }
+    ]
+  },
+  "sample_invocation": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?",
+  "first_run": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?"
 }

@@ -1,0 +1,62 @@
+data_label,part_id,part_name,criticality,supplier_id,volume_share_pct,on_hand_units,weekly_usage_units,alt_qualification_weeks,used_in
+SYNTHETIC,FR-100,"Aluminium frame, road",High,S-001,50.0,2600,520,14,Road-150; Road-350
+SYNTHETIC,FR-100,"Aluminium frame, road",High,S-025,50.0,2600,520,14,Road-150; Road-350
+SYNTHETIC,FR-200,"Aluminium frame, mountain",High,S-001,50.0,2400,450,14,Mountain-300; Mountain-500
+SYNTHETIC,FR-200,"Aluminium frame, mountain",High,S-004,50.0,2400,450,14,Mountain-300; Mountain-500
+SYNTHETIC,FK-220,Carbon fork,High,S-003,100.0,1800,600,16,Road-550 Carbon; Gravel-350
+SYNTHETIC,FK-150,Alloy fork,Medium,S-004,33.3,3900,650,10,Road-150; Road-350; Touring-100
+SYNTHETIC,FK-150,Alloy fork,Medium,S-025,33.3,3900,650,10,Road-150; Road-350; Touring-100
+SYNTHETIC,FK-150,Alloy fork,Medium,S-003,33.3,3900,650,10,Road-150; Road-350; Touring-100
+SYNTHETIC,RM-610,Aluminium tube 6061,High,S-002,50.0,21000,4200,8,All aluminium frames
+SYNTHETIC,RM-610,Aluminium tube 6061,High,S-007,50.0,21000,4200,8,All aluminium frames
+SYNTHETIC,RM-620,Aluminium extrusion,Medium,S-026,50.0,9000,1500,8,Racks; Touring-100
+SYNTHETIC,RM-620,Aluminium extrusion,Medium,S-007,50.0,9000,1500,8,Racks; Touring-100
+SYNTHETIC,WH-300,Wheelset 700c,High,S-011,50.0,3000,600,10,Road-150; Road-350; Road-550 Carbon
+SYNTHETIC,WH-300,Wheelset 700c,High,S-029,50.0,3000,600,10,Road-150; Road-350; Road-550 Carbon
+SYNTHETIC,WH-310,Wheelset 29 in,High,S-011,50.0,2500,500,10,Mountain-300; Mountain-500
+SYNTHETIC,WH-310,Wheelset 29 in,High,S-030,50.0,2500,500,10,Mountain-300; Mountain-500
+SYNTHETIC,TR-400,Tire 700x32,Medium,S-012,50.0,9600,1200,6,Road and gravel models
+SYNTHETIC,TR-400,Tire 700x32,Medium,S-031,50.0,9600,1200,6,Road and gravel models
+SYNTHETIC,TR-410,Tire 29x2.4,Medium,S-012,50.0,7000,1000,6,Mountain models
+SYNTHETIC,TR-410,Tire 29x2.4,Medium,S-032,50.0,7000,1000,6,Mountain models
+SYNTHETIC,TB-420,Inner tube,Low,S-032,50.0,20000,2200,4,All models
+SYNTHETIC,TB-420,Inner tube,Low,S-031,50.0,20000,2200,4,All models
+SYNTHETIC,BC-410,Hydraulic brake caliper,High,S-009,100.0,5600,700,12,Mountain-500; E-Trail 700; Gravel-350
+SYNTHETIC,BR-430,Brake rotor,Medium,S-034,50.0,8000,1400,6,All disc-brake models
+SYNTHETIC,BR-430,Brake rotor,Medium,S-010,50.0,8000,1400,6,All disc-brake models
+SYNTHETIC,BL-440,Brake lever,Medium,S-010,50.0,6000,1400,8,All disc-brake models
+SYNTHETIC,BL-440,Brake lever,Medium,S-009,50.0,6000,1400,8,All disc-brake models
+SYNTHETIC,CH-500,Chain 11-speed,Medium,S-021,50.0,7500,1500,6,All 11-speed models
+SYNTHETIC,CH-500,Chain 11-speed,Medium,S-035,50.0,7500,1500,6,All 11-speed models
+SYNTHETIC,CS-510,Cassette 11-speed,Medium,S-022,50.0,6000,1500,8,All 11-speed models
+SYNTHETIC,CS-510,Cassette 11-speed,Medium,S-035,50.0,6000,1500,8,All 11-speed models
+SYNTHETIC,CR-520,Crankset,High,S-023,50.0,5200,1300,10,All models
+SYNTHETIC,CR-520,Crankset,High,S-022,50.0,5200,1300,10,All models
+SYNTHETIC,EB-600,E-bike drive unit,High,S-037,50.0,900,150,20,E-Trail 700; E-City 300
+SYNTHETIC,EB-600,E-bike drive unit,High,S-036,50.0,900,150,20,E-Trail 700; E-City 300
+SYNTHETIC,EB-610,Battery pack 500 Wh,High,S-036,50.0,1000,150,18,E-Trail 700; E-City 300
+SYNTHETIC,EB-610,Battery pack 500 Wh,High,S-028,50.0,1000,150,18,E-Trail 700; E-City 300
+SYNTHETIC,EB-620,Speed sensor,Medium,S-024,50.0,1200,150,8,E-Trail 700; E-City 300
+SYNTHETIC,EB-620,Speed sensor,Medium,S-028,50.0,1200,150,8,E-Trail 700; E-City 300
+SYNTHETIC,EB-630,Light set,Low,S-033,50.0,1500,150,6,E-City 300
+SYNTHETIC,EB-630,Light set,Low,S-024,50.0,1500,150,6,E-City 300
+SYNTHETIC,CP-700,Handlebar,Medium,S-038,50.0,6600,1300,6,All models
+SYNTHETIC,CP-700,Handlebar,Medium,S-014,50.0,6600,1300,6,All models
+SYNTHETIC,SD-710,Saddle,Low,S-013,50.0,7800,1300,4,All models
+SYNTHETIC,SD-710,Saddle,Low,S-040,50.0,7800,1300,4,All models
+SYNTHETIC,GR-720,Grip set,Low,S-014,50.0,9000,1300,4,All flat-bar models
+SYNTHETIC,GR-720,Grip set,Low,S-040,50.0,9000,1300,4,All flat-bar models
+SYNTHETIC,FS-800,Fastener kit,Medium,S-015,50.0,15000,1300,6,All models
+SYNTHETIC,FS-800,Fastener kit,Medium,S-016,50.0,15000,1300,6,All models
+SYNTHETIC,FS-810,Axle set,Medium,S-039,50.0,8000,1300,6,All models
+SYNTHETIC,FS-810,Axle set,Medium,S-015,50.0,8000,1300,6,All models
+SYNTHETIC,PC-850,Powder coat,Medium,S-017,50.0,40000,5000,8,All aluminium frames
+SYNTHETIC,PC-850,Powder coat,Medium,S-018,50.0,40000,5000,8,All aluminium frames
+SYNTHETIC,PK-900,Bike carton,Low,S-005,50.0,5200,1300,3,All models
+SYNTHETIC,PK-900,Bike carton,Low,S-020,50.0,5200,1300,3,All models
+SYNTHETIC,PK-910,Carton inserts,Low,S-019,50.0,10400,2600,3,All models
+SYNTHETIC,PK-910,Carton inserts,Low,S-005,50.0,10400,2600,3,All models
+SYNTHETIC,BB-950,Bottom bracket bearing,Medium,S-006,50.0,6500,1300,8,All models
+SYNTHETIC,BB-950,Bottom bracket bearing,Medium,S-008,50.0,6500,1300,8,All models
+SYNTHETIC,HB-960,Headset bearing,Medium,S-027,50.0,6500,1300,8,All models
+SYNTHETIC,HB-960,Headset bearing,Medium,S-006,50.0,6500,1300,8,All models

@@ -71,8 +71,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 06:45 morning control tower; optional 13:00 mid-shift check",
-    "data_source": "Newest daily export in a named OneDrive or SharePoint operations folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Newest daily export in a named OneDrive or SharePoint operations folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -89,7 +88,6 @@
     "code_execution": "Optional: bundled Python engine (standard library) for exact scoring, clusters, change since the last export and a Pareto chart (matplotlib optional); full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Pilot – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Ranks and recommends; does not schedule labour, re-plan production or book carriers",
@@ -98,24 +96,16 @@
     "Without Python, very large files are scored exactly only for past-due and P1 candidates",
     "Scheduled runs need a source Copilot can reach unattended"
   ],
-  "wave": "Pilot",
   "priority_score": 96,
-  "compatibility": {
-    "status": "Run in Copilot Chat by the library owner – formal verification pending",
-    "static_validation": "Pass (28 pass, 0 warn, 0 fail)",
-    "static_validation_date": "2026-12-17",
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: final version passed 5 of 5 cases (sample, Level 1 service desk, scheduled on sample, scheduled source unreachable, should-not-trigger);"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "pilot",
+  "availability": "available",
   "download": {
     "url": "skills/operational-control-tower.zip",
     "file": "operational-control-tower.zip",
-    "bytes": 54388,
-    "sha256": "5f94832031c329e1cf928f6f077703862903a07585da9190ef9e39b2c406721b",
+    "bytes": 54304,
+    "sha256": "c3df40a34d4c6cc37dd077fbd1c7257c70647c236827a071f038c916c02cdb9c",
     "files": [
       "SKILL.md",
       "assets/sample-daily-kpis.csv",

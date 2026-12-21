@@ -2,24 +2,20 @@
   "name": "The Skills Exchange",
   "tagline": "Less prompting. More doing.",
   "supporting": "Ready-to-use AI workflows for your business, your industry and your everyday work.",
-  "preview_notice": "Preview release — not yet approved for external distribution.",
   "affiliation": "Independent library of workflows for Microsoft 365 Copilot. Not an official Microsoft product.",
   "repository_url": null,
   "site_url": "https://seanhughley12.github.io/customerskillslibrary/",
   "license_note": "MIT License.",
-  "generated": "2026-12-18",
-  "catalog_generated": "2026-12-17",
+  "generated": "2026-12-21",
+  "catalog_generated": "2026-12-19",
   "schema_version": "1.0",
   "library_versions": [
     "0.9.1"
   ],
   "counts": {
     "skills": 55,
-    "available": 27,
-    "pilot": 3,
-    "release_candidate": 24,
-    "chat_verified": 0,
-    "planned": 28,
+    "available": 55,
+    "planned": 0,
     "collections": 11
   },
   "install": {
@@ -107,7 +103,7 @@
       "url": "guides/install-guide.md",
       "group": "core",
       "order": 1,
-      "bytes": 8956
+      "bytes": 7304
     },
     {
       "id": "it-kit--data-and-security",
@@ -115,7 +111,7 @@
       "url": "guides/it-kit/data-and-security.md",
       "group": "it-kit",
       "order": 1,
-      "bytes": 6597
+      "bytes": 6394
     },
     {
       "id": "compatibility-and-licensing",
@@ -123,7 +119,7 @@
       "url": "guides/compatibility-and-licensing.md",
       "group": "core",
       "order": 2,
-      "bytes": 5085
+      "bytes": 2126
     },
     {
       "id": "it-kit--known-limitations",
@@ -131,7 +127,7 @@
       "url": "guides/it-kit/known-limitations.md",
       "group": "it-kit",
       "order": 2,
-      "bytes": 4205
+      "bytes": 2199
     },
     {
       "id": "it-kit--rollout-checklist",
@@ -139,7 +135,7 @@
       "url": "guides/it-kit/rollout-checklist.md",
       "group": "it-kit",
       "order": 3,
-      "bytes": 2458
+      "bytes": 2237
     },
     {
       "id": "it-kit--adoption-measurement",
@@ -147,7 +143,7 @@
       "url": "guides/it-kit/adoption-measurement.md",
       "group": "it-kit",
       "order": 4,
-      "bytes": 4332
+      "bytes": 4284
     },
     {
       "id": "it-kit--employee-quick-start",
@@ -155,7 +151,7 @@
       "url": "guides/it-kit/employee-quick-start.md",
       "group": "it-kit",
       "order": 5,
-      "bytes": 2600
+      "bytes": 2531
     },
     {
       "id": "it-kit--announcement-email",
@@ -163,7 +159,7 @@
       "url": "guides/it-kit/announcement-email.md",
       "group": "it-kit",
       "order": 6,
-      "bytes": 3980
+      "bytes": 3983
     },
     {
       "id": "it-kit--enablement-session-15min",
@@ -171,7 +167,7 @@
       "url": "guides/it-kit/enablement-session-15min.md",
       "group": "it-kit",
       "order": 7,
-      "bytes": 6479
+      "bytes": 6495
     },
     {
       "id": "it-kit--README",
@@ -179,7 +175,7 @@
       "url": "guides/it-kit/README.md",
       "group": "it-kit",
       "order": 9,
-      "bytes": 3730
+      "bytes": 3197
     }
   ],
   "images": {

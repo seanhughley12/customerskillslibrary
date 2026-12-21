@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 06:30 brief before the tier meeting",
-    "data_source": "Daily KPI export and action list in a named OneDrive or SharePoint folder",
-    "status": "Not built"
+    "data_source": "Daily KPI export and action list in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -82,32 +81,118 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for statuses, staffing math, escalations and the top 3; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Overlap with Operational Control Tower",
-    "must differ in layout and audience"
+    "Works only from the data it is given or can reach;",
+    "The RAG rule is only as good as the targets and amber bands in the data;",
+    "Streaks and change need earlier days in the same data;",
+    "It does not classify safety events, decide recordability, release quality holds, approve overtime or agency spend, or judge any person",
+    "Scheduled mode cannot use uploaded files or ask questions;",
+    "The huddle script is timed for about two minutes at a normal speaking pace;"
   ],
-  "wave": "Wave 3",
   "priority_score": 86,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/daily-operations-brief.zip",
+    "file": "daily-operations-brief.zip",
+    "bytes": 47081,
+    "sha256": "3a71203b064ea24a3bc8d6920a622481a431a1715ad85a9f6e32ca1013ea9ffe",
+    "files": [
+      "SKILL.md",
+      "assets/sample-action-log.csv",
+      "assets/sample-handover-notes.txt",
+      "assets/sample-kpi-results.csv",
+      "assets/sample-staffing-plan.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/ops_brief.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-action-log.csv",
+        "url": "samples/daily-operations-brief/sample-action-log.csv",
+        "bytes": 1876
+      },
+      {
+        "name": "sample-handover-notes.txt",
+        "url": "samples/daily-operations-brief/sample-handover-notes.txt",
+        "bytes": 2102
+      },
+      {
+        "name": "sample-kpi-results.csv",
+        "url": "samples/daily-operations-brief/sample-kpi-results.csv",
+        "bytes": 4324
+      },
+      {
+        "name": "sample-staffing-plan.csv",
+        "url": "samples/daily-operations-brief/sample-staffing-plan.csv",
+        "bytes": 1077
+      }
+    ],
+    "zip": {
+      "url": "samples/daily-operations-brief-samples.zip",
+      "file": "daily-operations-brief-samples.zip",
+      "bytes": 3756,
+      "sha256": "ec16f38cc33326fae565d982d1f0591a35fea06be14896ada7f89898ac765e14"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/daily-operations-brief/expected-output.md",
+    "scheduled": "assets/previews/daily-operations-brief/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "Yesterday (Mon 11 Jan): 3 green, 4 amber, 2 red — orders dispatched on time at 94.6% vs 98.0%, red 3 days. Today: hold the door-4 barrier and spotter and fix stair B; 5 escalations, first the door-4 near miss now.",
+    "next_best_actions": [
+      "Draft the tier 2 email on door 7, dispatch and staffing",
+      "Build the huddle pack: board slide + Teams post + tracker",
+      "What if the picking gap of 2 is covered by 09:30?"
+    ],
+    "sample_invocation": "Run the daily operations brief on the sample.",
+    "scheduled_invocation": "Run Daily Operations Brief in scheduled mode on the sample: today's huddle brief."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/daily-operations-brief/quick-start.md",
+    "what_it_does": "your morning huddle brief, readable on a phone: yesterday's results against target with a stated red-amber-green rule, today's staffing against plan, the safety and quality items still open, the top 3 priorities, a two-minute script to read aloud, and what to escalate today. Nothing is sent.",
+    "when_to_use": "before a huddle, shift start or KPI-board meeting — or every weekday at 06:00.",
+    "advantages": [
+      {
+        "title": "One RAG rule, every day",
+        "text": "amber band, zero-tolerance KPIs and \"No data\" for blanks — never a guessed number."
+      },
+      {
+        "title": "Streaks and change from your data",
+        "text": "new red, still red (day n), back to green, a win credited to a team."
+      },
+      {
+        "title": "Real staffing math",
+        "text": "need = volume ÷ (rate × hours), coverage bands, and a short certified role is Red whatever the %."
+      },
+      {
+        "title": "Nothing drops off",
+        "text": "open safety and quality items and overdue actions carry forward with days overdue; duplicates counted once."
+      },
+      {
+        "title": "Notes tested against data",
+        "text": "\"fully covered\" vs the roster, both values shown."
+      },
+      {
+        "title": "Fixed escalation rules and a top-3 ladder",
+        "text": "safety, then staffing, then red KPIs."
+      }
+    ]
+  },
+  "sample_invocation": "Run the daily operations brief on the sample.",
+  "first_run": "Run the daily operations brief on the sample."
 }

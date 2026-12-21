@@ -3,13 +3,13 @@
 **Bottom line:** Three items need same-shift escalation, led by a press near miss logged only Low that the rules rate as serious-injury potential (P1), and forklift–pedestrian observations at the Aisle 7 crossing on 2nd shift are still rising while the barrier is 14 days overdue. The EHS manager and the Production area manager act first on OBS-4216 (Needs your OK).
 
 | New since last brief | Escalate now | SIF potential | Emerging patterns | Overdue actions |
-|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: |
 | 8 | 3 | 2 | 1 | 2 |
 
 **Escalate now** (drafts — not sent)
 
 | Obs | When · area | What was seen | Why | Route · timing |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | OBS-4216 | Thu 15:20 · Press line | Hand in the Press 3 die area in inch mode, no lockout; ram cycled about 10 cm away | P1; **logged Low — under-rated, EHS confirms** | EHS manager + Production area manager · same shift |
 | OBS-4217 | Thu 20:15 · Aisle 7 | Picker stepped out at the rack end; loaded forklift stopped about 1 m away | P1 + logged High | EHS manager + Warehouse area manager · same shift |
 | OBS-4213 | Thu 10:05 · Maintenance shop | Mezzanine guardrail removed over a 3 m drop; work stopped, barricade fitted | Stop-work + logged High | EHS manager + Maintenance manager · same shift |

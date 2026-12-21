@@ -1,0 +1,8 @@
+data_label,as_of,option_id,option,team,role,certification_scope,lead_time_weeks,cap_hours_per_fte_week,max_people,hours_per_person_week,productivity_pct,cost_per_hour,weekly_cost_per_person,one_off_cost_per_person,ramp_weeks,ramp_productivity_pct,training_hours_per_person,source_note
+SYNTHETIC,2027-03-01,OT-SVC,overtime,Field Service North,Service technician,,0,6,,,,63,,,,,,Overtime policy cap 6 h per person per week; 1.5 x base rate
+SYNTHETIC,2027-03-01,TMP-SVC,temp,Field Service North,Service technician,,2,,3,40,80,68,,,,,,Agency service technicians; not refrigerant-certified
+SYNTHETIC,2027-03-01,OT-INS,overtime,Field Service North,Install technician,,0,6,,,,60,,,,,,Overtime policy cap 6 h per person per week
+SYNTHETIC,2027-03-01,HIRE-INS,hire,Field Service North,Install technician,,8,,2,40,,,1850,6500,4,50,,Approved requisitions available: 2; time to start 8 weeks
+SYNTHETIC,2027-03-01,TMP-INS,temp,Field Service North,Install technician,,3,,2,40,75,,,,,,,Agency installers; rate not yet quoted
+SYNTHETIC,2027-03-01,OT-COM,overtime,Field Service North,Commissioning engineer,,0,6,,,,78,,,,,,Overtime policy cap 6 h per person per week
+SYNTHETIC,2027-03-01,XT-COM-HV,cross_train,Field Service North,Commissioning engineer,HV electrical authorisation,4,,1,,,,,3600,,,40,"HV authorisation course, 5 days; next course start in 3 weeks"

@@ -61,8 +61,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run before a specific meeting; scheduled pre-meeting readiness is owned by Intelligence to Action",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -76,32 +75,115 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Not used",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Prompt-grade unless the question ranking and commitment check are strong",
-    "overlap with Intelligence to Action pre-meeting mode"
+    "Works only from the evidence it is given or can reach;",
+    "Positions are only as good as what people said or wrote;",
+    "Likelihood and Stakes are judgments on written anchors;",
+    "It does not send, book or update anything, does not write minutes, and does not decide people matters"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "documents"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/executive-meeting-advisor.zip",
+    "file": "executive-meeting-advisor.zip",
+    "bytes": 38954,
+    "sha256": "97d7a003f00133b7eb46ff940d8b74c62cbb2a45e1293dea1024549c2f2a60d0",
+    "files": [
+      "SKILL.md",
+      "assets/sample-committee-notice.txt",
+      "assets/sample-last-minutes.md",
+      "assets/sample-messages.txt",
+      "assets/sample-pre-read.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-committee-notice.txt",
+        "url": "samples/executive-meeting-advisor/sample-committee-notice.txt",
+        "bytes": 2082
+      },
+      {
+        "name": "sample-last-minutes.md",
+        "url": "samples/executive-meeting-advisor/sample-last-minutes.md",
+        "bytes": 2497
+      },
+      {
+        "name": "sample-messages.txt",
+        "url": "samples/executive-meeting-advisor/sample-messages.txt",
+        "bytes": 2470
+      },
+      {
+        "name": "sample-pre-read.md",
+        "url": "samples/executive-meeting-advisor/sample-pre-read.md",
+        "bytes": 2653
+      }
+    ],
+    "zip": {
+      "url": "samples/executive-meeting-advisor-samples.zip",
+      "file": "executive-meeting-advisor-samples.zip",
+      "bytes": 5697,
+      "sha256": "837f82191009884fe25bd7a563ab1c88c4ea506b3a99f759b296a934a32c7917"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/executive-meeting-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [],
+    "bottom_line": "Ask for Stage 1 at $780K now and a Board recommendation for $2,205K, because the full amount exceeds the committee's $2.0M limit. Correct Paper 4 first: the total is $80K short, payback is 3.4 years, and the auditor has not endorsed it.",
+    "next_best_actions": [
+      "Draft a pre-wire note to Aiko on the migration plan",
+      "Build the Thursday pack: corrected cost page + speaker notes + note to Sven",
+      "Rehearse Helen's, Marcus's and Aiko's questions with me"
+    ],
+    "sample_invocation": "Prep me for the Litware audit committee using the sample.",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/executive-meeting-advisor/quick-start.md",
+    "what_it_does": "before a board, committee, steering group, leadership QBR or budget review, one brief that gets you the decision: what to ask for (within the body's authority), your paper checked, where each voting member stands in their own words, last meeting's actions, five tough questions with crisp answers, the risks, what not to commit to, a timed agenda and a three-message storyline. Nothing is sent.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "Recomputes your paper",
+        "text": "eight fixed checks — the decision against the approval limit, totals, percentages, confirmed benefits, headline claims such as payback, dates against hard deadlines, \"X has endorsed this\", and what members asked for. Both values, the formula, and who fixes what."
+      },
+      {
+        "title": "A decision the room can make",
+        "text": "a four-part test (verb, scope, authority, date) that splits an ask over the limit into \"approve now\" and \"recommend upward\"."
+      },
+      {
+        "title": "Reads the room from evidence",
+        "text": "positions only from people's own words, changed positions flagged with both quotes, each member's condition for yes, and a vote count against the majority rule."
+      },
+      {
+        "title": "Checks last time's promises",
+        "text": "requested, proposed and accepted dates kept apart; your overdue items go first."
+      },
+      {
+        "title": "Ranks the tough questions",
+        "text": "a visible likelihood × stakes score and a rule that every doubtful member gets a question."
+      },
+      {
+        "title": "Protects you",
+        "text": "a seven-item checklist against promises beyond your authority, wrong figures, guarantees others decide, undecided people matters, closed-session topics and dates others own. Private messages never reach anything others see."
+      }
+    ]
+  },
+  "sample_invocation": "Prep me for the Litware audit committee using the sample.",
+  "first_run": "Prep me for the Litware audit committee using the sample."
 }

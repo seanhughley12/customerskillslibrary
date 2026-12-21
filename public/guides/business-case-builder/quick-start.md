@@ -1,6 +1,6 @@
 # Business Case Builder — quick start
 
-Skill for Microsoft 365 Copilot Chat · Finance collection · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Finance collection
 
 ## What it does
 
@@ -19,7 +19,7 @@ Proposing an investment, checking a vendor's ROI claim, or reviewing a case befo
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | The initiative and at least one problem or cost figure, typed | Cost of inaction, a driver model with gaps labelled, the returns the figures allow (or the most you could pay), a missing-input table |
 | 2 Bring your work | Quotes, volume logs or exports, unit costs, notes, a vendor ROI sheet or draft model | The full case with ledgers, returns, sensitivity, break-even and reviewer Q&A |
 | 3 Optional | Files named in OneDrive or SharePoint, past project reviews, an enabled finance connector | The same case from the named sources |

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "count": 12,
   "roles": [
     {
@@ -23,8 +23,8 @@
       ],
       "counts": {
         "total": 6,
-        "ready": 3,
-        "planned": 3
+        "ready": 6,
+        "planned": 0
       }
     },
     {
@@ -45,17 +45,17 @@
         "SX-EXEC-01",
         "SX-SALES-01",
         "SX-FRT-01",
+        "SX-SALES-02",
         "SX-FIN-02",
         "SX-SALES-04",
         "SX-FRT-05",
-        "SX-SALES-02",
         "SX-SALES-05",
         "SX-SALES-03"
       ],
       "counts": {
         "total": 11,
-        "ready": 8,
-        "planned": 3
+        "ready": 11,
+        "planned": 0
       }
     },
     {
@@ -71,13 +71,13 @@
       "skill_ids": [
         "SX-FIN-01",
         "SX-OCEAN-04",
+        "SX-SALES-02",
         "SX-FIN-02",
         "SX-FRT-05",
-        "SX-MFG-01",
-        "SX-SALES-02",
         "SX-EXEC-03",
         "SX-FIN-04",
         "SX-FIN-05",
+        "SX-MFG-01",
         "SX-FIN-03",
         "SX-EXEC-04",
         "SX-PROC-04",
@@ -85,8 +85,8 @@
       ],
       "counts": {
         "total": 13,
-        "ready": 5,
-        "planned": 8
+        "ready": 13,
+        "planned": 0
       }
     },
     {
@@ -102,17 +102,17 @@
       "line": "Onboarding, capacity, policy and change.",
       "audience": "HR business partners, people leaders and learning teams.",
       "skill_ids": [
-        "SX-HR-01",
         "SX-FRONT-02",
         "SX-HR-05",
+        "SX-HR-01",
         "SX-HR-03",
         "SX-HR-02",
         "SX-HR-04"
       ],
       "counts": {
         "total": 6,
-        "ready": 1,
-        "planned": 5
+        "ready": 6,
+        "planned": 0
       }
     },
     {
@@ -131,29 +131,29 @@
         "SX-OCEAN-01",
         "SX-FRT-01",
         "SX-FRT-04",
+        "SX-FRONT-04",
         "SX-OCEAN-04",
         "SX-FRONT-05",
         "SX-MFG-05",
         "SX-FIN-02",
-        "SX-FRT-03",
-        "SX-OCEAN-03",
-        "SX-FRT-05",
-        "SX-OPS-02",
-        "SX-OCEAN-05",
-        "SX-FRONT-04",
         "SX-OPS-03",
         "SX-OPS-05",
+        "SX-FRT-03",
+        "SX-OCEAN-03",
         "SX-FRONT-03",
+        "SX-FRT-05",
+        "SX-OPS-02",
         "SX-FRONT-01",
         "SX-FRONT-02",
         "SX-FIN-03",
         "SX-OPS-04",
+        "SX-OCEAN-05",
         "SX-HR-02"
       ],
       "counts": {
         "total": 23,
-        "ready": 14,
-        "planned": 9
+        "ready": 23,
+        "planned": 0
       }
     },
     {
@@ -171,8 +171,8 @@
       "audience": "IT operations, service management and architects.",
       "skill_ids": [
         "SX-FIN-02",
-        "SX-IT-01",
         "SX-OPS-03",
+        "SX-IT-01",
         "SX-IT-03",
         "SX-IT-05",
         "SX-IT-02",
@@ -180,8 +180,8 @@
       ],
       "counts": {
         "total": 7,
-        "ready": 2,
-        "planned": 5
+        "ready": 7,
+        "planned": 0
       }
     },
     {
@@ -195,16 +195,16 @@
       "line": "Handovers, instructions, quality and safety.",
       "audience": "Supervisors, shift leads and frontline teams.",
       "skill_ids": [
-        "SX-FRONT-05",
         "SX-FRONT-04",
+        "SX-FRONT-05",
         "SX-FRONT-03",
         "SX-FRONT-01",
         "SX-FRONT-02"
       ],
       "counts": {
         "total": 5,
-        "ready": 1,
-        "planned": 4
+        "ready": 5,
+        "planned": 0
       }
     },
     {
@@ -219,8 +219,8 @@
       "audience": "Buyers, category managers and sourcing teams.",
       "skill_ids": [
         "SX-PROC-03",
-        "SX-FRT-03",
         "SX-PROC-01",
+        "SX-FRT-03",
         "SX-PROC-05",
         "SX-PROC-04",
         "SX-IT-02",
@@ -228,8 +228,8 @@
       ],
       "counts": {
         "total": 7,
-        "ready": 2,
-        "planned": 5
+        "ready": 7,
+        "planned": 0
       }
     },
     {
@@ -267,17 +267,17 @@
       "audience": "Quality engineers, inspectors and continuous-improvement leads.",
       "skill_ids": [
         "SX-MFG-04",
+        "SX-OPS-03",
         "SX-MFG-02",
+        "SX-FRONT-03",
         "SX-MFG-03",
         "SX-OPS-02",
-        "SX-OPS-03",
-        "SX-FRONT-03",
         "SX-FRONT-02"
       ],
       "counts": {
         "total": 7,
-        "ready": 4,
-        "planned": 3
+        "ready": 7,
+        "planned": 0
       }
     },
     {
@@ -296,15 +296,15 @@
         "SX-OPS-01",
         "SX-OCEAN-04",
         "SX-MFG-03",
-        "SX-OCEAN-05",
         "SX-FIN-04",
         "SX-OPS-04",
-        "SX-PROC-02"
+        "SX-PROC-02",
+        "SX-OCEAN-05"
       ],
       "counts": {
         "total": 7,
-        "ready": 4,
-        "planned": 3
+        "ready": 7,
+        "planned": 0
       }
     },
     {
@@ -323,16 +323,16 @@
         "SX-OCEAN-02",
         "SX-OCEAN-01",
         "SX-FRT-04",
+        "SX-OPS-03",
         "SX-OCEAN-03",
         "SX-SALES-04",
-        "SX-OCEAN-05",
-        "SX-OPS-03",
-        "SX-SALES-03"
+        "SX-SALES-03",
+        "SX-OCEAN-05"
       ],
       "counts": {
         "total": 8,
-        "ready": 6,
-        "planned": 2
+        "ready": 8,
+        "planned": 0
       }
     }
   ]

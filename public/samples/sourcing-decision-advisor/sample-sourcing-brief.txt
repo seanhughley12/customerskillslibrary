@@ -1,0 +1,25 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Tailspin Toys — sourcing decision brief (sourcing council pack)
+As of: 2027-01-11 (Mon 11 Jan 2027)
+Decision date: 2027-01-29 (Fri 29 Jan 2027, sourcing council)
+Part: TT-RH-220 rotor housing (PC/ABS, two-cavity mould) for the Skyhopper toy drone
+Decision question: stay single-source offshore, move nearshore or domestic, or dual-source for 2027-2029
+Status quo: Fabrikam Plastics (Shenzhen) single source since 2023; Tailspin Toys owns the existing mould
+Annual volume: 480000 units a year
+Horizon years: 3 (2027-2029)
+Carrying rate: 22 (% a year of landed cost)
+Cost per defective unit: 8.00 (USD: sort, scrap and replacement for each defective housing that reaches our line)
+Shortage cost per unit: 9.00 (USD: lost contribution plus expedite for each housing we are short)
+Disruption weeks: 10 (planning scenario for a major supplier outage)
+Surge weeks: 4 (time a second source needs to raise output)
+Supplier management cost per year: 30000 (USD per active external supplier: audits, reviews, travel)
+Minimum score: 60
+Minimum share: 20 (% of volume for any supplier in a split)
+Weights: Cost 40, Quality 25, Delivery 20, Risk 15
+Weights agreed: sourcing council, 20 Nov 2026, before quotes were requested
+Risk ratings: from the supplier risk review dated 15 Dec 2026 (Low, Medium, High)
+Prices: all quotes in USD per unit, received 4 Jan 2027; freight per unit from our logistics team
+H1: Resin grade on the Tailspin Toys approved materials list
+H2: ISO 9001 certificate valid on the decision date
+H3: Toy-safety test report for the resin (heavy-metals migration)
+H4: Tailspin Toys owns the mould (accepted in writing)

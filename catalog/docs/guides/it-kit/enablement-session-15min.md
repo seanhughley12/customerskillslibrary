@@ -17,7 +17,7 @@ The script uses **Intelligence to Action** because it works for every audience. 
 ## Agenda
 
 | Time | What | Who |
-|---|---|---|
+| --- | --- | --- |
 | 0:00–1:30 | Why skills: less prompting, more doing | Facilitator |
 | 1:30–5:30 | Live demo on the sample, including one next best action | Facilitator |
 | 5:30–8:00 | Install walkthrough — everyone installs | All |
@@ -50,7 +50,7 @@ If the demo is slow or fails, show the expected output from the quick start and 
 ### Demo alternatives
 
 | Audience | Select | Type exactly |
-|---|---|---|
+| --- | --- | --- |
 | Finance | Financial Variance Analyst | Run Financial Variance Analyst on the sample — explain October vs budget and what it means for the full year. |
 | Operations | Operational Control Tower | Run the control tower on the sample — what needs my attention in the next 72 hours? |
 | Other collections | The collection's skill | Run [skill name] on the sample. |
@@ -81,7 +81,7 @@ Say: "Notice it marks what you didn't say as 'Not stated' rather than guessing. 
 ## 12:00–14:00 — Common questions
 
 | Question | Answer |
-|---|---|
+| --- | --- |
 | Can it see my email and files? | Only what Copilot can already see for you. The skill adds no access. If you only want it to use what you paste or attach, say so. |
 | Will it send anything? | No. It drafts. You review and send yourself. |
 | Where does the skill go when I upload it? | It's stored in [Your company]'s Microsoft 365 tenant. Sensitivity labels are kept. |

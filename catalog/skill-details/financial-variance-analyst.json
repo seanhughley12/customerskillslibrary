@@ -63,8 +63,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Monthly + Weekly: monthly variance pack on business day 4; optional Monday weekly flash",
-    "data_source": "Named SharePoint or OneDrive finance folder with the P&L export and budget file",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Named SharePoint or OneDrive finance folder with the P&L export and budget file"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -81,7 +80,6 @@
     "code_execution": "Optional: bundled Python engine (standard library) for exact decomposition and a bridge chart (matplotlib optional); full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Pilot – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Reads CSV and XLSX exports; the engine needs CSV (convert XLSX first)",
@@ -91,24 +89,16 @@
     "Never books, posts or approves entries; reclasses are proposals for the controller",
     "Scheduled runs need a finance file Copilot can reach unattended"
   ],
-  "wave": "Pilot",
   "priority_score": 90,
-  "compatibility": {
-    "status": "Run in Copilot Chat by the library owner – formal verification pending",
-    "static_validation": "Pass (28 pass, 0 warn, 0 fail)",
-    "static_validation_date": "2026-12-17",
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: final version passed 3 of 3 cases (sample, Level 1 with an owner claim to test, should-not-trigger);"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "pilot",
+  "availability": "available",
   "download": {
     "url": "skills/financial-variance-analyst.zip",
     "file": "financial-variance-analyst.zip",
-    "bytes": 51730,
-    "sha256": "7a76c633e980fc2013903dcca213b68dc3880e551bd462f8e533cc409b08b0cb",
+    "bytes": 51670,
+    "sha256": "473d7b04bddba9ccac895c1ccc8343317ff3a860f64b64190e6bd22e370b3978",
     "files": [
       "SKILL.md",
       "assets/sample-budget-owner-notes.md",

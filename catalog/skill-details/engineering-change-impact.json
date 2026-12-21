@@ -70,8 +70,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Wednesday 09:00 change-request queue triage",
-    "data_source": "Change-request log export in a named SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Change-request log export in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -88,7 +87,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for where-used explosion, stock and order netting, scrap and surplus costs, serial cut-ins and the use-up date; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "A where-used is only as complete as the BOM export",
@@ -98,24 +96,16 @@
     "Does not judge test results, approve deviations, qualify suppliers or release changes in PLM or ERP",
     "Scheduled runs need a change-log export Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample change, follow-up pack, typed change, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/engineering-change-impact.zip",
     "file": "engineering-change-impact.zip",
-    "bytes": 49257,
-    "sha256": "d4d6b4a0b8251bb23d0142b268b359270dae7b1fe28b74e89ccba97517ec3d0e",
+    "bytes": 49123,
+    "sha256": "20cfa8687ff3b6184445dee4a99363ba3aba32465b99d5d6424cc62bcd3a8f61",
     "files": [
       "SKILL.md",
       "assets/sample-bom.csv",

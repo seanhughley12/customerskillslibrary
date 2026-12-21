@@ -20,8 +20,8 @@ const INPUT_TYPES: { id: string; label: string }[] = [
 
 const AVAIL = [
   { id: '', label: 'All' },
-  { id: 'ready', label: 'Ready to download' },
-  { id: 'planned', label: 'Planned' },
+  { id: 'ready', label: 'Available' },
+  { id: 'planned', label: 'Coming soon' },
 ];
 
 function inIndustry(s: Skill, slug: string) {
@@ -77,7 +77,7 @@ export function ExplorePage() {
       <header className="max-w-3xl">
         <h1 className="t-section text-ink sm:text-[40px]">Explore skills</h1>
         <p className="mt-3 text-[17px] leading-relaxed text-subtle">
-          Describe what you want to get done. {site.counts.available} of {site.counts.skills} skills are ready to download today; the rest are planned.
+          Describe what you want to get done. {site.counts.available} skills are available to download today{site.counts.planned ? `; ${site.counts.planned} more are coming soon` : ''}.
         </p>
       </header>
 
@@ -97,7 +97,7 @@ export function ExplorePage() {
 
       <div className="mt-6 flex flex-wrap items-center justify-between gap-3 border-b border-line pb-4">
         <div role="group" aria-label="Availability" className="inline-flex rounded-lg bg-[#eceef2] p-0.5">
-          {AVAIL.map((a) => (
+          {AVAIL.filter((a) => a.id !== 'planned' || site.counts.planned > 0).map((a) => (
             <button
               key={a.id}
               type="button"
@@ -168,31 +168,31 @@ export function ExplorePage() {
 
       <p className="t-meta mt-6 text-muted" aria-live="polite" data-testid="result-count">
         {plural(results.length, 'skill')}
-        {results.length > 0 && ` · ${ready} ready to download`}
+        {results.length > 0 && ` · ${ready} available`}
         {q && ` for “${q}”`}
       </p>
 
       <div className="mt-4">
         {results.length ? (
-          ready && ready < results.length ? (
-            <div className="space-y-12">
+          <div className="space-y-12">
+            {ready > 0 && (
               <section aria-labelledby="ready-title">
                 <h2 id="ready-title" className="mb-4 text-[15px] font-semibold text-ink">
-                  Ready to download <span className="font-normal text-muted">· {ready}</span>
+                  Available <span className="font-normal text-muted">· {ready}</span>
                 </h2>
                 <SkillGrid skills={results.filter((s) => s.download)} />
               </section>
+            )}
+            {results.length > ready && (
               <section aria-labelledby="planned-title">
                 <h2 id="planned-title" className="mb-1 text-[15px] font-semibold text-ink">
-                  Planned <span className="font-normal text-muted">· {results.length - ready}</span>
+                  Coming soon <span className="font-normal text-muted">· {results.length - ready}</span>
                 </h2>
-                <p className="t-meta mb-4 text-muted">On the library roadmap. You can see what each will do; none can be downloaded yet.</p>
+                <p className="t-meta mb-4 text-muted">Not yet available to download.</p>
                 <SkillGrid skills={results.filter((s) => !s.download)} />
               </section>
-            </div>
-          ) : (
-            <SkillGrid skills={results} />
-          )
+            )}
+          </div>
         ) : (
           <div className="rounded-[var(--radius-card)] border border-dashed border-line-strong bg-white/60 px-6 py-12 text-center" data-testid="empty-state">
             <h2 className="text-xl font-semibold tracking-tight text-ink">No skills match{q ? ` “${q}”` : ' these filters'}.</h2>

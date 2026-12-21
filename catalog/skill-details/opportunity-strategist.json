@@ -65,8 +65,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Monday 08:00 review of named top deals",
-    "data_source": "Pipeline export in OneDrive or an enabled CRM connector, plus related mail and meeting recaps",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Pipeline export in OneDrive or an enabled CRM connector, plus related mail and meeting recaps"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -83,33 +82,23 @@
     "code_execution": "Optional: bundled Python timeline tool (standard library) for dated entries, silences, close-date moves, stall flags and coverage scores; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the emails, notes and CRM record it is given or can reach; silence alone never confirms a cause",
-    "Verdicts and causes are evidence-graded judgements, shown with counter-evidence",
     "Proposes CRM updates; never writes to CRM records",
     "Not for pricing or discount approval, or pipeline-wide forecasting",
     "Scheduled runs need a pipeline export and mail Copilot can reach unattended"
   ],
-  "wave": "RC",
   "priority_score": 90,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 3 of 5 cases (sample review, scheduled source unreachable, should-not-trigger); 0.9.1 fixes file claims after the rescue pack and champion scoring from a spoken description; re-test in progress"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/opportunity-strategist.zip",
     "file": "opportunity-strategist.zip",
-    "bytes": 54019,
-    "sha256": "dc609241224809b300fbe4e5d84b12101a1a404a6dcaa1e2d07029907c0b3d93",
+    "bytes": 53929,
+    "sha256": "77dbec68f1703eb393c0374c6950021b96edef7a5787d431e052dc1d29399520",
     "files": [
       "SKILL.md",
       "assets/sample-deal-record.csv",

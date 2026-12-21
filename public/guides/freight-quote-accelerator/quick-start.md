@@ -1,6 +1,6 @@
 # Freight Quote Accelerator — quick start
 
-Skill for Microsoft 365 Copilot Chat · Freight Brokerage & 3PL · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Freight Brokerage & 3PL
 
 ## What it does
 
@@ -19,7 +19,7 @@ Spot quote requests, a shared quote inbox that needs morning triage, or a lane t
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A pasted email or typed lane (plus any rates you have), or nothing (sample) | Extraction, readiness, questions; a price only from rates you typed |
 | 2 Bring your work | Emails (text, PDF, Word or a mail export), lane rate sheet, accessorial tariff, pricing policy | The full answer |
 | 3 Optional | A mail folder, or a SharePoint or OneDrive folder of requests and rate sheets | The same answer; needed for scheduled runs |
@@ -58,7 +58,7 @@ Task text (replace the folder), weekdays 08:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so keep everything in the named folder. An unreachable folder gives a three-line notice (what was checked, what was missing, the fix); a quiet day gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft; test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files, so keep everything in the named folder. An unreachable folder gives a three-line notice (what was checked, what was missing, the fix); a quiet day gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

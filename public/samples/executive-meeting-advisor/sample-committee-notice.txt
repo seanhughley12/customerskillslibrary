@@ -1,0 +1,42 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-committee-notice.txt · Committee notice and agenda · Executive Meeting Advisor sample
+User: Nadia, Chief Financial Officer, Litware
+Sample as-of: Tue 19 Jan 2027, 17:00 (use this as "now"; never today's date)
+Meeting: Litware Audit and Risk Committee, Thu 21 Jan 2027, 09:30-12:00
+Your item: Item 4, Thu 21 Jan 2027, 10:15-10:55 (40 minutes)
+Papers circulated: Thu 14 Jan 2027
+
+LITWARE AUDIT AND RISK COMMITTEE — NOTICE AND AGENDA
+Thursday 21 January 2027, 09:30-12:00, Board Room and online
+
+Members (voting)
+- Helen, Independent Director, Committee Chair
+- Marcus, Independent Director
+- Aiko, Independent Director
+
+In attendance (no vote)
+- Rafael, Chief Executive Officer
+- Nadia, Chief Financial Officer
+- Lucia, Head of Internal Audit
+- Sven, General Counsel and Company Secretary (secretary to the Committee)
+- Owen, Audit Partner, Fabrikam Audit Partners (external auditor; items 3-5 only)
+
+All members and attendees have accepted.
+
+Agenda
+| Item | Time | Topic | Lead | Type | Paper |
+|---|---|---|---|---|---|
+| 1 | 09:30 | Welcome, apologies, conflicts of interest | Helen | Procedural | - |
+| 2 | 09:35 | Minutes of 22 Oct 2026 and action log | Sven | For approval | Paper 2 |
+| 3 | 09:45 | External audit plan FY2027 | Owen | For approval | Paper 3 |
+| 4 | 10:15 | Revenue cut-off remediation programme | Nadia | For discussion | Paper 4 |
+| 5 | 10:55 | Internal audit progress report | Lucia | For noting | Paper 5 |
+| 6 | 11:20 | Risk register update | Nadia | For noting | Paper 6 |
+| 7 | 11:30 | Closed session: General Counsel's report on an anonymous concern (members and General Counsel only) | Sven | For discussion | Oral |
+| 8 | 11:55 | Any other business | Helen | - | - |
+
+Terms of reference (extract, section 6.2)
+- The Committee may approve remediation spend of up to $2.0M per programme.
+- Above that limit the Committee may recommend the spend to the Board.
+- Decisions are taken by a majority of members present; quorum is two members.
+- Next Board meeting: Thu 11 Feb 2027.

@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Monthly: first Monday refresh of the 12-week outlook",
-    "data_source": "HR headcount export and demand forecast file in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "HR headcount export and demand forecast file in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -81,31 +80,134 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the capacity engine; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Headcount data is sensitive and often not exportable by managers"
+    "It plans at team and role level",
+    "Capacity is only as good as the inputs: hours per unit, absence and attrition rates, and leave plans",
+    "Attrition is an expected value spread evenly over the year;",
+    "Option costs, caps and lead times come only from your data",
+    "It uses the overtime caps you state and does not interpret working-time law, rest rules or union agreements",
+    "Change since last run needs last month's forecast file in the same folder;"
   ],
-  "wave": "Wave 4",
   "priority_score": 64,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/workforce-capacity-planner.zip",
+    "file": "workforce-capacity-planner.zip",
+    "bytes": 52671,
+    "sha256": "be4bc8b891e1319ac83479af4001b2c428d598feebd5afc6ded35b9384a8ee69",
+    "files": [
+      "SKILL.md",
+      "assets/sample-capacity-adjustments.csv",
+      "assets/sample-demand-forecast.csv",
+      "assets/sample-demand-prior.csv",
+      "assets/sample-options.csv",
+      "assets/sample-planning-notes.md",
+      "assets/sample-roster.csv",
+      "assets/sample-skills-coverage.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/capacity_plan.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-capacity-adjustments.csv",
+        "url": "samples/workforce-capacity-planner/sample-capacity-adjustments.csv",
+        "bytes": 4309
+      },
+      {
+        "name": "sample-demand-forecast.csv",
+        "url": "samples/workforce-capacity-planner/sample-demand-forecast.csv",
+        "bytes": 11653
+      },
+      {
+        "name": "sample-demand-prior.csv",
+        "url": "samples/workforce-capacity-planner/sample-demand-prior.csv",
+        "bytes": 11549
+      },
+      {
+        "name": "sample-options.csv",
+        "url": "samples/workforce-capacity-planner/sample-options.csv",
+        "bytes": 1347
+      },
+      {
+        "name": "sample-planning-notes.md",
+        "url": "samples/workforce-capacity-planner/sample-planning-notes.md",
+        "bytes": 1055
+      },
+      {
+        "name": "sample-roster.csv",
+        "url": "samples/workforce-capacity-planner/sample-roster.csv",
+        "bytes": 405
+      },
+      {
+        "name": "sample-skills-coverage.csv",
+        "url": "samples/workforce-capacity-planner/sample-skills-coverage.csv",
+        "bytes": 322
+      }
+    ],
+    "zip": {
+      "url": "samples/workforce-capacity-planner-samples.zip",
+      "file": "workforce-capacity-planner-samples.zip",
+      "bytes": 5327,
+      "sha256": "2acdd5b00aba6c9020e6968c2828416c4b756971f6d93ce6c0b8cec3c70c5e01"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/workforce-capacity-planner/expected-output.md",
+    "scheduled": "assets/previews/workforce-capacity-planner/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/workforce-capacity-planner/heatmap-sample.png"
+    ],
+    "bottom_line": "3 of 4 roles run short in 11 role-weeks over the next 12 weeks, peaking at 110 h (2.9 FTE) for install technicians in w/c 24 May, and HV electrical authorisation has no cover in w/c 19 Apr because only 1 of 3 commissioning engineers holds it. Proposed mix (Needs your OK): hire 2 install technicians (HIRE-INS), cross-train 1 commissioning engineer (XT-COM-HV), overtime in three roles and agency service technicians (TMP-SVC) for about $62.0K in the horizon; the first decision is HIRE-INS — Late by 1 week, so start now.",
+    "next_best_actions": [
+      "Build the staffing pack: workbook + HR partner email + Teams post",
+      "Draft the overtime budget note to the finance partner",
+      "Re-run with install technician demand 10% higher"
+    ],
+    "sample_invocation": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?",
+    "scheduled_invocation": "Run Workforce Capacity Planner in scheduled mode on the sample. Monthly 12-week outlook: what changed since last month, where we are short, and what must be decided this month."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/workforce-capacity-planner/quick-start.md",
+    "what_it_does": "Compares the work coming in with the people you have, by role, certification and week. You get a gap and surplus heatmap, certifications that depend on one person, your options (overtime, temps, hiring, cross-training) costed with lead times, a recommended mix and decide-by dates — all marked **Needs your OK**. Team and role level only: no one is named, ranked or judged.",
+    "when_to_use": "Before a peak, when hiring and overtime need comparing, or as a monthly 12-week outlook. Not for performance reviews, choosing who to hire or move, rostering named people, pay, or working-time legal advice.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Fixed formulas and a bundled engine that ties every total and shows the arithmetic (manual method without Python)."
+      },
+      {
+        "title": "",
+        "text": "Certification cover tested week by week, including \"what if one more certified person is away\"."
+      },
+      {
+        "title": "",
+        "text": "Options costed only from your figures; no cost means \"Not stated\", never a guess."
+      },
+      {
+        "title": "",
+        "text": "Decide-by dates from lead times, with late decisions flagged."
+      },
+      {
+        "title": "",
+        "text": "Claims in your notes tested against the numbers, showing both values."
+      }
+    ]
+  },
+  "sample_invocation": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?",
+  "first_run": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?"
 }

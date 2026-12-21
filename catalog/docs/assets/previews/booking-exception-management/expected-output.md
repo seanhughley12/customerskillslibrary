@@ -3,7 +3,7 @@
 **Bottom line:** 30 exceptions on 29 of 80 bookings, 10 Act now; Tailspin Toys' SI cut-off on SILVER TIDE 203E passed Tue 17:00 ET, and seven more Act now items fall due between 13:00 and 16:00 ET today. Choose sailings for the six rolled BLUE HERON 512E bookings before Woodgrove's 17:00 ET reply-by (Needs your OK).
 
 | Open bookings | Exceptions | Act now | Cut-off passed | Rolled | Equipment short |
-|---:|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: | ---: |
 | 80 | 30 | 10 | 1 | 6 | 2 |
 
 Since last run (Tue 12 Jan 14:00 ET): New 9 (6 rolled, 2 reefer shortages, 1 duplicate) · Resolved 8 (5 VGMs, 3 SIs) · Escalated 13 · Still open 8.
@@ -11,7 +11,7 @@ Since last run (Tue 12 Jan 14:00 ET): New 9 (6 rolled, 2 reefer shortages, 1 dup
 ### 1. Cut-off queue — Act now
 
 | # | Booking | Customer (tier) | Exception | Deadline (port = desk) | Hours × factor = PH | Fix — owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | WCL2717275 | Tailspin Toys (B) | ⛔ Missing SI | Tue 12 Jan 17:00 ET | −14.0 × 0.75 = −10.5 | Ask Woodgrove to accept a late SI (Needs your OK); get the SI now — booking desk, CS agent |
 | 2 | PMA2712957 | Contoso (A) | DG approval on hold (UN1263) | Wed 12:00 CT = 13:00 ET | 6.0 × 0.4 = 2.4 | Send flash point and packing group — Contoso DG contact |
 | 3 | WCL2717468 | Contoso (A) | Missing VGM | Wed 13:00 ET | 6.0 × 0.5 = 3.0 | Chase the VGM — shipper, CS agent |
@@ -30,7 +30,7 @@ Today 16 · Watch 4 — full queue of 30 on request. Ties at 4.5 and 5.0 follow 
 Woodgrove notice 05:40 ET: BLUE HERON 512E omits Savannah (berth congestion); 6 bookings, 9 containers rolled (export still says Confirmed; notice used). Reply by Wed 17:00 ET (10.0 h); no reply → Option 1.
 
 | Booking | Customer (tier) | Boxes | Commitment | PH | Proposed option |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | WCL2716602 | Fabrikam (A) | 2 × 40HC | Must sail by 18 Jan | 5.0 | Option 2 |
 | WCL2716848 | Lamna Healthcare (A) | 2 × 40HC | Not stated | 5.0 | Option 2 |
 | WCL2716713 | Fourth Coffee (B) | 1 × 20GP | Not stated | 7.5 | Option 1 |

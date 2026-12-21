@@ -1,0 +1,116 @@
+data_label,as_of,Log ID,Date,Shift,Press,Part No,Tool,Cavity,Defect,Qty,Found At,Cause (recorded),Action,Action Status
+SYNTHETIC,2027-03-10 03:10,DL-4101,2027-01-09,Day,Press 6,KNB-072,T-072B,1,Splay,4,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4102,2027-01-10,Day,Press 5,BZL-440,T-440,,Colour off shade,23,Final inspection,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4103,2027-01-10,Day,Press 7,HSG-2210,T-2210,1,Scratch,6,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4104,2027-01-10,Night,Press 7,HSG-2210,T-2210,3,Splay,14,Assembly Line A,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4105,2027-01-11,Night,Press 5,BZL-440,T-440,4,Crack at boss,29,Assembly Line B,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4106,2027-01-11,Night,Press 6,CLP-118,T-118B,2,Crack at boss,24,Assembly Line B,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4107,2027-01-11,Night,Press 9,CVR-305,T-305B,,Crack at boss,19,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4108,2027-01-12,Night,Press 5,BZL-440,T-440,1,Scratch,21,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4109,2027-01-13,Day,Press 6,KNB-072,T-072B,3,Black specks,28,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4110,2027-01-15,Day,Press 5,CVR-305,T-305,1,Crack at boss,4,Press-side check,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4111,2027-01-16,Day,Press 6,CLP-118,T-118B,3,Sink mark,20,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4112,2027-01-18,Night,Press 5,CVR-305,T-305,1,Black specks,16,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4113,2027-01-18,Night,Press 7,HSG-2210,T-2210,3,Incomplete fill,22,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4114,2027-01-19,Night,Press 5,CVR-305,T-305,4,Short fill,29,Final inspection,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4115,2027-01-19,Day,Press 6,KNB-072,T-072B,4,Splay,6,Final inspection,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4116,2027-01-20,Day,Press 5,BZL-440,T-440,,Black specks,29,Assembly Line B,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4117,2027-01-21,Day,Press 6,CLP-118,T-118B,,Short fill,30,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4118,2027-01-21,Day,Press 9,CVR-305,T-305B,1,Flash,4,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4119,2027-01-22,Night,Press 4,KNB-072,T-072,3,Short shot,5,Final inspection,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4120,2027-01-22,Night,Press 6,CLP-118,T-118B,2,Short shot,29,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4121,2027-01-22,Day,Press 9,CVR-305,T-305B,3,Crack at boss,12,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4122,2027-01-22,Night,Press 9,CVR-305,T-305B,2,flash on parting line,8,Final inspection,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4123,2027-01-23,Day,Press 4,HSG-2210,T-2210B,1,Flash,17,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4124,2027-01-23,Day,Press 6,CLP-118,T-118B,,Splay,23,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4125,2027-01-24,Night,Press 4,HSG-2210,T-2210B,4,Crack at boss,2,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4126,2027-01-24,Day,Press 6,CLP-118,T-118B,4,Colour off shade,23,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4127,2027-01-24,Night,Press 7,CLP-118,T-118,2,Black specks,27,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4128,2027-01-25,Night,Press 4,KNB-072,T-072,,Splay,9,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4129,2027-01-25,Night,Press 5,CVR-305,T-305,,Crack at boss,2,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4130,2027-01-25,Night,Press 7,CLP-118,T-118,3,Splay,6,Press-side check,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4131,2027-01-26,Day,Press 5,CVR-305,T-305,3,Colour off shade,18,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4132,2027-01-26,Day,Press 6,KNB-072,T-072B,1,Short fill,30,Final inspection,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4133,2027-01-27,Night,Press 5,CVR-305,T-305,2,flash on parting line,26,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4134,2027-01-27,Day,Press 7,HSG-2210,T-2210,,Scratch,20,Assembly Line A,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4135,2027-01-28,Day,Press 7,HSG-2210,T-2210,1,Warp,15,Press-side check,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4136,2027-01-28,Night,Press 9,CVR-305,T-305B,4,Short fill,23,Assembly Line B,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4137,2027-01-28,Day,Press 9,CVR-305,T-305B,1,Short shot,5,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4138,2027-01-29,Day,Press 4,HSG-2210,T-2210B,2,flash on parting line,15,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4139,2027-01-29,Night,Press 4,KNB-072,T-072,4,Crack at boss,13,Assembly Line A,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4140,2027-01-29,Night,Press 7,HSG-2210,T-2210,4,Warp,2,Press-side check,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4141,2027-01-31,Day,Press 5,BZL-440,T-440,,Black specks,7,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4142,2027-01-31,Day,Press 5,BZL-440,T-440,4,Splay,12,Assembly Line B,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4143,2027-02-01,Night,Press 4,KNB-072,T-072,,Splay,4,Final inspection,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4144,2027-02-01,Day,Press 5,BZL-440,T-440,2,Colour off shade,8,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4145,2027-02-01,Day,Press 6,KNB-072,T-072B,2,Colour off shade,7,Final inspection,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4146,2027-02-01,Day,Press 9,BZL-440,T-440B,2,Flash,29,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4147,2027-02-02,Night,Press 4,KNB-072,T-072,,Black specks,24,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4148,2027-02-02,Night,Press 6,CLP-118,T-118B,,Short fill,2,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4149,2027-02-02,Day,Press 6,KNB-072,T-072B,2,Splay,7,Assembly Line B,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4150,2027-02-02,Day,Press 7,HSG-2210,T-2210,1,Colour off shade,4,Final inspection,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4151,2027-02-02,Night,Press 7,HSG-2210,T-2210,,Scratch,28,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4152,2027-02-02,Night,Press 9,BZL-440,T-440B,1,Crack at boss,20,Final inspection,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4153,2027-02-03,Day,Press 4,KNB-072,T-072,1,Black specks,29,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4154,2027-02-03,Day,Press 7,CLP-118,T-118,4,Warp,13,Assembly Line A,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4155,2027-02-04,Day,Press 6,CLP-118,T-118B,,Flash,6,Final inspection,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4156,2027-02-04,Night,Press 7,HSG-2210,T-2210,3,Short shot,40,Assembly Line A,Cavity 3 vent blocked,Vents cleaned; tool returned to production,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4157,2027-02-04,Night,Press 7,HSG-2210,T-2210,3,Short shot,40,Assembly Line A,Cavity 3 vent blocked,Vents cleaned; tool returned to production,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4158,2027-02-06,Day,Press 6,KNB-072,T-072B,2,Warp,16,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4159,2027-02-06,Day,Press 9,BZL-440,T-440B,1,Short shot,2,Final inspection,,,
+SYNTHETIC,2027-03-10 03:10,DL-4160,2027-02-07,Night,Press 9,BZL-440,T-440B,,Warp,6,Press-side check,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4161,2027-02-08,Day,Press 4,KNB-072,T-072,1,Flash,8,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4162,2027-02-09,Night,Press 7,HSG-2210,T-2210,2,Black specks,22,Final inspection,,,
+SYNTHETIC,2027-03-10 03:10,DL-4163,2027-02-09,Night,Press 9,CVR-305,T-305B,4,Short fill,27,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4164,2027-02-10,Day,Press 9,CVR-305,T-305B,,Short shot,28,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4165,2027-02-11,Night,Press 4,KNB-072,T-072,1,Crack at boss,6,Final inspection,,,
+SYNTHETIC,2027-03-10 03:10,DL-4166,2027-02-12,Day,Press 7,HSG-2210,T-2210,1,flash on parting line,29,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4167,2027-02-12,Night,Press 9,BZL-440,T-440B,,Short shot,30,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4168,2027-02-13,Night,Press 7,HSG-2210,T-2210,3,Scratch,5,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4169,2027-02-13,Night,Press 9,BZL-440,T-440B,4,Short fill,7,Final inspection,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4170,2027-02-14,Night,Press 5,CVR-305,T-305,1,Warp,24,Final inspection,,,
+SYNTHETIC,2027-03-10 03:10,DL-4171,2027-02-14,Day,Press 6,CLP-118,T-118B,,Splay,4,Assembly Line B,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4172,2027-02-14,Night,Press 7,CLP-118,T-118,4,Scratch,19,Assembly Line B,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4173,2027-02-16,Night,Press 5,CVR-305,T-305,,Sink mark,24,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4174,2027-02-16,Day,Press 7,HSG-2210,T-2210,1,Splay,27,Final inspection,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4175,2027-02-17,Day,Press 4,HSG-2210,T-2210B,2,Crack at boss,21,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4176,2027-02-17,Day,Press 7,HSG-2210,T-2210,,Crack at boss,29,Press-side check,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4177,2027-02-18,Day,Press 4,HSG-2210,T-2210B,2,SHORT-SHOT,6,Press-side check,Low cushion after material changeover,Process reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4178,2027-02-18,Day,Press 7,HSG-2210,T-2210,1,Black specks,13,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4179,2027-02-18,Night,Press 7,HSG-2210,T-2210,,flash on parting line,19,Final inspection,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4180,2027-02-20,Night,Press 9,BZL-440,T-440B,,Splay,7,Assembly Line B,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4181,2027-02-21,Night,Press 4,KNB-072,T-072,1,Splay,28,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4182,2027-02-21,Night,Press 7,CLP-118,T-118,1,Scratch,3,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4183,2027-02-22,Day,Press 4,KNB-072,T-072,2,Short shot,27,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4184,2027-02-22,Day,Press 5,BZL-440,T-440,1,Crack at boss,27,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4185,2027-02-22,Day,Press 6,CLP-118,T-118B,1,Colour off shade,23,Assembly Line A,,,
+SYNTHETIC,2027-03-10 03:10,DL-4186,2027-02-22,Night,Press 7,CLP-118,T-118,,Warp,23,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4187,2027-02-22,Night,Press 7,HSG-2210,T-2210,2,Flash,15,Assembly Line A,Parting line wear,Tool polish scheduled,Open
+SYNTHETIC,2027-03-10 03:10,DL-4188,2027-02-24,Day,Press 4,HSG-2210,T-2210B,2,Warp,8,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4189,2027-02-24,Night,Press 6,CLP-118,T-118B,2,Black specks,30,Assembly Line A,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4190,2027-02-25,Night,Press 4,KNB-072,T-072,,Colour off shade,7,Assembly Line B,,,
+SYNTHETIC,2027-03-10 03:10,DL-4191,2027-02-25,Day,Press 5,CVR-305,T-305,3,Crack at boss,11,Press-side check,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4192,2027-02-26,Night,Press 7,CLP-118,T-118,,Short fill,65,Press-side check,Resin wet - dryer heater fault,Dryer heater replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4193,2027-02-26,Night,Press 9,CVR-305,T-305B,4,Short shot,27,Assembly Line A,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4194,2027-02-27,Day,Press 4,HSG-2210,T-2210B,1,Warp,10,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4195,2027-02-27,Day,Press 6,KNB-072,T-072B,,Sink mark,8,Press-side check,Mould temperature low,Mould temperature reset to setup sheet,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4196,2027-02-28,Day,Press 7,HSG-2210,T-2210,3,Splay,15,Press-side check,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4197,2027-03-01,Day,Press 9,BZL-440,T-440B,4,Sink mark,21,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4198,2027-03-01,Day,Press 9,BZL-440,T-440B,3,Splay,10,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4199,2027-03-02,Day,Press 5,CVR-305,T-305,1,Short shot,12,Final inspection,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4200,2027-03-02,Night,Press 6,CLP-118,T-118B,3,Crack at boss,5,Assembly Line B,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4201,2027-03-02,Day,Press 6,CLP-118,T-118B,4,Short fill,11,Assembly Line A,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4202,2027-03-02,Day,Press 6,KNB-072,T-072B,,Crack at boss,15,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4203,2027-03-02,Day,Press 9,CVR-305,T-305B,1,Warp,27,Assembly Line A,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4204,2027-03-03,Day,Press 4,HSG-2210,T-2210B,4,Colour off shade,10,Assembly Line A,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4205,2027-03-03,Day,Press 6,KNB-072,T-072B,4,flash on parting line,15,Assembly Line B,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4206,2027-03-03,Day,Press 9,BZL-440,T-440B,3,Sink mark,29,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4207,2027-03-04,Night,Press 5,BZL-440,T-440,3,Colour off shade,6,Assembly Line B,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4208,2027-03-04,Day,Press 7,HSG-2210,T-2210,,Scratch,9,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4209,2027-03-05,Night,Press 6,CLP-118,T-118B,,Warp,19,Press-side check,Material contamination at hopper,Hopper cleaned,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4210,2027-03-05,Night,Press 9,CVR-305,T-305B,,Sink mark,3,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4211,2027-03-06,Night,Press 5,CVR-305,T-305,1,Short shot,11,Final inspection,Handling damage,Totes relined,Open
+SYNTHETIC,2027-03-10 03:10,DL-4212,2027-03-08,Day,Press 4,HSG-2210,T-2210B,2,Colour off shade,12,Press-side check,,,
+SYNTHETIC,2027-03-10 03:10,DL-4213,2027-03-08,Day,Press 4,HSG-2210,T-2210B,2,Crack at boss,2,Assembly Line A,Not determined,Monitor,Open
+SYNTHETIC,2027-03-10 03:10,DL-4214,2027-03-09,Night,Press 4,KNB-072,T-072,2,Warp,9,Press-side check,Ejector pin worn,Pin replaced,Closed
+SYNTHETIC,2027-03-10 03:10,DL-4215,2027-03-09,Day,Press 9,BZL-440,T-440B,4,Scratch,20,Press-side check,,,

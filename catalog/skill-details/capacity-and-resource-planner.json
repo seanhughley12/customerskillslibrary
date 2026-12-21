@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Friday 14:00 next-8-weeks load check",
-    "data_source": "Planning export (orders, routings, calendars) in a named OneDrive or SharePoint folder",
-    "status": "Not built"
+    "data_source": "Planning export (orders, routings, calendars) in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -83,32 +82,138 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the load engine; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Capacity data often lives in planning systems",
-    "exports needed"
+    "It plans rough-cut capacity by week",
+    "Capacity is only as good as the inputs: hours per unit, efficiency and downtime plans",
+    "Units at risk assume proportional rationing at the overloaded step;",
+    "Options, caps, lead times and costs come only from your data",
+    "It sizes shifts and overtime in resource hours;",
+    "Change since last run needs last week's demand file in the same folder;"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/capacity-and-resource-planner.zip",
+    "file": "capacity-and-resource-planner.zip",
+    "bytes": 51635,
+    "sha256": "d8945943087fc1338079f11996aaffbaebe88ca07286aa4e63ebb663df00b681",
+    "files": [
+      "SKILL.md",
+      "assets/sample-calendar.csv",
+      "assets/sample-demand-prior.csv",
+      "assets/sample-demand.csv",
+      "assets/sample-options.csv",
+      "assets/sample-planning-notes.md",
+      "assets/sample-resources.csv",
+      "assets/sample-routing.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/capacity_planner.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-calendar.csv",
+        "url": "samples/capacity-and-resource-planner/sample-calendar.csv",
+        "bytes": 160
+      },
+      {
+        "name": "sample-demand-prior.csv",
+        "url": "samples/capacity-and-resource-planner/sample-demand-prior.csv",
+        "bytes": 2018
+      },
+      {
+        "name": "sample-demand.csv",
+        "url": "samples/capacity-and-resource-planner/sample-demand.csv",
+        "bytes": 2270
+      },
+      {
+        "name": "sample-options.csv",
+        "url": "samples/capacity-and-resource-planner/sample-options.csv",
+        "bytes": 1251
+      },
+      {
+        "name": "sample-planning-notes.md",
+        "url": "samples/capacity-and-resource-planner/sample-planning-notes.md",
+        "bytes": 1091
+      },
+      {
+        "name": "sample-resources.csv",
+        "url": "samples/capacity-and-resource-planner/sample-resources.csv",
+        "bytes": 606
+      },
+      {
+        "name": "sample-routing.csv",
+        "url": "samples/capacity-and-resource-planner/sample-routing.csv",
+        "bytes": 625
+      }
+    ],
+    "zip": {
+      "url": "samples/capacity-and-resource-planner-samples.zip",
+      "file": "capacity-and-resource-planner-samples.zip",
+      "bytes": 3982,
+      "sha256": "1f627db30e276054073c8f2399527ef3fe15f8389ebaa0ca9b8956aee634f52d"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/capacity-and-resource-planner/expected-output.md",
+    "scheduled": "assets/previews/capacity-and-resource-planner/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/capacity-and-resource-planner/utilisation-heatmap-sample.png"
+    ],
+    "bottom_line": "Line 2 (mountain bikes) is the binding constraint: overloaded in 5 of 10 weeks from w/c 15 Mar (structural), peaking at 175% in w/c 12 Apr; with the Line 3 overhaul (w/c 1 Mar) and test-cell overloads (w/c 29 Mar–12 Apr), 386 units are at risk without action. Proposed Plan B (Needs your OK): a second Line 2 shift from w/c 29 Mar (L2-SHIFT), 45 e-bikes pre-built (L3-PRE), the Line 1 fixture, a subcontractor and overtime for $27.3K with nothing uncovered; the first decisions are L2-SHIFT and L3-PRE, both by Mon 15 Feb.",
+    "next_best_actions": [
+      "Build the capacity pack: workbook + plant manager email + Teams post",
+      "Re-run with the L1 fixture limit at 30 frames a week",
+      "Draft the quote request for the third test rig"
+    ],
+    "sample_invocation": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?",
+    "scheduled_invocation": "Run Capacity & Resource Planner in scheduled mode on the sample. Weekly load check for the next 8 weeks: what changed since last week, what is overloaded and what must be decided in the next 14 days."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/capacity-and-resource-planner/quick-start.md",
+    "what_it_does": "Checks whether your lines, work centers, docks, fleet or equipment can carry the demand of the coming weeks: load vs capacity per resource and week, a utilisation heatmap, each week's bottleneck, units at risk, and your own options (overtime, extra shift, pre-build, alternate line, outsourcing) costed into a recommended plan with decide-by dates.",
+    "when_to_use": "Weekly or monthly capacity checks, a coming peak, a planned outage, or \"do we need another shift?\". Not for sizing crews, OEE loss analysis, demand forecasting or order sequencing.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same formulas, thresholds and tie-outs every time."
+      },
+      {
+        "title": "",
+        "text": "Finds the binding constraint and whether the bottleneck shifts week to week."
+      },
+      {
+        "title": "",
+        "text": "Fills overloads with your cheapest option first, within your caps and lead times."
+      },
+      {
+        "title": "",
+        "text": "Compares a no-shift plan with a shift plan and prices each unit protected."
+      },
+      {
+        "title": "",
+        "text": "Tests notes such as \"overtime will cover it\" against the numbers."
+      },
+      {
+        "title": "",
+        "text": "Never cuts planned maintenance; routes shifts, allocation and supplier commitments to people."
+      }
+    ]
+  },
+  "sample_invocation": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?",
+  "first_run": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?"
 }

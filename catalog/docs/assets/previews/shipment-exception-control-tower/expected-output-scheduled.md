@@ -14,7 +14,7 @@
 3. Approve the $1,450 re-power and ask for the 21:00 ET slot for WWI-24031 (Contoso) — by 16:00 CT.
 
 | # | Load | Customer (tier) | Carrier | h late | Score | Cause |
-|---|---|---|---|---:|---|---|
+| --- | --- | --- | --- | ---: | --- | --- |
 | 1 | WWI-24031 | Contoso (A) | Proseware Freight | 6.5 | 58.5 🔴 Act now | Equipment |
 | 2 | WWI-24112 | Adventure Works (B) | Litware Carriers | 9.5 | 57.0 🔴 Act now | Weather |
 | 3 | WWI-24088 | Fabrikam (B) | Woodgrove Haulage | 11.0 | 44.0 🔴 Act now | Consignee dock |

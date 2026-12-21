@@ -1,6 +1,6 @@
 # Safety Observation & Escalation — quick start
 
-Skill for Microsoft 365 Copilot Chat · Frontline · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Frontline
 
 ## What it does
 
@@ -19,7 +19,7 @@ Start of shift, the weekly safety review, or one near miss you are unsure about.
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | One near miss in a sentence, a few pasted observations, or nothing (sample) | Potential severity with the words that decided it, escalate yes / no, route and timing, controls |
 | 2 Bring your work | An observation log export with dates, areas, shifts and categories; corrective-action columns if you have them; your escalation routing table | The full review with trends and overdue actions |
 | 3 Optional | A SharePoint list or Forms export Copilot can reach, or an enabled EHS connector | The same review; needed for scheduled runs |
@@ -57,7 +57,7 @@ Weekly trend review, Fridays:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web and desktop only. A scheduled run can't use uploaded files. An unreachable or stale log gives a three-line notice; a quiet day gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web and desktop only. A scheduled run can't use uploaded files. An unreachable or stale log gives a three-line notice; a quiet day gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

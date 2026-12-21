@@ -30,7 +30,7 @@ export function SkillCard({ skill, headingLevel = 3 }: { skill: Skill; headingLe
           </div>
         ) : (
           <span className="t-meta inline-flex items-center gap-1.5 text-muted transition-colors group-hover:text-ink">
-            See what it will do <ArrowRight className="size-3.5" aria-hidden="true" />
+            More about it <ArrowRight className="size-3.5" aria-hidden="true" />
           </span>
         )}
       </div>

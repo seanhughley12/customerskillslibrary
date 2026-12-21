@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18",
+  "generated": "2026-12-21",
   "count": 55,
   "skills": [
     {
@@ -55,7 +55,7 @@
       "input_types": [
         "notes"
       ],
-      "availability": "pilot",
+      "availability": "available",
       "priority_score": 94,
       "version": "0.9.1",
       "first_run": "Run Intelligence to Action on the sample meeting. We meet again Friday.",
@@ -63,8 +63,8 @@
       "download": {
         "url": "skills/intelligence-to-action.zip",
         "file": "intelligence-to-action.zip",
-        "bytes": 42374,
-        "sha256": "d346024fa8be985084c1a777a5bbef9e5c6998eb37670885c9b2c8fc4c74faaa"
+        "bytes": 42307,
+        "sha256": "dd0e60fa151c73a48f42d212a29ba44bb4addf683bedf7eba6ef2d72b2985cda"
       },
       "schedulable": true,
       "connectors": "None",
@@ -123,7 +123,7 @@
         "description",
         "notes"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 82,
       "version": "0.9.1",
       "first_run": "Run my daily chief of staff on the sample.",
@@ -131,8 +131,8 @@
       "download": {
         "url": "skills/daily-chief-of-staff.zip",
         "file": "daily-chief-of-staff.zip",
-        "bytes": 42768,
-        "sha256": "778fe3bd502a7de2798358d3325d8ae6fd6868d1d440b44f710b9898f6f8af13"
+        "bytes": 42631,
+        "sha256": "7aec9c2caf0277e44998902700b52aa41699cc673449d34734c22ed2a550cebe"
       },
       "schedulable": true,
       "connectors": "None",
@@ -192,14 +192,21 @@
         "figures",
         "documents"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 78,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?",
+      "sample_invocation": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?",
+      "download": {
+        "url": "skills/investment-decision-advisor.zip",
+        "file": "investment-decision-advisor.zip",
+        "bytes": 49830,
+        "sha256": "cfeb68e3005dcfadb8f713bf2af54f7baa332aabc0c1405c730475b5ec800763"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Fund B (semi-automation of Line 2) and C (compressed-air upgrade) — $1,320.0K of the $2,000K envelope, Σ risk-adjusted NPV +$770.3K — and defer A. A's NPV falls from +$1,211.8K to +$65.5K once the omitted $92.0K-a-year service plan, the 11.0% policy rate and our own robotics ramp apply, so the capital committee should choose B over A on 21 Jan 2027 and treat any preference for A as an override.",
+      "preview_prompt": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?"
     },
     {
       "id": "SX-EXEC-04",
@@ -255,13 +262,20 @@
         "description",
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Strategic Business Review on the sample data.",
+      "sample_invocation": "Run Strategic Business Review on the sample data.",
+      "download": {
+        "url": "skills/strategic-business-review.zip",
+        "file": "strategic-business-review.zip",
+        "bytes": 48245,
+        "sha256": "da2d193a9b98216e9715cc95b6b56543d7f5608a6d3a20f508c4380852a2995e"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
+      "bottom_line": "On course for 2028Q4: 1 of 4 objectives; the biggest gap is specialty revenue, 5.7% below its approved target and hidden by an unapproved reset. Decide the price response to Fabrikam Foods (executive team, by Mon 2 Nov), then the warehouse automation Stage 2 reshape and the revenue target reset (board, Thu 5 Nov).",
       "preview_prompt": null
     },
     {
@@ -313,14 +327,21 @@
         "description",
         "documents"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Prep me for the Litware audit committee using the sample.",
+      "sample_invocation": "Prep me for the Litware audit committee using the sample.",
+      "download": {
+        "url": "skills/executive-meeting-advisor.zip",
+        "file": "executive-meeting-advisor.zip",
+        "bytes": 38954,
+        "sha256": "97d7a003f00133b7eb46ff940d8b74c62cbb2a45e1293dea1024549c2f2a60d0"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Ask for Stage 1 at $780K now and a Board recommendation for $2,205K, because the full amount exceeds the committee's $2.0M limit. Correct Paper 4 first: the total is $80K short, payback is 3.4 years, and the auditor has not endorsed it.",
+      "preview_prompt": "Prep me for the Litware audit committee using the sample."
     },
     {
       "id": "SX-SALES-01",
@@ -373,7 +394,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 90,
       "version": "0.9.1",
       "first_run": "Is the Proseware deal still real and what should I do this week? Use the sample.",
@@ -381,8 +402,8 @@
       "download": {
         "url": "skills/opportunity-strategist.zip",
         "file": "opportunity-strategist.zip",
-        "bytes": 54019,
-        "sha256": "dc609241224809b300fbe4e5d84b12101a1a404a6dcaa1e2d07029907c0b3d93"
+        "bytes": 53929,
+        "sha256": "77dbec68f1703eb393c0374c6950021b96edef7a5787d431e052dc1d29399520"
       },
       "schedulable": false,
       "connectors": "None",
@@ -440,14 +461,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 84,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?",
+      "sample_invocation": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?",
+      "download": {
+        "url": "skills/deal-economics.zip",
+        "file": "deal-economics.zip",
+        "bytes": 48485,
+        "sha256": "d139747aead98321df84ba6b56e1c54fb6d881aab447b43b1f747b6e0f7476ac"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "The ask is a 22.3% effective discount (15% headline) at 54.5% pocket margin, so it needs VP Sales + CFO + Finance Controller + Deal Desk and breaches the 58% floor. 🟠 Counter: 10% off, tiers as earned, uplift kept, migration half price, net 45 — 59.7% margin, Sales Director only — and walk away beyond 13.7% discount on those terms.",
+      "preview_prompt": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?"
     },
     {
       "id": "SX-SALES-03",
@@ -499,14 +527,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 70,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Account Growth Advisor on the sample — where should we grow Tailspin Toys, and is the renewal at risk?",
+      "sample_invocation": "Run Account Growth Advisor on the sample — where should we grow Tailspin Toys, and is the renewal at risk?",
+      "download": {
+        "url": "skills/account-growth-advisor.zip",
+        "file": "account-growth-advisor.zip",
+        "bytes": 57954,
+        "sha256": "521c43145e9e16565ff62cadd64bee7b551b1eea1ecc95f17ae2991b246e609c"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Tailspin Toys is 🔴 At risk 120 days before renewal: Service usage in Seattle fell 14.7%, putting $36.0K of ARR at risk, and both renewal decision-makers are new and unmet. Fix the Sev 2 sync failure and ask Dana for an introduction to Elena, then pursue Track at Monterrey ($146.4K sized; the second shift starts 5 Apr).",
+      "preview_prompt": "Run Account Growth Advisor on the sample — where should we grow Tailspin Toys, and is the renewal at risk?"
     },
     {
       "id": "SX-SALES-04",
@@ -559,7 +594,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 80,
       "version": "0.9.1",
       "first_run": "Prep me for the Contoso meeting using the sample.",
@@ -567,8 +602,8 @@
       "download": {
         "url": "skills/customer-meeting-accelerator.zip",
         "file": "customer-meeting-accelerator.zip",
-        "bytes": 39651,
-        "sha256": "070af118712634ccc41627bafc37d949cf6a9f250d5083ae7a392911c8590085"
+        "bytes": 39540,
+        "sha256": "a4825688e57230fce4f33c0f887cc8057cc370a43a153fa11abbe9d4c66684cc"
       },
       "schedulable": false,
       "connectors": "None",
@@ -622,13 +657,20 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 72,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Strategic Outreach Builder on the sample data.",
+      "sample_invocation": "Run Strategic Outreach Builder on the sample data.",
+      "download": {
+        "url": "skills/strategic-outreach-builder.zip",
+        "file": "strategic-outreach-builder.zip",
+        "bytes": 45120,
+        "sha256": "f9f7de2ce505ff6a075e704085c7c075f4fc5d79d2c8ce9777aada394ee8d40f"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
+      "bottom_line": "8 of 16 people pass the contact-policy gate: start with Ines, IT Operations Manager, Northwind Traders on Wed 13 Jan because Ines asked to pick things up in January and Northwind Traders has just named a new CIO. 4 are skipped and 4 held; Noor at Lamna Healthcare needs a reply in the live thread, not a sequence, because Noor asked a question on 6 Jan.",
       "preview_prompt": null
     },
     {
@@ -679,7 +721,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "pilot",
+      "availability": "available",
       "priority_score": 90,
       "version": "0.9.1",
       "first_run": "Run Financial Variance Analyst on the sample — explain October vs budget.",
@@ -687,8 +729,8 @@
       "download": {
         "url": "skills/financial-variance-analyst.zip",
         "file": "financial-variance-analyst.zip",
-        "bytes": 51730,
-        "sha256": "7a76c633e980fc2013903dcca213b68dc3880e551bd462f8e533cc409b08b0cb"
+        "bytes": 51670,
+        "sha256": "473d7b04bddba9ccac895c1ccc8343317ff3a860f64b64190e6bd22e370b3978"
       },
       "schedulable": true,
       "connectors": "None",
@@ -749,7 +791,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 84,
       "version": "0.9.1",
       "first_run": "Run Business Case Builder on the sample — build the case for automating roaster changeovers.",
@@ -757,8 +799,8 @@
       "download": {
         "url": "skills/business-case-builder.zip",
         "file": "business-case-builder.zip",
-        "bytes": 48635,
-        "sha256": "e53e14b8e841f31cdcdcc9399c16c7e11400e282e6662a54b789313bbc58ca50"
+        "bytes": 48540,
+        "sha256": "6516add22e32240ba7d5de7e0fe891372e5448dc7e375e44b18887a0dd4be606"
       },
       "schedulable": false,
       "connectors": "None",
@@ -816,14 +858,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target.",
+      "sample_invocation": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target.",
+      "download": {
+        "url": "skills/cost-optimization-advisor.zip",
+        "file": "cost-optimization-advisor.zip",
+        "bytes": 53775,
+        "sha256": "6c48e17d58338e54c5ac8d6eeddd3a662b8b5e1c54e656677f246f870dd180d0"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Eight opportunities worth $113.3K a year run-rate (range $81.5K–$158.3K) cover 69.5% of the $163.0K target for $4.5K one-time plus an uncosted seasonal pool; first moves: Proseware eSign notice by 30 Jan 2027 and Contoso Canvas down to 71 seats, notice by 15 Feb 2027. The $49.7K gap needs a CFO decision at the 12 Feb budget review on contractors and professional fees (no lever in this data), and seasonal cover needs HR review because it changes hours and pay.",
+      "preview_prompt": "Run Cost Optimization Advisor on the sample — find savings in the G&A cost base and show how far we get to the CFO's target."
     },
     {
       "id": "SX-FIN-04",
@@ -865,7 +914,6 @@
       "expected_outputs": [
         "Baseline method and fit",
         "scenario table with driver assumptions",
-        "range and probabilities (optional simulation)",
         "triggers and leading indicators",
         "forecast accuracy vs prior"
       ],
@@ -875,14 +923,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 78,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample.",
+      "sample_invocation": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample.",
+      "download": {
+        "url": "skills/forecast-scenario-planner.zip",
+        "file": "forecast-scenario-planner.zip",
+        "bytes": 53791,
+        "sha256": "4d8c2d0e5d824a11dc0c23254f1bf75a8b70a481bdd317526a1df303dee2f7fe"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Base FY2027 net revenue is $4,558.2K (range $4,258.7K–$4,897.7K), +8.4% on a like-for-like last 12 months (−4.6% vs reported $4,779.6K). The $4,800.0K target is a stretch — it needs Alpine Ski House signed by June and wine club cases 2.8% above base; plan on base and confirm both, FP&A lead with the sales director (Needs your OK).",
+      "preview_prompt": "Build base, upside and downside cases for next year and tell me if we can hit the target. Use the sample."
     },
     {
       "id": "SX-FIN-05",
@@ -933,14 +988,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 78,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run a financial performance review on the sample.",
+      "sample_invocation": "Run a financial performance review on the sample.",
+      "download": {
+        "url": "skills/financial-performance-review.zip",
+        "file": "financial-performance-review.zip",
+        "bytes": 54194,
+        "sha256": "d57352aa7b4bded79fc0cfee18b2dd082cf9959f3576d138ddbafd65370ac283"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Oct–Dec 2026 misses 6 of 9 KPI targets with 5 deteriorating: underlying EBITDA margin is 13.1% (target 17.0%, last year 17.4%), and the reported 18.3% is up only because of a $1,450.0K one-off gain on the lab sale. The largest issue is gross margin at 42.5% (Instruments down from 48.0% to 42.6%, $2.8M a year of EBITDA at stake), followed by Services collections tying up $2.6M of cash — the chief operating officer and Instruments general manager owe a margin recovery plan by Fri 5 Feb 2027 (Proposed — Needs your OK).",
+      "preview_prompt": "Run a financial performance review on the sample."
     },
     {
       "id": "SX-HR-01",
@@ -989,7 +1051,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 66,
       "version": "0.9.1",
       "first_run": "Run Employee Onboarding Planner on the sample. Which new hires won't be ready on day one, and what has to happen this week?",
@@ -997,8 +1059,8 @@
       "download": {
         "url": "skills/employee-onboarding-planner.zip",
         "file": "employee-onboarding-planner.zip",
-        "bytes": 45868,
-        "sha256": "03b665b3923033596861093cff75861af719ee1dfa37df1bf9c8324ef2cb4059"
+        "bytes": 45721,
+        "sha256": "f9c7c92689f8349f879364028741fed424939b469cabe5ac9a5b838f77913df0"
       },
       "schedulable": false,
       "connectors": "None",
@@ -1056,14 +1118,21 @@
         "description",
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 64,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?",
+      "sample_invocation": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?",
+      "download": {
+        "url": "skills/workforce-capacity-planner.zip",
+        "file": "workforce-capacity-planner.zip",
+        "bytes": 52671,
+        "sha256": "be4bc8b891e1319ac83479af4001b2c428d598feebd5afc6ded35b9384a8ee69"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "3 of 4 roles run short in 11 role-weeks over the next 12 weeks, peaking at 110 h (2.9 FTE) for install technicians in w/c 24 May, and HV electrical authorisation has no cover in w/c 19 Apr because only 1 of 3 commissioning engineers holds it. Proposed mix (Needs your OK): hire 2 install technicians (HIRE-INS), cross-train 1 commissioning engineer (XT-COM-HV), overtime in three roles and agency service technicians (TMP-SVC) for about $62.0K in the horizon; the first decision is HIRE-INS — Late by 1 week, so start now.",
+      "preview_prompt": "Run Workforce Capacity Planner on the sample. Where are we short over the next 12 weeks, which skills depend on one person, and what should we do?"
     },
     {
       "id": "SX-HR-03",
@@ -1114,13 +1183,20 @@
       "input_types": [
         "documents"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 66,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Policy Impact Analyst on the sample data.",
+      "sample_invocation": "Run Policy Impact Analyst on the sample data.",
+      "download": {
+        "url": "skills/policy-impact-analyst.zip",
+        "file": "policy-impact-analyst.zip",
+        "bytes": 33832,
+        "sha256": "757a465cce59a0f3e24a1dcdc67c15f43576b94194112b0c0976a16b20183cd3"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
+      "bottom_line": "9 of 12 clause topics change for 1,260 people — 7 High, led by office days rising from 2 a week averaged monthly to 3, and 7 need HR/legal review before any announcement. The desk-booking check-in is 7 days late (Facilities), and the announcement is due Mon 1 Feb 2027 once approved, per the four-week notice promise; Needs your OK.",
       "preview_prompt": null
     },
     {
@@ -1169,14 +1245,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 52,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?",
+      "sample_invocation": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?",
+      "download": {
+        "url": "skills/learning-and-development-planner.zip",
+        "file": "learning-and-development-planner.zip",
+        "bytes": 44927,
+        "sha256": "074649d68aeeefa2b6a23f2b27e539298571ad5cfe4b08db028426f626e451eb"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "12 of 17 role-skill pairs have a gap and 4 are Close first, led by PLC troubleshooting for maintenance technicians (8 of 9 below level 3, cover risk), and vision system calibration for quality technicians rests on 1 of 2 people. Proposed plan (Needs your OK): 4 courses, plus peer coaching, for 33 learners at $23.7K of the $25.0K budget, with HYD-201 held and VIS-300 awaiting a quote; the first decision is CMMS-E for maintenance technicians — Late by 1 week, enrol now.",
+      "preview_prompt": "Run Learning & Development Planner on the sample. Which skills gaps should we close first, what training fits our budget, and how will we know it worked?"
     },
     {
       "id": "SX-HR-05",
@@ -1228,14 +1311,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 68,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?",
+      "sample_invocation": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?",
+      "download": {
+        "url": "skills/organizational-change-readiness.zip",
+        "file": "organizational-change-readiness.zip",
+        "bytes": 51905,
+        "sha256": "cf65667f26e1bbec0960a677dff6b43937f1cee261e41ae3f60e917c5ea9a9d7"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🔴 Hold (Proposed) for zone teams on Mon 8 Mar 2027: 2 of 5 groups Ready; Pick and pack is at 39.7 with Capacity at 18.5, and Team leads are not assessed. Protect three training hours each in Pick and pack (Operations manager, by Mon 15 Feb), and the Operations Director decides go, hold or staged start by Fri 12 Feb.",
+      "preview_prompt": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?"
     },
     {
       "id": "SX-OPS-01",
@@ -1292,7 +1382,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "pilot",
+      "availability": "available",
       "priority_score": 96,
       "version": "0.9.1",
       "first_run": "Run the control tower on the sample — what needs my attention in the next 72 hours?",
@@ -1300,8 +1390,8 @@
       "download": {
         "url": "skills/operational-control-tower.zip",
         "file": "operational-control-tower.zip",
-        "bytes": 54388,
-        "sha256": "5f94832031c329e1cf928f6f077703862903a07585da9190ef9e39b2c406721b"
+        "bytes": 54304,
+        "sha256": "c3df40a34d4c6cc37dd077fbd1c7257c70647c236827a071f038c916c02cdb9c"
       },
       "schedulable": true,
       "connectors": "None",
@@ -1361,7 +1451,7 @@
         "description",
         "notes"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 78,
       "version": "0.9.1",
       "first_run": "Run the process improvement advisor on the sample — where are we losing time in returns?",
@@ -1369,8 +1459,8 @@
       "download": {
         "url": "skills/process-improvement-advisor.zip",
         "file": "process-improvement-advisor.zip",
-        "bytes": 51854,
-        "sha256": "70e85dd2c4660beb888fd273a3c5c51d0bcbeab4c6894698c08ac53ff3cfa12d"
+        "bytes": 51787,
+        "sha256": "16a1247fea2bc7307488e3b3fe0908b39da04cfa300bfcb3eceabcd6b6d4b8e7"
       },
       "schedulable": false,
       "connectors": "None",
@@ -1431,14 +1521,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 84,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it.",
+      "sample_invocation": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it.",
+      "download": {
+        "url": "skills/root-cause-investigator.zip",
+        "file": "root-cause-investigator.zip",
+        "bytes": 57898,
+        "sha256": "3fde736abb78b0ee351fd9be1c5f28b744f062dc2f84458fac2969cbe14d25c9"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🔴 Recurring and rising — contain now — late deliveries rose from 0.28% to 0.72% of shipments, concentrated in Columbus DC batch 4 since the week of 15 Feb (top hypothesis: the new 16:00 collection leaves batch 4, packed by 16:30, for the next day; pickup timestamps confirm). Release batch 4 earlier or book a later collection now (Needs your OK); a carrier claim is the transport manager's call and the data do not support one.",
+      "preview_prompt": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it."
     },
     {
       "id": "SX-OPS-04",
@@ -1493,14 +1590,21 @@
         "description",
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?",
+      "sample_invocation": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?",
+      "download": {
+        "url": "skills/capacity-and-resource-planner.zip",
+        "file": "capacity-and-resource-planner.zip",
+        "bytes": 51635,
+        "sha256": "d8945943087fc1338079f11996aaffbaebe88ca07286aa4e63ebb663df00b681"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Line 2 (mountain bikes) is the binding constraint: overloaded in 5 of 10 weeks from w/c 15 Mar (structural), peaking at 175% in w/c 12 Apr; with the Line 3 overhaul (w/c 1 Mar) and test-cell overloads (w/c 29 Mar–12 Apr), 386 units are at risk without action. Proposed Plan B (Needs your OK): a second Line 2 shift from w/c 29 Mar (L2-SHIFT), 45 e-bikes pre-built (L3-PRE), the Line 1 fixture, a subcontractor and overtime for $27.3K with nothing uncovered; the first decisions are L2-SHIFT and L3-PRE, both by Mon 15 Feb.",
+      "preview_prompt": "Run Capacity & Resource Planner on the sample. Where will we be overloaded in the next ten weeks, what is the bottleneck, and do we need a second shift?"
     },
     {
       "id": "SX-OPS-05",
@@ -1550,14 +1654,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 84,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?",
+      "sample_invocation": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?",
+      "download": {
+        "url": "skills/operational-performance-review.zip",
+        "file": "operational-performance-review.zip",
+        "bytes": 53093,
+        "sha256": "bd019d346ee6e0fc412c11523ebfa920d3e82cf6ac18310648bef795ca754d98"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Week ending 6 Dec 2026 misses 6 of 10 KPI targets (4 🔴 Off target, 2 🟠 Watch) with 5 deteriorating; the Conversion cost per unit and Units per labour hour misses are volume-driven — Units produced −16.2% vs the 4-period baseline while Conversion cost moved −4.4% and Labour hours −2.8%. The largest issues are Conversion cost per unit and Units per labour hour (volume-driven; Plant manager owes a flex plan for conversion cost and labour hours at the new volume, with planning's volume outlook) and First-pass yield and Scrap cost (A-14 overdue 10 days; Maintenance manager owes a new committed date for A-14 and containment until then), by Mon 14 Dec 2026.",
+      "preview_prompt": "Run Operational Performance Review on the sample. Which KPIs are off target and why, what changed since last week, and what do we need to decide?"
     },
     {
       "id": "SX-IT-01",
@@ -1610,7 +1721,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 80,
       "version": "0.9.1",
       "first_run": "Run incident command on the sample.",
@@ -1618,8 +1729,8 @@
       "download": {
         "url": "skills/it-incident-commander.zip",
         "file": "it-incident-commander.zip",
-        "bytes": 54581,
-        "sha256": "3a7477abde26b1615947227d361e45a7b8d2ed933b95f13b4c98fa1f97deb195"
+        "bytes": 54463,
+        "sha256": "ec2eae55a7ce639d19158bb1997cbaf8a0d0c579cbcdf8bc2059e071f7c11b82"
       },
       "schedulable": false,
       "connectors": "None",
@@ -1679,14 +1790,21 @@
         "description",
         "documents"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 72,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Which field service platform should we choose? Use the sample.",
+      "sample_invocation": "Which field service platform should we choose? Use the sample.",
+      "download": {
+        "url": "skills/technology-decision-advisor.zip",
+        "file": "technology-decision-advisor.zip",
+        "bytes": 51108,
+        "sha256": "1951e917611d830071bbc2f0ee7485b707542f6e37b39915b8a5d1794bfdcb04"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🟠 Recommend with conditions: Proseware ServiceHub (score 88.5, 5-yr TCO $1,672.4K) over Fabrikam FieldOps (86.0) — it wins on functional fit, verified security evidence and exit terms, for $153.6K more over five years. Relecloud Field Suite scores highest (89.3) but fails Must R09 (EU data residency) per the evidence provided, and if the TCO weight rises from 20 to 28.8 Fabrikam FieldOps leads — **Needs your OK** by Wed 27 Jan 2027.",
+      "preview_prompt": "Which field service platform should we choose? Use the sample."
     },
     {
       "id": "SX-IT-03",
@@ -1741,13 +1859,20 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 78,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run AI Governance Advisor on the sample data.",
+      "sample_invocation": "Run AI Governance Advisor on the sample data.",
+      "download": {
+        "url": "skills/ai-governance-advisor.zip",
+        "file": "ai-governance-advisor.zip",
+        "bytes": 51010,
+        "sha256": "84b2f955ee319cc877fc552f272c5f3b8a6c543faa5f69a285ccf7f6a06ea3c1"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
+      "bottom_line": "4 use cases: Proposed 1 Stop, 2 Approve with conditions, 1 Approve; UC-104 is Stop as designed because it declines credit with no human review. 18 policy findings across 3 cases (5.2 prohibited use); 2 questions go to legal, and every call Needs your OK from the approvers in section 5.",
       "preview_prompt": null
     },
     {
@@ -1800,14 +1925,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 68,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes.",
+      "sample_invocation": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes.",
+      "download": {
+        "url": "skills/it-investment-prioritizer.zip",
+        "file": "it-investment-prioritizer.zip",
+        "bytes": 47647,
+        "sha256": "fea530dc611b06e92a4e316dd79b1fdbc2c0abd39577b84f654f1248082adf77"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Fund 10 of 22 demands (1 duplicate merged) for $3,930.0K of $4,000.0K (mandatory $950.0K first); the cut line falls at rank 5 D-14 Customer self-service portal and Data & Integration is the binding constraint (900/900 days). Defer 8, stop D-19 and D-22, and decide whether to buy Data & Integration days, because a 10% larger budget funds only D-10.",
+      "preview_prompt": "Run IT Investment Prioritizer on the sample — rank the 2027 IT demands within the budget and team capacity, show the cut line and what moves if the budget changes."
     },
     {
       "id": "SX-IT-05",
@@ -1859,14 +1991,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run the go-live readiness sample.",
+      "sample_invocation": "Run the go-live readiness sample.",
+      "download": {
+        "url": "skills/technology-change-readiness.zip",
+        "file": "technology-change-readiness.zip",
+        "bytes": 53267,
+        "sha256": "5aded91bd1b2a8664c0c89006618c0aaa3d57379d5e7e356a3a799dcb22b55ca"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Proposed: Hold — the rollback is unrehearsed and runs 1.5 h past the cutover window, and North training and open S2 defects are off track. A Conditional go needs, by Thu 11 Feb 15:00, a rehearsed rollback 1.5 h shorter (or a longer window), two more S2s closed plus a DEF-2041 workaround, and 43 more North users trained or North started a week later.",
+      "preview_prompt": "Run the go-live readiness sample."
     },
     {
       "id": "SX-FRONT-01",
@@ -1920,14 +2059,21 @@
       "input_types": [
         "notes"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 76,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge.",
+      "sample_invocation": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge.",
+      "download": {
+        "url": "skills/shift-handover.zip",
+        "file": "shift-handover.zip",
+        "bytes": 51556,
+        "sha256": "db573e530653a5b747ecdb499d0e957cbbd870500886644376dd711e8097edbb"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Three conditions carry into the Night shift, led by the open handrail and permit above Line 4 (SC-07), dropped from the Late notes, and held batch QH-118, although a note says it can go. The Night shift lead checks SC-07 and the Line 2 lockout on the floor, keeps the 12 held pallets in lane 4 until the Quality technician releases them, and assigns owners to EQ-301, L4-GLUE and UT-04 (Needs your OK).",
+      "preview_prompt": "Run Shift Handover on the sample: write the Late → Night handover from the shift notes, with what carries over, what changed and what the Night shift lead must acknowledge."
     },
     {
       "id": "SX-FRONT-02",
@@ -1985,14 +2131,21 @@
         "notes",
         "documents"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Work Instruction Assistant on the sample.",
+      "sample_invocation": "Run Work Instruction Assistant on the sample.",
+      "download": {
+        "url": "skills/work-instruction-assistant.zip",
+        "file": "work-instruction-assistant.zip",
+        "bytes": 30522,
+        "sha256": "27ad4fc4f708d2aada2cdf67e36e152b4ac1dffd88cf3670e1f0264699c58dff"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "WI-WLD-014 Rev D needs owner action now: 2 stop items — step 12 grinding lacks the face shield and hearing protection in SAF-PPE-01 row 7, and step 10 says 8 N·m where drawing Rev F says 10 N·m ± 0.5 N·m. Until the process engineer revises it, cell 2 stops and asks before step 10 and grinds with row 7 PPE (Proposed; Needs your OK); 4 fixes are due at the review, already 45 days overdue.",
+      "preview_prompt": "Run Work Instruction Assistant on the sample."
     },
     {
       "id": "SX-FRONT-03",
@@ -2045,14 +2198,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 80,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before.",
+      "sample_invocation": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before.",
+      "download": {
+        "url": "skills/quality-issue-investigator.zip",
+        "file": "quality-issue-investigator.zip",
+        "bytes": 49009,
+        "sha256": "3f8d48199b15a511598c75cf8281771a9c75d9cd2c11f5e5b3ebb6a9fd7625c7"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🔴 Critical — hold the 2 pallets in FG lane 4 from the 06:00 truck and sweep Line A and WIP rack B, because 1,092 suspect parts are still to locate. Shift production manager: call now; on-call quality engineer by 03:40; quality manager by 04:10; the shipment hold needs your OK.",
+      "preview_prompt": "What should I do right now about this quality issue? Use the sample — and tell me who to call and whether it has happened before."
     },
     {
       "id": "SX-FRONT-04",
@@ -2107,14 +2267,21 @@
         "description",
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 86,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run the daily operations brief on the sample.",
+      "sample_invocation": "Run the daily operations brief on the sample.",
+      "download": {
+        "url": "skills/daily-operations-brief.zip",
+        "file": "daily-operations-brief.zip",
+        "bytes": 47081,
+        "sha256": "3a71203b064ea24a3bc8d6920a622481a431a1715ad85a9f6e32ca1013ea9ffe"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "Yesterday (Mon 11 Jan): 3 green, 4 amber, 2 red — orders dispatched on time at 94.6% vs 98.0%, red 3 days. Today: hold the door-4 barrier and spotter and fix stair B; 5 escalations, first the door-4 near miss now.",
+      "preview_prompt": "Run the daily operations brief on the sample."
     },
     {
       "id": "SX-FRONT-05",
@@ -2168,7 +2335,7 @@
       "input_types": [
         "notes"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 86,
       "version": "0.9.1",
       "first_run": "Run Safety Observation & Escalation on the sample: what needs escalating today, which hazard patterns are emerging, and which corrective actions are overdue?",
@@ -2176,8 +2343,8 @@
       "download": {
         "url": "skills/safety-observation-and-escalation.zip",
         "file": "safety-observation-and-escalation.zip",
-        "bytes": 51968,
-        "sha256": "72c21e2f1cc24be818c72f131c5d8534a69102ad94dee9383e1d6a16e484830d"
+        "bytes": 51839,
+        "sha256": "09d3b62df8f339d7bb5d3cc2b2b43551f2f4abd05ccf77cd09d5edb080d17446"
       },
       "schedulable": true,
       "connectors": "None",
@@ -2235,14 +2402,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 84,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase.",
+      "sample_invocation": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase.",
+      "download": {
+        "url": "skills/supplier-negotiation-advisor.zip",
+        "file": "supplier-negotiation-advisor.zip",
+        "bytes": 51157,
+        "sha256": "ddbd6cdda98a6cd0695c04f1317bdfe14c768e09cce8ac55f1c6e91dedf4809f"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🟠 Balanced — open at USD 1.8839/kg (+1.8%), aim for USD 1.9148 (+3.5%, index-justified) and walk away above USD 1.9755 (+6.8%, switching to Proseware Resins); the +9.0% ask is USD 293.0K a year above target. The indices support +3.50 pts where the letter's claims add up to +9.00, and the July 2025 rise already over-recovered USD 106.5K a year; step 2, the walk-away and offers O2 and O3 need the Head of Procurement — Needs your OK before Thu 18 Feb 2027.",
+      "preview_prompt": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase."
     },
     {
       "id": "SX-PROC-02",
@@ -2296,14 +2470,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 70,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan.",
+      "sample_invocation": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan.",
+      "download": {
+        "url": "skills/supplier-risk-review.zip",
+        "file": "supplier-risk-review.zip",
+        "bytes": 56267,
+        "sha256": "bdbce59e1553976314dc7257136f55b2864af266837540fd25c6dbbe574b90b9"
+      },
       "schedulable": true,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "4 suppliers are 🔴 Act now, holding $11.5M (17.3%) of spend — Fabrikam Composites (sole carbon-fork source, on-time down to 83.3%) and Contoso Wheels (rim defects at 2,900 PPM) lead. The category manager and materials planner should start qualifying a second fork source and agree a 7,800-unit buffer by Mon 15 Feb, with no payment-term change or early payment for Northwind Metals before finance reviews it.",
+      "preview_prompt": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan."
     },
     {
       "id": "SX-PROC-03",
@@ -2353,7 +2534,7 @@
       "input_types": [
         "documents"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 88,
       "version": "0.9.1",
       "first_run": "Run Quote Comparison on the sample. Level the three quotes like-for-like, show the true cost over five years and recommend a supplier.",
@@ -2361,8 +2542,8 @@
       "download": {
         "url": "skills/quote-comparison.zip",
         "file": "quote-comparison.zip",
-        "bytes": 53248,
-        "sha256": "86b1bf513a1940b78ee87ed4e9dad9a77b10029e979f27fb180b9b79683f917d"
+        "bytes": 53120,
+        "sha256": "a71ffbbc59993e328407a2563eaa66abd7c85c87f06927a6e2ca461c20d72ab2"
       },
       "schedulable": false,
       "connectors": "None",
@@ -2418,14 +2599,21 @@
       "input_types": [
         "figures"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 74,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target.",
+      "sample_invocation": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target.",
+      "download": {
+        "url": "skills/spend-opportunity-analyzer.zip",
+        "file": "spend-opportunity-analyzer.zip",
+        "bytes": 125562,
+        "sha256": "7efa084cdc03a89c323d07b564ebd3498932f20fe533dc8fb48450b130fe0d40"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "$875.7K run-rate ($540.5K–$1.21M) identified in $42.9M of addressable spend; $499.0K lands in 2027, 41.6% of the $1.2M target. Start with MRO contract compliance and the MRO and carton price gaps ($319.0K mid together); MRO is 44.0% on contract since July, not the 90% the notes claim.",
+      "preview_prompt": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target."
     },
     {
       "id": "SX-PROC-05",
@@ -2477,14 +2665,21 @@
       "input_types": [
         "description"
       ],
-      "availability": "planned",
+      "availability": "available",
       "priority_score": 78,
-      "version": null,
-      "download": null,
+      "version": "0.9.1",
+      "first_run": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure.",
+      "sample_invocation": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure.",
+      "download": {
+        "url": "skills/sourcing-decision-advisor.zip",
+        "file": "sourcing-decision-advisor.zip",
+        "bytes": 48798,
+        "sha256": "dad0f0d2b99b897f63e3d20c2bd8335dea114f52329fcb71534a880078b76b03"
+      },
       "schedulable": false,
       "connectors": "None",
-      "bottom_line": null,
-      "preview_prompt": null
+      "bottom_line": "🟠 Recommend with conditions: Contoso Polymers as single source — score 87.5 on the locked weights and $2,894.8K risk-adjusted over 3 years, $108.8K more than the status quo (Fabrikam Plastics single source, $2,786.0K). The premium buys 150 instead of 1,450 ppm, 98.4% instead of 86.0% on time and Low instead of High supply risk; before award, Contoso must confirm Tailspin Toys owns the mould (H4); fallback Proseware Moulding 60 / Contoso Polymers 40 (85.3) — Needs your OK.",
+      "preview_prompt": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure."
     },
     {
       "id": "SX-FRT-01",
@@ -2538,7 +2733,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 88,
       "version": "0.9.1",
       "first_run": "Rank today's open loads by profit and risk — use the sample.",
@@ -2546,8 +2741,8 @@
       "download": {
         "url": "skills/profitable-load-prioritization.zip",
         "file": "profitable-load-prioritization.zip",
-        "bytes": 48716,
-        "sha256": "b667ae88ffea5aa8aba6f11452abdd12b141defb19fc0f0596f8edaa9d8562ec"
+        "bytes": 48614,
+        "sha256": "1099acb85021e2f2c484300bdb46ffb5390da69072d26db8e4f26fba46e1bde2"
       },
       "schedulable": true,
       "connectors": "None",
@@ -2606,7 +2801,7 @@
         "notes",
         "documents"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 96,
       "version": "0.9.1",
       "first_run": "Run Freight Quote Accelerator on the sample. Turn the rate requests into quote-ready records, price what you can and draft the replies.",
@@ -2614,8 +2809,8 @@
       "download": {
         "url": "skills/freight-quote-accelerator.zip",
         "file": "freight-quote-accelerator.zip",
-        "bytes": 49690,
-        "sha256": "04277e273dd06f766191ad8f17cbded051f2410b06fa5e94d3afee092428de12"
+        "bytes": 49578,
+        "sha256": "2fabc32c0fd312454d35570592d77683c65492556aa61efdadaeed9d9415fbaf"
       },
       "schedulable": false,
       "connectors": "None",
@@ -2672,7 +2867,7 @@
         "description",
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 82,
       "version": "0.9.1",
       "first_run": "Run Carrier Selection Advisor on the sample data.",
@@ -2680,8 +2875,8 @@
       "download": {
         "url": "skills/carrier-selection-advisor.zip",
         "file": "carrier-selection-advisor.zip",
-        "bytes": 39470,
-        "sha256": "d8fcf48e53fb1a3251bc6b29c4cfdbeb794c5ff73d6a215d659e2adb0fe9a874"
+        "bytes": 39372,
+        "sha256": "b47c35fee3fd89f9721fa16eb79575a7a93b48b3322d286bc22ddea97981c7cd"
       },
       "schedulable": false,
       "connectors": "None",
@@ -2739,7 +2934,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 88,
       "version": "0.9.1",
       "first_run": "Run Shipment Exception Control Tower on the sample. Rank the exceptions, show what's driving them and draft the customer updates.",
@@ -2747,8 +2942,8 @@
       "download": {
         "url": "skills/shipment-exception-control-tower.zip",
         "file": "shipment-exception-control-tower.zip",
-        "bytes": 54824,
-        "sha256": "678b022de16a8a00c0863403c1ab55ad8afdc893c59a6496ef8b3dfbd93ba8b1"
+        "bytes": 54746,
+        "sha256": "bb3d931086011abed23bd36b11c84550b43a7f7a82dd26082e25619b0ca6bb43"
       },
       "schedulable": true,
       "connectors": "None",
@@ -2806,7 +3001,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 80,
       "version": "0.9.1",
       "first_run": "Run Freight Margin Investigator on the sample data.",
@@ -2814,8 +3009,8 @@
       "download": {
         "url": "skills/freight-margin-investigator.zip",
         "file": "freight-margin-investigator.zip",
-        "bytes": 85792,
-        "sha256": "3597b16d9681b0faf12bd971e9fe0c5c6da1f9ecb90a4eb4781ba49db8dfabbf"
+        "bytes": 85677,
+        "sha256": "07c3d212fd1e4614a591312e0c263090b6d2153737ad7a194510f7a7e4c3c9cf"
       },
       "schedulable": true,
       "connectors": "None",
@@ -2877,7 +3072,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 76,
       "version": "0.9.1",
       "first_run": "Run Value Engineering Advisor on the sample — rank the VE ideas by NPV and cost of delay.",
@@ -2885,8 +3080,8 @@
       "download": {
         "url": "skills/value-engineering-advisor.zip",
         "file": "value-engineering-advisor.zip",
-        "bytes": 49515,
-        "sha256": "8b2dc6c8861c5c6eeb2e56209bb03330a555f4a25f54abfb00e58c5e62cd38a8"
+        "bytes": 49425,
+        "sha256": "6fac1084b380b729a2b8e079355f26799c7d620280646ef7bd18909a801247d7"
       },
       "schedulable": false,
       "connectors": "None",
@@ -2946,7 +3141,7 @@
       "input_types": [
         "documents"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 80,
       "version": "0.9.1",
       "first_run": "Run Engineering Design Review on the sample. Prepare the DR-3 review: traceability, what changed in the draft, test results against limits, risks and the agenda.",
@@ -2954,8 +3149,8 @@
       "download": {
         "url": "skills/engineering-design-review.zip",
         "file": "engineering-design-review.zip",
-        "bytes": 47293,
-        "sha256": "e5147ab0c47f854534191c4b47a5f1572f59d93f753dee412a864979b5ba3f5a"
+        "bytes": 47187,
+        "sha256": "06e79ad5eb66f128c671860abe227af7c4375cfb0d19d50dd6ed0da227f859af"
       },
       "schedulable": false,
       "connectors": "None",
@@ -3017,7 +3212,7 @@
       "input_types": [
         "description"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 80,
       "version": "0.9.1",
       "first_run": "Run Engineering Change Impact on the sample. Assess the ECR's impact on parts, inventory and suppliers, compare the effectivity options and tell the change board what to decide.",
@@ -3025,8 +3220,8 @@
       "download": {
         "url": "skills/engineering-change-impact.zip",
         "file": "engineering-change-impact.zip",
-        "bytes": 49257,
-        "sha256": "d4d6b4a0b8251bb23d0142b268b359270dae7b1fe28b74e89ccba97517ec3d0e"
+        "bytes": 49123,
+        "sha256": "20cfa8687ff3b6184445dee4a99363ba3aba32465b99d5d6424cc62bcd3a8f61"
       },
       "schedulable": false,
       "connectors": "None",
@@ -3088,7 +3283,7 @@
         "description",
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 86,
       "version": "0.9.1",
       "first_run": "Run Production Quality Investigator on the sample. Find what is driving the bore scrap, test the change events and give me containment, corrective actions and an 8D starter.",
@@ -3096,8 +3291,8 @@
       "download": {
         "url": "skills/production-quality-investigator.zip",
         "file": "production-quality-investigator.zip",
-        "bytes": 55815,
-        "sha256": "10ba0be2f3070136e8edadb2e72a1bcd2161916d347c3b5f16783ff3178ad2ca"
+        "bytes": 55707,
+        "sha256": "11ebcd397e7e9bc1288db50b7b3557ede9b92ef41a6e2e0da30c3723fea2b356"
       },
       "schedulable": false,
       "connectors": "None",
@@ -3157,7 +3352,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 86,
       "version": "0.9.1",
       "first_run": "Run Production Performance Optimizer on the sample. Where are we losing output, and what are the three things that would get us the most bottles back?",
@@ -3165,8 +3360,8 @@
       "download": {
         "url": "skills/production-performance-optimizer.zip",
         "file": "production-performance-optimizer.zip",
-        "bytes": 60369,
-        "sha256": "21798581e64afe941100a186ebcade2992745ed390f84dfce49d9fb4df1d034d"
+        "bytes": 60261,
+        "sha256": "6878a119f647e80d86e6eb722889828b6aabfa0558b3fdbbb4ec9c5bf947ab0d"
       },
       "schedulable": true,
       "connectors": "None",
@@ -3225,7 +3420,7 @@
       "input_types": [
         "documents"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 94,
       "version": "0.9.1",
       "first_run": "Run Bill of Lading Review on the sample. Identify discrepancies and give me a prioritized correction plan.",
@@ -3233,8 +3428,8 @@
       "download": {
         "url": "skills/bill-of-lading-review.zip",
         "file": "bill-of-lading-review.zip",
-        "bytes": 51156,
-        "sha256": "1e22d89c03a20742adbf8b7e41832b49abe285bfda9d6528bebab41785d61d5b"
+        "bytes": 51081,
+        "sha256": "8d5f1c210d89661ad9b34d8170536c0ede7a82dea84343aa974bc81ff2b24f58"
       },
       "schedulable": false,
       "connectors": "None",
@@ -3295,7 +3490,7 @@
         "notes",
         "documents"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 96,
       "version": "0.9.1",
       "first_run": "Run Shipping Quote Accelerator on the sample. Turn the request into a quote-ready record, build the charges from the tariff and draft the reply to the customer.",
@@ -3303,8 +3498,8 @@
       "download": {
         "url": "skills/shipping-quote-accelerator.zip",
         "file": "shipping-quote-accelerator.zip",
-        "bytes": 43835,
-        "sha256": "cf1a5f20545c28bb005b91d0c827c52cde209af573119accbeebc8a429cb96b4"
+        "bytes": 43722,
+        "sha256": "8dde8a6a60819c6e2bf672999d09efaaf4b4d77c46a4b0ffd0770d96e32953f1"
       },
       "schedulable": false,
       "connectors": "None",
@@ -3361,7 +3556,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 82,
       "version": "0.9.1",
       "first_run": "Run Booking Exception Management on the sample. Which bookings will miss a cut-off, what is rolled or short, and what do I do first?",
@@ -3369,8 +3564,8 @@
       "download": {
         "url": "skills/booking-exception-management.zip",
         "file": "booking-exception-management.zip",
-        "bytes": 47923,
-        "sha256": "c15ba852ada8a6b39c083903908082b3bf39063668e178e44a233db20e8ada61"
+        "bytes": 47822,
+        "sha256": "30e713a02b12c4cf6f70446db422d7b37e9b826fe341f233b30c56ae0738762e"
       },
       "schedulable": true,
       "connectors": "None",
@@ -3430,7 +3625,7 @@
       "input_types": [
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 86,
       "version": "0.9.1",
       "first_run": "Run Demurrage & Detention Analysis on the sample. Audit the invoices, forecast what's accruing and tell me which containers to move first.",
@@ -3438,8 +3633,8 @@
       "download": {
         "url": "skills/demurrage-and-detention-analysis.zip",
         "file": "demurrage-and-detention-analysis.zip",
-        "bytes": 46999,
-        "sha256": "5335db5faeebfd59aa76c141cb614c1123ae9cefefb2229f3634cab610fd05fe"
+        "bytes": 46882,
+        "sha256": "2f35a0c61103869749e1e9b78e9f6e4e58fe0ee4fd80b184c6c3bd3e6ff4214d"
       },
       "schedulable": true,
       "connectors": "None",
@@ -3500,7 +3695,7 @@
         "description",
         "figures"
       ],
-      "availability": "release-candidate",
+      "availability": "available",
       "priority_score": 70,
       "version": "0.9.1",
       "first_run": "Run Shipment Disruption Brief on the sample. Which open shipments and customers are exposed to the port closure, what are our options, and what do we tell customers?",
@@ -3508,8 +3703,8 @@
       "download": {
         "url": "skills/shipment-disruption-brief.zip",
         "file": "shipment-disruption-brief.zip",
-        "bytes": 48402,
-        "sha256": "679198349e844917d2f40904b6bfc8c308e25c773ea0417ab2dda9bfc5a3fc8a"
+        "bytes": 48270,
+        "sha256": "a6b13bb6499dde9e8799c0a3a713ee26699b2ca0f705133797c33050448b21aa"
       },
       "schedulable": false,
       "connectors": "None",

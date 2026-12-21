@@ -70,8 +70,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Monday 09:00 repeat-issue sweep across the incident or defect log",
-    "data_source": "Incident or defect log export in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "Incident or defect log export in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,31 +84,123 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact figures; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Users may present hypotheses as conclusions",
-    "evidence labels must be visible"
+    "It analyses the log it is given",
+    "Concentration needs volume by the same dimensions;",
+    "The onset needs at least 6 full weeks with dates;",
+    "Logged cause codes are treated as claims",
+    "It does not command live outages, run SPC or capability studies on measurements, redesign whole processes, or make disciplinary, contractual or customer-credit decisions",
+    "Scheduled mode depends on Copilot reaching the named folder with no one present"
   ],
-  "wave": "Wave 3",
   "priority_score": 84,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/root-cause-investigator.zip",
+    "file": "root-cause-investigator.zip",
+    "bytes": 57898,
+    "sha256": "3fde736abb78b0ee351fd9be1c5f28b744f062dc2f84458fac2969cbe14d25c9",
+    "files": [
+      "SKILL.md",
+      "assets/sample-change-log.csv",
+      "assets/sample-incident-log.csv",
+      "assets/sample-problem-notes.md",
+      "assets/sample-shipments.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/rca_stratify.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-change-log.csv",
+        "url": "samples/root-cause-investigator/sample-change-log.csv",
+        "bytes": 784
+      },
+      {
+        "name": "sample-incident-log.csv",
+        "url": "samples/root-cause-investigator/sample-incident-log.csv",
+        "bytes": 45483
+      },
+      {
+        "name": "sample-problem-notes.md",
+        "url": "samples/root-cause-investigator/sample-problem-notes.md",
+        "bytes": 1935
+      },
+      {
+        "name": "sample-shipments.csv",
+        "url": "samples/root-cause-investigator/sample-shipments.csv",
+        "bytes": 6067
+      }
+    ],
+    "zip": {
+      "url": "samples/root-cause-investigator-samples.zip",
+      "file": "root-cause-investigator-samples.zip",
+      "bytes": 8888,
+      "sha256": "a8b7938b1cf8173bb14f90a8a1d08a23120d9c234be97226fac1f1cc63679c92"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/root-cause-investigator/expected-output.md",
+    "scheduled": "assets/previews/root-cause-investigator/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/root-cause-investigator/timeline-chart.png"
+    ],
+    "bottom_line": "🔴 Recurring and rising — contain now — late deliveries rose from 0.28% to 0.72% of shipments, concentrated in Columbus DC batch 4 since the week of 15 Feb (top hypothesis: the new 16:00 collection leaves batch 4, packed by 16:30, for the next day; pickup timestamps confirm). Release batch 4 earlier or book a later collection now (Needs your OK); a carrier claim is the transport manager's call and the data do not support one.",
+    "next_best_actions": [
+      "Build the RCA pack: report + evidence workbook + review invite",
+      "Plan the confirmation test for the Columbus batch 4 hypothesis",
+      "Draft the containment request to the Columbus DC manager"
+    ],
+    "sample_invocation": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it.",
+    "scheduled_invocation": "Run Root Cause Investigator in scheduled mode on the sample. Monday repeat-issue sweep: what changed last week, concentrations, repeat customers and what needs action this week."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/root-cause-investigator/quick-start.md",
+    "what_it_does": "Finds the real cause of a problem that keeps coming back — late orders, service failures, billing errors, repeat complaints, reopened tickets — and shows the evidence: a dated onset, the cell where the problem sits against volume, every change and claim scored as a hypothesis with its confirming test, 5 whys and a fishbone built only from evidence, containment apart from the permanent fix, and the metrics that prove the fix worked.",
+    "when_to_use": "The same failure keeps happening, someone has a favourite explanation to test, or you want a Monday repeat-issue sweep. Not for live outages, SPC or capability studies, process redesign or disciplinary findings.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "A fixed **concentration rule** (≥ 10 incidents and 1.5 × the fair share of volume) pinpoints the cell that carries the increase."
+      },
+      {
+        "title": "",
+        "text": "A factor that changed with the problem (a new supplier or system for everyone) is flagged **time-confounded**: tested, not blamed."
+      },
+      {
+        "title": "",
+        "text": "The **onset is dated** from a weekly control limit; every change and claim is scored on timing, where it is and where it is not."
+      },
+      {
+        "title": "",
+        "text": "Logged cause codes are **checked against the dates**."
+      },
+      {
+        "title": "5 whys and fishbone from evidence only",
+        "text": ", saying where the evidence stops."
+      },
+      {
+        "title": "Never blames a person",
+        "text": "; claims, penalties, credits and discipline stay with named roles."
+      },
+      {
+        "title": "",
+        "text": "A bundled script makes the numbers exact; a manual method covers chats without Python."
+      }
+    ]
+  },
+  "sample_invocation": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it.",
+  "first_run": "Run Root Cause Investigator on the sample. Find what is really causing the late deliveries, test what people are saying and give me containment, a permanent fix and how we verify it."
 }

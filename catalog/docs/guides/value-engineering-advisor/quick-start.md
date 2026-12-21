@@ -1,6 +1,6 @@
 # Value Engineering Advisor — quick start
 
-Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering collection · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering collection
 
 ## What it does
 
@@ -15,7 +15,7 @@ Ranks value-engineering (VE) ideas by what they return and what each week of del
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Saving per unit, one-time cost and annual volume per idea, typed or pasted — or nothing (use the sample) | Ranking, NPV, payback, cost of delay, verdicts |
 | 2 Bring your work | VE tracker (CSV or Excel); optional where-used export, program volumes and end-of-production dates, give-back terms, should-cost, owner notes | Full answer with where-used, give-back, queue and decisions |
 | 3 Optional | A tracker in SharePoint or OneDrive, or an enabled PLM, ERP or costing connector | Same answer from the named source; needed for scheduled runs |
@@ -36,7 +36,6 @@ Bottom line, metric strip, ranking by cost of delay (chart when Python runs), Re
 Every answer ends with three **Next best actions** Copilot may show as buttons; they reuse the answer on screen:
 
 - **Build the steering pack: deck + Excel execution tracker + engineering Teams post**
-- **Draft the give-back proposal email to the customer team** — internal, for the key account manager
 - **Add a third validation lane — what changes?**
 
 Everything is a draft: Copilot never sends, posts or books anything; you confirm in Copilot's own flow.
@@ -52,7 +51,7 @@ Task text for a **Friday 10:00 VE pipeline review** (replace the location):
 3. Choose when and how often (weekly, Friday 10:00), then **Save**.
 4. Results appear in your Chats list, bolded with an icon; manage them from the Task icon → **Scheduled** tab.
 
-Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; web and desktop. Keep the tracker, where-used and terms files (and last week's tracker) in the folder — scheduled runs can't use uploads. A missing or stale tracker gives a three-line notice; a quiet week, a short all-clear. Whether scheduled tasks invoke installed skills is not yet documented — test T-S1 checks it.
+Needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; web and desktop. Keep the tracker, where-used and terms files (and last week's tracker) in the folder — scheduled runs can't use uploads. A missing or stale tracker gives a three-line notice; a quiet week, a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

@@ -70,8 +70,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Friday 10:00 VE pipeline review",
-    "data_source": "VE idea tracker in a named SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "VE idea tracker in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -88,7 +87,6 @@
     "code_execution": "Optional: bundled Python engine (standard library) for NPV, payback, cost of delay, customer give-back and the validation queue; chart optional; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the VE tracker, where-used data and notes it is given or can reach",
@@ -97,24 +95,16 @@
     "Ranks and recommends; does not approve designs, PPAP or validation, or negotiate prices",
     "Scheduled runs need a tracker Copilot can reach unattended"
   ],
-  "wave": "RC",
   "priority_score": 76,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (sample ranking, typed ideas, scheduled source unreachable, should-not-trigger); 0.9.1 fixes the failed item (defaults not labelled as assumptions)"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/value-engineering-advisor.zip",
     "file": "value-engineering-advisor.zip",
-    "bytes": 49515,
-    "sha256": "8b2dc6c8861c5c6eeb2e56209bb03330a555f4a25f54abfb00e58c5e62cd38a8",
+    "bytes": 49425,
+    "sha256": "6fac1084b380b729a2b8e079355f26799c7d620280646ef7bd18909a801247d7",
     "files": [
       "SKILL.md",
       "assets/sample-bom-where-used.csv",

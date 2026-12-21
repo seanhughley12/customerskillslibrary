@@ -14,7 +14,7 @@
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | The lane or load (origin, destination, equipment, dates) and two or more carriers with a quote or a few figures, typed or pasted | A provisional pick and backup with stated defaults, and what to verify before tendering |
 | 2 — Bring your work | A carrier scorecard export (loads on the lane, on-time, tenders offered and accepted, claims, quotes); your insurance, authority and safety records with check dates; the lane benchmark | Full gates, exact scores, confidence, pick, backup and tender drafts |
 | 3 — Connect (optional) | A scorecard or compliance file in OneDrive or SharePoint, or an enabled transportation-management connector | The same, without uploading |

@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when an award decision is due",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,31 +78,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for costs, scores, structures and sensitivity; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Weights chosen after seeing scores",
-    "the skill must fix weights first"
+    "Prices must be per unit and like-for-like in one currency",
+    "The disruption model is a planning scenario: one outage of a stated length, a chance a year, spare capacity that can be used after the surge time",
+    "Risk ratings and disruption chances come from the user's own supplier risk review or labelled defaults;",
+    "Costs are undiscounted and rates are held flat over the horizon unless the user gives others;",
+    "Scores turn judgment into numbers;",
+    "It does not negotiate, draft contracts, screen sanctions or place orders"
   ],
-  "wave": "Wave 3",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/sourcing-decision-advisor.zip",
+    "file": "sourcing-decision-advisor.zip",
+    "bytes": 48798,
+    "sha256": "dad0f0d2b99b897f63e3d20c2bd8335dea114f52329fcb71534a880078b76b03",
+    "files": [
+      "SKILL.md",
+      "assets/sample-options.csv",
+      "assets/sample-sourcing-brief.txt",
+      "assets/sample-sourcing-notes.txt",
+      "assets/sample-supplier-history.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/sourcing_decision.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-options.csv",
+        "url": "samples/sourcing-decision-advisor/sample-options.csv",
+        "bytes": 948
+      },
+      {
+        "name": "sample-sourcing-brief.txt",
+        "url": "samples/sourcing-decision-advisor/sample-sourcing-brief.txt",
+        "bytes": 1689
+      },
+      {
+        "name": "sample-sourcing-notes.txt",
+        "url": "samples/sourcing-decision-advisor/sample-sourcing-notes.txt",
+        "bytes": 1617
+      },
+      {
+        "name": "sample-supplier-history.csv",
+        "url": "samples/sourcing-decision-advisor/sample-supplier-history.csv",
+        "bytes": 1778
+      }
+    ],
+    "zip": {
+      "url": "samples/sourcing-decision-advisor-samples.zip",
+      "file": "sourcing-decision-advisor-samples.zip",
+      "bytes": 3597,
+      "sha256": "a836d3df4d4ec0227c5c5afa8a2577f729688a87f309d20aca690a11ed4694d0"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/sourcing-decision-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/sourcing-decision-advisor/structures-chart.png"
+    ],
+    "bottom_line": "🟠 Recommend with conditions: Contoso Polymers as single source — score 87.5 on the locked weights and $2,894.8K risk-adjusted over 3 years, $108.8K more than the status quo (Fabrikam Plastics single source, $2,786.0K). The premium buys 150 instead of 1,450 ppm, 98.4% instead of 86.0% on time and Low instead of High supply risk; before award, Contoso must confirm Tailspin Toys owns the mould (H4); fallback Proseware Moulding 60 / Contoso Polymers 40 (85.3) — Needs your OK.",
+    "next_best_actions": [
+      "Build the council pack: decision deck + evaluation workbook + verification email",
+      "Re-run with a 30% disruption chance at Fabrikam",
+      "Draft a Teams note on the late weights proposal"
+    ],
+    "sample_invocation": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure.",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/sourcing-decision-advisor/quick-start.md",
+    "what_it_does": "Recommends how to source a part, material or service — which supplier, single or dual source and in what split, nearshore or offshore, make or buy, or fewer suppliers — and shows the trade-offs. You get: - a hard-requirement screen (a failed requirement excludes an option whatever its price); - unit and loaded cost per option (price, freight, duty, quality, inventory, tooling, fixed cost); - option scores on weights fixed before any score is seen; - every sourcing structure with total cost plus the expected cost of a supply disruption; - the trade-offs against the status quo, a sensitivity check and a recommendation marked **Needs your OK**.",
+    "when_to_use": "When an award or re-sourcing decision is due and you have two or more options. Not for levelling raw quotes (use Quote Comparison first), negotiation prep, rating supplier risk from outside sources, contracts or placing orders.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Locks the weights before scoring; weights proposed after the scores are seen run only as a labelled scenario."
+      },
+      {
+        "title": "",
+        "text": "Screens hard requirements first, with certificate dates checked against the decision date."
+      },
+      {
+        "title": "",
+        "text": "Tests claims in notes against the records: history beats summary figures, written beats verbal."
+      },
+      {
+        "title": "",
+        "text": "Prices the expected cost of a disruption, using spare capacity and surge time, so single vs dual is a number."
+      },
+      {
+        "title": "",
+        "text": "Gives the break-even disruption chance, payback and make-or-buy break-even volume. A bundled script does the arithmetic; a manual method gives the same results without Python."
+      },
+      {
+        "title": "",
+        "text": "Never awards, sends or negotiates, and never shows one supplier's data to another."
+      }
+    ]
+  },
+  "sample_invocation": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure.",
+  "first_run": "Run Sourcing Decision Advisor on the sample. Should we stay with Fabrikam, move nearshore or dual-source the rotor housing? Recommend a structure."
 }

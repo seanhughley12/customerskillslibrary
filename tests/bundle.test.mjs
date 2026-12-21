@@ -6,6 +6,7 @@ import crypto from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 import { unzipSync, strFromU8 } from 'fflate';
 import { planBundle, assembleZip } from '../src/utilities/bundle.ts';
+import { bannedIn } from '../src/utilities/public-text.ts';
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const skills = JSON.parse(fs.readFileSync(path.join(APP, 'catalog/skills.json'), 'utf8')).skills;
@@ -33,6 +34,7 @@ test('Download all skills holds every available skill ZIP, byte for byte, plus o
   assert.match(readme, /Plugins → Add → Upload/);
   assert.match(readme, /one skill per upload/i);
   assert.doesNotMatch(readme, /one-click install|cowork/i);
+  assert.deepEqual(bannedIn(readme), [], 'no internal wording in the Download-all README');
 });
 
 test('planBundle + assembleZip round-trip (with and without samples)', async () => {

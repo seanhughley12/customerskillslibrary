@@ -5,7 +5,7 @@
 **Bottom line:** 2 of 6 hires are not ready for day one: Elif's laptop was never ordered (latest start Wed 30 Dec, 5 days late) and Ben's background check finishes Thu 14 Jan, 3 days after Ben's Mon 11 Jan start. Order Elif's laptop today, let HR decide Ben's next step under its policy, and ask Noor to name a week-1 cover for Dev — each Needs your OK.
 
 | Hires | 🔴 Not ready | 🟠 At risk | 🟢 On track | Red tasks | Amber tasks |
-|---:|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: | ---: |
 | 6 | 2 | 3 | 1 | 2 | 7 |
 
 **Data checks:** 7 rows → 6 hires (H-104 twice, same details, merged) · no tracker row for Elif's laptop (T06) · Carmen's "3D CAD professional" not in catalog (closest: 2D CAD viewer — not the same) · Noor (Dev's manager) away Mon 11–Fri 15 Jan, cover Not stated · Elif: no buddy named · Farah's workstation adjustment: HR holds the details.
@@ -13,7 +13,7 @@
 ### 1. Cohort readiness
 
 | Hire | Role, site | Start | Call | Red / Amber | Top issue | Owner |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | Ben (H-102) | Quality technician, Riverside Plant | Mon 11 Jan | 🔴 Not ready | 1 / 1 | Background check ready Thu 14 Jan, after start | HR |
 | Elif (H-105) | Customer service advisor, Remote | Mon 11 Jan | 🔴 Not ready | 1 / 2 | No laptop order; latest start passed Wed 30 Dec | Equipment |
 | Dev (H-104) | Finance analyst, Northgate Office | Mon 11 Jan | 🟠 At risk | 0 / 1 | Manager away all of week 1; no cover named | Manager (Noor) |
@@ -26,7 +26,7 @@ Going well: Farah On track; all of Dev's day-one gate tasks done or on track (on
 ### 2. At-risk items and back-schedule
 
 | # | Hire (start) | Task (owner) | LT (days) | Latest start = S − LT | Status → projected | RAG |
-|---|---|---|---:|---|---|---|
+| --- | --- | --- | ---: | --- | --- | --- |
 | 1 | Elif (Mon 11 Jan) | Laptop shipped to home (Equipment) | 12 | 11 Jan − 12 = Wed 30 Dec | No tracker row → ready Sat 16 Jan if ordered today | 🔴 Red, 5 days late |
 | 2 | Ben (Mon 11 Jan) | Background check (HR) | 10 | 11 Jan − 10 = Fri 1 Jan | Started Mon 4 Jan → ready Thu 14 Jan | 🔴 Red, 3 days late |
 | 3 | Ben (Mon 11 Jan) | Safety kit (Equipment) | 5 | 11 Jan − 5 = Wed 6 Jan | Not started | 🟠 Amber, 2 days |
@@ -42,7 +42,7 @@ Latest start = start date − lead time. Red = latest start passed and not start
 ### 3. Actions this week by owner
 
 | Owner | Hire | Action (Proposed) | Latest start | Yours / Needs your OK |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | HR | Ben | Decide the next step under your background-check policy (ready 14 Jan, start 11 Jan) | Passed (Fri 1 Jan) | Needs your OK — start date |
 | IT access | Aiko | Request plant systems access, standard profile | Fri 8 Jan | Needs your OK |
 | IT access | Carmen | Ask the licence owner for a source and lead time for 3D CAD professional | Unknown | Needs your OK |
@@ -59,7 +59,7 @@ Human review: HR decides Ben's next step under its policy; this check reports ti
 ### 4. First week — cohort starting Mon 11 Jan (Ben, Dev, Elif)
 
 | Day | Slot | Item | Owner | Exceptions |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Mon 11 Jan | AM | Welcome and orientation; equipment handover and first sign-in | HR; IT access | Ben: start date pending HR decision · Elif: no laptop yet |
 | Mon 11 Jan | PM | Manager welcome 1:1; site safety induction (only Ben) | Manager; Compliance training | Dev: Noor away, cover Not stated |
 | Tue 12 Jan | AM, PM | Buddy intro (video call for Elif); team introductions | Buddy; Manager | Elif: buddy not named · Dev: cover Not stated |
@@ -70,7 +70,7 @@ Human review: HR decides Ben's next step under its policy; this check reports ti
 ### 5. 30/60/90 goals starter (Proposed — manager edits)
 
 | Hire (role) | Day 30 — Learn | Day 60 — Contribute | Day 90 — Own |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Ben (Quality technician) | Run routine inspections with a mentor | Log quality checks for one line | Own inspections for one line |
 | Elif (Customer service advisor) | Handle standard cases with buddy review | Work the standard case queue | Own a queue; suggest one fix |
 | Dev (Finance analyst) | Learn the reporting cycle and ledgers | Prepare one monthly report with review | Own the monthly report |

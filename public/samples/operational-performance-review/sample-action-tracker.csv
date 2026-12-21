@@ -1,0 +1,7 @@
+data_label,action_id,action,kpi_ids,owner_role,opened,due,status,closed
+SYNTHETIC,A-09,Daily 5S and label check at packing,Q2,Packing team lead,2026-11-30,2026-12-11,Open,
+SYNTHETIC,A-11,Add a second Thursday carrier pickup,D1,Logistics lead,2026-11-02,2026-11-13,Done,2026-11-16
+SYNTHETIC,A-12,Cross-train four operators on Line 1 changeovers,D2,Production manager,2026-11-09,2026-12-18,In progress,
+SYNTHETIC,A-13,Recalibrate the Line 3 vision inspection system,Q1,Quality engineer,2026-10-26,2026-11-20,Done,2026-11-19
+SYNTHETIC,A-14,Replace the worn punch-die set on the Line 3 press,Q1;C2,Maintenance manager,2026-11-02,2026-11-27,In progress,
+SYNTHETIC,A-15,Review the return-to-work process for short absences,P2,,2026-11-30,,Open,

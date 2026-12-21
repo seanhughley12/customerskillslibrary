@@ -1,0 +1,4 @@
+data_label,as_of,team,role,certification,certified_headcount
+SYNTHETIC,2027-03-01,Field Service North,Service technician,Refrigerant handling,10
+SYNTHETIC,2027-03-01,Field Service North,Install technician,Refrigerant handling,5
+SYNTHETIC,2027-03-01,Field Service North,Commissioning engineer,HV electrical authorisation,1

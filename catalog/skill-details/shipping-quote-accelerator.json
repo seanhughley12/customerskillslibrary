@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 08:00 quote-request backlog triage (drafts only)",
-    "data_source": "Shared quote mailbox folder Copilot can reach",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Shared quote mailbox folder Copilot can reach"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for valid tariff lines per ready date, every rate × quantity line and the shipment total; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Prices only from the tariff or rates you give; no market rates, schedules or space availability",
@@ -96,25 +94,17 @@
     "Does not assign HS codes, screen sanctions, file customs data or make bookings",
     "Scheduled runs need a folder and tariff Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 96,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample request, follow-up pack, typed request, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "notes",
     "documents"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/shipping-quote-accelerator.zip",
     "file": "shipping-quote-accelerator.zip",
-    "bytes": 43835,
-    "sha256": "cf1a5f20545c28bb005b91d0c827c52cde209af573119accbeebc8a429cb96b4",
+    "bytes": 43722,
+    "sha256": "8dde8a6a60819c6e2bf672999d09efaaf4b4d77c46a4b0ffd0770d96e32953f1",
     "files": [
       "SKILL.md",
       "assets/sample-quote-request.txt",

@@ -1,6 +1,6 @@
 # Production Performance Optimizer — quick start
 
-Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering
 
 ## What it does
 
@@ -19,7 +19,7 @@ OEE reviews, the production meeting, sizing a kaizen or SMED event, a daily line
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Typed totals per line: planned minutes, stop minutes, units made, good units, rated speed — or nothing (sample) | OEE, loss split and a provisional ranking |
 | 2 Bring your work | Production counts and downtime events (CSV or XLSX), rated speeds, changeover standards, meeting notes | The full review |
 | 3 Optional | A OneDrive or SharePoint folder of MES or OEE exports, or an enabled connector | Same review; needed for scheduled runs |
@@ -59,7 +59,7 @@ Task text (replace the folder), weekdays 06:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; web or desktop only. A scheduled run can't use uploads, so the export must land in the folder before 06:00. A missing folder or day gives a three-line notice (checked, missing, fix); a quiet day gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules; web or desktop only. A scheduled run can't use uploads, so the export must land in the folder before 06:00. A missing folder or day gives a three-line notice (checked, missing, fix); a quiet day gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

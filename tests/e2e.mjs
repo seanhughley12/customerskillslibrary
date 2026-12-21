@@ -8,6 +8,9 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { startPagesServer } from './lib/static-server.mjs';
 import { launch } from './lib/browser.mjs';
+import { bannedIn } from '../src/utilities/public-text.ts';
+import { testIdPattern } from '../scripts/lib/test-refs.mjs';
+const TEST_IDS = testIdPattern(process.env.SX_CONTENT_ROOT ?? path.join(path.dirname(fileURLToPath(import.meta.url)), '..', '..', 'skills-exchange'));
 
 const APP = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = process.env.VITE_BASE ?? '/customerskillslibrary/';
@@ -157,7 +160,7 @@ try {
   check('search ranks Financial Variance Analyst first', (await b.eval(`document.querySelector('[data-testid=skill-card] h3, [data-testid=skill-card] h2')?.innerText`)) === 'Financial Variance Analyst');
   await b.goto(url('skills'), 600);
   await b.waitFor(`document.querySelector('[data-testid=skill-card]')`);
-  await b.eval(`[...document.querySelectorAll('[aria-label=Availability] button')].find(x => x.innerText.includes('Ready')).click()`);
+  await b.eval(`[...document.querySelectorAll('[aria-label=Availability] button')].find(x => x.innerText.trim() === 'Available').click()`);
   await new Promise((r) => setTimeout(r, 300));
   const readyCards = await b.eval(`document.querySelectorAll('[data-testid=skill-card]').length`);
   check('availability filter shows only downloadable skills', readyCards === available.length, `${readyCards}`);
@@ -223,8 +226,8 @@ try {
   const activeOnRoles = await b.eval(`[...document.querySelectorAll('header nav[aria-label=Main] a[aria-current=page]')].map(a => a.textContent.trim())`);
   check('Roles tab opens /roles with all 12 role cards; only Roles is active', toRoles && JSON.stringify(activeOnRoles) === '["Roles"]', JSON.stringify(activeOnRoles));
   const cardCounts = await b.eval(`[...document.querySelectorAll('[data-testid=role-card]')].map(c => [c.querySelector('h2').innerText, c.querySelector('[data-testid=role-counts]').innerText])`);
-  check('role cards show name and "N ready · M planned" from the catalog',
-    roles.every((r, i) => cardCounts[i]?.[0] === r.label && cardCounts[i]?.[1] === `${r.counts.ready} ready · ${r.counts.planned} planned`), JSON.stringify(cardCounts.slice(0, 3)));
+  check('role cards show name and "N available · M coming soon" from the catalog',
+    roles.every((r, i) => cardCounts[i]?.[0] === r.label && cardCounts[i]?.[1] === [r.counts.ready || !r.counts.planned ? `${r.counts.ready} available` : '', r.counts.planned ? `${r.counts.planned} coming soon` : ''].filter(Boolean).join(' · ')), JSON.stringify(cardCounts.slice(0, 3)));
   await b.eval(`[...document.querySelectorAll('[data-testid=role-card]')].find(c => c.querySelector('h2').innerText === 'Sales').click()`);
   await b.waitFor(`location.pathname.endsWith('/roles/sales') && document.querySelector('[data-testid=skill-card]')`);
   const sales = roles.find((r) => r.slug === 'sales');
@@ -235,7 +238,7 @@ try {
   const firstPlanned = rolePage.dl.indexOf(false);
   check('role page (Sales): ready skills first with Download buttons, then planned',
     rolePage.n === sales.counts.total && rolePage.dl.filter(Boolean).length === sales.counts.ready && (firstPlanned < 0 || rolePage.dl.slice(firstPlanned).every((x) => !x)) &&
-      rolePage.sections[0]?.startsWith('Ready to download') && rolePage.sections[1]?.startsWith('Planned') && JSON.stringify(rolePage.active) === '["Roles"]',
+      rolePage.sections[0]?.startsWith('Available') && (sales.counts.planned ? rolePage.sections[1]?.startsWith('Coming soon') : rolePage.sections.length === 1) && JSON.stringify(rolePage.active) === '["Roles"]',
     JSON.stringify({ ...rolePage, dl: undefined }));
   await b.eval(`document.querySelector('header nav[aria-label=Main] a').click()`);
   check('Home tab returns to /', await b.waitFor(`location.pathname.replace(/\\/?$/, '/') === ${JSON.stringify(BASE)} && document.querySelector('[data-testid=function-tile]')`, 10000));
@@ -264,6 +267,51 @@ try {
   check(`pre-launch ${preLaunch ? 'on' : 'off'}: robots meta in index.html and 404.html, robots.txt Disallow: /`,
     preLaunch ? meta.test(indexHtml) && meta.test(notFoundHtml) && /User-agent: \*\s+Disallow: \/\s*$/.test(robotsTxt) : !meta.test(indexHtml) && !robots.ok,
     robotsTxt.replace(/\n/g, ' ').trim());
+
+  // Customer-facing wording: every route and every skill page, including collapsed details, the page
+  // title and meta description. Example outputs and the next best actions taken from them are checked
+  // with the fictional-story allowance.
+  {
+    const pages = [...ROUTES.map(([r]) => r), 'no-such-page', ...roles.map((r) => `roles/${r.slug}`), ...skills.map((x) => `skills/${x.slug}`)];
+    const found = [];
+    const SWEEP = `(() => {
+        const story = [...document.querySelectorAll('[data-testid=output-preview], [data-testid^=preview-], [data-testid=next-best-actions] ol')].map((e) => e.textContent).join(' ');
+        const clone = document.body.cloneNode(true);
+        clone.querySelectorAll('[data-testid=output-preview], [data-testid^=preview-], [data-testid=next-best-actions] ol, script, noscript').forEach((e) => e.remove());
+        return { text: clone.textContent + ' ' + document.title + ' ' + (document.querySelector('meta[name=description]')?.content ?? ''), story };
+      })()`;
+    for (let i = 0; i < pages.length; i++) {
+      let t = null;
+      // A fresh browser every few pages, and one retry, keep a slow machine from stalling the sweep.
+      for (let attempt = 0; attempt < 2 && !t; attempt++) {
+        try {
+          if (i % 6 === 0 || attempt) await fresh();
+          await b.goto(url(pages[i]), 500);
+          await waitMain();
+          await new Promise((r) => setTimeout(r, 400));
+          t = await b.eval(SWEEP);
+        } catch (e) {
+          if (attempt) found.push(`/${pages[i]}: could not be checked (${e.message})`);
+        }
+      }
+      if (!t) continue;
+      for (const w of bannedIn(t.text)) found.push(`/${pages[i]}: ${w}`);
+      const id = TEST_IDS && (t.text + ' ' + t.story).match(TEST_IDS);
+      if (id) found.push(`/${pages[i]}: test ID ${id[0]}`);
+      for (const w of bannedIn(t.story, { story: true })) found.push(`/${pages[i]} (example): ${w}`);
+    }
+    check(`no internal wording on ${pages.length} pages (text, details, titles, descriptions)`, found.length === 0, [...new Set(found)].slice(0, 8).join('; '));
+    await fresh();
+    await b.goto(url('skills'), 600);
+    await waitMain();
+    const labels = await b.eval(`({ filter: [...document.querySelectorAll('[aria-label=Availability] button')].map((x) => x.textContent.trim()), sections: [...document.querySelectorAll('main section h2')].map((h) => h.textContent.replace(/\\s+/g, ' ').trim()), status: [...new Set([...document.querySelectorAll('[data-testid=status-label]')].map((x) => x.textContent.trim()))] })`);
+    const nReady = skills.filter((x) => x.download).length;
+    const nSoon = skills.length - nReady;
+    const okLabels = nSoon
+      ? JSON.stringify(labels.filter) === '["All","Available","Coming soon"]' && labels.sections[0] === `Available · ${nReady}` && labels.sections[1] === `Coming soon · ${nSoon}` && JSON.stringify(labels.status.sort()) === '["Available","Coming soon"]'
+      : JSON.stringify(labels.filter) === '["All","Available"]' && JSON.stringify(labels.sections) === `["Available · ${nReady}"]` && JSON.stringify(labels.status) === '["Available"]';
+    check(nSoon ? 'Explore shows only "Available" and "Coming soon"' : `Explore shows "Available · ${nReady}" and no Coming soon section`, okLabels, JSON.stringify(labels));
+  }
 
   // Mobile navigation.
   await fresh(390, 844);
@@ -310,6 +358,7 @@ try {
   await srv.close();
 }
 
+fs.mkdirSync(path.join(APP, 'qa'), { recursive: true });
 fs.writeFileSync(path.join(APP, 'qa', 'e2e-results.json'), JSON.stringify({ when: new Date().toISOString(), base: BASE, results, errors }, null, 2));
 const failed = results.filter((r) => !r.pass).length;
 console.log(`\ne2e: ${results.length - failed} passed · ${failed} failed`);

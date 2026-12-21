@@ -2,17 +2,17 @@
 
 **Bottom line:** 5 containers are accruing and 1 is blocked by a customs hold ($5,750 today, $11,120 by Fri 15 Jan if nothing moves), and free time ends by Wed 13 Jan on 3 more. First move: return LTWU5710050 before it enters its top tier tomorrow.
 
-| Container | Status | Move | Last free day | Today → in 3 days | Waiting adds |
-|---|---|---|---|---|---|
-| LTWU4550321 (40') | ⛔ Blocked | Cannot move — customs hold | Sat 9 Jan | $660 → $1,540 | +$880 |
-| LTWU5710050 (40') | 🔴 Accruing | Return empty | Sun 3 Jan | $1,520 → $2,420 | +$900 |
-| LTWU3258357 (20') | 🔴 Accruing | Pick up | Sat 9 Jan | $480 → $1,120 | +$640 |
-| LTWU9885375 (20') | 🔴 Accruing | Pick up | Sat 9 Jan | $480 → $1,120 | +$640 |
-| LTWU6067863 (20') | 🔴 Accruing | Return empty | Thu 31 Dec | $1,690 → $2,320 | +$630 |
-| LTWU9355143 (20') | 🔴 Accruing | Return empty | Mon 4 Jan | $920 → $1,480 | +$560 |
-| LTWU5241538 (40') | 🟠 At risk | Pick up | Wed 13 Jan | $0 → $440 | +$440 |
-| LTWU4925475 (20') | 🟠 At risk | Pick up | Wed 13 Jan | $0 → $320 | +$320 |
-| LTWU3850026 (20') | 🟠 At risk | Return empty | Tue 12 Jan | $0 → $270 | +$270 |
+| Container | Move | Last free day | Today → in 3 days | Waiting adds |
+| --- | --- | --- | --- | --- |
+| LTWU4550321 (40') | Cannot move — customs hold | Sat 9 Jan | $660 → $1,540 | +$880 |
+| LTWU5710050 (40') | Return empty | Sun 3 Jan | $1,520 → $2,420 | +$900 |
+| LTWU3258357 (20') | Pick up | Sat 9 Jan | $480 → $1,120 | +$640 |
+| LTWU9885375 (20') | Pick up | Sat 9 Jan | $480 → $1,120 | +$640 |
+| LTWU6067863 (20') | Return empty | Thu 31 Dec | $1,690 → $2,320 | +$630 |
+| LTWU9355143 (20') | Return empty | Mon 4 Jan | $920 → $1,480 | +$560 |
+| LTWU5241538 (40') | Pick up | Wed 13 Jan | $0 → $440 | +$440 |
+| LTWU4925475 (20') | Pick up | Wed 13 Jan | $0 → $320 | +$320 |
+| LTWU3850026 (20') | Return empty | Tue 12 Jan | $0 → $270 | +$270 |
 
 **What changed since last run**
 - New at risk: LTWU5241538 and LTWU4925475 (free time ends Wed 13 Jan).

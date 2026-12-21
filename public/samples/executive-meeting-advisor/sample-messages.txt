@@ -1,0 +1,58 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+File: sample-messages.txt · Mail and chat export for Nadia · Executive Meeting Advisor sample
+Exported: Tue 19 Jan 2027, 16:45 · Messages are in export order, not date order.
+Visibility: Direct = sent to Nadia (may be answered to the sender). Private = for Nadia only; never quote or attribute it in anything others see.
+
+--- Message 1
+From: Marcus (Independent Director)
+To: Nadia; cc: Helen
+Date: Thu 14 Jan 2027, 18:20
+Channel: Email
+Subject: Paper 4 questions
+Visibility: Direct
+Staging is the right shape, and Option B is close to what I asked for. But why is contingency only 5% when our last two finance-system projects overran by 22% and 31%? I'd want that answered before I support anything. I also still haven't seen the lessons-learned review we were promised.
+
+--- Message 2
+From: Owen (Audit Partner, Fabrikam Audit Partners)
+To: Nadia
+Date: Fri 8 Jan 2027, 11:05
+Channel: Email
+Subject: RE: Evidence to close the cut-off finding
+Visibility: Direct
+Thanks for your note of 5 January. To remove the finding at year-end we'd need to see the new control operating for at least three months before 31 December. We haven't reviewed the plan in detail; our comments are on timing only.
+
+--- Message 3
+From: Rafael (Chief Executive Officer)
+To: Nadia
+Date: Mon 18 Jan 2027, 08:10
+Channel: Teams chat
+Subject: -
+Visibility: Private
+I'm supportive. But don't let the committee walk away thinking we've decided the four finance roles. We haven't, and nobody in the team has been told.
+
+--- Message 4
+From: Lucia (Head of Internal Audit)
+To: Nadia; cc: Helen
+Date: Fri 27 Nov 2026, 15:30
+Channel: Email
+Subject: Q3 cut-off re-test complete
+Visibility: Direct
+The re-test is complete. Exceptions are down from 11 to 2 since the manual checks started. The checks work, but they depend on two people doing extra work at every quarter-end.
+
+--- Message 5
+From: Aiko (Independent Director)
+To: Nadia
+Date: Fri 15 Jan 2027, 07:50
+Channel: Email
+Subject: Paper 4
+Visibility: Direct
+Having read the paper, I'm less sure. The data migration plan is one paragraph, and that's where these projects fail.
+
+--- Message 6
+From: Tariq (Group Financial Controller)
+To: Nadia
+Date: Mon 18 Jan 2027, 17:40
+Channel: Email
+Subject: Vendor references
+Visibility: Direct
+First reference call done on 15 January: positive, went live on time. The second customer could only do Friday 22 January, so that call is booked for then.

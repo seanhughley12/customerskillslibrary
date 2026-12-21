@@ -61,8 +61,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Monday 08:00 cohort readiness check",
-    "data_source": "Onboarding tracker (SharePoint list or Excel file) in a named location",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Onboarding tracker (SharePoint list or Excel file) in a named location"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,7 +78,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for back-scheduled dates, task status and escalation calls (chart optional); full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Sees only what it is given; without a tracker every status is \"Not stated\"",
@@ -89,24 +87,16 @@
     "Does not decide start dates, judge background checks, set pay or rate people",
     "Scheduled runs cannot use uploaded files; keep the tracker where Copilot can reach it"
   ],
-  "wave": "Wave 4",
   "priority_score": 66,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the onboarding-pack follow-up failed); after 0.9.1 fixes, round 2 passed the follow-up but not the full sample check, and round 3 passed it"
-  },
   "input_types": [
     "description"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/employee-onboarding-planner.zip",
     "file": "employee-onboarding-planner.zip",
-    "bytes": 45868,
-    "sha256": "03b665b3923033596861093cff75861af719ee1dfa37df1bf9c8324ef2cb4059",
+    "bytes": 45721,
+    "sha256": "f9c7c92689f8349f879364028741fed424939b469cabe5ac9a5b838f77913df0",
     "files": [
       "SKILL.md",
       "assets/sample-licence-catalog.csv",

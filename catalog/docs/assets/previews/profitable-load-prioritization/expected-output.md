@@ -3,13 +3,13 @@ _Synthetic sample data — fictional company (Litware Logistics) · As of Tue 5 
 **Bottom line:** Cover LW-50417 first — Northwind Traders' Fresno → Seattle reefer picks up at 10:00 with no carrier and carries the board's best GP ($1,150, 28.9%) — then push Fresno → Seattle, Chicago → Atlanta and Salinas → Denver, which hold $6.3K of the $11.7K expected GP still to cover. Laredo → Chicago is a capacity problem, not a push lane — 1 truck for 5 loads, with Fabrikam's Tier A load picking up at 15:00 — so the South desk carrier sales manager must source trucks by 11:00 and the customer sales rep should update Fabrikam now.
 
 | Loads to cover | Expected GP to cover | Service risk | Below floor | Leakage |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 43 (25 within 48 h) | $11.7K | 🔴 At risk 3 · 🟠 Watch 5 | 🟠 Watch 2 loads | $359 |
 | Uncovered 28 · Quoted 9 · Pending 6 (adds to 43) | of $17.6K unweighted GP | all 3 new since Mon | floor 12% (Assumption) | 3 loads |
 
 ### 1. Cover first — ranked loads (by priority, highest first)
 | # | Load · customer (tier) | Lane | Pickup | GP → Exp. GP | Priority | Why now |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | LW-50417 · Northwind Traders (B) | L07 Fresno → Seattle reefer | Tue 10:00 | $1,150 → $831 | $1,329 | 🔴 3 h · no carrier · 28.9% margin |
 | 2 | LW-50376 · Northwind Traders (B) | L12 Salinas → Denver reefer | Wed 13:00 | $850 → $765 | $995 | Carrier offered, not confirmed |
 | 3 | LW-50374 · Coho Winery (B) | L07 Fresno → Seattle | Thu 06:00 | $690 → $499 | $648 | 47 h · no carrier |
@@ -33,7 +33,7 @@ _Synthetic sample data — fictional company (Litware Logistics) · As of Tue 5 
 
 ### 3. Lanes to push today (by lane priority, highest first)
 | Lane | Class | To cover | Exp. GP | Priority | Owner role · first move |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | L07 Fresno → Seattle reefer | Push | 5 | $2,088 | `██████████` $2,650 | Carrier sales rep, West desk + customer sales rep · LW-50417 now, then LW-50374 |
 | L01 Chicago → Atlanta | Push | 5 | $1,960 | `█████████░` $2,261 | Carrier sales rep, Midwest desk + customer sales rep · confirm Fabrikam's LW-50402, then LW-50373 and LW-50428 |
 | L12 Salinas → Denver reefer | Push | 3 | $2,269 | `███████░░░` $1,897 | Carrier sales rep, West desk · confirm LW-50376, post the two Coho Winery loads for Thu–Fri |
@@ -42,7 +42,7 @@ _Synthetic sample data — fictional company (Litware Logistics) · As of Tue 5 
 
 ### 4. Margin floor and leakage
 | Load · customer | Lane | Rate − cost = GP (GM) | Issue | Leakage | Owner role |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | LW-50379 · Tailspin Toys (C) | L04 Memphis → Columbus | $1,890 − $1,770 = $120 (6.3%) | Below floor; target $170 (10.6%) over market $1,600 | $170 | Carrier sales manager · walk-away $1,663 |
 | LW-50433 · Coho Winery (B) | L07 Fresno → Seattle | $2,950 − $2,700 = $250 (8.5%) | Below floor; customer rate thin (resets 1 Feb, desk notes) | $104 | Pricing lead + customer sales rep · walk-away $2,596 |
 | LW-50362 · Proseware (C) | L05 Atlanta → Charlotte | $960 − $785 = $175 (18.2%) | Booked $85 (12.1%) over market $700; covered; commitment stands — review only | $85 | Carrier sales manager (review) |

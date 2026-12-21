@@ -1,0 +1,13 @@
+data_label,contact,title,roles,site,products,influence,influence_evidence,start_date,end_date,status,last_touch,consent
+SYNTHETIC,Marcus,Chief Operating Officer (former),Executive sponsor,All,All,High,Signed the current agreement,,2027-01-15,Left,2026-11-20,OK
+SYNTHETIC,Elena,VP Operations,Executive sponsor;Business owner,All,All,High,Owns plant budgets (CIO email 15 Jan),2027-02-08,,Active,,Via CIO office only
+SYNTHETIC,Priya,Chief Financial Officer,Economic buyer,All,All,High,Reviews every software renewal over $250K (procurement email 26 Feb),2027-02-24,,Active,,OK
+SYNTHETIC,Dana,Chief Information Officer,Technical owner,All,All,Medium,Approves integrations; does not hold the budget,,,Active,2027-02-08,OK
+SYNTHETIC,Tom,Procurement manager,Procurement,All,All,Medium,Runs vendor renewals,,,Active,2027-02-26,OK
+SYNTHETIC,Grace,Planning manager,Champion;Business owner,Seattle,Plan,Medium,Leads the Plan rollout,,,Active,2027-02-22,OK
+SYNTHETIC,Hannah,Operations manager,Business owner,Denver,All,Medium,Owns the Denver shop-floor budget,,,Active,2027-02-24,OK
+SYNTHETIC,Luis,Plant director,Business owner,Monterrey,All,Medium,Runs the Monterrey plant,,,Active,2027-02-17,OK
+SYNTHETIC,Sven,Site manager,Business owner,Rotterdam,All,Medium,Runs the Rotterdam warehouse,,,Active,2026-12-14,OK
+SYNTHETIC,Owen,Director of Customer Service,Business owner,Seattle,Service,High,Owns the service desk budget,,,Active,2027-01-12,OK
+SYNTHETIC,Jun,Service desk administrator,Champion,Seattle,Service,Low,Runs day-to-day administration,,,Active,2027-02-25,OK
+SYNTHETIC,Hiro,Studio lead,Business owner,Toronto,All,Medium,Runs the Toronto design studio,,,Active,2026-09-15,Do not contact

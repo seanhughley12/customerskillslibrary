@@ -1,0 +1,12 @@
+data_label,as_of,course_id,skill,title,target_level,format,hours_per_learner,cost_per_learner,cost_per_cohort,max_cohort,lead_time_weeks,duration_weeks
+SYNTHETIC,2027-02-01,PLC-101,PLC troubleshooting,PLC fundamentals,2,Classroom,16,600,0,8,2,1
+SYNTHETIC,2027-02-01,PLC-201,PLC troubleshooting,PLC troubleshooting lab,3,Classroom and lab,24,1450,0,6,3,2
+SYNTHETIC,2027-02-01,LOTO-R,Lockout/tagout,Lockout/tagout refresher,3,Classroom,4,0,300,12,1,1
+SYNTHETIC,2027-02-01,HYD-201,Hydraulics,Industrial hydraulics,3,Classroom and lab,16,900,0,8,4,2
+SYNTHETIC,2027-02-01,CMMS-E,CMMS work orders,CMMS work orders e-learning,2,E-learning (included in licence),3,0,0,30,2,1
+SYNTHETIC,2027-02-01,RBT-201,Robot cell operation,Robot cell operator course,2,On site (equipment supplier),16,700,1200,6,9,1
+SYNTHETIC,2027-02-01,SPC-101,SPC basics,SPC basics,2,Classroom,8,250,0,10,2,1
+SYNTHETIC,2027-02-01,SPC-201,SPC basics,SPC for leads and technicians,3,Classroom,16,600,0,8,3,2
+SYNTHETIC,2027-02-01,VIS-300,Vision system calibration,Vision system calibration,3,On site (equipment supplier),16,,,4,5,1
+SYNTHETIC,2027-02-01,RCA-201,Root cause problem solving (8D),8D problem solving,3,Workshop,12,500,0,8,4,3
+SYNTHETIC,2027-02-01,SMED-101,Changeover (SMED),Quick changeover basics,2,Workshop,6,150,0,12,2,1

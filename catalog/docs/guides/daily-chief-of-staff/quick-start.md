@@ -13,7 +13,7 @@
 ## What to give it
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A few sentences on today's meetings and top threads | Moves, meeting calls and decisions; gaps marked "Not stated" |
 | 2 Bring your work | Calendar export, threads, a priorities file, yesterday's brief | The full brief, cited, plus what changed since yesterday |
 | 3 Connected (optional) | Nothing extra, if Copilot can see your calendar, mail and Teams mentions | The same, from your live day |
@@ -51,7 +51,7 @@ Ready-to-paste task texts:
 
 Steps: run the prompt once in Copilot Chat → hover over it and select **Schedule this** → choose when and how often → **Save**. Results appear in your Chats list; manage them from the **Task** icon → **Scheduled** tab (Run now, Edit schedule, Pause, Delete).
 
-Needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; web and desktop only for now. **Whether a scheduled task uses an installed skill is not yet documented by Microsoft; test T-S1 checks it.** If your calendar, mail or the named priorities file can't be read, you get a three-line notice, never made-up results.
+Needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; web and desktop only for now. You can schedule this in Copilot; check the first scheduled run's output. If your calendar, mail or the named priorities file can't be read, you get a three-line notice, never made-up results.
 
 ## Limits
 

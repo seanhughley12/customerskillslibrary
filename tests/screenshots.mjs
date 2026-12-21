@@ -39,6 +39,7 @@ export const PAGES = [
   ['not-found', 'no-such-page'],
 ];
 
+fs.mkdirSync(outDir, { recursive: true });
 const srv = await startPagesServer(root, base);
 let b;
 const results = [];

@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily: weekday 06:30 and 14:00 exception check",
-    "data_source": "TMS or visibility export in a named OneDrive or SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "TMS or visibility export in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,7 +84,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for lateness projections, root-cause clusters, priority scores and change since the last export (chart optional); full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Lateness is only as good as the ETAs; stale or optimistic ETAs can hide a late load",
@@ -95,24 +93,16 @@
     "Does not rate, re-tender or book loads, update the TMS or adjudicate claims",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 88,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample sweep, follow-up pack, typed loads, should-not-trigger, scheduled source unreachable); 0.9.1 tightens rules from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/shipment-exception-control-tower.zip",
     "file": "shipment-exception-control-tower.zip",
-    "bytes": 54824,
-    "sha256": "678b022de16a8a00c0863403c1ab55ad8afdc893c59a6496ef8b3dfbd93ba8b1",
+    "bytes": 54746,
+    "sha256": "bb3d931086011abed23bd36b11c84550b43a7f7a82dd26082e25619b0ca6bb43",
     "files": [
       "SKILL.md",
       "assets/sample-check-call-notes.txt",

@@ -13,7 +13,7 @@ import {
   site, industries, roles, featuredSlugs, exampleSearches, getSkill, collectionSkills, upload,
 } from '../utilities/catalog.ts';
 import type { SkillSummary as Skill } from '../utilities/types.ts';
-import { plural } from '../utilities/format.ts';
+import { plural, availabilityLine } from '../utilities/format.ts';
 import { industryCounts } from '../utilities/industry.ts';
 
 function Hero() {
@@ -170,7 +170,7 @@ function Featured() {
         </div>
         {next.length > 0 && (
           <div className="mt-6 rounded-[var(--radius-card)] bg-white/60 p-6 ring-1 ring-line sm:p-8">
-            <h3 className="text-[15px] font-semibold text-ink">Coming next</h3>
+            <h3 className="text-[15px] font-semibold text-ink">Coming soon</h3>
             <ul className="mt-3 grid gap-x-10 gap-y-2 md:grid-cols-2">
               {next.map((s) => (
                 <li key={s.slug}>
@@ -209,9 +209,9 @@ function Industries() {
                     <h3 className="text-[22px] font-semibold leading-tight tracking-[-0.02em]">{ind.name}</h3>
                     <p className="mt-1.5 text-[14.5px] text-white/80">{ind.card_line}</p>
                     <p className="t-meta mt-4 text-white/70">
-                      {c.specializedReady ? `${plural(c.specializedReady, 'specialized skill')} ready` : `${c.specializedTotal} specialized skills planned`}
+                      {c.specializedReady ? `${plural(c.specializedReady, 'specialized skill')} available` : `${c.specializedTotal} specialized skills coming soon`}
                       {' · '}
-                      {plural(c.universalReady, 'cross-industry skill')} ready
+                      {plural(c.universalReady, 'cross-industry skill')} available
                     </p>
                   </div>
                 </Link>
@@ -246,8 +246,7 @@ function Roles() {
                 <h3 className="mt-4 text-[16px] font-semibold tracking-tight text-ink">{r.label}</h3>
                 <p className="t-meta mt-1 text-subtle">{r.line}</p>
                 <p className="t-meta mt-auto pt-3 text-muted">
-                  {r.counts.ready ? `${r.counts.ready} ready · ` : ''}
-                  {r.counts.planned} planned
+                  {availabilityLine(r.counts.ready, r.counts.planned)}
                 </p>
               </Link>
             </li>

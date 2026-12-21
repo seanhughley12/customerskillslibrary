@@ -1,0 +1,4 @@
+data_label,opp_id,name,type,product,site,stage,amount,close_date,stage_changed,owner_role
+SYNTHETIC,OPP-101,Tailspin renewal FY27,Renewal,All,All,Qualify,326400,2027-06-29,2027-01-10,Account manager
+SYNTHETIC,OPP-102,Monterrey Track rollout,Expansion,Track,Monterrey,Discover,90000,2027-05-31,2027-02-18,Account manager
+SYNTHETIC,OPP-103,Toronto service desk,Cross-sell,Service,Toronto,Proposal,24000,2027-03-31,2027-02-23,Service solution specialist

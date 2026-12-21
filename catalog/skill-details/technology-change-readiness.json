@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 08:00 in the two weeks before go-live",
-    "data_source": "Readiness tracker, defect export and training completion file in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "Readiness tracker, defect export and training completion file in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -82,30 +81,117 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for scoring and timing; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Readiness data spread across tools"
+    "The call is only as good as the tracker",
+    "Projections assume the recent rate continues;",
+    "Default exit criteria (when you give none) are reasonable starting points, not your organisation's policy;",
+    "Cutover timing uses the dependencies in the plan;",
+    "It does not assess people-side readiness beyond training completion, and it does not sign off regulated validation, safety or clinical gates",
+    "Scheduled mode depends on Copilot reaching the named files with no one present"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/technology-change-readiness.zip",
+    "file": "technology-change-readiness.zip",
+    "bytes": 53267,
+    "sha256": "5aded91bd1b2a8664c0c89006618c0aaa3d57379d5e7e356a3a799dcb22b55ca",
+    "files": [
+      "SKILL.md",
+      "assets/sample-cutover-plan.csv",
+      "assets/sample-defects.csv",
+      "assets/sample-go-live-brief.md",
+      "assets/sample-readiness-tracker.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/readiness_check.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-cutover-plan.csv",
+        "url": "samples/technology-change-readiness/sample-cutover-plan.csv",
+        "bytes": 1645
+      },
+      {
+        "name": "sample-defects.csv",
+        "url": "samples/technology-change-readiness/sample-defects.csv",
+        "bytes": 4251
+      },
+      {
+        "name": "sample-go-live-brief.md",
+        "url": "samples/technology-change-readiness/sample-go-live-brief.md",
+        "bytes": 3501
+      },
+      {
+        "name": "sample-readiness-tracker.csv",
+        "url": "samples/technology-change-readiness/sample-readiness-tracker.csv",
+        "bytes": 3368
+      }
+    ],
+    "zip": {
+      "url": "samples/technology-change-readiness-samples.zip",
+      "file": "technology-change-readiness-samples.zip",
+      "bytes": 5862,
+      "sha256": "acc89ab06da7ef981832f0bffbe1f7be2d2a93c58a9a753eeb26d605c4d9e7f3"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/technology-change-readiness/expected-output.md",
+    "scheduled": "assets/previews/technology-change-readiness/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "Proposed: Hold — the rollback is unrehearsed and runs 1.5 h past the cutover window, and North training and open S2 defects are off track. A Conditional go needs, by Thu 11 Feb 15:00, a rehearsed rollback 1.5 h shorter (or a longer window), two more S2s closed plus a DEF-2041 workaround, and 43 more North users trained or North started a week later.",
+    "next_best_actions": [
+      "Build the go/no-go deck for Thursday's board",
+      "What if North goes live a week later?",
+      "Build the go/no-go pack: deck + condition tracker + board email"
+    ],
+    "sample_invocation": "Run the go-live readiness sample.",
+    "scheduled_invocation": "Run Technology Change Readiness in scheduled mode on the sample: daily readiness pulse for the Sales Hub go-live."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/technology-change-readiness/quick-start.md",
+    "what_it_does": "turns readiness trackers, defect logs, cutover plans and status notes into a go-live call for a system change or rollout: criteria tested against targets, defects against exit criteria, the cutover timed on rehearsal actuals, the rollback checked, and a Proposed Go, Conditional go or Hold — marked \"Needs your OK\". Nothing is approved, sent or changed.",
+    "when_to_use": "at each readiness checkpoint, after a dress rehearsal, before the go/no-go meeting, and daily in the last two weeks.",
+    "advantages": [
+      {
+        "title": "A fixed call rule",
+        "text": "Go, Conditional go or Hold from the gaps — not from a mood or a deadline."
+      },
+      {
+        "title": "Close-out projections",
+        "text": "each gap's rate since the last checkpoint tells you whether it will close before go/no-go; promises are shown beside the projection."
+      },
+      {
+        "title": "Rehearsal-timed cutover",
+        "text": "a forward pass over your plan's dependencies gives the real buffer and the point of no return."
+      },
+      {
+        "title": "Five-point rollback check",
+        "text": "documented, rehearsed, fits the window, backup restore tested, triggers and owners named."
+      },
+      {
+        "title": "Defect exit maths",
+        "text": "duplicates removed, \"fixed – awaiting retest\" counted open."
+      },
+      {
+        "title": "Claims tested",
+        "text": "\"basically done\" and \"time to spare\" are checked against the numbers, with both values shown."
+      }
+    ]
+  },
+  "sample_invocation": "Run the go-live readiness sample.",
+  "first_run": "Run the go-live readiness sample."
 }

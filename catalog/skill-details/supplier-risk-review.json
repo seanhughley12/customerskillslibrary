@@ -69,8 +69,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Monthly + Weekly: first Monday monthly refresh; optional weekly watchlist",
-    "data_source": "Supplier scorecard export in a named SharePoint folder; supplier notices in mail; web news",
-    "status": "Not built"
+    "data_source": "Supplier scorecard export in a named SharePoint folder; supplier notices in mail; web news"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -84,31 +83,125 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact scores; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Financial-health data may require paid sources",
-    "must not infer insolvency"
+    "Financial risk uses only what your data contains: a credit band from your own provider or finance team, and signals in notices",
+    "Site hazard is whatever your data says (None, Low, Medium, High)",
+    "Sanctions and denied-party screening, onboarding due diligence, ESG ratings and contract legal review are out of scope",
+    "Scores reflect your data's definitions of on time and rejected, and the 3-month windows",
+    "Thresholds and weights are defaults",
+    "Change since last review needs the last saved register"
   ],
-  "wave": "Wave 4",
   "priority_score": 70,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/supplier-risk-review.zip",
+    "file": "supplier-risk-review.zip",
+    "bytes": 56267,
+    "sha256": "bdbce59e1553976314dc7257136f55b2864af266837540fd25c6dbbe574b90b9",
+    "files": [
+      "SKILL.md",
+      "assets/sample-parts.csv",
+      "assets/sample-performance.csv",
+      "assets/sample-prior-register.csv",
+      "assets/sample-supplier-notes.txt",
+      "assets/sample-suppliers.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/supplier_risk.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-parts.csv",
+        "url": "samples/supplier-risk-review/sample-parts.csv",
+        "bytes": 4999
+      },
+      {
+        "name": "sample-performance.csv",
+        "url": "samples/supplier-risk-review/sample-performance.csv",
+        "bytes": 9527
+      },
+      {
+        "name": "sample-prior-register.csv",
+        "url": "samples/supplier-risk-review/sample-prior-register.csv",
+        "bytes": 2365
+      },
+      {
+        "name": "sample-supplier-notes.txt",
+        "url": "samples/supplier-risk-review/sample-supplier-notes.txt",
+        "bytes": 1700
+      },
+      {
+        "name": "sample-suppliers.csv",
+        "url": "samples/supplier-risk-review/sample-suppliers.csv",
+        "bytes": 5162
+      }
+    ],
+    "zip": {
+      "url": "samples/supplier-risk-review-samples.zip",
+      "file": "supplier-risk-review-samples.zip",
+      "bytes": 6880,
+      "sha256": "b159803f607adebe7756bafe721c48dfd07decc3c832a40126f8dd959b916d04"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/supplier-risk-review/expected-output.md",
+    "scheduled": "assets/previews/supplier-risk-review/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/supplier-risk-review/risk-map.png"
+    ],
+    "bottom_line": "4 suppliers are 🔴 Act now, holding $11.5M (17.3%) of spend — Fabrikam Composites (sole carbon-fork source, on-time down to 83.3%) and Contoso Wheels (rim defects at 2,900 PPM) lead. The category manager and materials planner should start qualifying a second fork source and agree a 7,800-unit buffer by Mon 15 Feb, with no payment-term change or early payment for Northwind Metals before finance reviews it.",
+    "next_best_actions": [
+      "Build the risk review pack: register workbook + leadership email + Teams post",
+      "Stress test Fabrikam Composites stopping for 16 weeks",
+      "Draft the finance review note for Northwind Metals"
+    ],
+    "sample_invocation": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan.",
+    "scheduled_invocation": "Run Supplier Risk Review in scheduled mode on the sample. Monthly refresh: what changed since the last review, which suppliers are Act now, and what must happen this month."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/supplier-risk-review/quick-start.md",
+    "what_it_does": "a recurring supplier risk review. Every supplier gets six factor scores with fixed thresholds (delivery and quality trends, financial signals from your own data, concentration and single source, site hazard, contract and certificate expiry) and a tier: 🔴 Act now, 🟠 Watch or 🟢 Monitor. Single-source parts get weeks of stock vs time to qualify a second source. You also get what changed since the last review and owned mitigation actions.",
+    "when_to_use": null,
+    "advantages": [
+      {
+        "title": "Fixed thresholds and weights",
+        "text": "the same data gives the same tiers every month."
+      },
+      {
+        "title": "Overrides",
+        "text": "an expired certificate, a stressed single source or several financial signals means Act now, even with a low average."
+      },
+      {
+        "title": "Cover math",
+        "text": "weeks of stock vs qualification time, the gap, the buffer in units and the products affected."
+      },
+      {
+        "title": "Claims tested against data",
+        "text": "\"back on track\" never lowers a score."
+      },
+      {
+        "title": "Tie lines and data checks",
+        "text": "(duplicates, missing months, low data); a bundled script with a manual fallback."
+      },
+      {
+        "title": "Safe financial wording",
+        "text": "signals go to finance; no insolvency conclusions."
+      }
+    ]
+  },
+  "sample_invocation": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan.",
+  "first_run": "Run Supplier Risk Review on the sample. Rate supplier risk, show single-source exposure and what changed since the last review, and give me a mitigation plan."
 }

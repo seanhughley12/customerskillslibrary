@@ -6,6 +6,7 @@ import { RoleIcon } from '../components/Icon.tsx';
 import { NotFoundPage } from './NotFoundPage.tsx';
 import { usePageMeta } from '../hooks/usePageMeta.ts';
 import { getRole, roleSkills, roles } from '../utilities/catalog.ts';
+import { availabilityLine } from '../utilities/format.ts';
 import { shareUrl } from '../utilities/paths.ts';
 
 export function RolePage() {
@@ -29,7 +30,7 @@ export function RolePage() {
             {role.line} For {role.audience.charAt(0).toLowerCase() + role.audience.slice(1)}
           </p>
           <p className="t-meta mt-4 text-muted" data-testid="role-page-counts">
-            {ready.length} ready to download · {planned.length} planned
+            {availabilityLine(ready.length, planned.length)}
           </p>
         </div>
         <div className="flex flex-col items-start gap-3 lg:col-span-4 lg:items-end lg:justify-end">
@@ -40,7 +41,7 @@ export function RolePage() {
         {ready.length > 0 && (
           <section aria-labelledby="ready-title">
             <h2 id="ready-title" className="mb-4 text-[15px] font-semibold text-ink">
-              Ready to download <span className="font-normal text-muted">· {ready.length}</span>
+              Available <span className="font-normal text-muted">· {ready.length}</span>
             </h2>
             <SkillGrid skills={ready} />
           </section>
@@ -48,9 +49,9 @@ export function RolePage() {
         {planned.length > 0 && (
           <section aria-labelledby="planned-title">
             <h2 id="planned-title" className="mb-1 text-[15px] font-semibold text-ink">
-              Planned <span className="font-normal text-muted">· {planned.length}</span>
+              Coming soon <span className="font-normal text-muted">· {planned.length}</span>
             </h2>
-            <p className="t-meta mb-4 text-muted">On the library roadmap. You can see what each will do; none can be downloaded yet.</p>
+            <p className="t-meta mb-4 text-muted">Not yet available to download.</p>
             <SkillGrid skills={planned} />
           </section>
         )}

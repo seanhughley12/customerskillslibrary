@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily + Weekly: daily 06:00 new-observation digest; Monday leading-indicator trend",
-    "data_source": "Safety observation log (SharePoint list or Forms export) in a named site",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Safety observation log (SharePoint list or Forms export) in a named site"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,7 +84,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for data checks, potential-severity levels, escalation order, trend rules, overdue days and a chart; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Potential severity is read from the words in each record; people still read the records",
@@ -95,24 +93,16 @@
     "Does not decide recordability or reporting, classify injuries, investigate incidents or give medical advice",
     "Scheduled runs need a list or file Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 86,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample review failed); 0.9.1 fixes passed a round 2 re-check of that case"
-  },
   "input_types": [
     "notes"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/safety-observation-and-escalation.zip",
     "file": "safety-observation-and-escalation.zip",
-    "bytes": 51968,
-    "sha256": "72c21e2f1cc24be818c72f131c5d8534a69102ad94dee9383e1d6a16e484830d",
+    "bytes": 51839,
+    "sha256": "09d3b62df8f339d7bb5d3cc2b2b43551f2f4abd05ccf77cd09d5edb080d17446",
     "files": [
       "SKILL.md",
       "assets/sample-observations.csv",

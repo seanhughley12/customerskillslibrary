@@ -14,7 +14,7 @@
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | Workshop notes, a description or an SOP | A labelled qualitative diagnosis and backlog; every time shows "TBD — not in evidence", plus the exact export that would measure it |
 | 2 — Bring your work | An export with case ID, step, start and end times (role, outcome and value if you have them); or a ticket list with created / assigned / resolved columns; optional notes, SOP, volumes, cost rates | Measured lead time, wait vs touch, value-add ratio, rework loops, the bottleneck with its queue, scenarios and the full plan |
 | 3 — Connect (optional) | An SOP or process-mining export in OneDrive or SharePoint, Teams workshop notes, or an enabled ticketing or ERP connector | The same, without uploading; sources named |

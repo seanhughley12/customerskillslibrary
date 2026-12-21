@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a proposal or option set arrives",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,33 +78,133 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact returns, portfolio selection; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Users may expect valuation-grade modelling",
-    "keep scope to decision support"
+    "Decision support, not valuation: pre-tax cash flows;",
+    "Annual periods with end-of-year flows;",
+    "Built for a handful of options (typically 2–8) with full cash flows each",
+    "Sensitivity is one driver at a time;",
+    "Risk premiums and fit scores are judgments made against a stated rubric;",
+    "Reads typed figures, CSV and XLSX exports, PDF and DOCX proposals;"
   ],
-  "wave": "Wave 4",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description",
     "figures",
     "documents"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/investment-decision-advisor.zip",
+    "file": "investment-decision-advisor.zip",
+    "bytes": 49830,
+    "sha256": "cfeb68e3005dcfadb8f713bf2af54f7baa332aabc0c1405c730475b5ec800763",
+    "files": [
+      "SKILL.md",
+      "assets/sample-capital-policy.md",
+      "assets/sample-capital-requests.csv",
+      "assets/sample-decision-notes.md",
+      "assets/sample-lines.csv",
+      "assets/sample-options.csv",
+      "assets/sample-project-history.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/investment_decision_engine.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-capital-policy.md",
+        "url": "samples/investment-decision-advisor/sample-capital-policy.md",
+        "bytes": 1819
+      },
+      {
+        "name": "sample-capital-requests.csv",
+        "url": "samples/investment-decision-advisor/sample-capital-requests.csv",
+        "bytes": 2972
+      },
+      {
+        "name": "sample-decision-notes.md",
+        "url": "samples/investment-decision-advisor/sample-decision-notes.md",
+        "bytes": 3326
+      },
+      {
+        "name": "sample-lines.csv",
+        "url": "samples/investment-decision-advisor/sample-lines.csv",
+        "bytes": 2269
+      },
+      {
+        "name": "sample-options.csv",
+        "url": "samples/investment-decision-advisor/sample-options.csv",
+        "bytes": 875
+      },
+      {
+        "name": "sample-project-history.csv",
+        "url": "samples/investment-decision-advisor/sample-project-history.csv",
+        "bytes": 840
+      }
+    ],
+    "zip": {
+      "url": "samples/investment-decision-advisor-samples.zip",
+      "file": "investment-decision-advisor-samples.zip",
+      "bytes": 6353,
+      "sha256": "5ee27928bab48eea1b3e0d649e8286f278376b49466afb1676a337e7ff4bb483"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/investment-decision-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/investment-decision-advisor/npv-comparison-adventure-works.png"
+    ],
+    "bottom_line": "Fund B (semi-automation of Line 2) and C (compressed-air upgrade) — $1,320.0K of the $2,000K envelope, Σ risk-adjusted NPV +$770.3K — and defer A. A's NPV falls from +$1,211.8K to +$65.5K once the omitted $92.0K-a-year service plan, the 11.0% policy rate and our own robotics ramp apply, so the capital committee should choose B over A on 21 Jan 2027 and treat any preference for A as an override.",
+    "next_best_actions": [
+      "Build the committee pack: deck, decision memo, approver email",
+      "Show the decision if the Relecloud rebate is refused",
+      "Draft the challenge questions for option A's proposer"
+    ],
+    "sample_invocation": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/investment-decision-advisor/quick-start.md",
+    "what_it_does": "An independent second opinion for the people who approve capital. It runs every proposal through the same ten-point challenge checklist, recalculates all options on one basis, explains why each proposer's NPV differs from the challenged NPV, prices risk and downside, picks the best set within your capital envelope, and gives each option a call — fund, fund with conditions, defer or reject — with kill criteria.",
+    "when_to_use": "Before a capital committee, when options compete for the same money or site, or when a proposal looks too good. Not for building one business case from raw data (Business Case Builder), ranking long IT demand lists (IT Investment Prioritizer), company valuation or approving spend.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "A fixed challenge checklist (rate, horizon, ramp, missing costs, benefit realism, evidence independence, same basis, constraints, downside) on every option."
+      },
+      {
+        "title": "",
+        "text": "Each proposal recalculated as submitted and as challenged; the reconciliation steps add exactly, so you see what each challenge is worth."
+      },
+      {
+        "title": "",
+        "text": "Risk-adjusted NPV, a downside case, break-even values and kill criteria from stated formulas."
+      },
+      {
+        "title": "",
+        "text": "The best set within your envelope, respecting alternatives and dependencies."
+      },
+      {
+        "title": "",
+        "text": "Strategic fit scored against your objectives only; it never changes the economic call."
+      },
+      {
+        "title": "",
+        "text": "A bundled calculation script, or a written manual method without Python."
+      }
+    ]
+  },
+  "sample_invocation": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?",
+  "first_run": "Run Investment Decision Advisor on the sample — which Plant 2 requests should the capital committee fund?"
 }

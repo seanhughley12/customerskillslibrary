@@ -1,0 +1,22 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Northwind Traders · Columbus DC · daily operations brief inputs
+As of: Tue 12 Jan 2027, 06:00 · Results day: Mon 11 Jan 2027 · Previous huddle: Mon 11 Jan 2027, 06:30
+Operating days: Monday to Friday · Shifts: Day 06:00-14:30, Late 14:30-23:00
+Tier 1 huddle: 06:30 (day shift, at the KPI board) · Tier 2 site meeting: 09:30
+User: Marta, day shift manager
+Roles: Owen, site manager · Lena, EHS coordinator · Dev, late shift lead · Ana, day shift lead · Raj, maintenance planner · Sam, facilities lead · Ines, packing lead · Tom, inventory control lead · Kofi, transport planner
+Escalation routes: safety -> EHS coordinator and site manager, now · staffing, delivery and chronic red KPIs -> site manager at tier 2 · overdue actions owned by another team -> that team's lead at tier 2 (maintenance lead for maintenance) · quality escapes -> quality lead and site manager, now
+Files: sample-kpi-results.csv (5 operating days to Mon 11 Jan) · sample-staffing-plan.csv (Tue 12 Jan) · sample-action-log.csv (export, unsorted) · this file
+
+LATE SHIFT HANDOVER — Mon 11 Jan 2027, 23:10 — Dev, late shift lead
+1. Door 7 leveller still out (A-122). Late trailers queued at doors 5 and 6; 9 orders missed the 18:00 carrier cut-off.
+2. Near miss at door 4 about 20:40: reach truck reversing out of a trailer passed about 1 m from a picker crossing the dock. Barrier and spotter put in place at door 4. Logged as A-131.
+3. Mis-picks up after Friday's re-slot of aisles 7-9; some slot labels look wrong. Inventory control is checking (A-126).
+4. Picking day shift is fully covered for Tuesday.
+5. Suggest staging the 18:00 loads by 16:30 to protect the cut-off.
+6. Overtime hours not entered for Monday: the payroll export failed.
+
+EARLY NOTE — Tue 12 Jan 2027, 05:40 — Ana, day shift lead
+1. Two day-shift picker absences called in before 05:30; roster updated at 05:45.
+2. Late shift: one of the two certified reach-truck operators is on leave; no cover found yet.
+3. Plan today: 14,400 lines on days and 8,100 lines on lates.

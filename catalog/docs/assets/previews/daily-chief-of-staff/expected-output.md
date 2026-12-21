@@ -5,7 +5,7 @@
 **Bottom line:** Sign off Sam's recovery plan and send it to Olu before the 10:00 Northwind review; it is your commitment and 4 days overdue. Then settle Tuesday's clash: Lin builds Hana's board pre-read first and Malik gets his scenarios at 16:00, still 17 hours before his committee.
 
 | Decisions today | Meetings (keep · shorten · delegate · skip) | Time back | Commitments at risk | Since 31 Dec |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 3 (+1 this week) | 5 · 1 · 1 · 2 | 2 h 45 min | 5 · 2 🔴 overdue | 2 resolved · 2 worse · 6 new |
 
 **Signal conflict:** board pre-read due Tue 5 Jan 12:00 (Hana, email Sat 2 Jan 09:14) vs Wed 6 Jan (2pm invite notes, created 14 Dec). Used Tuesday: later, dated, from the deadline's owner. Confirm with Hana at 08:00.
@@ -19,7 +19,7 @@
 ### 2 Decisions due
 
 | # | Decision | Owner | By | A | B | Recommend |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | D1 | Which Tuesday deadline gives way | You; Malik agrees | This morning | Scenarios first (Tue 10:00); pre-read at risk for 12:00 | Pre-read first; scenarios Tue 16:00 | **Proposed:** B: pack locks Tue 17:00; Malik's slack Tue 10:00 → Wed 09:00 = 23 h, 17 h at 16:00 |
 | D2 | Air-freight the Plant 3 tooling | Ivan (≤ $50,000) | Tue 12:00 | $38,000; go-live holds Mon 15 Feb | Accept Fri 26 Feb (11 days later) | **Proposed:** A if 11 days late costs more than $38,000 · Ivan decides; you ask by 17:00 |
 | D3 | Sponsor Gil's employer-brand series | You | 12:30 today | Yes: about 6 h in January | No for Q1; offer a short interview later | **Proposed:** B: no link to your three priorities (kill rule) |
@@ -29,7 +29,7 @@ Can wait: **D4 MES renewal** (notice Fri 15 Jan; decide by Wed 13 Jan): 12 month
 ### 3 Meetings
 
 | Time | Meeting | Call | Why |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | 08:00 | Exec staff weekly | **Keep** | Hana decides the board agenda; confirm the pre-read date |
 | 08:30 | Ops daily huddle | **Shorten** 30 → 15 | Yours; status the 05:45 dashboard already covers |
 | 09:00 | 1:1 Ivan | **Keep** | Yours; move 2 |
@@ -44,15 +44,15 @@ Time back: 15 + 60 + 30 + 60 = **165 min (2 h 45 min)**; meetings 420 min (7 h 0
 
 ### 4 Commitments at risk and carry-over
 
-| # | Commitment | Owner | Due | Status | Since 31 Dec |
-|---|---|---|---|---|---|
-| K2 | Q1 capacity plan to you | Ivan | Wed 30 Dec | 🔴 Overdue 5 days — offered Tue 09:00 | Worse |
-| K1 | Recovery plan to Northwind (yours) | Rosa | Thu 31 Dec | 🔴 Overdue 4 days — v3 ready; Olu chased | Worse |
-| C4 | Cost scenarios to Malik (yours) | Rosa | Tue 5 Jan 10:00 | 🔴 At risk — same analyst as C3 | New |
-| C3 | Board pre-read to Hana (yours) | Rosa | Tue 5 Jan 12:00 | 🔴 At risk — waits on K2 | New |
-| C5 | Plant 3 conversion live | Ivan | Mon 15 Feb | 🔴 At risk — earliest 26 Feb without air freight | New |
-| K6 | Freight review | Sam (from Q1) | Today 11:00 | ⚪ Delegated — Proposed | Carried |
-| K4 | MES notice to Proseware (yours) | Rosa | Fri 15 Jan | ⚪ Not started — D4 | Carried |
+| # | Commitment | Owner | Due | Since 31 Dec |
+| --- | --- | --- | --- | --- |
+| K2 | Q1 capacity plan to you | Ivan | Wed 30 Dec | Worse |
+| K1 | Recovery plan to Northwind (yours) | Rosa | Thu 31 Dec | Worse |
+| C4 | Cost scenarios to Malik (yours) | Rosa | Tue 5 Jan 10:00 | New |
+| C3 | Board pre-read to Hana (yours) | Rosa | Tue 5 Jan 12:00 | New |
+| C5 | Plant 3 conversion live | Ivan | Mon 15 Feb | New |
+| K6 | Freight review | Sam (from Q1) | Today 11:00 | Carried |
+| K4 | MES notice to Proseware (yours) | Rosa | Fri 15 Jan | Carried |
 
 Since 31 Dec: resolved K3 (overtime approved, Ivan 31 Dec), K5 (board Thu 7 Jan, Hana 2 Jan) · worse K1, K2 · new C3, C4, C5, Gil's sponsor ask, the 15:00 sync, Ada's survey · carried K4, K6.
 Carries to tomorrow: K1, K2, C3, C4, C5, K4, D3 reply, Ada's follow-up.
@@ -67,7 +67,7 @@ Carries to tomorrow: K1, K2, C3, C4, C5, K4, D3 reply, Ada's follow-up.
 ### 6 Priority score
 
 | # | Item | F·U·I·O | Points | Final | Call |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | W01 | Northwind recovery plan | 3·3·3·3 | 300 | 100.0 | Act today |
 | W04 | Get Ivan's air-freight call | 2·3ᵇ·2·2 | 230 | 76.7 | Act today |
 | W02 | Board pre-read | 1·2·3·3 | 220 | 73.3 | Act today |

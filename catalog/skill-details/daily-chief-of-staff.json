@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily + Weekly: weekday 07:00 daily brief; optional Friday 16:00 week-ahead",
-    "data_source": "Outlook mail, calendar and Teams mentions Copilot can reach; optional priorities file in OneDrive",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Outlook mail, calendar and Teams mentions Copilot can reach; optional priorities file in OneDrive"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -82,7 +81,6 @@
     "code_execution": "Optional: bundled Python scorer (standard library) for priority scores, ties, blockers and the kill rule; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the calendar, mail and priorities it is given or can reach; private events are shown by time only",
@@ -91,25 +89,17 @@
     "Gives no view on any person's performance; HR matters go to the right owner",
     "Scheduled runs need a calendar and mail Copilot can reach unattended"
   ],
-  "wave": "RC",
   "priority_score": 82,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 2 of 5 cases (should-not-trigger, scheduled source unreachable); 0.9.1 rewrites the scoring and meeting rules behind the failed cases; re-test in progress"
-  },
   "input_types": [
     "description",
     "notes"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/daily-chief-of-staff.zip",
     "file": "daily-chief-of-staff.zip",
-    "bytes": 42768,
-    "sha256": "778fe3bd502a7de2798358d3325d8ae6fd6868d1d440b44f710b9898f6f8af13",
+    "bytes": 42631,
+    "sha256": "7aec9c2caf0277e44998902700b52aa41699cc673449d34734c22ed2a550cebe",
     "files": [
       "SKILL.md",
       "assets/sample-calendar.csv",

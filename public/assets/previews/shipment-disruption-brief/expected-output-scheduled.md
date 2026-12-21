@@ -10,7 +10,7 @@
 - Shipment changes: one export only — not compared.
 
 | Shipment | Customer (tier) | Was | Now | Why |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | SH-1026 | Alpine Ski House (2) | 🟡 Watch | 🟠 High | Newly late under A (1 day) |
 | SH-1020 | Lamna Healthcare (3) | 🟡 Watch | 🟠 High | Newly late under A (2 days) |
 | SH-1022 | Wingtip Toys (2) | 🟡 Watch | 🟠 High | Newly late under A (1 day) |

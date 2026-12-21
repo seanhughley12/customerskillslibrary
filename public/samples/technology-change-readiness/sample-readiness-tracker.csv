@@ -1,0 +1,21 @@
+data_label,Criterion ID,Workstream,Criterion,Blocking?,Target,Actual (8 Feb),Checkpoint 2 (1 Feb),In scope,Reported RAG,Owner,Evidence,Evidence date,Close-out date,Notes
+SYNTHETIC,BUS-01,Business readiness,Sales process signed off by process owners,Y,=Yes,Yes,Yes,,Green,Elena (VP sales operations),Sign-off memo,2027-02-03,,
+SYNTHETIC,BUS-02,Business readiness,Go-live notice sent to all users (T-7),N,=Yes,No,No,,Amber,Tariq (change and communications manager),Comms plan,2027-02-05,2027-02-09,Draft with Elena for approval
+SYNTHETIC,TRN-01,Training,"Users trained, North region (%)",Y,>=85,68,52,250,Amber,Hana (training lead),Learning system export,2027-02-08,2027-02-10,
+SYNTHETIC,TRN-02,Training,"Users trained, South region (%)",Y,>=85,92,81,200,Green,Hana (training lead),Learning system export,2027-02-08,,
+SYNTHETIC,TRN-03,Training,"Users trained, West region (%)",Y,>=85,95.3,88,150,Green,Hana (training lead),Learning system export,2027-02-08,,
+SYNTHETIC,TRN-04,Training,Super-users named for every sales team,N,=Yes,Yes,Yes,,Green,Hana (training lead),Super-user list,2027-01-29,,
+SYNTHETIC,DAT-01,Data migration,"Reconciliation match rate, dress rehearsal 2 (%)",Y,>=99.5,99.2,98.3,,Green,Ravi (data migration lead),Reconciliation report DR2,2027-02-07,2027-02-11,Address fixes in progress
+SYNTHETIC,DAT-02,Data migration,Duplicate accounts after load (count),N,<=50,38,120,,Green,Ravi (data migration lead),Duplicate report DR2,2027-02-07,,
+SYNTHETIC,DAT-03,Data migration,Data owners signed off migrated sample,Y,=Yes,Yes,No,,Green,Elena (VP sales operations),Sign-off memo,2027-02-04,,
+SYNTHETIC,TST-01,Testing and defects,System integration test pass rate (%),Y,>=95,98.0,93.5,,Green,Priya (test lead),Test summary report,2027-02-05,,
+SYNTHETIC,TST-02,Testing and defects,User acceptance test signed off,Y,=Yes,Yes,No,,Green,Priya (test lead),UAT sign-off,2027-02-05,,
+SYNTHETIC,TST-03,Testing and defects,Regression suite pass rate (%),N,>=98,96.5,97.0,,Amber,Priya (test lead),Regression run 6 Feb,2027-02-06,,
+SYNTHETIC,TEC-01,Technical,Production environment built and handed over,Y,=Yes,Yes,Yes,,Green,Sam (infrastructure lead),Handover checklist,2027-01-22,,
+SYNTHETIC,TEC-02,Technical,Performance test: 95th percentile page load at peak (seconds),Y,<=3.0,2.4,2.4,,Green,Sam (infrastructure lead),Performance test report,2027-01-05,2027-02-10,Re-run booked against the final build
+SYNTHETIC,TEC-03,Technical,Security review signed off,Y,=Yes,Yes,Yes,,Green,Lucia (security architect),Security sign-off,2027-01-27,,
+SYNTHETIC,TEC-04,Technical,Legacy CRM backup restore tested,Y,=Yes,Yes,Yes,,Green,Ines (legacy CRM application lead),Restore test log,2027-01-26,,
+SYNTHETIC,CUT-01,Cutover and rollback,Cutover dress rehearsals completed (2 of 2),Y,=Yes,Yes,No,,Green,Jon (cutover manager),DR2 log 6-7 Feb,2027-02-07,,
+SYNTHETIC,CUT-02,Cutover and rollback,Rollback rehearsed end to end,Y,=Yes,No,No,,Amber,Jon (cutover manager),DR2 log 6-7 Feb,2027-02-07,,No environment slot this week
+SYNTHETIC,SUP-01,Support and hypercare,Service desk knowledge articles published (count),N,>=40,44,30,,Green,Owen (service desk manager),Knowledge base report,2027-02-05,,
+SYNTHETIC,SUP-02,Support and hypercare,Hypercare roster for weeks 1-2 agreed,Y,=Yes,Yes,No,,Green,Owen (service desk manager),Hypercare roster,2027-02-04,,Weekend level-2 cover still open

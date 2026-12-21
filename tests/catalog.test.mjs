@@ -62,9 +62,24 @@ test('every available skill has a quick-start, an example output and three next 
   }
 });
 
-test('status language never claims release or approval', () => {
-  for (const v of Object.values(STATUS)) assert.doesNotMatch(`${v.label} ${v.detail}`, /released|approved/i);
-  assert.match(STATUS['release-candidate'].detail, /Chat verification pending/);
+test('the public site has exactly two statuses: Available and Coming soon', () => {
+  assert.deepEqual(Object.fromEntries(Object.entries(STATUS).map(([k, v]) => [k, v.label])), { available: 'Available', planned: 'Coming soon' });
+  for (const sk of skills) assert.equal(sk.availability, sk.download ? 'available' : 'planned', sk.slug);
+  for (const sk of skills) for (const k of ['release_status', 'wave', 'compatibility']) assert.equal(sk[k], undefined, `${sk.slug}.${k} must not be published`);
+});
+
+test('coming-soon skills publish only name, description, roles and industries', () => {
+  const planned = skills.filter((sk) => !sk.download);
+  const walk = (d) => (fs.existsSync(d) ? fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)])) : []);
+  const publicFiles = walk(path.join(APP, 'public')).map((f) => path.relative(path.join(APP, 'public'), f));
+  for (const sk of planned) {
+    assert.equal(sk.preview, null, `${sk.slug} preview`);
+    assert.equal(sk.quick_start, null, `${sk.slug} quick-start`);
+    assert.equal(sk.samples, null, `${sk.slug} samples`);
+    for (const k of ['example_invocations', 'expected_outputs', 'min_information', 'known_limitations']) assert.deepEqual(sk[k], [], `${sk.slug}.${k}`);
+    for (const k of ['schedule', 'runtime', 'data_levels', 'audience', 'version']) assert.equal(sk[k], undefined, `${sk.slug}.${k}`);
+    assert.ok(!publicFiles.some((f) => f.split(/[/\\]/).includes(sk.slug) || f.includes(`${sk.slug}-samples`) || f.startsWith(`skills/${sk.slug}.`)), `${sk.slug}: files in public/`);
+  }
 });
 
 test('public files and catalog carry no internal material and no other runtimes', () => {

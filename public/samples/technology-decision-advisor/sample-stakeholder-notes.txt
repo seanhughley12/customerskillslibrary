@@ -1,0 +1,11 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Litware, Inc. — stakeholder notes on the field service platform decision
+As of: Wed 13 Jan 2027 10:00
+Collected by the IT strategy office from evaluation-team messages, 6-12 Jan 2027. First names are invented.
+
+1. Tomas (enterprise architect), Mon 11 Jan: "Building it ourselves will be cheaper over five years — we would only pay hosting and licences."
+2. Ines (field service director), Fri 8 Jan: "Fabrikam's account manager told me their SOC 2 report is clean, so we can treat security as done."
+3. Marco (procurement lead), Tue 12 Jan: "Relecloud says the EU region will be live before we go live, so the residency issue goes away."
+4. Ines (field service director), Wed 6 Jan: "Technicians must not lose work in basements and plant rooms — offline is non-negotiable."
+5. Dana (finance business partner), Tue 12 Jan: "Use 8% a year for any renewal after a quoted term; Fabrikam renews at its then-current list price."
+6. Marco (procurement lead), Tue 12 Jan: "Proseware has not priced training yet; they will send it after the steering committee."

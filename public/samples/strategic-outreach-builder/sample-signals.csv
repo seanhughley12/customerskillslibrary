@@ -1,0 +1,7 @@
+data_label,signal_id,account,date,type,source_type,sensitive,summary,source
+SYNTHETIC,S2,Tailspin Toys,2026-12-15,new site or expansion,public,no,Second distribution centre to open in Q2 2027,Company announcement
+SYNTHETIC,S1,Northwind Traders,2027-01-07,new it leader,public,no,"Named Marcus as Chief Information Officer, starting 7 Jan 2027",Company press release
+SYNTHETIC,S4,Fabrikam,2026-12-20,security incident,public,yes,Reported a service outage after a security incident,News article
+SYNTHETIC,S6,Proseware,2026-03-03,funding,public,no,Raised a funding round,News article
+SYNTHETIC,S5,Coho Winery,,new site or expansion,second-hand,no,Might be building a new warehouse,Partner remark (E5)
+SYNTHETIC,S3,Wide World Importers,2026-12-10,merger or acquisition,public,no,Completed the acquisition of a regional distributor; systems to be combined during 2027,News release

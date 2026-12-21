@@ -14,7 +14,7 @@
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | A few figures typed or pasted: expected vs actual margin, accessorials paid vs billed, spot share | A quick bridge with labelled assumptions, an "Unexplained" line so it still ties, and what to check first |
 | 2 — Bring your work | A delivered-loads export (CSV or XLSX); optional customer terms, fuel surcharge table, lane plan, billing notes | The full investigation with exact numbers |
 | 3 — Connect (optional) | An export folder in OneDrive or SharePoint, or an enabled transportation-management or billing connector | The same, without uploading |
@@ -48,7 +48,7 @@ Everything is a draft; nothing is sent, billed or booked unless you confirm it.
 
 Steps: run the prompt once → hover over it and select **Schedule this** → choose when and how often (weekly, Monday 07:00) → **Save**. Results appear in your Chats list; manage them from the Task icon → **Scheduled** tab (Run now, Edit schedule, Pause, Delete).
 
-Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop. Scheduled runs cannot use uploads — keep the export in the named folder, saved before 07:00. A missing or out-of-date export returns a three-line notice. **Not yet documented: whether a scheduled task uses an installed skill** — test T-S1 checks it; until then treat scheduled mode as a pilot.
+Good to know: needs a Microsoft Copilot licence; up to 10 active and 50 total schedules per person; web and desktop. Scheduled runs cannot use uploads — keep the export in the named folder, saved before 07:00. A missing or out-of-date export returns a three-line notice. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

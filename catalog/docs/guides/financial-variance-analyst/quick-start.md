@@ -1,6 +1,6 @@
 # Financial Variance Analyst — quick start
 
-Skill for Microsoft 365 Copilot Chat · Finance collection · version 0.9.1 (pilot)
+Skill for Microsoft 365 Copilot Chat · Finance collection
 
 ## What it does
 
@@ -19,7 +19,7 @@ Month-end and quarter-end reviews, forecast updates, opex questions, and any tim
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Numbers typed or pasted, or nothing (use the sample) | Variances, F/U, ranked likely drivers and the question that would confirm each |
 | 2 Bring your work | A CSV or Excel export by period and account (and cost center) with actual and budget, forecast or prior year. Optional: units and prices, shipments and rates, headcount, budget-owner notes | The full brief with a bridge that ties, price/volume/mix, cost splits, scenarios and commentary |
 | 3 Optional | Name a finance workbook in OneDrive or SharePoint, or use an enabled finance connector | Same brief from the named source; needed for scheduled runs |
@@ -64,7 +64,7 @@ Steps:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage it from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: scheduled tasks need a Microsoft Copilot license; you can have up to 10 active and 50 total schedules. The first release covers Copilot Chat and Microsoft Copilot on web or desktop (not Teams, Outlook or mobile yet). A scheduled run can't use uploaded files, so name a OneDrive or SharePoint file or folder. If the file is missing or out of date, you get a three-line notice with the fix; if nothing crosses a threshold, a short all-clear. Whether a scheduled task uses an installed skill is not yet documented by Microsoft; test T-S1 checks it.
+Good to know: scheduled tasks need a Microsoft Copilot license; you can have up to 10 active and 50 total schedules. Scheduling works in Copilot Chat and Microsoft Copilot on web or desktop (not Teams, Outlook or mobile yet). A scheduled run can't use uploaded files, so name a OneDrive or SharePoint file or folder. If the file is missing or out of date, you get a three-line notice with the fix; if nothing crosses a threshold, a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Tips
 

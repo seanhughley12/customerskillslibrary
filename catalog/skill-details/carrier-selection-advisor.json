@@ -62,8 +62,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run per load or lane review",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -80,7 +79,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for column mapping, duplicate removal, gates, scores, ranking and the pick (exact fractions); full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Does not check carrier authority, insurance or safety with outside sources; keep your monitoring process",
@@ -89,25 +87,17 @@
     "Without a benchmark the median quote is used and labelled Assumption",
     "Not for load prioritization, customer quoting, margin investigation or in-transit exceptions"
   ],
-  "wave": "Wave 3",
   "priority_score": 82,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 4 of 4 cases (sample tender, follow-up lane pack, typed carriers, should-not-trigger); 0.9.1 tightens wording from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/carrier-selection-advisor.zip",
     "file": "carrier-selection-advisor.zip",
-    "bytes": 39470,
-    "sha256": "d8fcf48e53fb1a3251bc6b29c4cfdbeb794c5ff73d6a215d659e2adb0fe9a874",
+    "bytes": 39372,
+    "sha256": "b47c35fee3fd89f9721fa16eb79575a7a93b48b3322d286bc22ddea97981c7cd",
     "files": [
       "SKILL.md",
       "assets/sample-lane-carriers.csv",

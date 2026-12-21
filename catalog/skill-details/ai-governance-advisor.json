@@ -43,8 +43,7 @@
   "optional_enrichment": [
     "Data classification",
     "architecture notes",
-    "vendor documentation",
-    "internal AI policy"
+    "vendor documentation"
   ],
   "expected_outputs": [
     "Risk tier with reasons",
@@ -68,8 +67,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Thursday 10:00 intake queue review",
-    "data_source": "AI use-case intake list (SharePoint list or Excel) in a named site",
-    "status": "Not built"
+    "data_source": "AI use-case intake list (SharePoint list or Excel) in a named site"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -83,31 +81,111 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for scoring; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Regulatory requirements vary by jurisdiction",
-    "must not claim compliance"
+    "Not legal advice",
+    "Public frameworks (for example the NIST AI Risk Management Framework, ISO/IEC 42001 or the EU AI Act) are mentioned only to describe the general approach;",
+    "Ratings depend on what the submission says",
+    "It does not test models, inspect products, review contracts or verify vendor claims;",
+    "Quotes are only as accurate as the policy text it can read",
+    "Business days count Monday to Friday;"
   ],
-  "wave": "Wave 4",
   "priority_score": 78,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/ai-governance-advisor.zip",
+    "file": "ai-governance-advisor.zip",
+    "bytes": 51010,
+    "sha256": "84b2f955ee319cc877fc552f272c5f3b8a6c543faa5f69a285ccf7f6a06ea3c1",
+    "files": [
+      "SKILL.md",
+      "assets/sample-ai-policy.md",
+      "assets/sample-intake-list.csv",
+      "assets/sample-use-cases.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/ai_risk_tier.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-ai-policy.md",
+        "url": "samples/ai-governance-advisor/sample-ai-policy.md",
+        "bytes": 3361
+      },
+      {
+        "name": "sample-intake-list.csv",
+        "url": "samples/ai-governance-advisor/sample-intake-list.csv",
+        "bytes": 2694
+      },
+      {
+        "name": "sample-use-cases.md",
+        "url": "samples/ai-governance-advisor/sample-use-cases.md",
+        "bytes": 6569
+      }
+    ],
+    "zip": {
+      "url": "samples/ai-governance-advisor-samples.zip",
+      "file": "ai-governance-advisor-samples.zip",
+      "bytes": 5783,
+      "sha256": "5ba7eeae8eaaf9aac667656cdc607453987160b53fc6e25d70e2d4fa20efa938"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/ai-governance-advisor/expected-output.md",
+    "scheduled": "assets/previews/ai-governance-advisor/expected-output-scheduled.md",
+    "images": [],
+    "bottom_line": "4 use cases: Proposed 1 Stop, 2 Approve with conditions, 1 Approve; UC-104 is Stop as designed because it declines credit with no human review. 18 policy findings across 3 cases (5.2 prohibited use); 2 questions go to legal, and every call Needs your OK from the approvers in section 5.",
+    "next_best_actions": [
+      "Draft the redesign email to Marcus for UC-104",
+      "What if a credit analyst decides every UC-104 decline?",
+      "Build the AI Review Board pack: deck + register workbook + agenda"
+    ],
+    "sample_invocation": null,
+    "scheduled_invocation": "Run AI Governance Advisor in scheduled mode on the sample: weekly AI intake review."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/ai-governance-advisor/quick-start.md",
+    "what_it_does": "checks a proposed AI use case against your own AI policy before anyone approves it: an intake summary, a risk tier from a fixed rubric (data sensitivity × decision impact × autonomy × audience), the controls that tier needs, each gap with the policy clause quoted, a Proposed call (Approve · Approve with conditions · Pause · Stop as designed), who approves it, and a register entry. It never approves anything and never gives legal advice.",
+    "when_to_use": "when a team proposes an AI tool, agent or feature; before your AI review board meets; weekly for the intake queue.",
+    "advantages": [
+      {
+        "title": "A fixed rubric",
+        "text": "Score = D + I + A + U with written anchors, bands and four overrides, so the same facts get the same tier."
+      },
+      {
+        "title": "Claims tested",
+        "text": "\"no personal data\" or \"everything is reviewed\" is checked against the rest of the form; vendor claims never count as testing."
+      },
+      {
+        "title": "Your policy, quoted",
+        "text": "every obligation clause is checked and quoted word for word, never paraphrased."
+      },
+      {
+        "title": "Control library",
+        "text": "20 controls with IDs, so conditions are trackable."
+      },
+      {
+        "title": "A real call",
+        "text": "four ordered rules, a route by role, \"Needs your OK\" on every decision."
+      },
+      {
+        "title": "Legal stays with legal",
+        "text": "such questions are routed, never answered."
+      }
+    ]
+  },
+  "sample_invocation": "Run AI Governance Advisor on the sample data.",
+  "first_run": "Run AI Governance Advisor on the sample data."
 }

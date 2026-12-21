@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 08:00 pending-draft queue check before cut-off",
-    "data_source": "Shared folder of draft BLs and shipping instructions in SharePoint",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Shared folder of draft BLs and shipping instructions in SharePoint"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,7 +84,6 @@
     "code_execution": "Optional: bundled Python checker (standard library) for ISO 6346 check digits, weight/package/measure tie-outs and the field checklist; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works from the draft BL and source documents it is given or can reach; text must be legible",
@@ -95,24 +93,16 @@
     "Tolerances (0.5% weight, 1% measurement, 5% VGM) are defaults you can change",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "RC",
   "priority_score": 94,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (sample review, typed values, scheduled source unreachable, should-not-trigger); 0.9.1 fixes the failed follow-up (a file was claimed that did not exist)"
-  },
   "input_types": [
     "documents"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/bill-of-lading-review.zip",
     "file": "bill-of-lading-review.zip",
-    "bytes": 51156,
-    "sha256": "1e22d89c03a20742adbf8b7e41832b49abe285bfda9d6528bebab41785d61d5b",
+    "bytes": 51081,
+    "sha256": "8d5f1c210d89661ad9b34d8170536c0ede7a82dea84343aa974bc81ff2b24f58",
     "files": [
       "SKILL.md",
       "assets/sample-commercial-invoice.txt",

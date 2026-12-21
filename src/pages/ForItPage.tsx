@@ -49,7 +49,7 @@ function AddSkills() {
               Each skill is a personal skill: each person uploads each skill they want in Copilot ({upload.path}). You can hand them the ZIP or the library link.
             </p>
             <p className="mt-3 text-[14px] text-subtle">
-              <span className="font-medium text-ink">Org-wide package: coming soon.</span> Deploying to everyone through a Microsoft 365 app package is not yet available or tested for this library.
+              <span className="font-medium text-ink">Org-wide package: coming soon.</span> Deploying to everyone through a Microsoft 365 app package is not available yet.
             </p>
           </div>
         </div>
@@ -88,7 +88,7 @@ function AddSkills() {
             ))}
           </ul>
           <p className="t-meta mt-3 text-muted">
-            Then in Copilot: {upload.path}, and choose the file. {site.counts.planned} more skills are planned and not yet available.
+            Then in Copilot: {upload.path}, and choose the file.{site.counts.planned ? ` ${site.counts.planned} more skills are coming soon.` : ''}
           </p>
 
           <div className="mt-8 rounded-xl border border-line bg-white p-5" data-testid="requirements">

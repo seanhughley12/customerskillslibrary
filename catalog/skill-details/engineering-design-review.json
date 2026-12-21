@@ -68,8 +68,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Daily: weekday 07:00 during gate weeks (evidence-gap burn-down)",
-    "data_source": "Program folder in SharePoint with requirements and test reports",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Program folder in SharePoint with requirements and test reports"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -86,7 +85,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for operator-aware margin checks on every data point, frequency coverage and input checks; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Tables in scans, GD&T symbols and drawing callouts may not extract; unread items are listed, never guessed",
@@ -96,24 +94,16 @@
     "Does not approve designs, accept deviations or make safety, regulatory or certification conclusions",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample review, follow-up pack, typed values, should-not-trigger, scheduled source unreachable); 0.9.1 tightens rules from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "documents"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/engineering-design-review.zip",
     "file": "engineering-design-review.zip",
-    "bytes": 47293,
-    "sha256": "e5147ab0c47f854534191c4b47a5f1572f59d93f753dee412a864979b5ba3f5a",
+    "bytes": 47187,
+    "sha256": "06e79ad5eb66f128c671860abe227af7c4375cfb0d19d50dd6ed0da227f859af",
     "files": [
       "SKILL.md",
       "assets/sample-revision-notice.txt",

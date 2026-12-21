@@ -1,0 +1,21 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+option,line,ledger,timing,year,end_year,amount,submitted,low,high,include,status,source
+A,"Robotic case packing, palletizing and AGV equipment and integration",cost,one-time,0,,1850.0,,,,yes,Confirmed,Litware Robotics quote LR-2611
+A,Installation and commissioning,cost,one-time,0,,220.0,,,,yes,Confirmed,Litware Robotics quote LR-2611
+A,Training and changeover downtime,cost,one-time,0,,80.0,,,,yes,Assumption,Proposer estimate
+A,Agency labour released (8 roles x $65.0K),benefit,recurring,1,,520.0,,,,yes,Confirmed,HR agency invoices; 8 Line 2 agency roles end
+A,Damage and scrap reduction,benefit,recurring,1,,90.0,,,,yes,Assumption,Proposer estimate
+A,Robot software licence,cost,recurring,1,,25.0,,,,yes,Confirmed,Litware Robotics quote LR-2611
+A,Maintenance and spares (LitCare service plan),cost,recurring,1,,92.0,omitted,,,yes,Confirmed,Quote LR-2611 optional plan; maintenance lead: required
+B,Automatic case erector and cobot palletizing cell,cost,one-time,0,,620.0,,,,yes,Confirmed,Litware Robotics quote LR-2614
+B,Installation,cost,one-time,0,,90.0,,,,yes,Confirmed,Litware Robotics quote LR-2614
+B,Training,cost,one-time,0,,30.0,,,,yes,Assumption,Proposer estimate
+B,Agency labour released (4 roles x $65.0K),benefit,recurring,1,,260.0,,,,yes,Confirmed,HR agency invoices; 4 Line 2 agency roles end
+B,Damage and scrap reduction,benefit,recurring,1,,40.0,,,,yes,Assumption,Proposer estimate
+B,Maintenance and spares (service plan),cost,recurring,1,,31.0,,,,yes,Confirmed,Litware Robotics quote LR-2614 service plan
+C,Variable-speed compressor and heat recovery,cost,one-time,0,,520.0,,,,yes,Confirmed,Proseware Air Systems quote FA-0937
+C,Installation and leak repair,cost,one-time,0,,60.0,,,,yes,Confirmed,Proseware Air Systems quote FA-0937
+C,Electricity savings,benefit,recurring,1,,128.0,,,,yes,Assumption,"Trey Research energy audit, Nov 2026"
+C,Avoided overhaul of the two old compressors,benefit,recurring,1,,15.0,,,,yes,Assumption,Maintenance records 2023-2026
+C,Service contract,cost,recurring,1,,12.0,,,,yes,Confirmed,Proseware Air Systems quote FA-0937
+C,Utility efficiency rebate,benefit,one-time,1,,90.0,,0,90,yes,Assumption,Relecloud Energy rebate application (submitted 4 Jan 2027)

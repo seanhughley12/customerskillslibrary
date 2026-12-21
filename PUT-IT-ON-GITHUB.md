@@ -8,10 +8,9 @@ About 15 minutes. You need a GitHub account. Nothing here makes the site public 
 Share links on the site and the link inside the "Download all skills" README already point to this address
 (set in `content/site.json` → `site_url`).
 
-> **Before anything goes public:** the library is a preview release and not yet approved for external
-> distribution. Keep the repository **private** until you have publishing approval. (A private repository
-> can only publish a Pages site on paid GitHub plans; on a free plan, wait for approval before switching it
-> to public.)
+> **Private or public:** you can start with a **private** repository and make it public when you are ready.
+> (A private repository can only publish a Pages site on paid GitHub plans; on a free plan, the site goes
+> live once the repository is public.)
 
 ## 1. Create the repository (private)
 
@@ -25,8 +24,9 @@ Share links on the site and the link inside the "Download all skills" README alr
 
 **Easiest (no software):**
 1. On the new repository page, select **uploading an existing file**.
-2. Open the `skills-exchange-app` folder on your computer, select everything inside it **except**
-   `node_modules`, `dist`, `dist-portable` and `.cache` (if present), and drag it into the browser.
+2. Unzip `customerskillslibrary-site.zip`, open the `customerskillslibrary` folder, select everything inside
+   it and drag it into the browser. (Working from the build folder instead? Leave out `node_modules`, `dist`,
+   `dist-portable`, `dist-single`, `.cache`, `qa` and `SCOUT-HANDOFF.md`.)
    Make sure the hidden `.github` folder is included (on Windows: View → Show → Hidden items).
 3. Write a short message such as "First version" and select **Commit changes**.
 
@@ -46,9 +46,9 @@ Back in **Settings → Pages**, the address is shown at the top:
 `https://seanhughley12.github.io/customerskillslibrary/`. Open it, try a skill page and a Download button,
 then refresh the page to check deep links work.
 
-## 5. Pre-launch: hidden from search engines (on for now)
+## 5. Before launch: hidden from search engines (on for now)
 
-While the site is being tested, every page tells search engines not to list it
+Until you launch, every page tells search engines not to list it
 (`<meta name="robots" content="noindex, nofollow">`), and the build adds a `robots.txt` with `Disallow: /`.
 People with the link can still open it. (Search engines only read `robots.txt` at the root of
 `seanhughley12.github.io`, so the meta tag on each page is what actually keeps the site out of results.)
@@ -70,14 +70,13 @@ Upload the changed files again (or push), and the site rebuilds automatically. T
 |---|---|
 | The Actions run fails at "npm ci" | Make sure `package.json` and `package-lock.json` were both uploaded; if they were, see below |
 | The site shows a blank page | Check the repository name matches the address; the build uses it automatically |
-| "Pages" is not available on a private repo | Your plan doesn't support it; wait for approval, then make the repo public |
+| "Pages" is not available on a private repo | Your plan doesn't support it; make the repository public when you are ready |
 | A Download gives "not found" | The `public/skills` folder was not uploaded — upload it again |
 
 ### If `npm ci` fails on the first Actions run
 
-The `package-lock.json` in this folder was prepared without internet access, so GitHub may reject it the
-first time. The fix takes a minute on any computer with Node.js 22.18 or later: open a terminal in the
-`skills-exchange-app` folder, run `npm install --package-lock-only` once (it only rewrites
+GitHub may reject the included `package-lock.json` the first time. The fix takes a minute on any computer with Node.js 22.18 or later: open a terminal in the
+site folder, run `npm install --package-lock-only` once (it only rewrites
 `package-lock.json` and installs nothing), then commit the updated `package-lock.json` and push it (or
 upload just that file on GitHub with **Add file → Upload files**). The workflow starts again on its own and
 should pass.

@@ -1,0 +1,4 @@
+data_label,as_of,initiative_id,title,lever,line_ids,start_month,planned_run_rate,baseline_monthly,owner_role,status_note
+SYNTHETIC,2027-01-15,IN-01,Print fleet consolidation,Consolidate printers; default double-sided,L-08;L-24;L-37,2026-09,10800,3300,Finance controller,Live since September
+SYNTHETIC,2027-01-15,IN-02,Travel pre-approval (Finance and HR),Pre-approval for trips over $500,L-06;L-15,2026-10,14400,5600,Finance controller,Live since October
+SYNTHETIC,2027-01-15,IN-03,Cloud storage tiering,Move cold data to archive tier,L-18,2026-11,36000,15000,IT lead,Live since November

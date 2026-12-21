@@ -1,0 +1,10 @@
+data_label,id,type,raised,item,owner_role,owner_name,owner_team,due,status,closed,potential,interim_control,source
+SYNTHETIC,A-120,Action,2027-01-04 09:40,Agree new carrier collection slots to spread the 18:00 peak,Transport planner,Kofi,Transport,2027-01-20,Open,,,,Tier 2 meeting 4 Jan
+SYNTHETIC,A-124,Quality,2027-01-04 06:40,Retrain packers on the carton spec for fragile items,Packing lead,Ines,DC operations,2027-01-08,Open,,,,Tier 1 huddle 4 Jan
+SYNTHETIC,A-129,Safety,2027-01-06 11:30,Replace cracked tread on mezzanine stair B,Facilities lead,Sam,Facilities,2027-01-12,Open,,Medium,Stair B coned off; use stair A,Shift walk
+SYNTHETIC,A-131,Safety,2027-01-11 20:40,Near miss: reach truck reversing out of a trailer at door 4 passed about 1 m from a picker crossing the dock,EHS coordinator,Lena,EHS,2027-01-13,Open,,High,Barrier and spotter at door 4; cross at the marked crossing only,Late shift lead
+SYNTHETIC,A-118,Safety,2026-12-21 10:15,Repaint worn pedestrian walkway at the aisle 12 crossing,Facilities lead,Sam,Facilities,2027-01-08,Closed,2027-01-11,Medium,,Shift walk; closure checked by day shift lead
+SYNTHETIC,A-122,Action,2026-12-30 14:05,Repair dock leveller at door 7 (door out of use),Maintenance planner,Raj,Maintenance,2027-01-04,Open,,,,Tier 1 huddle 30 Dec
+SYNTHETIC,A-127,Action,2027-01-07 07:10,Order replacement scanner batteries,Day shift lead,Ana,DC operations,2027-01-15,Open,,,,Tier 1 huddle 7 Jan
+SYNTHETIC,A-132,Safety,2027-01-11 20:55,"Near miss at door 4: reach truck reversing from a trailer, picker crossing the dock about 1 m away",EHS coordinator,Lena,EHS,2027-01-13,Open,,High,Barrier and spotter at door 4; cross at the marked crossing only,Observation form
+SYNTHETIC,A-126,Quality,2027-01-11 15:20,Check slot labels in aisles 7-9 after Friday's re-slot,Inventory control lead,Tom,DC operations,2027-01-13,Open,,,,Late shift lead

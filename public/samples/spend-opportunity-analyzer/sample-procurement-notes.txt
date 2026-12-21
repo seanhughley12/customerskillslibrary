@@ -1,0 +1,13 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+Contoso, Ltd. — procurement leadership notes · as of Mon 4 Jan 2027 · spend period 1 Jan – 31 Dec 2026
+Prepared by Dana (procurement analyst) after the 15 Dec 2026 leadership meeting. Company: Contoso, Ltd., an industrial manufacturer with plants in Dallas, Columbus and Reno.
+
+1. MRO: "MRO compliance is fixed — since the June catalog relaunch about 90% of MRO spend goes through the Fabrikam Industrial Supply contract." (category lead, MRO)
+2. Payment terms policy PP-07: standard terms are Net 60. Suppliers under $50,000 a year and utilities may stay on shorter terms.
+3. Finance uses an 8% cost of capital for working-capital cases.
+4. FY2027 savings target: $1,200,000 P&L savings, agreed with the CFO. Finance counts savings only as price-times-volume reductions against 2026 prices paid.
+5. Professional services: the frameworks with Litware Advisory and Trey Research Partners expired in 2025 and were not renewed.
+6. Resins: annual price letters with Fabrikam Polymers and Litware Plastics are held by the resin category manager; they are not in the contract register.
+7. Columbus buys cartons locally from Alpine Packaging since a 2025 shortage at Northwind Packaging. The shortage ended in Q1 2026.
+8. Temporary labour: do not move volume between agencies before the union consultation ends in March 2027 (HR director).
+9. Spend export: AP invoice lines for 2026, all plants, USD. Utilities are paid without purchase orders by design.

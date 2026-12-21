@@ -2,15 +2,15 @@
 
 **Bottom line:** 1 overdue, 1 at risk, 1 with stalled sign-offs, 1 stale and 3 on track. ECR-2027-014 needs the board today: its supply-ready date is 21 days after the requested effectivity.
 
-| Change | Title | Stage | Target | Status | Why | Owner role |
-|---|---|---|---|---|---|---|
-| ECN-2026-088 | Handlebar grip compound change | Implementing | Wed 6 Jan 2027 | 🔴 Overdue | 7 days past target; grip stock at supplier not converted | Change coordinator |
-| ECR-2027-014 | Rack, fender and bracket fastener to stainless | In review | Wed 24 Feb 2027 | 🔴 At risk | Ready 17 Mar, 21 days after target | Change coordinator |
-| ECN-2026-091 | Chain guide bracket hole position | In review | Mon 1 Mar 2027 | 🟠 Sign-off stalled | 3 of 6 sign-offs; in review 23 days | Change coordinator |
-| ECN-2026-079 | Kickstand spring second source | Approved | Mon 15 Feb 2027 | 🟠 Stale | No update for 26 days | Change coordinator |
-| ECN-2026-072 | Pedal axle thread specification | Implementing | Wed 3 Feb 2027 | 🟢 On track | — | Change coordinator |
-| ECN-2026-090 | Light bracket powder coat colour | Approved | Wed 10 Feb 2027 | 🟢 On track | — | Change coordinator |
-| ECN-2027-003 | Battery pack label text update | Draft | Thu 1 Apr 2027 | 🟢 On track | — | Change coordinator |
+| Change | Title | Stage | Target | Why | Owner role |
+| --- | --- | --- | --- | --- | --- |
+| ECN-2026-088 | Handlebar grip compound change | Implementing | Wed 6 Jan 2027 | 7 days past target; grip stock at supplier not converted | Change coordinator |
+| ECR-2027-014 | Rack, fender and bracket fastener to stainless | In review | Wed 24 Feb 2027 | Ready 17 Mar, 21 days after target | Change coordinator |
+| ECN-2026-091 | Chain guide bracket hole position | In review | Mon 1 Mar 2027 | 3 of 6 sign-offs; in review 23 days | Change coordinator |
+| ECN-2026-079 | Kickstand spring second source | Approved | Mon 15 Feb 2027 | No update for 26 days | Change coordinator |
+| ECN-2026-072 | Pedal axle thread specification | Implementing | Wed 3 Feb 2027 | — | Change coordinator |
+| ECN-2026-090 | Light bracket powder coat colour | Approved | Wed 10 Feb 2027 | — | Change coordinator |
+| ECN-2027-003 | Battery pack label text update | Draft | Thu 1 Apr 2027 | — | Change coordinator |
 
 **What changed since last run** (from the log dates) — New: ECR-2027-014, ECN-2027-003 · Moved: ECR-2027-014 Draft → In review; ECN-2026-090 In review → Approved; ECN-2026-085 Implemented → Closed · Closed: ECN-2026-085.
 

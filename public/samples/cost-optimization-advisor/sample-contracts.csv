@@ -1,0 +1,7 @@
+data_label,as_of,contract_id,vendor,product,function_tag,line_id,cost_center,owner_role,seats_paid,seats_active_90d,price_per_seat_month,annual_cost,renewal_date,notice_days,auto_renew,termination_fee,migration_cost
+SYNTHETIC,2027-01-15,C-01,Litware,Litware Sign,e-signature,L-04,CC-100,Finance controller,60,48,28.00,20160,2027-07-01,60,Yes,0,
+SYNTHETIC,2027-01-15,C-02,Proseware,Proseware eSign,e-signature,L-12,CC-200,HR lead,45,38,36.00,19440,2027-03-01,30,Yes,3000,2500
+SYNTHETIC,2027-01-15,C-03,Relecloud,Relecloud Survey,survey,L-28,CC-400,Marketing lead,30,24,24.00,8640,2027-09-01,60,Yes,2000,1500
+SYNTHETIC,2027-01-15,C-04,Trey Research,Trey Research Forms,survey,L-13,CC-200,HR lead,20,11,32.00,7680,2027-02-01,60,Yes,4800,500
+SYNTHETIC,2027-01-15,C-05,Contoso,Contoso Pulse,survey,L-34,CC-500,Guest Services lead,50,41,19.00,11400,2027-10-01,90,Yes,0,
+SYNTHETIC,2027-01-15,C-06,Contoso,Contoso Canvas,design and collaboration,L-19,CC-300,IT lead,120,64,70.00,100800,2027-04-01,45,Yes,0,

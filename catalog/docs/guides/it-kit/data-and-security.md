@@ -1,7 +1,6 @@
 # Data access and governance — The Skills Exchange
 
 For: IT, security, compliance and data-protection reviewers.
-Applies to: all 10 skills at version 0.9.1 (3 pilots, 7 release candidates). None is formally verified in Copilot Chat or approved for external release.
 
 ## In short
 
@@ -15,7 +14,7 @@ Applies to: all 10 skills at version 0.9.1 (3 pilots, 7 release candidates). Non
 ## What is in a package
 
 | Item | What it is | Can it act on its own? |
-|---|---|---|
+| --- | --- | --- |
 | `SKILL.md` | The method: steps, rules, output layout, guardrails. Plain text | No — Copilot reads it as instructions |
 | `references/` | Methodology, output patterns, example output, next best actions, `about.md` (version and changelog) | No |
 | `assets/` | Fictional sample data, labelled synthetic in every file | No |
@@ -26,7 +25,7 @@ Before release, every package is checked for: valid structure and front matter; 
 ## What a skill can and cannot access
 
 | Can | Cannot |
-|---|---|
+| --- | --- |
 | Read what the user types, pastes or attaches in the chat | Read anything the user could not already open |
 | Read Microsoft 365 content Copilot can already reach for the user (meetings, mail, files, Teams), when the request calls for it (Level 3) | Grant itself permissions, bypass sensitivity labels or change sharing |
 | Use a Copilot connector your admin has already enabled for that user (optional) | Bring its own connector, API key or service account |
@@ -36,7 +35,7 @@ Before release, every package is checked for: valid structure and front matter; 
 ### The three data levels
 
 | Level | Data | Governance view |
-|---|---|---|
+| --- | --- | --- |
 | 1 — Start now | What the user types or pastes, or the bundled sample | Same as any Copilot chat |
 | 2 — Bring your work | Files the user uploads to the chat | Same as uploading a file to Copilot |
 | 3 — Connect (optional) | Files, meetings, mail or Teams content Copilot can already reach for the user; optional enabled connectors | Uses the user's existing Copilot permissions only. If oversharing is a concern, address it in Microsoft 365 permissions — the skill does not change that exposure |
@@ -93,7 +92,7 @@ Each skill is written to stop at a draft. Next best actions turn the answer into
 ## Not tested — do not plan on it yet
 
 - Organisation-wide deployment of individual skills to Copilot Chat. The "Download all skills" button gives IT every skill ZIP to review; it does not install anything.
-- Several skills in one upload. Copilot Chat did not accept this when the library owner tried it.
+- Several skills in one upload.
 - Skills in Copilot in Teams, Outlook or on mobile.
 - Scheduled tasks invoking an installed skill.
 - Level 3 with live Microsoft 365 data at scale.

@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a negotiation is scheduled",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -81,31 +80,116 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for the price test, positions, BATNA and package values; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Index data may be unavailable",
-    "pass-through test must accept user-supplied indices"
+    "The price test is only as good as the cost shares and indices the user supplies",
+    "The supplier's real floor is unknown",
+    "Switching cost, switching time and alternative prices are inputs",
+    "Not-priced items (index clauses, price holds, forecasts, term length) are listed but not valued",
+    "It does not draft contract clauses, review legal terms, assess supplier risk, level competing quotes or negotiate"
   ],
-  "wave": "Wave 3",
   "priority_score": 84,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/supplier-negotiation-advisor.zip",
+    "file": "supplier-negotiation-advisor.zip",
+    "bytes": 51157,
+    "sha256": "ddbd6cdda98a6cd0695c04f1317bdfe14c768e09cce8ac55f1c6e91dedf4809f",
+    "files": [
+      "SKILL.md",
+      "assets/sample-buyer-notes.txt",
+      "assets/sample-negotiation-lines.csv",
+      "assets/sample-supplier-letter.txt",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/negotiation_prep.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-buyer-notes.txt",
+        "url": "samples/supplier-negotiation-advisor/sample-buyer-notes.txt",
+        "bytes": 2552
+      },
+      {
+        "name": "sample-negotiation-lines.csv",
+        "url": "samples/supplier-negotiation-advisor/sample-negotiation-lines.csv",
+        "bytes": 7264
+      },
+      {
+        "name": "sample-supplier-letter.txt",
+        "url": "samples/supplier-negotiation-advisor/sample-supplier-letter.txt",
+        "bytes": 1152
+      }
+    ],
+    "zip": {
+      "url": "samples/supplier-negotiation-advisor-samples.zip",
+      "file": "supplier-negotiation-advisor-samples.zip",
+      "bytes": 4518,
+      "sha256": "cbd8fea1e22480ebd48d677c5531510415f7ee42a24669c06565b88026d1951c"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/supplier-negotiation-advisor/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/supplier-negotiation-advisor/positions-chart.png"
+    ],
+    "bottom_line": "🟠 Balanced — open at USD 1.8839/kg (+1.8%), aim for USD 1.9148 (+3.5%, index-justified) and walk away above USD 1.9755 (+6.8%, switching to Proseware Resins); the +9.0% ask is USD 293.0K a year above target. The indices support +3.50 pts where the letter's claims add up to +9.00, and the July 2025 rise already over-recovered USD 106.5K a year; step 2, the walk-away and offers O2 and O3 need the Head of Procurement — Needs your OK before Thu 18 Feb 2027.",
+    "next_best_actions": [
+      "Build the negotiation pack: workbook + mandate memo + meeting invite",
+      "Re-run the positions for a 12-month term instead of 24",
+      "Turn the supplier arguments into a one-page call sheet"
+    ],
+    "sample_invocation": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase.",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/supplier-negotiation-advisor/quick-start.md",
+    "what_it_does": "Prepares you for one supplier negotiation — a price increase, a renewal or a new price. You get: - a fact base: spend, volume trend and price history; - a price test: the supplier's ask against the cost indices and cost breakdown you hold, with each claim checked; - your bargaining position, your best alternative (BATNA) and its real cost; - opening, target and walk-away prices, with the arithmetic and who must approve them; - a priced list of what to ask for and what to offer, and up to three trade packages; - answers to the supplier's arguments, an agenda and an opening email draft.",
+    "when_to_use": "Before a price-increase meeting, a renewal or a supplier call — and again when the supplier counters. Not for levelling quotes, legal review, supplier due diligence, or negotiating on your behalf.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Tests the ask with a fixed formula: each cost share × its index change since your last price change. It also checks every claim in the supplier's letter against the matching index, showing both values."
+      },
+      {
+        "title": "",
+        "text": "Finds an earlier increase that went beyond its index, and the volume give-back owed when your volume grows."
+      },
+      {
+        "title": "",
+        "text": "Prices your alternative honestly, including the switching cost and the weeks you would pay the higher price while switching."
+      },
+      {
+        "title": "",
+        "text": "Sets opening, target, step 2 and walk-away with the same formulas every time, and flags what needs your approver."
+      },
+      {
+        "title": "",
+        "text": "Values each trade (consignment stock, payment terms) and ranks the packages by effective price."
+      },
+      {
+        "title": "",
+        "text": "Keeps your positions and BATNA out of every supplier-facing draft. No bluffs."
+      },
+      {
+        "title": "",
+        "text": "A bundled script does the arithmetic; a manual method works without Python."
+      }
+    ]
+  },
+  "sample_invocation": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase.",
+  "first_run": "Run Supplier Negotiation Advisor on the sample. Prepare me to negotiate the resin price increase."
 }

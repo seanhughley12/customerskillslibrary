@@ -3,13 +3,13 @@
 **Bottom line:** 🟠 Recommend Contoso with conditions at USD 361.6K–368.6K over 5 years — Proseware's cheapest headline (USD 262.5K) loses once its excluded installation, ex-works freight, second-year warranty and higher running costs are added. Before award, Contoso must extend its quote (it expires Wed 10 Feb, two days before the decision) and confirm the UL 508A panel; Fabrikam is the fallback if it can meet the need date — Needs your OK.
 
 | Lowest headline | Lowest TCO | Recommendation | Open items | Risk flags (H / M / L) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Proseware USD 262.5K | Contoso USD 361.6K–368.6K | 🟠 Contoso, with conditions | 2 (Proseware, Contoso) | 1 / 4 / 1 |
 
 ### 1. Scope coverage matrix
 
 | # | Requirement | Contoso | Fabrikam | Proseware |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | R1 | Flow-wrapper, 120 packs/min, 2 format sets (Must) | ✅ Included | ✅ Included | ✅ Included |
 | R2 | Delivered DAP Litware plant (Must) | ✅ Included | ✅ Included | ❌ Excluded — EXW; buyer adder: freight |
 | R3 | Installation and commissioning (Must) | ✅ Included (USD 18,500) | ✅ Included (EUR 21,000) | ❌ Excluded — open item |
@@ -25,7 +25,7 @@ Musts fully included: Contoso 4 of 5, Fabrikam 4 of 5, Proseware 2 of 5. No supp
 ### 2. Normalized TCO (USD, 5 years)
 
 | Line | Contoso | Fabrikam | Proseware |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Headline as quoted | USD 284,900 | EUR 268,000 | USD 262,500 |
 | Headline in USD | 284,900 | 290,780 | 262,500 |
 | Options and adders | 0 | +7,053 UL 508A panel | +7,900 warranty year 2; +4,800 freight |
@@ -59,7 +59,7 @@ No open item changes first place.
 ### 4. Risk flags
 
 | Severity | Supplier | Flag | Evidence | Effect if not cleared |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 🔴 High | Fabrikam | Lead time (scored in Delivery) | "16 weeks after order" → Fri 4 Jun 2027, 7 days late | Line 3 start-up at risk |
 | 🟠 Medium | Contoso | Certification | "control panel built to NFPA 79"; UL 508A not stated | Panel may need an upgrade |
 | 🟠 Medium | Contoso | Validity | "Valid until Wed 10 Feb 2027", before the decision | Price can lapse before award |
@@ -74,7 +74,7 @@ Positive signals: tie-outs — all quotes tie to their totals; full Scope covera
 Weights: Default (Assumption — the RFQ sets none): TCO 40 · Delivery 20 · Scope 20 · Risk 20
 
 | Rank | Supplier | TCO | Delivery | Scope | Risk | Weighted |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Contoso | 100.0 | 100 | 100.0 | 65 | 93.0 |
 | 2 | Fabrikam | 98.9 | 75 | 100.0 | 85 | 91.6 |
 | 3 | Proseware | 98.2 | 100 | 58.3 | 85 | 87.9 |
@@ -88,7 +88,7 @@ Conditions: Contoso extends validity in writing before Wed 10 Feb 2027 (buyer); 
 Fallback: Fabrikam, if it can deliver by Fri 28 May 2027 and offers an advance-payment guarantee.
 
 | Supplier | Question (draft — we are asking …) | Why it matters | Affects ranking or award |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Contoso | to extend quote validity to at least Fri 26 Feb 2027, in writing | Quote lapses before the decision | Yes |
 | Contoso | to confirm the panel is UL 508A listed, or price the upgrade | Open item up to USD 7,053 | Yes |
 | Contoso | for 5-year prices of OEM-only sealing jaws and knives | Single-source spares | No |

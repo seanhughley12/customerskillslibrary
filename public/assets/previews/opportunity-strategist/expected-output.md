@@ -7,7 +7,7 @@
 **Bottom line:** Proseware is still talking — on Fri 8 Jan Tomas said his finance team scored our demo highest — but the deal is stuck behind our security pack, 38 days overdue, and a CFO silent for 42 days. Send Ravi the pack today, then reach Helen through Tomas before the committee pack closes on Fri 15 Jan.
 
 | Value · close | Days since customer touch (all · economic buyer) | Close-date pushes | Buying group | Evidence |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | $480.0K · Wed 31 Mar 2027 | 3 · 42 | 2 (+103 days) | 7/15 (46.7%) | 10/20 (50.0%) |
 
 Since Mon 4 Jan: **New** — Tomas's positive signal [E22] · **Resolved** — Tomas came back as promised [E16 → E22] · **Worse** — close pushed 29 Jan → 31 Mar [E19]; pack 31 → 38 days overdue; Helen 35 → 42 days silent.
@@ -34,7 +34,7 @@ Fri 15 Jan  Committee pack closes ◀ · Wed 20 Jan budget committee
 ### 2 Why it has stalled
 
 | # | Hypothesis | State | Evidence | Counter-evidence |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1= | H9 Our follow-up gap | **Confirmed** | Pack promised by Fri 4 Dec [E09]; Ravi's 15 Dec chase unanswered [E15]; "security is still open on your side" [E22] | None found |
 | 1= | H7 Security blocker (same root) | **Confirmed** | Ravi "can't put a vendor forward" without both [E08, E15] | Nothing says we would fail it |
 | 3 | H3 Champion weak or left | **Confirmed** | Marta moves to shared services 4 Jan; Tomas leads [E12] | Marta still warned us [E13]; Tomas engaging [E22] |
@@ -48,7 +48,7 @@ Not evidenced: H1 No compelling event (counter: support ends 30 Sep 2027 [E01]) 
 ### 3 Buying group
 
 | Role | Person | Last touch | Score | Position | Gap → move |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Economic buyer | Helen, CFO | Mon 30 Nov (42 d) | 2 | Wants payback, a comparison [E05, E13] | Silent 6 weeks → via Tomas and an executive sponsor |
 | Champion | Marta — moved 4 Jan | Wed 16 Dec (26 d) | 2 | Supportive, not day to day [E12] | Ask her for one intro to Helen |
 | Evaluator | Tomas, Finance Systems Mgr | Fri 8 Jan (3 d) | 3 | Positive [E22] | Not yet a champion → reference call |
@@ -62,7 +62,7 @@ Evidence 10/20: Confirmed — compelling event, criteria, competition · Indicat
 ### 4 Competitive position
 
 | Customer criterion [Marta, E01] | Us | Litware | Move |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Month-end close in 5 days (from 9) | **Strength** — finance team scored our demo highest [E22] | Scored lower [E22] | Reference call on close time |
 | Works with the warehouse system | Not evidenced — demoed, no customer verdict [E04] | Not stated | Ask Tomas to confirm the fit |
 | SOC 2 Type II and single sign-on | **Gap** — pack 38 days overdue [E09, E15] | Not stated | Deliver this week |
@@ -73,7 +73,7 @@ Price: $480,000 − $384,000 = **$96.0K**; $96,000 ÷ $480,000 = **20.0%** of ou
 ### 5 Next three moves
 
 | # | Move | Owner | By | Closes |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 1 | Send Ravi the questionnaire and SOC 2 report, with an apology and a named owner; ask for a review slot | Kofi; security owner checks — Needs your OK | Tue 12 Jan | H9, H7 |
 | 2 | Ask Tomas and Marta for 20 minutes with Helen; your executive sponsor asks in parallel (Needs your OK) | You | Wed 13 Jan | H2, economic buyer |
 | 3 | Book Tomas's reference call; agree a dated plan to 20 Jan and signature, naming procurement and legal | You with Tomas | Thu 14 Jan | Champion, H8, next step |

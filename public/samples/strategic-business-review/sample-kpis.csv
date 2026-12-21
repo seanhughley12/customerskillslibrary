@@ -1,0 +1,13 @@
+data_label,kpi_id,objective_id,kpi,unit,direction,actual_2025q4,actual_2026q1,actual_2026q2,actual_2026q3,target_2026q3,original_target,restated_approved,horizon_target,horizon_period,prior_status,note
+SYNTHETIC,K03,O1,"Share of wallet, top-50 accounts",% of account spend,higher,21.4,21.6,22.0,22.3,22.5,,,28.0,2028Q4,Green,
+SYNTHETIC,K06,O2,Cost to serve per order,$ per order,lower,41.0,40.2,39.5,38.6,38.0,,,32.0,2028Q4,Amber,
+SYNTHETIC,K04,O2,Digital order share,% of orders,higher,18.0,23.5,29.0,36.5,30.0,,,55.0,2028Q4,Green,
+SYNTHETIC,K02,O1,New foodservice accounts won,accounts per quarter,higher,22,25,24,27,28,,,40,2028Q4,Amber,
+SYNTHETIC,K08,O3,Customer satisfaction score,score 0-100,higher,78,77,77,76,79,,,85,2028Q4,Amber,
+SYNTHETIC,K12,O4,Inventory days,days,lower,47,46,46,45,44,,,35,2028Q4,Red,
+SYNTHETIC,K05,O2,Active digital customers,customers,higher,1850,2300,2750,3400,3350,,,7000,2028Q4,Amber,
+SYNTHETIC,K09,O3,On-time in-full delivery,%,higher,94.0,94.5,95.1,95.6,95.0,,,97.0,2028Q4,Green,
+SYNTHETIC,K10,O4,Gross margin,% of revenue,higher,24.8,24.6,24.1,23.7,25.0,,,26.5,2028Q4,Amber,
+SYNTHETIC,K11,O4,Operating expense ratio,% of revenue,lower,17.5,17.3,17.2,16.9,17.0,,,15.5,2028Q4,Green,
+SYNTHETIC,K01,O1,Specialty foodservice revenue,$M per quarter,higher,38.0,39.5,41.0,43.4,43.0,46.0,no,60.0,2028Q4,Amber,Q3 target restated from 46.0 to 43.0 by the commercial team on 14 Aug 2026; no board approval recorded
+SYNTHETIC,K07,O3,Gross revenue retention,%,higher,93.0,92.4,91.5,90.6,93.0,,,95.0,2028Q4,Green,

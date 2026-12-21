@@ -1,0 +1,120 @@
+data_label,as_of,employee_id,name,role,skill,level,assessed_on,assessed_by
+SYNTHETIC,2027-02-01,M01,Halle,Maintenance technician,CMMS work orders,1,2026-12-06,Manager
+SYNTHETIC,2027-02-01,M01,Halle,Maintenance technician,Hydraulics,2,2025-01-23,Self
+SYNTHETIC,2027-02-01,M01,Halle,Maintenance technician,Lockout/tagout,4,2026-06-25,Manager
+SYNTHETIC,2027-02-01,M01,Halle,Maintenance technician,PLC troubleshooting,1,2026-11-27,Manager
+SYNTHETIC,2027-02-01,M02,Maren,Maintenance technician,CMMS work orders,2,2026-11-21,Manager
+SYNTHETIC,2027-02-01,M02,Maren,Maintenance technician,Hydraulics,2,2025-01-21,Manager
+SYNTHETIC,2027-02-01,M02,Maren,Maintenance technician,Lockout/tagout,3,2026-06-05,Manager
+SYNTHETIC,2027-02-01,M02,Maren,Maintenance technician,PLC troubleshooting,2,2026-12-06,Self
+SYNTHETIC,2027-02-01,M03,Brielle,Maintenance technician,CMMS work orders,0,2026-12-01,Self
+SYNTHETIC,2027-02-01,M03,Brielle,Maintenance technician,Hydraulics,3,2025-01-24,Manager
+SYNTHETIC,2027-02-01,M03,Brielle,Maintenance technician,Lockout/tagout,3,2026-06-19,Manager
+SYNTHETIC,2027-02-01,M03,Brielle,Maintenance technician,PLC troubleshooting,2,2026-11-04,Manager
+SYNTHETIC,2027-02-01,M04,Ulric,Maintenance technician,CMMS work orders,1,2026-11-02,Manager
+SYNTHETIC,2027-02-01,M04,Ulric,Maintenance technician,Hydraulics,1,2025-01-24,Manager
+SYNTHETIC,2027-02-01,M04,Ulric,Maintenance technician,Lockout/tagout,4,2026-06-23,Manager
+SYNTHETIC,2027-02-01,M04,Ulric,Maintenance technician,PLC troubleshooting,4,2026-11-05,Manager
+SYNTHETIC,2027-02-01,M05,Zeno,Maintenance technician,CMMS work orders,0,2026-11-02,Manager
+SYNTHETIC,2027-02-01,M05,Zeno,Maintenance technician,Hydraulics,3,2025-01-22,Manager
+SYNTHETIC,2027-02-01,M05,Zeno,Maintenance technician,Lockout/tagout,3,2026-06-07,Manager
+SYNTHETIC,2027-02-01,M05,Zeno,Maintenance technician,PLC troubleshooting,1,2026-12-08,Manager
+SYNTHETIC,2027-02-01,M06,Cato,Maintenance technician,CMMS work orders,0,2026-11-05,Manager
+SYNTHETIC,2027-02-01,M06,Cato,Maintenance technician,Hydraulics,1,2025-01-24,Manager
+SYNTHETIC,2027-02-01,M06,Cato,Maintenance technician,Lockout/tagout,3,2026-06-13,Manager
+SYNTHETIC,2027-02-01,M06,Cato,Maintenance technician,PLC troubleshooting,2,2026-11-08,Self
+SYNTHETIC,2027-02-01,M07,Niko,Maintenance technician,CMMS work orders,2,2026-11-03,Manager
+SYNTHETIC,2027-02-01,M07,Niko,Maintenance technician,Hydraulics,3,2025-01-21,Manager
+SYNTHETIC,2027-02-01,M07,Niko,Maintenance technician,Lockout/tagout,4,2026-06-10,Manager
+SYNTHETIC,2027-02-01,M07,Niko,Maintenance technician,PLC troubleshooting,1,2026-11-04,Manager
+SYNTHETIC,2027-02-01,M08,Bryn,Maintenance technician,CMMS work orders,0,2026-11-08,Manager
+SYNTHETIC,2027-02-01,M08,Bryn,Maintenance technician,Hydraulics,4,2025-01-24,Manager
+SYNTHETIC,2027-02-01,M08,Bryn,Maintenance technician,Lockout/tagout,3,2026-06-02,Manager
+SYNTHETIC,2027-02-01,M08,Bryn,Maintenance technician,PLC troubleshooting,2,2026-11-19,Self
+SYNTHETIC,2027-02-01,M09,Soren,Maintenance technician,CMMS work orders,2,2026-11-20,Manager
+SYNTHETIC,2027-02-01,M09,Soren,Maintenance technician,Hydraulics,2,2025-01-23,Manager
+SYNTHETIC,2027-02-01,M09,Soren,Maintenance technician,Lockout/tagout,3,2026-06-30,Manager
+SYNTHETIC,2027-02-01,M09,Soren,Maintenance technician,PLC troubleshooting,0,2026-11-04,Manager
+SYNTHETIC,2027-02-01,P01,Emeric,Production operator,Changeover (SMED),1,2026-11-28,Manager
+SYNTHETIC,2027-02-01,P01,Emeric,Production operator,Lockout/tagout,3,2026-06-20,Manager
+SYNTHETIC,2027-02-01,P01,Emeric,Production operator,Robot cell operation,0,2026-11-19,Manager
+SYNTHETIC,2027-02-01,P01,Emeric,Production operator,SPC basics,1,2026-11-22,Manager
+SYNTHETIC,2027-02-01,P02,Quill,Production operator,Changeover (SMED),1,2026-11-18,Manager
+SYNTHETIC,2027-02-01,P02,Quill,Production operator,Lockout/tagout,2,2026-06-18,Manager
+SYNTHETIC,2027-02-01,P02,Quill,Production operator,Robot cell operation,0,2026-11-23,Manager
+SYNTHETIC,2027-02-01,P02,Quill,Production operator,SPC basics,2,2026-12-02,Manager
+SYNTHETIC,2027-02-01,P03,Arlo,Production operator,Changeover (SMED),1,2026-12-06,Self
+SYNTHETIC,2027-02-01,P03,Arlo,Production operator,Lockout/tagout,2,2026-06-25,Self
+SYNTHETIC,2027-02-01,P03,Arlo,Production operator,Robot cell operation,1,2026-11-17,Manager
+SYNTHETIC,2027-02-01,P03,Arlo,Production operator,SPC basics,2,2026-11-04,Manager
+SYNTHETIC,2027-02-01,P04,Ivo,Production operator,Changeover (SMED),1,2026-11-13,Self
+SYNTHETIC,2027-02-01,P04,Ivo,Production operator,Lockout/tagout,3,2026-06-05,Manager
+SYNTHETIC,2027-02-01,P04,Ivo,Production operator,Robot cell operation,0,2026-06-15,Manager
+SYNTHETIC,2027-02-01,P04,Ivo,Production operator,Robot cell operation,1,2026-12-06,Manager
+SYNTHETIC,2027-02-01,P04,Ivo,Production operator,SPC basics,2,2026-11-21,Manager
+SYNTHETIC,2027-02-01,P05,Xavi,Production operator,Changeover (SMED),2,2026-11-03,Self
+SYNTHETIC,2027-02-01,P05,Xavi,Production operator,Lockout/tagout,2,2026-06-05,Self
+SYNTHETIC,2027-02-01,P05,Xavi,Production operator,Robot cell operation,2,2026-12-06,Manager
+SYNTHETIC,2027-02-01,P05,Xavi,Production operator,SPC basics,2,2026-11-16,Manager
+SYNTHETIC,2027-02-01,P06,Odile,Production operator,Changeover (SMED),2,2026-11-21,Manager
+SYNTHETIC,2027-02-01,P06,Odile,Production operator,Lockout/tagout,3,2026-06-12,Manager
+SYNTHETIC,2027-02-01,P06,Odile,Production operator,Robot cell operation,2,2026-11-02,Manager
+SYNTHETIC,2027-02-01,P06,Odile,Production operator,SPC basics,0,2026-11-22,Manager
+SYNTHETIC,2027-02-01,P07,Yara,Production operator,Changeover (SMED),2,2026-12-09,Manager
+SYNTHETIC,2027-02-01,P07,Yara,Production operator,Lockout/tagout,3,2026-06-10,Self
+SYNTHETIC,2027-02-01,P07,Yara,Production operator,Robot cell operation,1,2026-11-13,Manager
+SYNTHETIC,2027-02-01,P07,Yara,Production operator,SPC basics,1,2026-11-06,Manager
+SYNTHETIC,2027-02-01,P08,Juno,Production operator,Changeover (SMED),2,2026-11-28,Self
+SYNTHETIC,2027-02-01,P08,Juno,Production operator,Lockout/tagout,2,2026-06-02,Self
+SYNTHETIC,2027-02-01,P08,Juno,Production operator,Robot cell operation,0,2026-12-03,Manager
+SYNTHETIC,2027-02-01,P08,Juno,Production operator,SPC basics,3,2026-11-25,Self
+SYNTHETIC,2027-02-01,P09,Kasimir,Production operator,Changeover (SMED),3,2026-11-10,Manager
+SYNTHETIC,2027-02-01,P09,Kasimir,Production operator,Lockout/tagout,2,2026-06-04,Manager
+SYNTHETIC,2027-02-01,P09,Kasimir,Production operator,Robot cell operation,2,2026-11-19,Manager
+SYNTHETIC,2027-02-01,P09,Kasimir,Production operator,SPC basics,1,2026-12-10,Manager
+SYNTHETIC,2027-02-01,P10,Gideon,Production operator,Changeover (SMED),2,2026-12-08,Manager
+SYNTHETIC,2027-02-01,P10,Gideon,Production operator,Lockout/tagout,2,2026-06-24,Manager
+SYNTHETIC,2027-02-01,P10,Gideon,Production operator,Robot cell operation,0,2026-11-28,Self
+SYNTHETIC,2027-02-01,P10,Gideon,Production operator,SPC basics,1,2026-12-05,Self
+SYNTHETIC,2027-02-01,P11,Corin,Production operator,Changeover (SMED),2,2026-11-14,Manager
+SYNTHETIC,2027-02-01,P11,Corin,Production operator,Lockout/tagout,2,2026-06-27,Self
+SYNTHETIC,2027-02-01,P11,Corin,Production operator,Robot cell operation,0,2026-11-16,Manager
+SYNTHETIC,2027-02-01,P11,Corin,Production operator,SPC basics,1,2026-11-13,Manager
+SYNTHETIC,2027-02-01,P12,Wren,Production operator,Changeover (SMED),5,2026-11-20,Self
+SYNTHETIC,2027-02-01,P12,Wren,Production operator,Lockout/tagout,2,2026-06-26,Manager
+SYNTHETIC,2027-02-01,P12,Wren,Production operator,Robot cell operation,1,2026-11-11,Manager
+SYNTHETIC,2027-02-01,P12,Wren,Production operator,SPC basics,0,2026-11-13,Manager
+SYNTHETIC,2027-02-01,P13,Tamsin,Production operator,Changeover (SMED),2,2026-11-15,Manager
+SYNTHETIC,2027-02-01,P13,Tamsin,Production operator,Lockout/tagout,3,2026-06-09,Manager
+SYNTHETIC,2027-02-01,P13,Tamsin,Production operator,Robot cell operation,1,2026-11-24,Manager
+SYNTHETIC,2027-02-01,P13,Tamsin,Production operator,SPC basics,0,2026-11-02,Manager
+SYNTHETIC,2027-02-01,P14,Liesl,Production operator,Changeover (SMED),3,2026-11-02,Manager
+SYNTHETIC,2027-02-01,P14,Liesl,Production operator,Lockout/tagout,2,2026-06-24,Manager
+SYNTHETIC,2027-02-01,P14,Liesl,Production operator,Robot cell operation,0,2026-11-16,Manager
+SYNTHETIC,2027-02-01,P14,Liesl,Production operator,SPC basics,2,2026-11-13,Manager
+SYNTHETIC,2027-02-01,L01,Vesna,Line lead,CMMS work orders,2,2026-11-21,Manager
+SYNTHETIC,2027-02-01,L01,Vesna,Line lead,Changeover (SMED),1,2026-12-02,Manager
+SYNTHETIC,2027-02-01,L01,Vesna,Line lead,Lockout/tagout,3,2026-06-16,Manager
+SYNTHETIC,2027-02-01,L01,Vesna,Line lead,Root cause problem solving (8D),1,2026-11-09,Manager
+SYNTHETIC,2027-02-01,L01,Vesna,Line lead,SPC basics,3,2026-11-07,Manager
+SYNTHETIC,2027-02-01,L02,Ansel,Line lead,CMMS work orders,1,2026-11-25,Manager
+SYNTHETIC,2027-02-01,L02,Ansel,Line lead,Changeover (SMED),4,2026-11-23,Manager
+SYNTHETIC,2027-02-01,L02,Ansel,Line lead,Lockout/tagout,4,2026-06-27,Self
+SYNTHETIC,2027-02-01,L02,Ansel,Line lead,Root cause problem solving (8D),2,2026-11-22,Manager
+SYNTHETIC,2027-02-01,L02,Ansel,Line lead,SPC basics,2,2026-12-11,Self
+SYNTHETIC,2027-02-01,L03,Della,Line lead,CMMS work orders,2,2026-11-25,Self
+SYNTHETIC,2027-02-01,L03,Della,Line lead,Changeover (SMED),2,2026-11-03,Manager
+SYNTHETIC,2027-02-01,L03,Della,Line lead,Lockout/tagout,3,2026-06-12,Manager
+SYNTHETIC,2027-02-01,L03,Della,Line lead,Root cause problem solving (8D),2,2026-11-06,Manager
+SYNTHETIC,2027-02-01,L03,Della,Line lead,SPC basics,3,2026-11-22,Self
+SYNTHETIC,2027-02-01,L04,Faye,Line lead,CMMS work orders,2,2026-11-25,Manager
+SYNTHETIC,2027-02-01,L04,Faye,Line lead,Changeover (SMED),2,2026-12-10,Self
+SYNTHETIC,2027-02-01,L04,Faye,Line lead,Lockout/tagout,3,2026-06-11,Manager
+SYNTHETIC,2027-02-01,L04,Faye,Line lead,Root cause problem solving (8D),3,2026-12-09,Self
+SYNTHETIC,2027-02-01,L04,Faye,Line lead,SPC basics,2,2026-11-02,Manager
+SYNTHETIC,2027-02-01,Q01,Pavel,Quality technician,Root cause problem solving (8D),2,2026-12-01,Manager
+SYNTHETIC,2027-02-01,Q01,Pavel,Quality technician,SPC basics,3,2026-11-22,Manager
+SYNTHETIC,2027-02-01,Q01,Pavel,Quality technician,Vision system calibration,3,2026-11-02,Manager
+SYNTHETIC,2027-02-01,Q02,Rosalind,Quality technician,Root cause problem solving (8D),3,2026-11-10,Manager
+SYNTHETIC,2027-02-01,Q02,Rosalind,Quality technician,SPC basics,4,2026-12-05,Manager
+SYNTHETIC,2027-02-01,Q02,Rosalind,Quality technician,Vision system calibration,2,2026-11-30,Manager

@@ -1,0 +1,14 @@
+data_label,As of,Use Case ID,Title,Summary,Business Owner,Submitted,Status,Risk Tier,Last Updated,Approver,Next Review,Conditions Due,Conditions Met
+SYNTHETIC,2027-01-21,UC-093,Social post image generation,Generates images for social media posts; marketing approves each,Hana (marketing manager),2026-11-02,Approved with conditions,Moderate,2026-11-20,AI governance lead,2027-05-20,2027-01-15,No
+SYNTHETIC,2027-01-21,UC-090,IT knowledge-base search,Answers employee IT questions from the internal knowledge base,Femi (IT service desk lead),2026-07-15,Approved,Moderate,2026-07-29,AI governance lead,2027-01-29,,
+SYNTHETIC,2027-01-21,UC-096,Contract clause finder,Finds clauses in signed customer contracts with an approved tool,Leila (legal operations manager),2027-01-11,Approved,Moderate,2027-01-15,AI governance lead,2027-07-15,,
+SYNTHETIC,2027-01-21,UC-103,Supplier contract summaries,Summarises confidential supplier contracts with a free public AI chatbot,,2027-01-19,New,,2027-01-19,,,,
+SYNTHETIC,2027-01-21,UC-099,Invoice matching assistant,Matches supplier invoices to purchase orders,Ravi (accounts payable lead),2027-01-06,In review,Moderate,2027-01-12,AI governance lead,,,
+SYNTHETIC,2027-01-21,UC-102,Support reply drafter,Drafts replies to customer support emails; auto-send planned for routine emails,Grace (customer support manager),18 Jan 2027,New,,2027-01-18,,,,
+SYNTHETIC,2027-01-21,UC-101,Meeting recap assistant,Recaps of internal project meetings; organizer reviews,Jonah (PMO lead),2027-01-15,New,,2027-01-15,,,,
+SYNTHETIC,2027-01-21,UC-097,HR policy Q&A assistant,Answers employee questions about HR policies,Owen (HR operations lead),2026-12-14,In review,High,2026-12-22,,,,
+SYNTHETIC,2027-01-21,UC-098,Supplier risk news monitor,Flags news about key suppliers,Ines (supplier risk analyst),2026-12-10,Info requested,Moderate,2026-12-29,AI governance lead,,,
+SYNTHETIC,2027-01-21,UC-095,Code review assistant,Suggests code review comments; developer decides,Viktor (engineering manager),2026-11-16,Approved,Moderate,2026-12-03,AI governance lead,2027-06-03,,
+SYNTHETIC,2027-01-21,UC-104,Automated credit limit decisions,Model automatically approves or declines payment-plan credit for small-business customers,Marcus (head of customer finance),2027-01-20,New,,2027-01-20,,,,
+SYNTHETIC,2027-01-21,UC-100,Invoice Matching Assistant (resubmitted),Matches invoices to purchase orders and goods receipts,Ravi (accounts payable lead),2027-01-13,New,,2027-01-13,,,,
+SYNTHETIC,2027-01-21,UC-088,Sales email subject-line suggestions,Suggests subject lines for sales emails; rep chooses,Priya (sales operations lead),2025-12-15,Approved,Low,2026-01-08,Sales director,2027-01-08,,

@@ -1,0 +1,19 @@
+data_label,option,option_name,proposer_role,line,ledger,timing,year,amount_usd_k,basis_as_submitted
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2","Robotic case packing, palletizing and AGV equipment and integration",cost,one-time,0,1850.0,Litware Robotics quote LR-2611
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2",Installation and commissioning,cost,one-time,0,220.0,Litware Robotics quote LR-2611
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2",Training and changeover downtime,cost,one-time,0,80.0,Proposer estimate
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2",Agency labour released (8 roles x $65.0K),benefit,recurring,1,520.0,HR agency invoices; 8 Line 2 agency roles end
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2",Damage and scrap reduction,benefit,recurring,1,90.0,Proposer estimate
+SYNTHETIC,A,Full automation of Packaging Line 2,"Operations manager, Line 2",Robot software licence,cost,recurring,1,25.0,Litware Robotics quote LR-2611
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Automatic case erector and cobot palletizing cell,cost,one-time,0,620.0,Litware Robotics quote LR-2614
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Installation,cost,one-time,0,90.0,Litware Robotics quote LR-2614
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Training,cost,one-time,0,30.0,Proposer estimate
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Agency labour released (4 roles x $65.0K),benefit,recurring,1,260.0,HR agency invoices; 4 Line 2 agency roles end
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Damage and scrap reduction,benefit,recurring,1,40.0,Proposer estimate
+SYNTHETIC,B,Semi-automation retrofit of Packaging Line 2,Engineering lead,Maintenance and spares (service plan),cost,recurring,1,31.0,Litware Robotics quote LR-2614 service plan
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Variable-speed compressor and heat recovery,cost,one-time,0,520.0,Proseware Air Systems quote FA-0937
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Installation and leak repair,cost,one-time,0,60.0,Proseware Air Systems quote FA-0937
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Electricity savings,benefit,recurring,1,128.0,"Trey Research energy audit, Nov 2026"
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Avoided overhaul of the two old compressors,benefit,recurring,1,15.0,Maintenance records 2023-2026
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Service contract,cost,recurring,1,12.0,Proseware Air Systems quote FA-0937
+SYNTHETIC,C,Compressed-air system upgrade,Facilities manager,Utility efficiency rebate,benefit,one-time,1,90.0,Relecloud Energy rebate application (submitted 4 Jan 2027)

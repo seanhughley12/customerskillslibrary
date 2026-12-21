@@ -1,0 +1,5 @@
+data_label,As of,Supplier ID,Supplier,Site,Region,Incumbent,Unit price (USD),Freight per unit (USD),Duty rate %,Transit days,Safety stock days,PPM 12m,OTD % 12m,OTD shipments,Capacity units/yr,Tooling USD,Qualification USD,Risk rating,H1 Resin grade approved,H2 ISO 9001 expiry,H3 Toy-safety test report,H4 Mould ownership accepted
+SYNTHETIC,2027-01-11,S1,Fabrikam Plastics,"Shenzhen, China",Offshore,Yes,1.38,0.12,6.5,38,28,1450,91.0,200,600000,0,0,High,Yes,2027-09-30,Yes,Yes
+SYNTHETIC,2027-01-11,S2,Proseware Moulding,"Monterrey, Mexico",Nearshore,No,1.53,0.05,0,6,14,450,100.0,9,300000,58000,14000,Medium,Yes,2028-03-31,Yes,Yes
+SYNTHETIC,2027-01-11,S3,Contoso Polymers,"Toledo, Ohio, USA",Domestic,No,1.78,0.03,0,2,10,150,98.4,64,700000,62000,9000,Low,Yes,2027-12-31,Yes,Not stated
+SYNTHETIC,2027-01-11,S4,Litware Injection,"Ho Chi Minh City, Vietnam",Offshore,No,1.24,0.13,4,32,28,900,,,500000,41000,16000,Medium,Yes,2026-11-30,Yes,Not stated

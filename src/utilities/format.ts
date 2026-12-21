@@ -16,3 +16,11 @@ export const plural = (n: number, one: string, many = one + 's') => `${n} ${n ==
 export const plain = (s: string) => s.replace(/\*\*(.+?)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1');
 
 export const sentenceCase = (s: string) => (s ? s[0].toUpperCase() + s.slice(1) : s);
+
+/** "12 available · 3 coming soon", leaving out a part that is zero. */
+export function availabilityLine(available: number, comingSoon: number): string {
+  const parts = [];
+  if (available || !comingSoon) parts.push(`${available} available`);
+  if (comingSoon) parts.push(`${comingSoon} coming soon`);
+  return parts.join(' · ');
+}

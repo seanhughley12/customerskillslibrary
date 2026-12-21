@@ -1,0 +1,14 @@
+data_label,as_of,role,skill,assessed,at_or_above_required
+SYNTHETIC,2026-02-01,Maintenance technician,PLC troubleshooting,9,1
+SYNTHETIC,2026-02-01,Maintenance technician,Lockout/tagout,9,9
+SYNTHETIC,2026-02-01,Maintenance technician,Hydraulics,9,4
+SYNTHETIC,2026-02-01,Production operator,Lockout/tagout,14,14
+SYNTHETIC,2026-02-01,Production operator,SPC basics,14,5
+SYNTHETIC,2026-02-01,Production operator,Changeover (SMED),14,9
+SYNTHETIC,2026-02-01,Line lead,Lockout/tagout,4,4
+SYNTHETIC,2026-02-01,Line lead,SPC basics,4,2
+SYNTHETIC,2026-02-01,Line lead,Root cause problem solving (8D),4,0
+SYNTHETIC,2026-02-01,Line lead,Changeover (SMED),4,1
+SYNTHETIC,2026-02-01,Quality technician,Vision system calibration,2,1
+SYNTHETIC,2026-02-01,Quality technician,SPC basics,2,2
+SYNTHETIC,2026-02-01,Quality technician,Root cause problem solving (8D),2,1

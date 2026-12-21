@@ -14,16 +14,16 @@ What changed since Tue 15 Dec: **Resolved 1** (C1) · **Worse 2** (C2 review aft
 
 **At risk or due (ours first; IDs as in the full session)**
 
-| # | Commitment | Owner | Status |
-|---|---|---|---|
-| C7 | One-page ROI for Dana (yours) | Sam | 🔴 At risk — due before 11:00 today |
-| C4 | On-premises answer | Ava | 🟠 At risk — still checking |
-| C8 | Bring finance into the case | Not stated | 🟠 At risk — no owner |
-| C3 | Label Line 5 warm-ups | Not stated (Contoso) | 🟠 At risk — no owner or date |
-| C2 | Security review | Ken | 🔴 At risk — after 4 Jan (email 16 Dec 16:40) |
-| C10 | MSA redlines | Priya | 🟠 At risk — "by the 19th" vs "week of 4 Jan" (email 16 Dec 17:55) |
-| C6 | Floor stand-in | Luis | 🟠 At risk — leave starts 5 Jan |
-| C9 | Scrap data by line | Luis | 🟠 At risk — no date |
+| # | Commitment | Owner |
+| --- | --- | --- |
+| C7 | One-page ROI for Dana (yours) | Sam |
+| C4 | On-premises answer | Ava |
+| C8 | Bring finance into the case | Not stated |
+| C3 | Label Line 5 warm-ups | Not stated (Contoso) |
+| C2 | Security review | Ken |
+| C10 | MSA redlines | Priya |
+| C6 | Floor stand-in | Luis |
+| C9 | Scrap data by line | Luis |
 
 ROI page numbers: Plant 2 = 2,400,000 × 0.7–1.8 pts × $11.50 = **$193.2K–$496.8K/yr**; four plants (Hypothesis) **$0.8M–$2.0M/yr**.
 

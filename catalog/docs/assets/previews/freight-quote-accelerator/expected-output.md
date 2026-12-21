@@ -3,25 +3,25 @@
 **Bottom line:** 1 of 5 is ready to quote: WWI-RQ-105 Atlanta → Columbus, OH at the customer's $2,150 all-in (16.0%: below the 17% target, above the 12% floor; Needs your OK). Two need answers from Wide World Importers (pickup date; dry van or reefer), two need review before pricing (Class 8 hazmat; 52,801 lb overweight), and Savannah → Charlotte has no rate source.
 
 | Requests | 🟢 Ready | 🟠 Needs info | 🔴 Needs human review | Ready to price |
-|---:|---:|---:|---:|---:|
+| ---: | ---: | ---: | ---: | ---: |
 | 5 | 1 | 2 | 2 | 1 |
 
 ### 1. Quote-readiness board
 
-| Request (age) | Lane | Pickup | Equipment | Weight (lb) | Status | Blocker / next step |
-|---|---|---|---|---:|---|---|
-| WWI-RQ-104 (1 h) | Long Beach, CA → Phoenix, AZ | Wed 13 Jan 2027 | Dry van | 52,801 | 🔴 Needs human review | Overweight — load plan first |
-| WWI-RQ-101 (18 h) | Houston, TX → Memphis, TN | Thu 14 Jan 2027 | Dry van | 38,500 | 🔴 Needs human review | Hazmat review |
-| WWI-RQ-105 (<1 h) | Atlanta, GA → Columbus, OH | Thu 14 Jan 2027 | Dry van | 40,000 | 🟢 Ready | Price ready — approve |
-| WWI-RQ-103 (15 h) | Dallas, TX → Denver, CO | Fri 15 Jan 2027 | ⚠️ Dry van or reefer | 36,000 | 🟠 Needs info | Equipment and temperature |
-| WWI-RQ-102 (24 h) | Savannah, GA → Charlotte, NC | ❌ Not stated | Dry van | 41,200 | 🟠 Needs info | Pickup date; rate source needed |
+| Request (age) | Lane | Pickup | Equipment | Weight (lb) | Blocker / next step |
+| --- | --- | --- | --- | ---: | --- |
+| WWI-RQ-104 (1 h) | Long Beach, CA → Phoenix, AZ | Wed 13 Jan 2027 | Dry van | 52,801 | Overweight — load plan first |
+| WWI-RQ-101 (18 h) | Houston, TX → Memphis, TN | Thu 14 Jan 2027 | Dry van | 38,500 | Hazmat review |
+| WWI-RQ-105 (<1 h) | Atlanta, GA → Columbus, OH | Thu 14 Jan 2027 | Dry van | 40,000 | Price ready — approve |
+| WWI-RQ-103 (15 h) | Dallas, TX → Denver, CO | Fri 15 Jan 2027 | ⚠️ Dry van or reefer | 36,000 | Equipment and temperature |
+| WWI-RQ-102 (24 h) | Savannah, GA → Charlotte, NC | ❌ Not stated | Dry van | 41,200 | Pickup date; rate source needed |
 
 Sorted by pickup date (missing last), then received time.
 
 ### 2. Extraction
 
 | Field | RQ-104 | RQ-101 | RQ-105 | RQ-103 | RQ-102 |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Origin | Long Beach, CA 90813 | Houston, TX 77029 | Atlanta, GA 30336 | Dallas, TX 75241 | Savannah, GA 31408 |
 | Destination | Phoenix, AZ 85043 | Memphis, TN 38118 | Columbus, OH 43217 | Denver, CO 80216 | Charlotte, NC 28214 |
 | Pickup | Wed 13 Jan | Thu 14 Jan, 09:00–14:00 | Thu 14 Jan, 08:00–12:00 | Fri 15 Jan ("Friday morning") | ❌ "probably sometime next week" |
@@ -42,7 +42,7 @@ Sorted by pickup date (missing last), then received time.
 ### 4. Pricing worksheet
 
 | Request | Linehaul $ | Fuel $ | Accessorials $ | Buy $ | Sell at 17% (GM %) | Walk-away at 12% |
-|---|---:|---:|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
 | WWI-RQ-104 · Held — load plan needed | — | — | — | — | — | — |
 | WWI-RQ-101 · Indicative — after review | 1,450.00 | 347.82 | 150.00 | 1,947.82 | 2,350 (17.1%) | 2,225 |
 | WWI-RQ-105 · Quote — Needs your OK | 1,375.20 | 355.26 | 75.00 | 1,805.46 | 2,200 (17.9%) | 2,075 |

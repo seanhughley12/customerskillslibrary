@@ -3,7 +3,7 @@
 **Bottom line:** 🔴 Not ready — 5 Critical and 1 Major findings, all on the carrier's draft: a container number that fails its check digit, a wrong seal, the wrong notify party, a missing letter-of-credit phrase, an unreadable originals count and a total weight 450 kg too high. Your SI, invoice and packing list agree, so send one amendment request to Wide World Importers Line today (Needs your OK) and approve only a corrected draft, after LC desk sign-off, before Fri 8 Jan 12:00 Pacific.
 
 | Call | Critical | Major | Minor | Unread fields |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | 🔴 Not ready | 5 | 1 | 1 | 1 |
 
 ### 1. Discrepancy matrix (priority order)
@@ -11,7 +11,7 @@
 BL issuer = Wide World Importers Line documentation desk.
 
 | # | Field | Draft BL | Source value (document) | Severity | Downstream impact | Fix (owner) |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Notify party | NORTHWIND TRADERS INC., … SEATTLE, WA, USA | NORTHWIND TRADERS EUROPE B.V., HAVENWEG 210, 3089 ROTTERDAM, NETHERLANDS (SI; LC: "notify applicant") | 🔴 Critical | Arrival notice goes to the US office: late clearance, demurrage; LC refusal | Change to the SI wording (BL issuer; LC desk confirms) |
 | 2 | Container no. (box 3) | WWLU 457595 2 — check digit fails (should be 7) | WWLU 547595 2 (SI, packing list) | 🔴 Critical | Filing won't match the box: customs hold, amendment fee after issue | Change to WWLU 547595 2 (BL issuer) |
 | 3 | Seal (WWLU 525785 8) | WWL5094551 | WWL5094515 (SI, packing list) | 🔴 Critical | Inspection, integrity dispute, customs hold | Change to WWL5094515 (BL issuer) |
@@ -23,7 +23,7 @@ BL issuer = Wide World Importers Line documentation desk.
 ### 2. Container and seal checks (ISO 6346)
 
 | Container (BL) | Check digit expected / shown | Result | Seal: BL vs SI and packing list |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | WWLU 869577 6 | 6 / 6 | 🟢 Pass | WWL9753506 — match |
 | WWLU 525785 8 | 8 / 8 | 🟢 Pass | WWL5094551 vs WWL5094515 — 🔴 differs |
 | WWLU 457595 2 | 7 / 2 | 🔴 Fail | WWL6106065 — match |
@@ -34,7 +34,7 @@ Sum line, WWLU 457595 2: 35 + 70 + 92 + 256 + 64 + 160 + 448 + 640 + 2,304 + 2,5
 ### 3. Tie-outs
 
 | Tie | Values | Δ | Result |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | BL total gross = sum of BL container rows | 49,837.0 vs 12,514.0 + 12,250.0 + 12,338.0 + 12,285.0 = 49,387.0 kg | +450.0 kg (+0.91%) | 🔴 Fail (internal tie) |
 | BL total gross vs SI, invoice, packing list | 49,837.0 vs 49,387.0 kg | +450.0 kg (+0.91%; tolerance 0.5%) | 🔴 Fail — Major |
 | Container gross, BL vs packing list | 4 of 4 equal | 0 | 🟢 Pass |

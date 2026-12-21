@@ -13,7 +13,7 @@
 ## What to give it
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A few sentences: what is failing, since when, who is affected, any recent change | Severity, a decision framing, actions and three update drafts; gaps marked "Not stated" |
 | 2 Bring your work | Pasted bridge chat or transcript, alert export, change log, ticket export | The full picture, cited, with times converted to one zone and claims checked |
 | 3 Connected (optional) | Nothing extra, if Copilot can see your Teams bridge channel, alert mail or exports in OneDrive or SharePoint | The same, from live content |
@@ -52,7 +52,7 @@ Ready-to-paste task texts:
 
 Steps: run the prompt once in Copilot Chat → hover over it and select **Schedule this** → choose when and how often → **Save**. Results appear in your Chats list; manage them from the **Task** icon → **Scheduled** tab. If 30–60 minute repeats aren't offered, use **Run now** during the incident; pause the task once it's resolved.
 
-Needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; web and desktop only for now. **Whether a scheduled task uses an installed skill is not yet documented; test T-S1 checks it.** An unreadable or stale source gives a three-line notice, never made-up results.
+Needs a Microsoft Copilot license; up to 10 active and 50 total schedules per person; web and desktop only for now. You can schedule this in Copilot; check the first scheduled run's output. An unreadable or stale source gives a three-line notice, never made-up results.
 
 ## Limits
 

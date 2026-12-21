@@ -2,12 +2,12 @@
 
 **Bottom line:** Two lines slipped: L2 fell 3.1 points as capper jams logged as "Other" rose from 13 to 23, and L3 fell 1.7 points on changeovers. This week, start the L3 changeover (SMED) work and get the L2 capper inspected and recoded (Needs your OK).
 
-| Line | OEE last week | Week before | Δ pts | Biggest loss last week | Status |
-|---|---|---|---|---|---|
-| L1 | 87.0% | 85.3% | +1.8 | Rejects 295 min | 🟢 Better |
-| L2 | 79.2% | 82.3% | −3.1 | Capper stops 527 min | 🔴 Worse |
-| L3 | 71.6% | 73.3% | −1.7 | Changeovers 1,431 min | 🔴 Worse |
-| L4 | 83.4% | 83.0% | +0.4 | Slow cycles 284 min | ⚪ Flat |
+| Line | OEE last week | Week before | Δ pts | Biggest loss last week |
+| --- | --- | --- | --- | --- |
+| L1 | 87.0% | 85.3% | +1.8 | Rejects 295 min |
+| L2 | 79.2% | 82.3% | −3.1 | Capper stops 527 min |
+| L3 | 71.6% | 73.3% | −1.7 | Changeovers 1,431 min |
+| L4 | 83.4% | 83.0% | +0.4 | Slow cycles 284 min |
 
 **What changed**
 - 🔴 Worse: L2 capper "Other" stops 13 → 23; 'Other' is 38.0% of L2 stop minutes.

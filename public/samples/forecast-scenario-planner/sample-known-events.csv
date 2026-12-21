@@ -1,0 +1,7 @@
+data_label,event_id,scenario,segment,type,value,price,units,start,end,status,source
+SYNTHETIC,T1,base,All,target,4800000,,,2027-01,2027-12,leadership target,"Planning notes - CFO, 4 Jan 2027"
+SYNTHETIC,O1,base,Tasting room,one_off,132000,,600,2026-11,,stated one-off,"Planning notes - FP&A lead, 5 Jan 2027"
+SYNTHETIC,C1,base,Wine club,claim,3,,,,,claim to test,"Planning notes - wine club manager, 6 Jan 2027"
+SYNTHETIC,E1,base,Wine club,price_pct,4,,,2027-03,,approved,"Planning notes - wine club manager, 6 Jan 2027"
+SYNTHETIC,E2,downside,Wide World Importers (distributor),volume_pct,-15,,,2027-05,,stated risk,"Planning notes - sales director, 7 Jan 2027"
+SYNTHETIC,E3,upside,Alpine Ski House (distributor),new_segment,300,105,,2027-07,,unsigned,"Planning notes - sales director, 7 Jan 2027"

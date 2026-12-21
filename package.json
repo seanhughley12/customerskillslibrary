@@ -1,7 +1,7 @@
 {
   "name": "skills-exchange",
   "private": true,
-  "version": "0.5.0",
+  "version": "1.0.0",
   "description": "The Skills Exchange \u2014 discovery and distribution for Microsoft 365 Copilot Chat skills. Less prompting. More doing.",
   "type": "module",
   "engines": {

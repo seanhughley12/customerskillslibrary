@@ -3,7 +3,7 @@
 **Bottom line:** On hard savings only, changeover automation returns NPV +$84.8K at 10% over 3 years (IRR 29.5%) and pays back in 22.7 months — inside the 24-month hurdle, against the vendor's claimed 7.7 months. 🟠 Submit with conditions: if adoption ramps like the 2025 bag-filler, payback slips to 27.5 months (CFO route), and below 60.8% adoption NPV turns negative — so ask the 20 Jan committee for $220.0K plus $19.4K a year, conditional on a maintenance price and an R1 checkpoint.
 
 | Case | NPV $K | IRR | Payback | 24-month hurdle |
-|---|---:|---:|---|---|
+| --- | ---: | ---: | --- | --- |
 | Validated base | +84.8 | 29.5% | 1.89 yrs (22.7 mo) | 🟢 Meets |
 | Slower ramp (2025 bag-filler: 50% / 90% / 100%) | +36.4 | 18.0% | 2.29 yrs (27.5 mo) | 🔴 Misses |
 | As submitted by Proseware | — | — | 0.64 yrs (7.7 mo) | — |
@@ -11,7 +11,7 @@
 ### 1. The case in brief
 
 | Element | Summary |
-|---|---|
+| --- | --- |
 | Problem | 738 changeovers ÷ 62 logged roaster-weeks × 3 roasters × 50 weeks = 1,785 a year (10 of 72 roaster-weeks not logged); 44.1 minutes, two operators, 11.5 kg scrap each (log, Confirmed) |
 | Cost of inaction | $156.3K a year of overtime and scrap the change can remove, $468.9K over 3 years (= hard lines at full ramp) |
 | Proposal | Proseware automation kits on R1–R3, one a month from February 2027 |
@@ -22,31 +22,31 @@
 
 ### 2. Benefit ledger and cost ledger
 
-| # | Benefit | Timing | Run-rate $K/yr | Hard / soft | Status | Source and formula |
-|---|---|---|---:|---|---|---|
-| B1 | Scrap reduction | Recurring | 89.8 | Hard | Assumption | 1,785 × 80% × (11.5 − 3.0) kg × $7.40; data 11.5 vs claim 12 kg before; 3 kg after is the vendor's |
-| B2 | Overtime labour saved | Recurring | 66.5 | Hard | Assumption | 1,785 × 80% × (44.1 − 15) ÷ 60 × 2 × $48.00; data 1,785 vs claim 1,800, 44.1 vs 45 min |
-| B3 | Roaster downtime avoided (vendor $86.4K) | Recurring | 0.0 | Excluded — double count | — | Same minutes × 2 operators × $48 as B2 |
-| B4 | Private-label capacity (vendor) | Recurring | 64.0 | Soft — out of NPV | Assumption | No contract signed (Plant Manager) |
+| # | Benefit | Timing | Run-rate $K/yr | Hard / soft | Source and formula |
+| --- | --- | --- | ---: | --- | --- |
+| B1 | Scrap reduction | Recurring | 89.8 | Hard | 1,785 × 80% × (11.5 − 3.0) kg × $7.40; data 11.5 vs claim 12 kg before; 3 kg after is the vendor's |
+| B2 | Overtime labour saved | Recurring | 66.5 | Hard | 1,785 × 80% × (44.1 − 15) ÷ 60 × 2 × $48.00; data 1,785 vs claim 1,800, 44.1 vs 45 min |
+| B3 | Roaster downtime avoided (vendor $86.4K) | Recurring | 0.0 | Excluded — double count | Same minutes × 2 operators × $48 as B2 |
+| B4 | Private-label capacity (vendor) | Recurring | 64.0 | Soft — out of NPV | No contract signed (Plant Manager) |
 
-| # | Cost | Timing | $K | Status | Source |
-|---|---|---|---:|---|---|
-| C1 | Automation kits (3 × $62,000) | One-time | 186.0 | Confirmed | Quote Q-2026-1187 |
-| C2 | Installation and commissioning | One-time | 26.0 | Confirmed | Quote |
-| C3 | Operator training | One-time | 8.0 | Confirmed | Quote |
-| C4 | Software support and recipe licence | Recurring | 12.0 a year | Confirmed | Quote |
-| C5 | Maintenance and spares — added, not in quote | Recurring | 7.4 a year | Assumption | 4% × $186.0K (Maintenance Lead: 3–6%) |
+| # | Cost | Timing | $K | Source |
+| --- | --- | --- | ---: | --- |
+| C1 | Automation kits (3 × $62,000) | One-time | 186.0 | Quote Q-2026-1187 |
+| C2 | Installation and commissioning | One-time | 26.0 | Quote |
+| C3 | Operator training | One-time | 8.0 | Quote |
+| C4 | Software support and recipe licence | Recurring | 12.0 a year | Quote |
+| C5 | Maintenance and spares — added, not in quote | Recurring | 7.4 a year | 4% × $186.0K (Maintenance Lead: 3–6%) |
 
 Claimed net $344.7K/yr → −86.4 double count → −64.0 soft → −10.9 log volume, minutes and scrap → −39.1 adoption 80% → −7.4 maintenance = validated $136.9K/yr at full ramp.
 
 ### 3. Returns
 
 | $K | Y0 | Y1 | Y2 | Y3 | Total |
-|---|---:|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: | ---: |
 | Hard benefits | 0.0 | 117.2 | 156.3 | 156.3 | 429.8 |
 | Costs | −220.0 | −19.4 | −19.4 | −19.4 | −278.3 |
 | Net cash flow | −220.0 | +97.8 | +136.9 | +136.9 | +151.5 |
-| Cumulative | −220.0 | −122.2 | +14.7 | +151.5 | |
+| Cumulative | −220.0 | −122.2 | +14.7 | +151.5 |  |
 | Present value | −220.0 | +88.9 | +113.1 | +102.8 | +84.8 |
 
 Ramp applied: Y1 75%, Y2 100%, Y3 100% (Plant Manager plan, Assumption).
@@ -67,7 +67,7 @@ Adoption and the year-1 ramp are one-sided: both bases sit at their caps (80% ad
 ### 5. Missing inputs and next steps
 
 | Missing input | Why it matters (NPV effect) | Used meanwhile | Who can close it | Needed by |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | Overtime reduction plan | Labour is hard only if overtime stops; NPV −$65.4K if not | One for one (Finance note) | Finance Business Partner, Plant Manager | Wed 20 Jan 2027 |
 | Log gaps: 10 of 72 roaster-weeks | Volume swing $61.7K | Rate per logged week | Plant Manager (scheduling system) | Not stated |
 | Measured minutes and scrap after automation | Swings $31.0K and $28.7K; 18.7 minutes breaks the hurdle | Vendor's 15 min, 3.0 kg | Vendor reference data; R1 checkpoint | Not stated |

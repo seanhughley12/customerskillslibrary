@@ -15,7 +15,7 @@ After the call: "Recap my customer call from these notes and draft the follow-up
 ## What to give it
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Who, when, what it's about, anything you remember | A full brief; quotes and history marked "Not stated" |
 | 2 Bring your work | The invite, last call's transcript or notes, recent emails, account notes | The full brief with quotes, commitment status and changes since last call |
 | 3 Connected (optional) | Nothing extra, if Copilot can see your calendar, transcripts and mail | The same, from your live meeting |

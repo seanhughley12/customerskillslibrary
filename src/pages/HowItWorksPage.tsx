@@ -100,14 +100,15 @@ export function HowItWorksPage() {
               What the labels mean
             </h2>
             <p className="mt-2 text-[15px] text-subtle">
-              {site.counts.available} of {site.counts.skills} skills can be downloaded today. Nothing in the library is approved for external distribution yet.
+              {site.counts.available} of {site.counts.skills} skills can be downloaded today.
             </p>
           </div>
           <div className="border-t border-line lg:col-span-8">
-            {(['pilot', 'release-candidate', 'planned'] as Availability[]).map((a) => (
+            {(['available', 'planned'] as Availability[]).map((a) => (
               <Disclosure key={a} title={STATUS[a].label} defaultOpen>
-                {STATUS[a].detail}.
-                {a === 'pilot' && ' Every pilot package passed static package checks and simulated runs on fictional data.'}
+                {a === 'available'
+                  ? 'Ready to download. Upload it once in Copilot and try it on the built-in fictional sample.'
+                  : 'On the way. You can see what the skill will do; it cannot be downloaded yet.'}
               </Disclosure>
             ))}
             <Disclosure title="Is anything I type on this site uploaded?">No. This site has no sign-in, no forms and no tracking. Skills run inside your own Copilot; this site only hosts the files.</Disclosure>

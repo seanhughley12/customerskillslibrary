@@ -1,0 +1,77 @@
+data_label,as_of,line_type,item,field,value,unit,rate,date,packages,approval,note
+SYNTHETIC,2027-02-10,param,buyer,,"Fabrikam, Inc.",,,,,,
+SYNTHETIC,2027-02-10,param,supplier,,Northwind Polymers Ltd,,,,,,
+SYNTHETIC,2027-02-10,param,item_name,,HD-5502 blow-moulding HDPE compound,,,,,,
+SYNTHETIC,2027-02-10,param,currency,,USD,,,,,,
+SYNTHETIC,2027-02-10,param,unit,,kg,,,,,,
+SYNTHETIC,2027-02-10,param,current_price,,1.850,USD/kg,,2025-07-01,,,Contract FAB-RS-24-25
+SYNTHETIC,2027-02-10,param,ask_pct,,9.0,%,,2027-04-01,,,Supplier letter NWP-PI-27-778
+SYNTHETIC,2027-02-10,param,effective_date,,,,,2027-04-01,,,
+SYNTHETIC,2027-02-10,param,meeting_date,,,,,2027-02-18,,,Teams call 10:00-11:00
+SYNTHETIC,2027-02-10,param,contract_end,,,,,2027-03-31,,,
+SYNTHETIC,2027-02-10,param,term_months,,24,,,,,,Proposed renewal term
+SYNTHETIC,2027-02-10,param,volume_last,,2400000,kg,,,,,"2026 receipts, ERP"
+SYNTHETIC,2027-02-10,param,volume_next,,2880000,kg,,,,,"2027 forecast, S&OP"
+SYNTHETIC,2027-02-10,param,supplier_revenue,,38000000,USD,,,,,Supplier 2025 published accounts
+SYNTHETIC,2027-02-10,param,category_share_pct,,100,%,,,,,Sole source for HD-5502
+SYNTHETIC,2027-02-10,param,cost_of_money_pct,,8.0,%,,,,,Finance planning rate
+SYNTHETIC,2027-02-10,param,carrying_cost_pct,,18.0,%,,,,,Inventory carrying cost
+SYNTHETIC,2027-02-10,param,payment_days,,60,,,,,,Net 60 today
+SYNTHETIC,2027-02-10,param,approval_limit_pct,,4.0,%,,,,,Category manager limit
+SYNTHETIC,2027-02-10,param,approver,,Head of Procurement,,,,,,Approves above the limit
+SYNTHETIC,2027-02-10,price,HD-5502,,1.780,USD/kg,,2024-07-01,,,Contract price
+SYNTHETIC,2027-02-10,price,HD-5502,,1.850,USD/kg,,2025-07-01,,,Contract price
+SYNTHETIC,2027-02-10,price,HD-5502,,1850,USD/t,,2025-07-01,,,Invoice system export
+SYNTHETIC,2027-02-10,cost_share,Resin feedstock,HDPE resin index,60.0,%,,,,,"Supplier open-book breakdown, 2025 renewal"
+SYNTHETIC,2027-02-10,cost_share,Energy,Industrial electricity index,10.0,%,,,,,"Supplier open-book breakdown, 2025 renewal"
+SYNTHETIC,2027-02-10,cost_share,Labour,Manufacturing wage index,15.0,%,,,,,"Supplier open-book breakdown, 2025 renewal"
+SYNTHETIC,2027-02-10,cost_share,Fixed overhead,fixed,10.0,%,,,,,"Supplier open-book breakdown, 2025 renewal"
+SYNTHETIC,2027-02-10,cost_share,Margin,none,5.0,%,,,,,"Supplier open-book breakdown, 2025 renewal"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,118.80,,,2024-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,119.33,,,2025-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,120.00,,,2025-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,122.33,,,2026-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,123.98,,,2026-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,HDPE resin index,,125.40,,,2027-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,96.00,,,2024-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,97.76,,,2025-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,100.00,,,2025-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,102.27,,,2026-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,103.68,,,2026-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Industrial electricity index,,105.00,,,2027-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,108.00,,,2024-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,109.78,,,2025-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,111.00,,,2025-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,111.89,,,2026-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,112.67,,,2026-07-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,index,Manufacturing wage index,,113.22,,,2027-01-01,,,"Monthly index, market-data subscription"
+SYNTHETIC,2027-02-10,claim,Resin feedstock,,12.0,%,,,,,"Letter: ""resin feedstock costs have risen 12%"""
+SYNTHETIC,2027-02-10,claim,Energy,,15.0,%,,,,,"Letter: ""energy costs are up 15%"""
+SYNTHETIC,2027-02-10,claim,Labour,,2.0,%,,,,,"Letter: ""our wage settlement adds 2%"""
+SYNTHETIC,2027-02-10,claim,no increase since,,,,,2024-07-01,,,"Letter: ""our first price increase since 2024"""
+SYNTHETIC,2027-02-10,should_cost,Base polymer,,1.02,kg,1.180,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Additives and masterbatch,,0.015,kg,6.000,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Energy,,0.55,kWh,0.140,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Conversion labour,,0.002,h,80.000,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Packaging and delivery,,0.06,USD/kg,,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Fixed overhead,,0.12,USD/kg,,,,,"Cost engineering build-up, Jan 2027"
+SYNTHETIC,2027-02-10,should_cost,Margin,pct,11.0,%,,,,,Margin on cost
+SYNTHETIC,2027-02-10,alternative,Proseware Resins,price,1.950,USD/kg,,2027-01-28,,,"Quote PSR-Q-27-7425, DAP"
+SYNTHETIC,2027-02-10,alternative,Proseware Resins,qualified,yes,,,,,,
+SYNTHETIC,2027-02-10,alternative,Proseware Resins,switching_cost,110000,USD,,,,,"Trials, scrap, mould re-validation"
+SYNTHETIC,2027-02-10,alternative,Proseware Resins,switching_weeks,16,,,,,,Final line trials and customer notification
+SYNTHETIC,2027-02-10,alternative,Proseware Resins,valid_until,,,,2027-03-31,,,
+SYNTHETIC,2027-02-10,alternative,Trey Research Materials,price,1.890,USD/kg,,,,,"Indicative, not a quote"
+SYNTHETIC,2027-02-10,alternative,Trey Research Materials,qualified,no,,,,,,
+SYNTHETIC,2027-02-10,alternative,Trey Research Materials,switching_weeks,26,,,,,,Incl. qualification
+SYNTHETIC,2027-02-10,ask,Volume give-back on the price,volume_giveback,,,,,P1,,
+SYNTHETIC,2027-02-10,ask,"Quarterly index clause, both ways",not_priced,,,,,P2;P3,,
+SYNTHETIC,2027-02-10,ask,"Consignment stock, 14 days, at the supplier's cost",stock_days,14,,,,P2;P3,,
+SYNTHETIC,2027-02-10,ask,24-month price hold (index clause only),not_priced,,,,,P1,,
+SYNTHETIC,2027-02-10,offer,"24-month term with a 2,600 t a year volume commitment",not_priced,,,,,P1,Head of Procurement,
+SYNTHETIC,2027-02-10,offer,Payment terms net 45 instead of net 60,payment_days,15,,,,P3,Head of Procurement,
+SYNTHETIC,2027-02-10,offer,No credit claim for the July 2025 over-recovery,over_recovery,,,,,P3,,
+SYNTHETIC,2027-02-10,offer,"Monthly rolling 3-month forecast, first month firm",not_priced,,,,,P1;P2,,
+SYNTHETIC,2027-02-10,package,P1,Volume for price,opening,,,,,,
+SYNTHETIC,2027-02-10,package,P2,Index deal,target,,,,,,
+SYNTHETIC,2027-02-10,package,P3,Terms for price,step2,,,,,,

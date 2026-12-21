@@ -1,6 +1,6 @@
 # Production Quality Investigator — quick start
 
-Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Manufacturing & Engineering
 
 ## What it does
 
@@ -19,7 +19,7 @@ Scrap or rework has jumped, a dimension is drifting, a complaint needs an 8D, or
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Typed counts, a pasted table, or nothing (sample) | Pareto, provisional status, hypotheses from changes you mention |
 | 2 Bring your work | Defect log, measurements (with time and fixture), production counts, cost rates, change log — CSV, TSV or XLSX | The full investigation |
 | 3 Optional | A SharePoint or OneDrive folder of QMS or MES exports, or an enabled connector | The same; needed for scheduled runs |
@@ -57,11 +57,10 @@ Task text (replace the folder), Mondays 07:00:
 3. Choose when and how often, then **Save**.
 4. Results appear in your Chats list; manage them from the Task icon → **Scheduled** tab.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. A scheduled run can't use uploads, so keep exports in the named folder. An unreachable folder gives a three-line notice. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop. A scheduled run can't use uploads, so keep exports in the named folder. An unreachable folder gives a three-line notice. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 
 - It reads data; confirming tests are for people at the machine.
 - Capability needs 30 or more values in time order; the 1.33 target and 20-subgroup baseline are defaults you can change.
-- COPQ covers internal scrap and rework at the rates you give.
 - Needs Microsoft Copilot (Premium); not in Copilot Chat (Basic) or tenants with Information Barriers.

@@ -5,7 +5,7 @@
 **What changed since last run** — New 9: BLUE HERON 512E rolled (6 bookings), 40RF shortage at Savannah (WCL2717798, WCL2719279), probable duplicate WCL2719516 · Resolved 8: 5 VGMs and 3 SIs received (PMA2712817 per the carrier report; export not updated) · Escalated 13: 7 into Act now, 6 from Watch to Today · Still open 8.
 
 | # | Booking | Customer (tier) | Exception | Deadline (port = desk) | Hours × factor = PH |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | WCL2717275 | Tailspin Toys (B) | ⛔ Missing SI | Tue 12 Jan 17:00 ET | −14.0 × 0.75 = −10.5 |
 | 2 | PMA2712957 | Contoso (A) | DG approval on hold | Wed 12:00 CT = 13:00 ET | 6.0 × 0.4 = 2.4 |
 | 3 | WCL2717468 | Contoso (A) | Missing VGM | Wed 13:00 ET | 6.0 × 0.5 = 3.0 |

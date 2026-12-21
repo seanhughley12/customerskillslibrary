@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Quarterly: spend refresh on the first business day of the quarter",
-    "data_source": "AP or PO spend export in a named SharePoint folder",
-    "status": "Not built"
+    "data_source": "AP or PO spend export in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,31 +78,113 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for merges, Pareto, price variance and sizing; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Large spend files may exceed Chat upload limits",
-    "offer sampling and aggregation"
+    "Large exports may exceed what a chat upload can hold",
+    "Savings rates are planning assumptions, not market benchmarks",
+    "Price variance compares the same item code only",
+    "Supplier merges use name rules and vendor ids",
+    "On-contract status depends on the contract register you provide",
+    "Early-payment discounts need payment dates;"
   ],
-  "wave": "Wave 4",
   "priority_score": 74,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/spend-opportunity-analyzer.zip",
+    "file": "spend-opportunity-analyzer.zip",
+    "bytes": 125562,
+    "sha256": "7efa084cdc03a89c323d07b564ebd3498932f20fe533dc8fb48450b130fe0d40",
+    "files": [
+      "SKILL.md",
+      "assets/sample-contracts.csv",
+      "assets/sample-procurement-notes.txt",
+      "assets/sample-spend-lines.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/spend_cube.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-contracts.csv",
+        "url": "samples/spend-opportunity-analyzer/sample-contracts.csv",
+        "bytes": 1602
+      },
+      {
+        "name": "sample-procurement-notes.txt",
+        "url": "samples/spend-opportunity-analyzer/sample-procurement-notes.txt",
+        "bytes": 1516
+      },
+      {
+        "name": "sample-spend-lines.csv",
+        "url": "samples/spend-opportunity-analyzer/sample-spend-lines.csv",
+        "bytes": 559735
+      }
+    ],
+    "zip": {
+      "url": "samples/spend-opportunity-analyzer-samples.zip",
+      "file": "spend-opportunity-analyzer-samples.zip",
+      "bytes": 81034,
+      "sha256": "5a53c51cbb8e6fe14e98dd4e429242fc1d9155be6db9631cd29b7db7546af7a3"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/spend-opportunity-analyzer/expected-output.md",
+    "scheduled": "assets/previews/spend-opportunity-analyzer/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/spend-opportunity-analyzer/sample-pareto-chart.png"
+    ],
+    "bottom_line": "$875.7K run-rate ($540.5K–$1.21M) identified in $42.9M of addressable spend; $499.0K lands in 2027, 41.6% of the $1.2M target. Start with MRO contract compliance and the MRO and carton price gaps ($319.0K mid together); MRO is 44.0% on contract since July, not the 90% the notes claim.",
+    "next_best_actions": [
+      "Build the savings pack: pipeline workbook + CPO deck + finance note",
+      "What must be true to hit the $1.2M target?",
+      "Drill into MRO: suppliers, prices and contract share"
+    ],
+    "sample_invocation": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target.",
+    "scheduled_invocation": "Run Spend Opportunity Analyzer in scheduled mode on the sample. Quarterly spend refresh: what changed since last quarter, the pipeline against the $1.2M target, and what to do this quarter."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/spend-opportunity-analyzer/quick-start.md",
+    "what_it_does": "Turns your spend export into a savings pipeline you can defend. It merges duplicate supplier names, shows where the money goes, and finds fragmented categories, tail spend, off-contract and non-PO spend, different prices for the same item, payment-term gaps and possible duplicate invoices. Each opportunity is sized with its formula, counted once, ranked by ease and checked against your target.",
+    "when_to_use": "Spend reviews, savings-target planning, category strategy kick-offs. Not for comparing quotes or choosing a supplier, one negotiation, cost roadmaps beyond purchased spend, supplier risk or booking savings.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "Same definitions every time: tail at 80% of spend, a fixed fragmentation rule, a price benchmark that ignores one-off cheap buys."
+      },
+      {
+        "title": "",
+        "text": "Counts each spend line in one lever only, and proves it with a tie line."
+      },
+      {
+        "title": "",
+        "text": "Merges \"Inc.\" and \"LLC\" duplicates; only flags near-matches for you to confirm."
+      },
+      {
+        "title": "",
+        "text": "Converts pack sizes before comparing prices."
+      },
+      {
+        "title": "",
+        "text": "Tests the claims in your notes against the data."
+      },
+      {
+        "title": "",
+        "text": "Keeps terms cash and duplicate payments out of P&L savings."
+      }
+    ]
+  },
+  "sample_invocation": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target.",
+  "first_run": "Run Spend Opportunity Analyzer on the sample. Find our savings opportunities, size them and tell me where to start against the $1.2M target."
 }

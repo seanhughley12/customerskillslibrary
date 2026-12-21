@@ -3,13 +3,13 @@
 **Bottom line:** Three items need same-shift escalation, led by OBS-4216, a press near miss logged Low that has serious-injury potential (P1), and forklift–pedestrian observations at Aisle 7 on 2nd shift are rising (2 → 4 a week) while their barrier is 14 days overdue. The EHS manager and the Production area manager act first on OBS-4216, and we are asking the warehouse area manager for a firm barrier date before tonight's 2nd shift (Needs your OK).
 
 | Observations (7 days) | Near misses | SIF potential | Emerging patterns | Overdue actions |
-|---|---:|---:|---:|---:|
+| --- | ---: | ---: | ---: | ---: |
 | 24 (+4 vs prior 7) | 2 (+2) | 2 | 1 | 2 |
 
 ### 1. Escalate now (drafts — not sent)
 
 | # | Observation | When and where | What was seen | Why escalate | Route and timing |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | OBS-4216 | Thu 18 Feb 15:20 · 2nd · Press line | Hand reached into the Press 3 die area to clear a jam in inch mode, no lockout; the ram cycled about 10 cm away | P1 SIF potential (energy: ram, die area, inch mode · exposure: reached into, 10 cm from). **Under-rated: logged Low, assessed P1 — EHS manager confirms** | 🔴 Same shift: EHS manager + Production area manager · action: none logged |
 | 2 | OBS-4217 | Thu 18 Feb 20:15 · 2nd · Warehouse Aisle 7 | Picker stepped out at the rack end; a loaded forklift stopped about 1 m away; no horn at the blind corner | P1 SIF potential (energy: forklift · exposure: stepped out, stopped about) + logged High | 🔴 Same shift: EHS manager + Warehouse area manager · action: none logged |
 | 3 | OBS-4213 | Thu 18 Feb 10:05 · 1st · Maintenance shop | Guardrail section removed at the mezzanine edge (3 m drop), opening not barricaded; work stopped until a barricade was fitted | Stop-work + logged High · P2 (energy: m drop) | 🔴 Same shift: EHS manager + Maintenance manager · action: CA-116 closed 18 Feb |
@@ -20,11 +20,11 @@ Escalations are drafts. Nothing has been sent; the EHS manager confirms potentia
 
 Rule: Emerging = 3 or more in the last two weeks and rising week on week; blocks W1–W6 are 7 days each, ending Fri 19 Feb.
 
-| Status | Cell | W1–W6 | W5 + W6 | Change vs last week | Existing controls |
-|---|---|---|---|---|---|
-| 🔴 Emerging | Forklift–pedestrian · Warehouse Aisle 7 · 2nd | 0 1 0 1 2 4 | 2 + 4 = 6; W6 > W5 | Worse (3 → 6) | CA-105 Admin, closed 21 Jan · CA-112 Engineering, open, overdue |
-| 🟠 Watch | PPE · Paint shop · 1st | 0 1 0 0 3 1 | 3 + 1 = 4; not rising | New (2 → 4) | CA-115 Admin, open, due Mon 22 Feb |
-| 🟢 Improving | Slip/trip/fall · Loading dock · 1st | 3 2 3 0 1 0 | 1 (W1–W4 = 8) | Same (1 → 1) | CA-109 Engineering, closed 29 Jan |
+| Cell | W1–W6 | W5 + W6 | Change vs last week | Existing controls |
+| --- | --- | --- | --- | --- |
+| Forklift–pedestrian · Warehouse Aisle 7 · 2nd | 0 1 0 1 2 4 | 2 + 4 = 6; W6 > W5 | Worse (3 → 6) | CA-105 Admin, closed 21 Jan · CA-112 Engineering, open, overdue |
+| PPE · Paint shop · 1st | 0 1 0 0 3 1 | 3 + 1 = 4; not rising | New (2 → 4) | CA-115 Admin, open, due Mon 22 Feb |
+| Slip/trip/fall · Loading dock · 1st | 3 2 3 0 1 0 | 1 (W1–W4 = 8) | Same (1 → 1) | CA-109 Engineering, closed 29 Jan |
 
 - With OBS-4210 recategorised (logged Housekeeping, text describes a forklift–pedestrian event), the Aisle 7 cell reads 2 + 5 = 7 — still Emerging.
 - Plant-wide forklift–pedestrian: 1 1 0 2 3 5. The rise sits mainly in Aisle 7 on 2nd shift.
@@ -35,7 +35,7 @@ Rule: Emerging = 3 or more in the last two weeks and rising week on week; blocks
 ### 3. Controls to consider — Aisle 7, 2nd shift (suggestions for the safety lead — not decisions)
 
 | Level | Suggestion | Note |
-|---|---|---|
+| --- | --- | --- |
 | Eliminate | Separate the pedestrian route from the Aisle 7 cross-aisle, or move 2nd-shift pick faces away from the crossing | Proposed |
 | Substitute | Pedestrian-controlled pallet trucks instead of ride-on forklifts in Aisle 7 during the evening pick wave | Proposed |
 | Engineering | Fixed barrier and gated crossing; replace the cracked rack-end mirror; proximity or blue-spot warning at the blind corner | CA-112 open, 14 days overdue |
@@ -46,12 +46,12 @@ OBS-4216 (Press 3): interim control now — lockout for every jam clearing, veri
 
 ### 4. Corrective actions — overdue and due soon
 
-| Action | From | What | Owner (as logged) | Due | Status | Level |
-|---|---|---|---|---|---|---|
-| CA-112 | OBS-4162, Warehouse Aisle 7 | Fixed pedestrian barrier and gated crossing | Warehouse area manager | Fri 5 Feb | 🔴 Overdue 14 days (19 Feb − 5 Feb) | Engineering |
-| CA-113 | OBS-4168, Press line | Replace the leaking hydraulic hose on Press 2 | Maintenance planner | Wed 10 Feb | 🔴 Overdue 9 days, in progress | Engineering |
-| CA-115 | OBS-4194, Paint shop | Re-brief on the respirator zone; floor marking | Paint shop supervisor | Mon 22 Feb | 🟠 Due in 3 days | Admin |
-| CA-114 | OBS-4181, Maintenance shop | Relabel secondary containers | Maintenance supervisor | Not stated | ⚪ No due date | Admin |
+| Action | From | What | Owner (as logged) | Due | Level |
+| --- | --- | --- | --- | --- | --- |
+| CA-112 | OBS-4162, Warehouse Aisle 7 | Fixed pedestrian barrier and gated crossing | Warehouse area manager | Fri 5 Feb | Engineering |
+| CA-113 | OBS-4168, Press line | Replace the leaking hydraulic hose on Press 2 | Maintenance planner | Wed 10 Feb | Engineering |
+| CA-115 | OBS-4194, Paint shop | Re-brief on the respirator zone; floor marking | Paint shop supervisor | Mon 22 Feb | Admin |
+| CA-114 | OBS-4181, Maintenance shop | Relabel secondary containers | Maintenance supervisor | Not stated | Admin |
 
 Follow-ups to owners are drafts — Needs your OK; we are asking for a new date, not setting one.
 

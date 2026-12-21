@@ -1,6 +1,6 @@
 # Shipping Quote Accelerator — quick start
 
-Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime
 
 ## What it does
 
@@ -19,7 +19,7 @@ FCL quote requests; checking what is missing before pricing; working out which c
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | A pasted request, a one-line ask, or nothing (sample) | Record, call, Incoterm split, questions; amounts only from rates you type |
 | 2 Bring your work | The request plus your tariff or rate sheet (CSV, XLSX, PDF) | The full answer with priced charges |
 | 3 Optional | A mail or SharePoint folder of requests and a tariff file | Same answer; needed for scheduled runs |
@@ -57,7 +57,7 @@ Task text (replace the folders), weekdays 08:00:
 4. Results appear in your Chats list, bolded with an icon.
 5. Manage from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files. A missing folder or a missing or expired tariff gives a three-line notice; a quiet day gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented by Microsoft — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; Copilot Chat and Microsoft Copilot on web or desktop. A scheduled run can't use uploaded files. A missing folder or a missing or expired tariff gives a three-line notice; a quiet day gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

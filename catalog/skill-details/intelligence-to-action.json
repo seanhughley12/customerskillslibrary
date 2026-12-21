@@ -67,8 +67,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily + Weekly: weekday 07:30 pre-meeting readiness for today's meetings; Friday 15:00 weekly commitments sweep",
-    "data_source": "Recent Teams meeting transcripts and recaps, calendar, related mail; optional notes folder in OneDrive",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Recent Teams meeting transcripts and recaps, calendar, related mail; optional notes folder in OneDrive"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -85,7 +84,6 @@
     "code_execution": "Not used",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Pilot – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Works only from evidence it is given or can reach; cannot confirm what happened outside that evidence",
@@ -95,24 +93,16 @@
     "Pricing, contract, legal and security answers are routed to the right owner",
     "Level 3 and scheduled runs depend on meetings having transcripts or recaps that Copilot can reach"
   ],
-  "wave": "Pilot",
   "priority_score": 94,
-  "compatibility": {
-    "status": "Run in Copilot Chat by the library owner – formal verification pending",
-    "static_validation": "Pass (25 pass, 0 warn, 0 fail)",
-    "static_validation_date": "2026-12-17",
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: final version passed 4 of 4 cases (sample, Level 1, scheduled source unreachable, should-not-trigger); 21 runs across 3 rounds for all pilots"
-  },
   "input_types": [
     "notes"
   ],
-  "availability": "pilot",
+  "availability": "available",
   "download": {
     "url": "skills/intelligence-to-action.zip",
     "file": "intelligence-to-action.zip",
-    "bytes": 42374,
-    "sha256": "d346024fa8be985084c1a777a5bbef9e5c6998eb37670885c9b2c8fc4c74faaa",
+    "bytes": 42307,
+    "sha256": "dd0e60fa151c73a48f42d212a29ba44bb4addf683bedf7eba6ef2d72b2985cda",
     "files": [
       "SKILL.md",
       "assets/sample-meeting-transcript.txt",

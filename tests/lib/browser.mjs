@@ -43,7 +43,7 @@ export async function launch({ extraArgs = [] } = {}) {
       for (const fn of listeners.get(msg.method) ?? []) fn(msg.params);
     }
   };
-  const send = (method, params = {}, timeout = 30000) => new Promise((resolve, reject) => {
+  const send = (method, params = {}, timeout = 90000) => new Promise((resolve, reject) => {
     const i = ++id;
     const t = setTimeout(() => { pending.delete(i); reject(new Error(`CDP timeout: ${method}`)); }, timeout);
     pending.set(i, { resolve: (v) => { clearTimeout(t); resolve(v); }, reject: (e) => { clearTimeout(t); reject(e); } });

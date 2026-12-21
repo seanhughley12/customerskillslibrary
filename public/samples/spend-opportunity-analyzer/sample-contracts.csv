@@ -1,0 +1,15 @@
+data_label,as_of,contract_id,supplier_name,category,start_date,end_date,payment_terms,item_code,contract_price,uom
+SYNTHETIC,2027-01-04,C-STL-01,Proseware Metals,Raw materials - steel,2026-01-01,2027-12-31,Net 60,,,
+SYNTHETIC,2027-01-04,C-STL-02,Trey Steel Service,Raw materials - steel,2025-04-01,2027-03-31,Net 30,,,
+SYNTHETIC,2027-01-04,C-PKG-01,Northwind Packaging,Packaging,2026-01-01,2027-12-31,Net 60,CTN-2418,1.12,EA
+SYNTHETIC,2027-01-04,C-PKG-01,Northwind Packaging,Packaging,2026-01-01,2027-12-31,Net 60,STR-WRP,21.00,ROLL
+SYNTHETIC,2027-01-04,C-MRO-01,Fabrikam Industrial Supply,MRO,2025-07-01,2027-06-30,Net 60,BRG-6205,4.80,EA
+SYNTHETIC,2027-01-04,C-MRO-01,Fabrikam Industrial Supply,MRO,2025-07-01,2027-06-30,Net 60,GLV-NIT,18.50,BOX100
+SYNTHETIC,2027-01-04,C-MRO-01,Fabrikam Industrial Supply,MRO,2025-07-01,2027-06-30,Net 60,FLT-HYD,26.40,EA
+SYNTHETIC,2027-01-04,C-MRO-01,Fabrikam Industrial Supply,MRO,2025-07-01,2027-06-30,Net 60,ABR-DSC,2.15,EA
+SYNTHETIC,2027-01-04,C-MRO-01,Fabrikam Industrial Supply,MRO,2025-07-01,2027-06-30,Net 60,SFT-GLS,3.95,EA
+SYNTHETIC,2027-01-04,C-OFF-01,Litware Office Products,Office supplies,2024-04-01,2027-03-31,Net 45,PAP-A4,38.00,CASE
+SYNTHETIC,2027-01-04,C-OFF-01,Litware Office Products,Office supplies,2024-04-01,2027-03-31,Net 45,TNR-LZ5,72.00,EA
+SYNTHETIC,2027-01-04,C-FRT-01,Tailspin Logistics,Freight and logistics,2026-01-01,2027-06-30,Net 30,,,
+SYNTHETIC,2027-01-04,C-SW-01,Relecloud Software,IT software,2026-01-01,2028-12-31,Net 45,,,
+SYNTHETIC,2027-01-04,C-TMP-01,Adventure Works Staffing,Temporary labour,2025-10-01,2027-09-30,Net 30,,,

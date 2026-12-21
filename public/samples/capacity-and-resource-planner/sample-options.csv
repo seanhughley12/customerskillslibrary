@@ -1,0 +1,8 @@
+data_label,as_of,option_id,option_type,resource,product,target_resource,lead_time_weeks,max_hours_per_week,max_units_per_week,alt_hours_per_unit,max_weeks_early,cost_per_hour,cost_per_unit,weekly_cost,one_off_cost,source_note
+SYNTHETIC,2027-02-05,L2-OT,overtime,L2,,,0,6,,,,92,,,,Saturday overtime on Line 2; site cap 6 line-hours a week; $92 per line-hour
+SYNTHETIC,2027-02-05,L2-ALT,alternate,L2,M-500,L1,2,,15,0.375,,,3.5,,2400,"Mountain frames on Line 1 with the spare fixture; at most 15 bikes a week; fixture move $2,400; 2 weeks"
+SYNTHETIC,2027-02-05,L2-SUB,outsource,L2,M-500,,4,,15,,,,28,,,"Fabrikam Contract Assembly quote: $28 per bike assembled, up to 15 a week, 4 weeks to start"
+SYNTHETIC,2027-02-05,L2-SHIFT,extra_shift,L2,,,6,40,,,,,,6100,4500,"Second shift on Line 2, Mon-Fri 8 h; crew cost $6,100 a week; set-up and training $4,500; 6 weeks to start"
+SYNTHETIC,2027-02-05,L3-PRE,pull_ahead,L3,E-700,,0,,,,2,,4,,,Build e-bikes up to 2 weeks early; holding cost $4 per bike per week
+SYNTHETIC,2027-02-05,TEST-OT,overtime,TEST,,,0,8,,,,70,,,,Saturday test shift; cap 8 rig-hours a week; $70 per rig-hour
+SYNTHETIC,2027-02-05,TEST-RIG,add_capacity,TEST,,,6,40,,,,,,,,Rent a third test rig; 40 rig-hours a week; rental quote not received

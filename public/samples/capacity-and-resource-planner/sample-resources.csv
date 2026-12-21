@@ -1,0 +1,6 @@
+data_label,as_of,resource,resource_name,resource_type,units,shifts_per_day,hours_per_shift,days_per_week,efficiency_pct,source_note
+SYNTHETIC,2027-02-05,L1,Line 1 road bikes,line,1,2,8,5,85,Two shifts; planned efficiency from last quarter
+SYNTHETIC,2027-02-05,L2,Line 2 mountain bikes,line,1,1,8,5,90,One shift today
+SYNTHETIC,2027-02-05,L3,Line 3 touring and e-bikes,line,1,2,8,5,85,Two shifts
+SYNTHETIC,2027-02-05,TEST,Test and truing cell,cell,2,1,8,5,90,Two test rigs on one shift; shared by every product
+SYNTHETIC,2027-02-05,DOCK,Outbound dock,dock,1,1,8,5,80,One loading door; ships in the due week

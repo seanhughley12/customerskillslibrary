@@ -78,7 +78,7 @@ export function IndustryPage() {
             id="specialized-title"
             eyebrow="Specialized skills"
             title={`Built for ${ind.short_name}`}
-            intro={readySpecial ? `${readySpecial} of ${specialized.length} ready to download.` : `All ${specialized.length} are planned. They are listed here so you can see what is coming; none can be downloaded yet.`}
+            intro={readySpecial ? `${readySpecial} of ${specialized.length} available to download.` : `All ${specialized.length} are coming soon. They are listed here so you can see what is coming; none can be downloaded yet.`}
           />
           <SkillGrid skills={specialized} />
         </div>
@@ -86,7 +86,7 @@ export function IndustryPage() {
 
       <section className="section pt-0 lg:pt-0" aria-labelledby="universal-title">
         <div className="container-page">
-          <SectionHeader id="universal-title" eyebrow="Cross-industry skills" title="Useful here today" intro={`${readyUniversal} of ${universal.length} ready to download — they work on ${ind.short_name} data as they are.`} />
+          <SectionHeader id="universal-title" eyebrow="Cross-industry skills" title="Useful here today" intro={`${readyUniversal} of ${universal.length} available to download — they work on ${ind.short_name} data as they are.`} />
           <SkillGrid skills={universal} />
         </div>
       </section>

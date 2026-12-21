@@ -2,14 +2,14 @@
 
 **Bottom line:** 🔴 Out of control — contain now: bore-oversize scrap hit 46 parts last week (baseline 1.7/week) and fixture F-07 has drifted oversize since Wed 27 Jan shift A, right after maintenance WO-5523 (top hypothesis; a locator re-check and 10-part run will confirm). Run Op 30 on F-08 only and quarantine F-07 stock today (Needs your OK); the quality manager decides on the 2,882 F-07 parts made since the onset, including three Friday shipments to Litware.
 
-| Status | Onset | BO-01 last week vs baseline | COPQ 6 weeks (known rates) | Capability now |
-|---|---|---|---|---|
-| 🔴 Out of control | F-07, Wed 27 Jan shift A | 46 vs 1.7/week | 14,248 USD (+ HD-01 not costed) | F-07 Ppk 0.69 (indicative, n 30) |
+| Onset | BO-01 last week vs baseline | COPQ 6 weeks (known rates) | Capability now |
+| --- | --- | --- | --- |
+| F-07, Wed 27 Jan shift A | 46 vs 1.7/week | 14,248 USD (+ HD-01 not costed) | F-07 Ppk 0.69 (indicative, n 30) |
 
 ### 1. Problem statement (is / is not)
 
 | Dimension | Is | Is not | So what |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | What | Bore oversize BO-01 at Op 30 | Other codes: flat | One characteristic, one direction |
 | Where | F-07: 50 of 51 BO-01 since 27 Jan | F-08: no signal in 60 subgroups | Something on F-07 only |
 | When | From 27 Jan shift A; drifting +0.0011 mm/day; shifts A +0.0091, B +0.0107 mm | Before 27 Jan; not one shift | Starts with WO-5523 |
@@ -22,7 +22,7 @@ Claim: "The new gauge reads high" (line lead) → F-08 31.9992 before vs 31.9996
 ### 2. Pareto and cost of poor quality
 
 | Defect (code) | Count | Rank by count | Cost USD | Rank by cost | Cum % (cost) | Note |
-|---|---:|---:|---:|---:|---:|---|
+| --- | ---: | ---: | ---: | ---: | ---: | --- |
 | Bore oversize (BO-01) | 56 | 3 | 9,184 | 1 | 64.5 | Vital few; #3 by count |
 | Leak test failure (LK-01) | 9 | 6 | 2,790 | 2 | 84.0 | Vital few; last by count |
 | Burr on cross-hole (BU-01) | 219 | 1 | 876 | 3 | 90.2 | #1 by count |
@@ -37,7 +37,7 @@ BO-01 by week: 2 · 2 · 1 · 2 · 3 · 46.
 ### 3. Signals and capability
 
 | Stream | Period | n (class) | Mean (mm) | σ within | Cpk or Ppk (95%) | Signals |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | F-07 | Before onset | 102 (reportable) | 32.0002 | 0.00381 | Cpk 2.17 (1.87–2.48) | None |
 | F-07 | After onset | 78 (indicative) | 32.0102 | 0.00553 | Ppk 0.75 | 18 (R2, then R1) |
 | F-07 | Last week | 30 (indicative) | 32.0145 | 0.00519 | Ppk 0.69 | 10 of 10 beyond 3σ |
@@ -51,19 +51,19 @@ Ppk (F-07, last week) = min(32.025 − 32.0145, 32.0145 − 31.975) / (3 × 0.00
 
 ### 4. Root-cause hypotheses
 
-| # | Hypothesis (event, when) | T / I / M = score | Evidence for | Evidence against | Confirming test (pass/fail) | Status |
-|---|---|---|---|---|---|---|
-| 1 | F-07 clamp or locator set wrong (WO-5523, Wed 27 Jan 05:30) | 2 / 2 / 1 = 5 | Onset is the first subgroup after; only F-07 moved; both shifts | First-off part checked OK | Re-indicate locating pin, check clamp pressure, run 10 parts: mean within 0.0022 mm (1 SE) of CL 32.0003 confirms | Hypothesis |
-| 2 | Casting lot 26-0119 machines differently (lot change, Mon 25 Jan 06:00) | 1 / 0 / 1 = 2 | Two days before onset; all 51 BO-01 since 27 Jan on the new lot | 4 in-control F-07 subgroups on it; F-08 same lot no step; split confounded with time — all output after 27 Jan is on 26-0119 | Run 10 retained old-lot castings on F-07: still oversize rules the lot out | Coincides, does not explain |
-| 3 | Shift B setup method after setter rotation (Mon 25 Jan 14:00) | 1 / 0 / 1 = 2 | Two days before onset | 3 in-control subgroups between; both shifts drift; F-08 shift B no step | Only if 1 and 2 fail: compare shift-A and shift-B setups | Not supported |
-| 4 | Air gauge AG-15 reads high (swap, Mon 1 Feb 06:00) | 0 / 0 / 1 = 1 | Swap day is when the rule first fired; no GR&R yet | 6 subgroups after the onset; F-08 on AG-15 +0.0004 mm | 10 retained parts on AG-15 and FG-2: bias above 0.005 mm (10% of tolerance) confirms | Not supported (gate open) |
+| # | Hypothesis (event, when) | T / I / M = score | Evidence for | Evidence against | Confirming test (pass/fail) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | F-07 clamp or locator set wrong (WO-5523, Wed 27 Jan 05:30) | 2 / 2 / 1 = 5 | Onset is the first subgroup after; only F-07 moved; both shifts | First-off part checked OK | Re-indicate locating pin, check clamp pressure, run 10 parts: mean within 0.0022 mm (1 SE) of CL 32.0003 confirms |
+| 2 | Casting lot 26-0119 machines differently (lot change, Mon 25 Jan 06:00) | 1 / 0 / 1 = 2 | Two days before onset; all 51 BO-01 since 27 Jan on the new lot | 4 in-control F-07 subgroups on it; F-08 same lot no step; split confounded with time — all output after 27 Jan is on 26-0119 | Run 10 retained old-lot castings on F-07: still oversize rules the lot out |
+| 3 | Shift B setup method after setter rotation (Mon 25 Jan 14:00) | 1 / 0 / 1 = 2 | Two days before onset | 3 in-control subgroups between; both shifts drift; F-08 shift B no step | Only if 1 and 2 fail: compare shift-A and shift-B setups |
+| 4 | Air gauge AG-15 reads high (swap, Mon 1 Feb 06:00) | 0 / 0 / 1 = 1 | Swap day is when the rule first fired; no GR&R yet | 6 subgroups after the onset; F-08 on AG-15 +0.0004 mm | 10 retained parts on AG-15 and FG-2: bias above 0.005 mm (10% of tolerance) confirms |
 
 Measurement gate: open — AG-15 has no GR&R since its 1 Feb install; the unchanged final gauge FG-2 also rejected the oversize parts, so a measurement-only cause is unlikely; cross-check 10 parts on AG-15 and FG-2 this week.
 
 ### 5. Containment and corrective actions
 
 | # | Action | Type | Owner (role) | When | Approval |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | 1 | Run Op 30 on F-08 only until F-07 is re-set | Containment | Production lead | Today | Needs your OK |
 | 2 | Quarantine F-07 parts made since 27 Jan shift A still on site | Containment | Quality engineer | Today | Needs your OK |
 | 3 | 10-part cross-check, AG-15 vs FG-2 | Measurement gate | Metrology technician | This week | Needs your OK |
@@ -76,14 +76,14 @@ For people to decide: release or hold of the 2,882 suspect parts, all passed 100
 
 ### 6. 8D starter
 
-| D | Content | Status |
-|---|---|---|
-| D1 Team | Quality engineer (lead), production lead, maintenance, metrology, supplier quality | Proposed |
-| D2 Problem | Op 30 bore oversize on F-07 since 27 Jan shift A, drifting, both shifts; F-08 unaffected | Drafted |
-| D3 Containment | Actions 1–2; quality manager decides on 2,882 parts | Proposed — Needs your OK |
-| D4 Root cause | WO-5523 clamp or locator; test 4; measurement gate open | Open — hypothesis |
-| D5 Permanent action | Action 5 | Proposed — after D4 |
-| D6–D8 | Verification (action 6); post-maintenance check in the PM procedure and PFMEA; close-out | Not started |
+| D | Content |
+| --- | --- |
+| D1 Team | Quality engineer (lead), production lead, maintenance, metrology, supplier quality |
+| D2 Problem | Op 30 bore oversize on F-07 since 27 Jan shift A, drifting, both shifts; F-08 unaffected |
+| D3 Containment | Actions 1–2; quality manager decides on 2,882 parts |
+| D4 Root cause | WO-5523 clamp or locator; test 4; measurement gate open |
+| D5 Permanent action | Action 5 |
+| D6–D8 | Verification (action 6); post-maintenance check in the PM procedure and PFMEA; close-out |
 
 **Data readiness**
 Used: six sample files; duplicate DL-0179 (BO-01, qty 1) removed; excluded row 324 (F-08, 9 Feb shift B, 3.2003, decimal slip); HD-01 (12) not costed; bundled script · Delivered: onset, Pareto, capability Confirmed; causes Hypothesis · Missing: AG-15 GR&R, shipped quantities, HD-01 cost rate · Would unlock: cross-check closes the gate; shipments size customer exposure.

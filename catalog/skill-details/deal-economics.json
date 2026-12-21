@@ -64,8 +64,7 @@
   "schedule": {
     "schedulable": "No",
     "recommended": "None (event-driven): run when a deal structure is being negotiated",
-    "data_source": "Not applicable",
-    "status": null
+    "data_source": "Not applicable"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -79,30 +78,105 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for exact deal math, tie-outs; full manual method otherwise",
     "scheduling": null
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Cost data often unavailable to sellers - must work with margin assumptions clearly labelled"
+    "Annual periods;",
+    "One currency per deal",
+    "Volume tiers are applied to each line's own quantity in each year;",
+    "Walk-away and authority limits solve for one lever (the on-invoice discount) with the option's other terms held;",
+    "The concession steps in the waterfall depend on the fixed order;",
+    "It never approves a price, sends anything to a customer or updates a CRM or quoting system"
   ],
-  "wave": "Wave 3",
   "priority_score": 84,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/deal-economics.zip",
+    "file": "deal-economics.zip",
+    "bytes": 48485,
+    "sha256": "d139747aead98321df84ba6b56e1c54fb6d881aab447b43b1f747b6e0f7476ac",
+    "files": [
+      "SKILL.md",
+      "assets/sample-deal-lines.csv",
+      "assets/sample-deal-terms.txt",
+      "assets/sample-negotiation-notes.md",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/deal_economics.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-deal-lines.csv",
+        "url": "samples/deal-economics/sample-deal-lines.csv",
+        "bytes": 745
+      },
+      {
+        "name": "sample-deal-terms.txt",
+        "url": "samples/deal-economics/sample-deal-terms.txt",
+        "bytes": 1285
+      },
+      {
+        "name": "sample-negotiation-notes.md",
+        "url": "samples/deal-economics/sample-negotiation-notes.md",
+        "bytes": 2584
+      }
+    ],
+    "zip": {
+      "url": "samples/deal-economics-samples.zip",
+      "file": "deal-economics-samples.zip",
+      "bytes": 2946,
+      "sha256": "261a98eb91c01e75f89bc04352c7d68f78faeea9839e919fc69b6efdd9ee53e9"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/deal-economics/expected-output.md",
+    "scheduled": null,
+    "images": [
+      "assets/previews/deal-economics/waterfall-wingtip-ask.png"
+    ],
+    "bottom_line": "The ask is a 22.3% effective discount (15% headline) at 54.5% pocket margin, so it needs VP Sales + CFO + Finance Controller + Deal Desk and breaches the 58% floor. 🟠 Counter: 10% off, tiers as earned, uplift kept, migration half price, net 45 — 59.7% margin, Sales Director only — and walk away beyond 13.7% discount on those terms.",
+    "next_best_actions": [
+      "Build the counter-offer pack: customer email, deal workbook, Teams post",
+      "Show the counter at 12% discount with net 30 instead",
+      "Turn this into a 4-slide deck for the 14 January review"
+    ],
+    "sample_invocation": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?",
+    "scheduled_invocation": null
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/deal-economics/quick-start.md",
+    "what_it_does": "Shows what a deal's price, discount and terms really cost before anyone commits: a list-to-pocket margin waterfall with formulas, the effective discount the whole package gives against your approval thresholds, margin and NPV for each option, a price × volume × term scenario table, the walk-away point, priced give-get trades and an approval request draft.",
+    "when_to_use": "A customer asks for a discount, a price lock, longer payment terms or free services; you are checking a draft quote or preparing a deal review. Not for a customer's ROI case, comparing supplier quotes as a buyer, diagnosing a stalled deal or setting list prices.",
+    "advantages": [
+      {
+        "title": "A fixed method",
+        "text": "the same waterfall order, one definition of effective discount, written formulas for NPV, payback, walk-away and authority limit, and rules for building the counter."
+      },
+      {
+        "title": "Checks before math",
+        "text": "tiers applied before they are earned, line arithmetic, two volume sources side by side, and a sweep that tests claims such as \"net 60 costs nothing\" against the numbers."
+      },
+      {
+        "title": "Exact numbers",
+        "text": "a bundled script ties every waterfall back to list price and prices each concession; a written manual method works without Python."
+      },
+      {
+        "title": "Guardrails",
+        "text": "no invented costs or rates; defaults labelled; pricing approval stays with people (\"Needs your OK\"); customer drafts never reveal cost, margin or limits."
+      }
+    ]
+  },
+  "sample_invocation": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?",
+  "first_run": "Run Deal Economics on the sample — what does the Wingtip Toys ask really cost, and what should we counter with?"
 }

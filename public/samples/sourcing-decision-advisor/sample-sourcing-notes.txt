@@ -1,0 +1,13 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only.
+Tailspin Toys — rotor housing TT-RH-220 sourcing notes (as of Mon 11 Jan 2027)
+
+- Mon 4 Jan (Dana, category manager): RFQ responses in from all four suppliers, all in USD per unit. Freight per unit added by our logistics team.
+- Tue 5 Jan (Omar, logistics lead): the ocean contract rate behind the Fabrikam freight of $0.12 a unit is fixed only until 30 Jun 2027. No rate is agreed after that.
+- Wed 6 Jan (Priya, supplier quality engineer): Proseware trial lots — 9 shipments, all on time, 450 ppm on first-article checks. Contoso history is on our battery cover (TT-BX-105), not this part. The Contoso quote is silent on mould ownership.
+- Thu 7 Jan (Marco, plant planner): "Fabrikam has never missed a ship date for us."
+- Thu 7 Jan (Dana): the Proseware sales lead said on a call that they "can run the full 480k". Their signed capacity statement of 2 Jan says 300,000 units a year on two presses.
+- Thu 7 Jan (Dana): the OTD of 91.0% for Fabrikam in the options file was copied from the 2025 scorecard; the 2026 receiving history is attached.
+- Fri 8 Jan (Litware sales): "The ISO 9001 renewal audit is booked for February."
+- Fri 8 Jan (Lena, finance business partner), after the draft scorecard was circulated: "Proposed: re-weight to Cost 60, Quality 15, Delivery 15, Risk 10 — price is what the board looks at."
+- Fri 8 Jan (Priya): Fabrikam had two port-congestion delays in 2026; the supplier risk review of 15 Dec 2026 rates Fabrikam High, Proseware Medium, Contoso Low, Litware Medium.
+- The sourcing council decides on Fri 29 Jan 2027.

@@ -1,0 +1,5 @@
+SYNTHETIC SAMPLE DATA — fictional, for demonstration only
+option,name,group,risk_class,life_years,ramp,ramp_submitted,rate_submitted,depends_on,fit,ramp_source,risk_basis
+A,Full automation of Line 2,Line 2,High,8,"55,85,100",100,8.0%,,Labour resilience=3; Cost per unit=3; Energy and carbon=0,Own Line 3 robotic palletizer 2024 (PPR-24-07),CP-07 High: first full robotic line and the ramp claim rests on vendor-only evidence (C6)
+B,Semi-automation retrofit of Line 2,Line 2,Medium,8,"80,100","80,100",11.0%,,Labour resilience=2; Cost per unit=2; Energy and carbon=0,Own Line 1 cobot cell 2025 (PPR-25-02),CP-07 Medium: cobots already run on our Line 1
+C,Compressed-air upgrade,,Low,10,100,100,11.0%,,Labour resilience=0; Cost per unit=1; Energy and carbon=3,Trey Research audit: savings start at commissioning,CP-07 Low: efficiency upgrade of equipment type we already run

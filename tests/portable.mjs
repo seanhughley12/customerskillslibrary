@@ -65,5 +65,6 @@ try {
 const files = [];
 (function walk(d) { for (const e of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, e.name); e.isDirectory() ? walk(p) : files.push(fs.statSync(p).size); } })(ROOT);
 console.log(`dist-portable: ${files.length} files, ${(files.reduce((a, b) => a + b, 0) / 1024 / 1024).toFixed(1)} MB`);
+fs.mkdirSync(path.join(APP, 'qa'), { recursive: true });
 fs.writeFileSync(path.join(APP, 'qa', 'portable-check.json'), JSON.stringify({ when: new Date().toISOString(), results, errors }, null, 2));
 process.exit(results.every((r) => r.pass) ? 0 : 1);

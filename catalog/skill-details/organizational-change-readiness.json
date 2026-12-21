@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Monday 09:00 during a change program",
-    "data_source": "Pulse survey export and training completion file in a named SharePoint folder; change program Teams channel",
-    "status": "Not built"
+    "data_source": "Pulse survey export and training completion file in a named SharePoint folder; change program Teams channel"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -81,31 +80,119 @@
       "Tenants that use Microsoft Purview Information Barriers"
     ],
     "connectors_required": "None",
-    "code_execution": "Not required",
+    "code_execution": "Optional: bundled Python script (standard library) for scoring; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Not started",
-  "version": null,
+  "version": "0.9.1",
   "known_limitations": [
-    "Survey data quality",
-    "proprietary framework names must not be used"
+    "Readiness scores are only as good as the survey: low participation (under 30%) or leading questions weaken them",
+    "Projections are straight lines from two checkpoints",
+    "Comment themes come from a cue-phrase sweep",
+    "Groups under 5 responses are suppressed, so small teams may need a facilitated conversation instead of a survey",
+    "It does not decide go, hold or staged start, give legal or employment advice, judge managers or individuals, or design the change itself",
+    "Scheduled mode depends on Copilot reaching the named folder with no one present"
   ],
-  "wave": "Wave 4",
   "priority_score": 68,
-  "compatibility": {
-    "status": "Proposed",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": null
-  },
   "input_types": [
     "description"
   ],
-  "availability": "planned",
-  "download": null,
-  "samples": null,
-  "preview": null,
+  "availability": "available",
+  "download": {
+    "url": "skills/organizational-change-readiness.zip",
+    "file": "organizational-change-readiness.zip",
+    "bytes": 51905,
+    "sha256": "cf65667f26e1bbec0960a677dff6b43937f1cee261e41ae3f60e917c5ea9a9d7",
+    "files": [
+      "SKILL.md",
+      "assets/sample-change-brief.md",
+      "assets/sample-groups.csv",
+      "assets/sample-pulse-survey.csv",
+      "assets/sample-training-completion.csv",
+      "references/about.md",
+      "references/example-output.md",
+      "references/methodology.md",
+      "references/next-actions.md",
+      "references/output-patterns.md",
+      "scripts/readiness_score.py"
+    ]
+  },
+  "samples": {
+    "files": [
+      {
+        "name": "sample-change-brief.md",
+        "url": "samples/organizational-change-readiness/sample-change-brief.md",
+        "bytes": 1648
+      },
+      {
+        "name": "sample-groups.csv",
+        "url": "samples/organizational-change-readiness/sample-groups.csv",
+        "bytes": 652
+      },
+      {
+        "name": "sample-pulse-survey.csv",
+        "url": "samples/organizational-change-readiness/sample-pulse-survey.csv",
+        "bytes": 12592
+      },
+      {
+        "name": "sample-training-completion.csv",
+        "url": "samples/organizational-change-readiness/sample-training-completion.csv",
+        "bytes": 887
+      }
+    ],
+    "zip": {
+      "url": "samples/organizational-change-readiness-samples.zip",
+      "file": "organizational-change-readiness-samples.zip",
+      "bytes": 5309,
+      "sha256": "d17f94feeb8ad8e345cc78e72a0ffbdc794d47f4a44a0b8b51045eb0c527b0c7"
+    }
+  },
+  "preview": {
+    "main": "assets/previews/organizational-change-readiness/expected-output.md",
+    "scheduled": "assets/previews/organizational-change-readiness/expected-output-scheduled.md",
+    "images": [
+      "assets/previews/organizational-change-readiness/readiness-heatmap.png"
+    ],
+    "bottom_line": "🔴 Hold (Proposed) for zone teams on Mon 8 Mar 2027: 2 of 5 groups Ready; Pick and pack is at 39.7 with Capacity at 18.5, and Team leads are not assessed. Protect three training hours each in Pick and pack (Operations manager, by Mon 15 Feb), and the Operations Director decides go, hold or staged start by Fri 12 Feb.",
+    "next_best_actions": [
+      "Draft the sponsor decision email for the Fri 12 Feb decision",
+      "Re-score with go-live moved to Mon 5 Apr 2027",
+      "Build the sponsor pack: decision deck + sponsor email + action tracker"
+    ],
+    "sample_invocation": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?",
+    "scheduled_invocation": "Run Organizational Change Readiness in scheduled mode on the sample. Weekly readiness check: what changed since the last checkpoint and what needs a decision this week."
+  },
   "interactive": null,
-  "quick_start": null
+  "quick_start": {
+    "url": "guides/organizational-change-readiness/quick-start.md",
+    "what_it_does": "Shows whether the people affected by a change are ready before go-live. You get impact by group, a readiness heatmap (awareness, commitment, capability, capacity, sponsorship), the trend since your last pulse, resistance themes counted by group, ranked gaps with actions and owner roles, sponsor and manager actions, a training and comms plan, and a Proposed go, go-with-conditions or hold call. Group level only — it never identifies anyone.",
+    "when_to_use": "Reorganizations, new team structures, shift patterns, role changes, site moves and team mergers. Not for system cutover checks, comparing policy wording or judging individuals.",
+    "advantages": [
+      {
+        "title": "",
+        "text": "The same six-item pulse, formulas, bands (Ready ≥ 70) and call rule every time."
+      },
+      {
+        "title": "",
+        "text": "A bundled script scores every group and dimension, weights the overall score by headcount and ranks gaps with the arithmetic shown."
+      },
+      {
+        "title": "",
+        "text": "Compares with the last pulse and names dimensions that got worse even when the group's score looks flat."
+      },
+      {
+        "title": "",
+        "text": "Checks your data first (duplicates, out-of-range answers, label variants, response tie) and tests steering claims against it."
+      },
+      {
+        "title": "",
+        "text": "Privacy built in: groups under 5 responses suppressed, identifier columns ignored, comments counted into themes and never quoted."
+      },
+      {
+        "title": "",
+        "text": "Leaves the go, hold or staged-start decision with the sponsor, with options and \"Needs your OK\" on anything that changes someone else's work."
+      }
+    ]
+  },
+  "sample_invocation": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?",
+  "first_run": "Run Organizational Change Readiness on the sample. Which groups are not ready for go-live, why, and what should we do before then?"
 }

@@ -1,0 +1,10 @@
+data_label,kpi,target,unit,tolerance,owner_role
+SYNTHETIC,Revenue growth YoY,5.0,%,2.0,Chief revenue officer
+SYNTHETIC,Gross margin,45.0,%,1.0,Chief operating officer
+SYNTHETIC,Opex ratio,28.0,%,1.0,FP&A lead
+SYNTHETIC,EBITDA margin (underlying),17.0,%,1.0,Chief financial officer
+SYNTHETIC,Cash conversion,75.0,%,10.0,Treasurer
+SYNTHETIC,DSO,50,days,5,Credit and collections manager
+SYNTHETIC,DIO,60,days,5,Supply chain lead
+SYNTHETIC,DPO,45,days,5,Procurement lead
+SYNTHETIC,Cash conversion cycle,65,days,5,Chief financial officer

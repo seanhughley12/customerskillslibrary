@@ -1,0 +1,27 @@
+data_label,option,cost_item,cost_type,amount,unit,start_year,term_years,escalation_pct,quote_date,source,note
+SYNTHETIC,Fabrikam FieldOps,Subscription (250 technicians),annual,200000,usd,1,3,0,2026-11-20,Fabrikam quote FF-2611,3-year price; renewal at then-current list price
+SYNTHETIC,Fabrikam FieldOps,Implementation services,one-time,96000,usd,1,,,2026-10-02,Fabrikam quote FF-2610,first quote
+SYNTHETIC,Fabrikam FieldOps,Data migration,one-time,30000,usd,1,,,2026-11-20,Fabrikam quote FF-2611,
+SYNTHETIC,Fabrikam FieldOps,Training,one-time,18000,usd,1,,,2026-11-20,Fabrikam quote FF-2611,
+SYNTHETIC,Fabrikam FieldOps,Implementation services,one-time,84000,usd,1,,,2026-11-20,Fabrikam quote FF-2611,revised quote
+SYNTHETIC,Fabrikam FieldOps,Platform administration (internal),annual,0.5,fte,1,,0,,Litware IT estimate,
+SYNTHETIC,Fabrikam FieldOps,Bulk data export at exit,exit,45000,usd,,,,2026-11-20,Fabrikam quote FF-2611,paid service
+SYNTHETIC,Proseware ServiceHub,Subscription (250 technicians),annual,226000,usd,1,5,3,2026-12-04,Proseware quote PS-1204,5-year price lock with 3% annual escalator
+SYNTHETIC,Proseware ServiceHub,Implementation services,one-time,110000,usd,1,,,2026-12-04,Proseware quote PS-1204,
+SYNTHETIC,Proseware ServiceHub,Data migration,one-time,25000,usd,1,,,2026-12-04,Proseware quote PS-1204,
+SYNTHETIC,Proseware ServiceHub,Training,one-time,,usd,1,,,2026-12-04,Proseware quote PS-1204,not quoted — vendor to confirm
+SYNTHETIC,Proseware ServiceHub,Platform administration (internal),annual,0.5,fte,1,,0,,Litware IT estimate,
+SYNTHETIC,Proseware ServiceHub,Exit support,exit,10000,usd,,,,2026-12-04,Proseware quote PS-1204,export included; internal effort
+SYNTHETIC,Relecloud Field Suite,Subscription (250 technicians),annual,228000,usd,1,5,0,2026-11-27,Relecloud quote RL-1127,5-year fixed price
+SYNTHETIC,Relecloud Field Suite,Implementation services,one-time,95000,usd,1,,,2026-11-27,Relecloud quote RL-1127,
+SYNTHETIC,Relecloud Field Suite,Data migration,one-time,28000,usd,1,,,2026-11-27,Relecloud quote RL-1127,
+SYNTHETIC,Relecloud Field Suite,Training,one-time,15000,usd,1,,,2026-11-27,Relecloud quote RL-1127,
+SYNTHETIC,Relecloud Field Suite,Platform administration (internal),annual,0.5,fte,1,,0,,Litware IT estimate,
+SYNTHETIC,Relecloud Field Suite,Exit support,exit,20000,usd,,,,2026-11-27,Relecloud quote RL-1127,
+SYNTHETIC,Build in-house,"Build team (4 developers, year 1)",one-time,4,fte,1,,,,Litware IT estimate,
+SYNTHETIC,Build in-house,Offline mobile component licence,one-time,25000,usd,1,,,2026-12-01,Component vendor list price,
+SYNTHETIC,Build in-house,Data migration (internal),one-time,0.5,fte,1,,,,Litware IT estimate,
+SYNTHETIC,Build in-house,Cloud hosting,annual,48000,usd,1,,5,,Litware IT estimate,grows 5% a year
+SYNTHETIC,Build in-house,Platform licences,annual,36000,usd,1,,0,,Litware IT estimate,
+SYNTHETIC,Build in-house,Run and maintenance team,annual,2,fte,2,,0,,Litware IT estimate,from year 2
+SYNTHETIC,Build in-house,Handover documentation at exit,exit,15000,usd,,,,,Litware IT estimate,

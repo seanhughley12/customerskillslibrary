@@ -1,0 +1,18 @@
+data_label,contact_id,account,name,role,influence,last_reply,last_outbound,outbound_since_reply,email_ok,marketing_consent,call_ok,contact_limit,employment,status_date,source
+SYNTHETIC,C09,Alpine Ski House,Luis,Chief Information Officer,High,2026-04-28,2026-04-30,0,yes,unknown,unknown,do not contact,current,2026-05-02,CRM export
+SYNTHETIC,C14,Fourth Coffee,Ben,Infrastructure Lead,Medium,2026-03-03,2026-12-01,2,yes,unknown,unknown,,left,2026-12-01,CRM export; bounce E7
+SYNTHETIC,C15,Litware,Kofi,IT Infrastructure Lead,Medium,2026-08-15,2026-09-02,1,yes,no,unknown,,current,,CRM export
+SYNTHETIC,C03,Tailspin Toys,Dev,VP Supply Chain,High,2026-09-14,2027-01-04,1,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C16,Trey Research,Anya,Head of IT,High,2026-10-30,2026-11-02,0,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C04,Tailspin Toys,Hana,IT Director,Medium,2026-08-20,2026-09-01,1,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C08,Adventure Works,Pia,IT Manager,Medium,2026-05-12,2026-06-02,1,no,no,unknown,,current,2027-01-08,CRM export; notice E8
+SYNTHETIC,C12,Coho Winery,Eva,IT Manager,Medium,2026-11-01,2026-11-03,1,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C07,Fabrikam,Tom,Head of Infrastructure,High,2026-06-10,2026-06-30,1,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C06,Wide World Importers,Lena,Integration Program Lead,Medium,2026-10-20,2026-10-21,0,yes,unknown,unknown,via account manager only,current,2026-10-21,CRM export; note E6
+SYNTHETIC,C02,Northwind Traders,Marcus,Chief Information Officer,High,,,0,,,,,current,2027-01-07,Added from press release S1
+SYNTHETIC,C13,Lamna Healthcare,Noor,Head of IT,High,2027-01-06,2027-01-05,0,yes,yes,yes,,current,,CRM export; email E4
+SYNTHETIC,C01,Northwind Traders,Ines,IT Operations Manager,Medium,2026-10-08,2026-11-02,1,yes,yes,yes,,current,,CRM export
+SYNTHETIC,C05,Wide World Importers,Omar,Chief Financial Officer,High,2026-07-01,2026-07-15,1,yes,no,unknown,,current,,CRM export
+SYNTHETIC,C11,Proseware,Rafael,Procurement Manager,,2026-06-26,2026-07-10,1,yes,unknown,unknown,,current,,CRM export
+SYNTHETIC,C17,Trey Research,ANYA ,Head of IT,High,2026-11-20,2026-11-02,0,yes,unknown,unknown,,current,,Event list import
+SYNTHETIC,C10,Wingtip Toys,Nadia,IT Director,Medium,,2026-11-16,3,yes,unknown,unknown,,current,,Purchased event list 2026

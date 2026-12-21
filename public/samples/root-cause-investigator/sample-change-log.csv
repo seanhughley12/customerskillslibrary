@@ -1,0 +1,6 @@
+# SYNTHETIC SAMPLE DATA — fictional, for demonstration only. Wide World Importers (fictional). Change log, 4 Jan - 28 Mar 2027. As of Mon 29 Mar 2027 09:00.
+data_label,change_id,date,description,scope,owner_role
+SYNTHETIC,CH-01,2027-02-01,New carton sizes (packaging standard PS-4) at both warehouses,all,Packaging engineer
+SYNTHETIC,CH-02,2027-02-08,Warehouse management system upgrade (release 9.2) at Columbus DC,warehouse=Columbus DC,Warehouse systems lead
+SYNTHETIC,CH-03,2027-02-15,Parcel carrier switched from Fabrikam Freight to Northwind Parcel; daily collection moved from 17:30 to 16:00 at both warehouses,all,Transport manager
+SYNTHETIC,CH-04,2027-03-01,"Customer service ticket form: cause-code drop-down added, default value 'Carrier delay'",all,Customer service lead

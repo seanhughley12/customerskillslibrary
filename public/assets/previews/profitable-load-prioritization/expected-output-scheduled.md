@@ -3,13 +3,13 @@ _Scheduled run · Synthetic sample data — fictional company (mechanism test) �
 **Bottom line:** Three loads moved into service risk overnight, led by LW-50417 — Northwind Traders' Fresno → Seattle reefer, pickup 10:00, $1,150 GP, ranked #1 yesterday and still without a carrier. Cover it before 09:00, and the South desk carrier sales manager must source Laredo → Chicago trucks by 11:00 for Fabrikam's Tier A load at 15:00.
 
 | Loads to cover | Expected GP to cover | Service risk | Below floor | Leakage |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 43 | $11.7K | 🔴 At risk 3 · 🟠 Watch 5 | 🟠 Watch 2 | $359 |
 | 48 → 43 | $15.2K → $11.7K | 0 → 3 at risk | 1 → 2 | $104 → $359 |
 
 ### 1. What changed since Mon 07:00
 | Change | Loads | Main items |
-|---|---|---|
+| --- | --- | --- |
 | New | 12 | incl. LW-50461 with no pickup time (not ranked, GP $610) |
 | Covered since | 10 | incl. Fabrikam LW-50391; LW-50362 covered $85 over market |
 | Newly at risk | 3 | LW-50417 (10:00), LW-50388 Fabrikam (15:00), LW-50396 (Wed 07:00) |

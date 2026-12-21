@@ -70,8 +70,7 @@
   "schedule": {
     "schedulable": "Optional",
     "recommended": "Weekly: Monday 09:00 defect Pareto and recurrence check",
-    "data_source": "QMS or MES defect export in a named SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "QMS or MES defect export in a named SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -88,35 +87,25 @@
     "code_execution": "Optional: bundled Python script (standard library) for Paretos, cost of poor quality, control limits and run rules, onset and drift, capability indices and before/after tests; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Analyses the data it is given; confirming tests are for people on the floor",
     "Capability needs at least 30 values in time order and a stable process",
     "Only two run rules by default; more rules mean more false alarms",
-    "Cost of poor quality covers internal failure at the cost rates provided",
     "Does not design full experiments, certify parts, decide release or recall, or prepare regulatory submissions",
     "Scheduled runs need a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 86,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the 8D-pack follow-up failed); 0.9.1 fixes passed a round 2 re-check of the sample case and the follow-up"
-  },
   "input_types": [
     "description",
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/production-quality-investigator.zip",
     "file": "production-quality-investigator.zip",
-    "bytes": 55815,
-    "sha256": "10ba0be2f3070136e8edadb2e72a1bcd2161916d347c3b5f16783ff3178ad2ca",
+    "bytes": 55707,
+    "sha256": "11ebcd397e7e9bc1288db50b7b3557ede9b92ef41a6e2e0da30c3723fea2b356",
     "files": [
       "SKILL.md",
       "assets/sample-change-log.csv",

@@ -3,13 +3,13 @@
 **Bottom line:** 🟠 Ready with conditions — the screw also sits in the MB-410 motor mount bracket, two levels down inside the DU-400 drive unit and missing from the ECR, and 24 Feb is not feasible because Litware Precision Components is ready only on 17 Mar, Fabrikam's 500/wk cannot cover 660/wk alone and validation ends 26 Feb. Recommend a serial cut-in effective Wed 17 Mar 2027 (TR-500 from serial 4771, CT-300 from 8366) with MB-410 added and the surplus old-screw orders cut; board decision: Needs your OK.
 
 | Call | Assemblies affected (not on request) | Weekly usage | Recommended effectivity | Worst-case exposure |
-|---|---|---:|---|---:|
+| --- | --- | ---: | --- | ---: |
 | 🟠 Ready with conditions | 3 (1) | 660/wk | C — Wed 17 Mar 2027 | $5,347.20 |
 
 ### 1. Where-used impact
 
 | # | Direct parent | Path | Level | Qty/assy | Part usage/wk | On request |
-|---|---|---|---:|---:|---:|---|
+| --- | --- | --- | ---: | ---: | ---: | --- |
 | 1 | FA-120 Fender assembly | TR-500 > FA-120; CT-300 > FA-120 | 1 | 2 | 200 | Yes |
 | 2 | RA-210 Rear rack assembly | TR-500 > RA-210 | 1 | 4 | 160 | Yes |
 | 3 | MB-410 Motor mount bracket | TR-500 > DU-400 > MB-410; CT-300 > DU-400 > MB-410 | 2 | 3 | 300 | 🔴 No |
@@ -20,7 +20,7 @@ MB-410 is fastened at the drive unit cell, whose work instruction would have sta
 ### 2. Inventory disposition
 
 | Stock | Qty | Unit cost | Value (qty × cost) | Timing vs effectivity | Disposition | Cost if disposed |
-|---|---:|---:|---:|---|---|---:|
+| --- | ---: | ---: | ---: | --- | --- | ---: |
 | On hand (3,200 stores + 800 line-side) | 4,000 | $0.18 | $720.00 | Used up before 17 Mar | Use up | $0.00 |
 | WIP RA-210 racks (4 each) | 90 (360 screws) | — | — | Cover 2.25 wk | Use as is | $0.00 |
 | WIP MB-410 brackets (3 each) | 40 (120 screws) | — | — | Cover 0.4 wk | Use as is | $0.00 |
@@ -33,7 +33,7 @@ Need to 17 Mar = 660 × 9.0 − 480 in WIP = 5,460 = 4,000 on hand + 1,460 from 
 ### 3. Supplier impact
 
 | Supplier | Share | Requalification | Ready date | vs requested | Capacity/wk | Action |
-|---|---:|---|---|---:|---:|---|
+| --- | ---: | --- | --- | ---: | ---: | --- |
 | Litware Precision Components | 40% | PPAP level 3 | Wed 17 Mar 2027 | 21 days late | 400 | Ask whether 9 weeks can shorten |
 | Fabrikam Fasteners | 60% | PPAP level 3 | Wed 17 Feb 2027 | 7 days early | 500 | Ask for 660/wk bridge capacity |
 
@@ -42,7 +42,7 @@ Ready by 24 Feb: 500/wk vs usage 660/wk → fail. Ready by 17 Mar: 900/wk → pa
 ### 4. Effectivity options and recommendation
 
 | Option | Effective date | Feasible | Scrap $ | Surplus orders $ | Delay $ | Worst case $ |
-|---|---|---|---:|---:|---:|---:|
+| --- | --- | --- | ---: | ---: | ---: | ---: |
 | A Date at requested | Wed 24 Feb 2027 | 🔴 No — 500/wk < 660/wk; validation expected 26 Feb | 93.60 | 2,160.00 | 0.00 | 2,253.60 |
 | B Date at earliest feasible | Wed 17 Mar 2027 | 🟢 Yes — 900/wk ≥ 660/wk; validation expected 26 Feb | 0.00 | 1,897.20 | 3,450.00 | 5,347.20 |
 | C Serial cut-in | Wed 17 Mar 2027 | 🟢 Yes — as B; serials tracked | 0.00 | 1,897.20 | 3,450.00 | 5,347.20 |
@@ -56,7 +56,7 @@ Phasing one bike first is not practical: FA-120, DU-400 and MB-410 are shared by
 ### 5. Documents to update and validation
 
 | Item | Type | Rev now | Action | Owner role |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | DWG-FA-120, DWG-FST-M6-12, DWG-MB-410 | Drawing | D, C, A | New screw callout and 8.5 N·m torque; supersede the part drawing | Design engineering |
 | DWG-RA-210 | Drawing | C | Same change on rev C (BOM cites rev B — correct the BOM) | Design engineering |
 | SPEC-PUR-FST-M6 | Purchase specification | B | Supersede | Purchasing |
@@ -72,18 +72,18 @@ Phasing one bike first is not practical: FA-120, DU-400 and MB-410 are shared by
 
 ### 6. Sign-off list and decision
 
-| Role | Signs for | Status |
-|---|---|---|
-| Change coordinator | ECR record and serial cut-in | Pending |
-| Design engineering | Drawings, material, galvanic check | Pending |
-| Manufacturing engineering — rack and fender | WI-RA-210-030, WI-FA-120-020 | Pending |
-| Manufacturing engineering — drive unit cell | WI-MB-410-010 (not on the ECR) | Pending |
-| Quality engineering | Control plans and validation | Pending |
-| Supplier quality | PPAP at Fabrikam and Litware | Pending |
-| Purchasing | PO-27014, PO-27031, PO-27045 | Pending |
-| Production and materials planning | Use-up, bin segregation, cut-in | Pending |
-| Finance | +$8,236.80 a year | Pending |
-| Service and aftermarket | Service manuals | Pending |
+| Role | Signs for |
+| --- | --- |
+| Change coordinator | ECR record and serial cut-in |
+| Design engineering | Drawings, material, galvanic check |
+| Manufacturing engineering — rack and fender | WI-RA-210-030, WI-FA-120-020 |
+| Manufacturing engineering — drive unit cell | WI-MB-410-010 (not on the ECR) |
+| Quality engineering | Control plans and validation |
+| Supplier quality | PPAP at Fabrikam and Litware |
+| Purchasing | PO-27014, PO-27031, PO-27045 |
+| Production and materials planning | Use-up, bin segregation, cut-in |
+| Finance | +$8,236.80 a year |
+| Service and aftermarket | Service manuals |
 
 Request: RA-210 and FA-120 affected · Data: also MB-410 · Partly supported. Request: +$4,490 a year · Data: 660 × 52 × $0.24 = $8,236.80 · Not supported, and above the $5,000 finance threshold (Assumption).
 Decision for the change board (Needs your OK): approve option C effective Wed 17 Mar 2027 with conditions 1 add MB-410 and its documents, 2 both PPAPs and validation complete by 17 Mar, 3 reduce PO-27014 to 1,460 and cancel PO-27031 and PO-27045, 4 correct the BOM to DWG-RA-210 rev C.

@@ -1,0 +1,15 @@
+data_label,Step,Task,Type,Owner,Predecessors,Planned (h),DR2 actual (h),Point of no return,Notes
+SYNTHETIC,C01,Freeze legacy CRM (read-only) and take final backup,Cutover,Ines (legacy CRM application lead),,1.0,1.0,,
+SYNTHETIC,C02,Final delta extract from legacy CRM,Cutover,Ravi (data migration lead),C01,3.0,4.0,,
+SYNTHETIC,C03,Transform and load accounts and contacts,Cutover,Ravi (data migration lead),C02,6.0,7.5,,
+SYNTHETIC,C04,"Load opportunities, quotes and activities",Cutover,Ravi (data migration lead),C03,5.0,6.5,,
+SYNTHETIC,C05,Configure ERP order sync and email integration,Cutover,Mei (integration lead),C01,4.0,5.0,,Runs in parallel with the data load
+SYNTHETIC,C06,Data reconciliation and sign-off,Cutover,Ravi (data migration lead),C04,3.0,3.5,,
+SYNTHETIC,C07,Checkpoint 1: continue past the point of no return?,Checkpoint,Jon (cutover manager),C05;C06,0.5,0.5,,Rollback trigger check
+SYNTHETIC,C08,Switch ERP order sync to the new CRM,Cutover,Mei (integration lead),C07,2.0,2.0,Y,Legacy stops receiving orders
+SYNTHETIC,C09,Smoke test and business validation,Cutover,Priya (test lead),C08,4.0,,,Not reached in DR2
+SYNTHETIC,C10,Enable user access and single sign-on,Cutover,,C09,1.0,1.0,,
+SYNTHETIC,C11,Final go-live checkpoint,Checkpoint,Jon (cutover manager),C10,0.5,0.5,,
+SYNTHETIC,R01,Revert ERP order sync to the legacy CRM,Rollback,Mei (integration lead),,2.0,,,Not rehearsed
+SYNTHETIC,R02,Reopen legacy CRM for updates,Rollback,Ines (legacy CRM application lead),R01,1.5,,,Not rehearsed
+SYNTHETIC,R03,Re-key orders captured in the new CRM into the legacy CRM,Rollback,Ravi (data migration lead),R02,4.0,,,Not rehearsed

@@ -1,0 +1,98 @@
+data_label,as_of,week_start,team,role,work_type,certification,volume,unit,hours_per_unit
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,120,visits,1.5
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Service technician,Repairs,,99,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Install technician,Heat-pump install - mechanical,,13,installs,12
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,13,installs,4
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Commissioning engineer,Commissioning,,13,installs,2.5
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,5,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-03-08,Field Service North,Service coordinator,Job scheduling,,232,jobs,0.25
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,128,visits,1.5
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Service technician,Repairs,,97,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Install technician,Heat-pump install - mechanical,,14,installs,12
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,14,installs,4
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Commissioning engineer,Commissioning,,14,installs,2.5
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,6,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-03-15,Field Service North,Service coordinator,Job scheduling,,239,jobs,0.25
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,135,visits,1.5
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Service technician,Repairs,,98,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Install technician,Heat-pump install - mechanical,,14,installs,12
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,14,installs,4
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Commissioning engineer,Commissioning,,14,installs,2.5
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,5,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-03-22,Field Service North,Service coordinator,Job scheduling,,247,jobs,0.25
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,140,visits,1.5
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Service technician,Repairs,,95,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Install technician,Heat-pump install - mechanical,,15,installs,12
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,15,installs,4
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Commissioning engineer,Commissioning,,15,installs,2.5
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,4,jobs,2.0
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-03-29,Field Service North,Service coordinator,Job scheduling,,250,jobs,0.25
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,190,visits,1.5
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Service technician,Repairs,,96,jobs,
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Install technician,Heat-pump install - mechanical,,17,installs,12
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,17,installs,4
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Commissioning engineer,Commissioning,,17,installs,2.5
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,7,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-04-05,Field Service North,Service coordinator,Job scheduling,,303,jobs,0.25
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,215,visits,1.5
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Service technician,Repairs,,98,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Install technician,Heat-pump install - mechanical,,18,installs,12
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,18,installs,4
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Commissioning engineer,Commissioning,,18,installs,2.5
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,8,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-04-12,Field Service North,Service coordinator,Job scheduling,,331,jobs,0.25
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,245,visits,1.5
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Service technician,Repairs,,98,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Install technician,Heat-pump install - mechanical,,20,installs,12
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,20,installs,4
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Commissioning engineer,Commissioning,,20,installs,2.5
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,9,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-04-19,Field Service North,Service coordinator,Job scheduling,,363,jobs,0.25
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,265,visits,1.5
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Service technician,Repairs,,98,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Install technician,Heat-pump install - mechanical,,21,installs,12
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,21,installs,4
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Commissioning engineer,Commissioning,,21,installs,2.5
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,9,jobs,2.0
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-04-26,Field Service North,Service coordinator,Job scheduling,,384,jobs,0.25
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,235,visits,1.5
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Service technician,Repairs,,99,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Install technician,Heat-pump install - mechanical,,22,installs,12
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,22,installs,4
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Commissioning engineer,Commissioning,,22,installs,2.5
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,8,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-05-03,Field Service North,Service coordinator,Job scheduling,,356,jobs,0.25
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,195,visits,1.5
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Service technician,Repairs,,98,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Install technician,Heat-pump install - mechanical,,24,installs,12
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,24,installs,4
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Commissioning engineer,Commissioning,,24,installs,2.5
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Commissioning engineer,Commissioning,,24,installs,2.5
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,8,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-05-10,Field Service North,Service coordinator,Job scheduling,,317,jobs,0.25
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,160,visits,1.5
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Service technician,Repairs,,96,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Install technician,Heat-pump install - mechanical,,25,installs,12
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,25,installs,4
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Commissioning engineer,Commissioning,,25,installs,2.5
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,9,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-05-17,Field Service North,Service coordinator,Job scheduling,,281,jobs,0.25
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Service technician,Cooling maintenance,Refrigerant handling,150,visits,1.5
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Service technician,Repairs,,96,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Install technician,Heat-pump install - mechanical,,26,installs,12
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Install technician,Heat-pump install - refrigerant connection,Refrigerant handling,26,installs,4
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Commissioning engineer,Commissioning,,26,installs,2.5
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Commissioning engineer,HV switchgear and charger work,HV electrical authorisation,10,jobs,2.0
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Commissioning engineer,Warranty inspections,,12,inspections,2.0
+SYNTHETIC,2027-03-01,2027-05-24,Field Service North,Service coordinator,Job scheduling,,272,jobs,0.25

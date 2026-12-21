@@ -5,7 +5,7 @@
 **Bottom line:** The rollback of CHG-4471 (completed 09:05 UTC, 40 min before the first alert) is staged and still waiting for a go after 31 minutes — Proposed: approve it now. All three updates are overdue, and the CHG-4473 orders-db rebuild starts at 11:00 UTC with no owner for the hold.
 
 | Severity | Impact now | Impact so far | Updates overdue |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Sev2 declared → **Sev1 Proposed** | 31.5% card errors in us-west (A-108) | 60 min since 09:40 | 3 of 3 |
 
 What changed since 10:10: **New 6** (upstream timeouts 312/min, A-107 10:12; impact estimates 40% vs 12%, 10:15–10:18; Omar's exec ask and notification question 10:21; status page approver question 10:24; rollback staged 10:27; Woodgrove ticket 10:36) · **Worse 3** (card errors 7.8% → 31.5%; exec, status and bridge updates now overdue; CHG-4473 now 20 min away) · **Resolved 0** · **Reversed 0**
@@ -16,14 +16,14 @@ What changed since 10:10: **New 6** (upstream timeouts 312/min, A-107 10:12; imp
 
 **Overdue and unowned**
 
-| # | Action | Owner | Status |
-|---|---|---|---|
-| 1 | Hold CHG-4473 before 11:00 UTC (03:00 PT) | Proposed: Kenji, Dana approves | 🔴 Unowned |
-| 2 | Regulator and card-scheme question | Proposed: Omar with compliance | 🔴 Unowned |
-| 3 | Approve the status page text | Proposed: Dana | 🔴 Unowned |
-| 4 | Exec one-liner (due 10:10) | Leah | 🔴 Overdue 30 min |
-| 5 | Status page (due 10:25) | Leah | 🔴 Overdue 15 min |
-| 6 | Bridge post (due 10:30) | Leah | 🔴 Overdue 10 min |
+| # | Action | Owner |
+| --- | --- | --- |
+| 1 | Hold CHG-4473 before 11:00 UTC (03:00 PT) | Proposed: Kenji, Dana approves |
+| 2 | Regulator and card-scheme question | Proposed: Omar with compliance |
+| 3 | Approve the status page text | Proposed: Dana |
+| 4 | Exec one-liner (due 10:10) | Leah |
+| 5 | Status page (due 10:25) | Leah |
+| 6 | Bridge post (due 10:30) | Leah |
 
 > **Teams bridge post (incident channel) — draft, not sent:**
 > [Synthetic sample data — fictional company]

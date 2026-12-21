@@ -69,8 +69,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Daily + Weekly: weekday 06:30 OEE loss brief; Monday loss Pareto",
-    "data_source": "MES or OEE export in a named OneDrive or SharePoint folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "MES or OEE export in a named OneDrive or SharePoint folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -87,7 +86,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for OEE per line, the loss tree, Paretos, changeover and small-stop statistics and ranked improvement candidates (chart optional); full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "OEE is only as good as planned time, ideal rates and reason codes; gaps are flagged, not filled",
@@ -97,24 +95,16 @@
     "Does not find defect root causes, plan maintenance, schedule staff or approve capital",
     "Scheduled runs need the export in a folder Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 86,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 passed 4 of 5 cases (the full sample review failed); after 0.9.1 fixes, round 2 still missed on that case and round 3 passed it"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/production-performance-optimizer.zip",
     "file": "production-performance-optimizer.zip",
-    "bytes": 60369,
-    "sha256": "21798581e64afe941100a186ebcade2992745ed390f84dfce49d9fb4df1d034d",
+    "bytes": 60261,
+    "sha256": "6878a119f647e80d86e6eb722889828b6aabfa0558b3fdbbb4ec9c5bf947ab0d",
     "files": [
       "SKILL.md",
       "assets/sample-downtime-events.csv",

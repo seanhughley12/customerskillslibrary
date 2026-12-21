@@ -1,0 +1,18 @@
+data_label,as_of,site,role,skill,required_level,criticality,needed_by,reason,business_measure,baseline
+SYNTHETIC,2027-02-01,Riverside plant,Maintenance technician,PLC troubleshooting,3,High,2027-04-30,Robot line 3 commissioning,Mean time to repair on line 3 (min),94
+SYNTHETIC,2027-02-01,Riverside plant,Maintenance technician,Lockout/tagout,3,High,2027-06-30,Annual safety refresher,,
+SYNTHETIC,2027-02-01,Riverside plant,Maintenance technician,Hydraulics,3,Medium,2027-06-30,Press line overhaul,,
+SYNTHETIC,2027-02-01,Riverside plant,Maintenance technician,CMMS work orders,2,Medium,2027-02-15,New maintenance system go-live,Work orders closed in the system (%),62
+SYNTHETIC,2027-02-01,Riverside plant,Production operator,Lockout/tagout,2,High,2027-06-30,Annual safety refresher,,
+SYNTHETIC,2027-02-01,Riverside plant,Production operator,Robot cell operation,2,High,2027-04-30,Robot line 3 start of production,Line 3 robot cell availability (%),
+SYNTHETIC,2027-02-01,Riverside plant,Production operator,SPC basics,2,Medium,2027-06-30,Customer scrap target,First-pass yield (%),96.1
+SYNTHETIC,2027-02-01,Riverside plant,Production operator,Changeover (SMED),2,Low,,Shorter changeovers,,
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,Lockout/tagout,3,High,2027-06-30,Annual safety refresher,,
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,SPC basics,3,Medium,2027-06-30,Customer scrap target,First-pass yield (%),96.1
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,Root cause problem solving (8D),3,Medium,2027-09-30,Repeat defects,Repeat defects per month,7
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,Changeover (SMED),3,Medium,2027-06-30,Lead changeovers on line 1,Changeover time on line 1 (min),38
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,CMMS work orders,2,Medium,2027-02-15,New maintenance system go-live,Work orders closed in the system (%),62
+SYNTHETIC,2027-02-01,Riverside plant,Line lead,Robot cell operation,2,High,2027-04-30,Robot line 3 start of production,,
+SYNTHETIC,2027-02-01,Riverside plant,Quality technician,Vision system calibration,3,High,2027-04-30,Robot line 3 vision inspection,False reject rate (%),2.4
+SYNTHETIC,2027-02-01,Riverside plant,Quality technician,SPC basics,3,Medium,2027-06-30,Customer scrap target,,
+SYNTHETIC,2027-02-01,Riverside plant,Quality technician,Root cause problem solving (8D),3,Medium,2027-09-30,Repeat defects,,

@@ -6,6 +6,7 @@ import { RoleIcon } from '../components/Icon.tsx';
 import { NotFoundPage } from './NotFoundPage.tsx';
 import { usePageMeta } from '../hooks/usePageMeta.ts';
 import { getCollection, collectionSkills, industryForCollection, functionForCollection, rank, roles } from '../utilities/catalog.ts';
+import { availabilityLine } from '../utilities/format.ts';
 import { shareUrl } from '../utilities/paths.ts';
 
 export function CollectionPage() {
@@ -28,7 +29,7 @@ export function CollectionPage() {
           <h1 className="t-detail mt-3 text-ink">{col.name}</h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-subtle">{col.description}</p>
           <p className="t-meta mt-4 text-muted" data-testid="collection-counts">
-            {col.counts.available} ready to download · {col.counts.planned} planned
+            {availabilityLine(col.counts.available, col.counts.planned)}
           </p>
         </div>
         <div className="flex flex-col items-start gap-3 lg:col-span-4 lg:items-end lg:justify-end">

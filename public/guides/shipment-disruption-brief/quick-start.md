@@ -1,10 +1,8 @@
 # Shipment Disruption Brief — quick start
 
-Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime · version 0.9.1 (release candidate)
+Skill for Microsoft 365 Copilot Chat · Ocean Shipping & Maritime
 
 ## What it does
-
-Turns a disruption notice (port closure, strike, storm, canal restriction, vessel incident) into a brief you can act on: what is known and not known, which open shipments and customers are exposed under two stated scenarios, options costed from your own quotes, D&D and stock-out flags, customer messages by tier and an internal brief.
 
 ## When to use it
 
@@ -19,14 +17,12 @@ A notice arrives or is updated, or you want a twice-daily update during an event
 ## What to provide
 
 | Level | Give it | You get |
-|---|---|---|
+| --- | --- | --- |
 | 1 Start now | Notice text and a few shipments, or nothing (sample) | A provisional brief and what would complete it |
 | 2 Bring your work | Notices plus an open-shipments export (CSV or Excel); optional quotes, free time, days of cover | The full brief |
 | 3 Optional | A SharePoint or OneDrive folder, carrier mail or a TMS connector | Same brief; needed for scheduled runs |
 
 ## What you get back
-
-A bottom line, a metric strip and six short sections: known and not known · exposure · options and decisions · D&D and inventory flags · customer messages by tier · internal brief.
 
 ## What this does that a prompt can't
 
@@ -41,7 +37,6 @@ A bottom line, a metric strip and six short sections: known and not known · exp
 Every answer ends with three **Next best actions** to click or paste, for example:
 
 - **Build the disruption pack: exposure workbook + customer notices + leadership slide**
-- **Post the internal brief to the ops Teams channel**
 - **Re-run the brief with the port reopening on a later date.**
 
 Everything is a draft.
@@ -56,7 +51,7 @@ Task text (replace the folder), twice daily during an event:
 3. Choose when and how often, then **Save**.
 4. Results appear in your Chats list. Manage them from the Task icon → **Scheduled** tab: Run now, Edit schedule, Pause, Delete. Pause it when the event is over.
 
-Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop only. Scheduled runs can't use uploads, so keep notices and the latest export in the folder. An unreachable folder gives a three-line notice; a quiet run gives a short all-clear. Whether scheduled tasks use installed skills is not yet documented — test T-S1 checks it.
+Good to know: needs a Microsoft Copilot license; up to 10 active and 50 total schedules; web or desktop only. Scheduled runs can't use uploads, so keep notices and the latest export in the folder. An unreachable folder gives a three-line notice; a quiet run gives a short all-clear. You can schedule this in Copilot; check the first scheduled run's output.
 
 ## Limits
 

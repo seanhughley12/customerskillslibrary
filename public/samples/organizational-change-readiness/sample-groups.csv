@@ -1,0 +1,6 @@
+data_label,group,headcount,role_change,team_change,process_change,shift_change,location_change,tools_change,what_changes
+SYNTHETIC,Inbound receiving,22,Y,Y,Y,Y,N,N,Receiving and put-away merge into zone teams; 10-hour shifts
+SYNTHETIC,Pick and pack,48,Y,Y,Y,Y,Y,N,Pickers and packers combine into zone teams at new zone pick stations; 10-hour shifts
+SYNTHETIC,Dispatch and loading,18,N,Y,Y,Y,N,N,Loading runs aligned to zones; new team structure; 10-hour shifts
+SYNTHETIC,Inventory control,10,N,N,Y,N,N,N,Cycle counts scheduled zone by zone
+SYNTHETIC,Team leads,7,Y,Y,Y,Y,N,N,Team lead role becomes zone lead with shift labour planning; 10-hour shifts

@@ -3,13 +3,13 @@
 **Bottom line:** Plant OEE is 80.5%: L1 is best at 86.1% but its largest loss is rejects (575 min, 230,086 bottles, quality 95.0%), L3 is lowest at 72.4% because of changeovers (2,791 min), and L2's 'Other' code hides capper stops. Start with a SMED event on L3 changeovers (about 95,641 units a week, Scenario), then L1 rejects and the L2 capper.
 
 | Plant OEE | Best line | Lowest line | Largest loss | Top 3 recoverable (units/wk) |
-|---|---|---|---|---|
+| --- | --- | --- | --- | --- |
 | 80.5% | L1 86.1% | L3 72.4% | L3 changeovers 2,791 min | 194,913 (Scenario) |
 
 ### 1. OEE by line
 
 | Line | Availability | Performance | Quality | OEE | Tie (fully productive ÷ planned min) | Biggest loss |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | L1 | 94.7% | 95.8% | 95.0% | 86.1% | 10,853.7 ÷ 12,600 | Rejects 575 min |
 | L2 | 88.1% | 92.3% | 99.3% | 80.7% | 10,173.0 ÷ 12,600 | Capper stops 835 min |
 | L3 | 76.8% | 95.6% | 98.6% | 72.4% | 9,123.8 ÷ 12,600 | Changeovers 2,791 min |
@@ -22,7 +22,7 @@ Excluded: L4 JU-250-MANGO — no ideal rate; 1,800 planned min, 256,092 units (9
 ### 2. Where the minutes go — six big losses (min)
 
 | Loss | L1 | L2 | L3 | L4 | Plant |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | Changeovers | 121 | 394 | 2,791 | 382 | 3,688 |
 | Unplanned stops | 550 | 1,101 | 130 | 555 | 2,336 |
 | Small stops | 208 | 313 | 141 | 111 | 773 |
@@ -37,7 +37,7 @@ L1's quality loss (575 min, 230,086 bottles) is its largest loss — the best-OE
 ### 3. Downtime Pareto by reason (6,978 counted minutes)
 
 | # | Reason | Stops | Minutes | % | Cum % | Biggest line |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Changeover | 100 | 3,811 | 54.6 | 54.6 | L3 2,791 |
 | 2 | Breakdown | 33 | 919 | 13.2 | 67.8 | L2 373 |
 | 3 | Minor stop | 324 | 790 | 11.3 | 79.1 | L2 313 |
@@ -52,7 +52,7 @@ Chart: downtime Pareto by reason (bars = minutes, line = cumulative %).
 ### 4. Changeovers and small stops
 
 | Line | Changeovers | Avg (min) | Longest (ID, min) | Over standard | Gap (min) |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | L1 | 6 | 20.2 | DT-00393, 24 | 0 | 0 |
 | L2 | 14 | 28.1 | DT-00502, 32 | 11 | 45 |
 | L3 | 63 | 44.3 | DT-00556, 95 | 62 | 656 |
@@ -66,7 +66,7 @@ Chart: downtime Pareto by reason (bars = minutes, line = cumulative %).
 ### 5. Shifts and trend (conditions, not people)
 
 | Line | Shift A OEE | Shift B OEE | Gap (pts) | What explains it | Week over week |
-|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- |
 | L1 | 84.8% | 87.5% | 2.6 | Under 3 pts; A runs all 6 changeovers | 85.3% → 87.0% 🟢 Better |
 | L2 | 84.0% | 77.4% | 6.6 | B runs all 14 changeovers (93% of the stop gap) | 82.3% → 79.2% 🔴 Worse (capper) |
 | L3 | 79.0% | 65.8% | 13.2 | B runs all 28 size changes; product changes 34.1 vs 33.6 min | 73.3% → 71.6% 🔴 Worse |
@@ -75,7 +75,7 @@ Chart: downtime Pareto by reason (bars = minutes, line = cumulative %).
 ### 6. Top three actions (ranked by recoverable units per week)
 
 | # | Action (Proposed) | Line | Units/wk | Min/wk | Owner role | Label |
-|---|---|---|---|---|---|---|
+| --- | --- | --- | --- | --- | --- | --- |
 | 1 | Run a SMED event on changeovers | L3 | 95,641 | 328.0 | Production manager with CI lead | Confirmed; Scenario |
 | 2 | Find and fix the reject cause | L1 | 57,522 | 143.8 | Quality engineer | Confirmed; Scenario |
 | 3 | Fix the capper jam and recode 'Other' | L2 | 41,750 | 208.8 | Maintenance lead | Partly Hypothesis; Scenario |
@@ -87,7 +87,7 @@ Chart: downtime Pareto by reason (bars = minutes, line = cumulative %).
 **Claims tested**
 
 | Claim (notes) | Data | Verdict |
-|---|---|---|
+| --- | --- | --- |
 | L1 best at 80%+ OEE, nothing to fix | OEE 86.1%, best; quality 95.0% vs ≥ 98.6% elsewhere | Partly |
 | L2 downtime mostly "other"; jams rare | 'Other' 32.2%; 36 of 41 comments name the capper | Not supported |
 | L3 changeovers about 25 min | Average 44.3 (product 34.0, size 57.2) | Not supported |

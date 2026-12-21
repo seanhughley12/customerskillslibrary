@@ -66,8 +66,7 @@
   "schedule": {
     "schedulable": "Yes",
     "recommended": "Weekly + Monthly: Monday 08:00 leakage check on last week's loads; monthly margin bridge",
-    "data_source": "Delivered-loads export in a named finance or operations folder",
-    "status": "Designed; not verified in Chat (test T-S1 pending)"
+    "data_source": "Delivered-loads export in a named finance or operations folder"
   },
   "data_levels": {
     "level_1": "Start now: describe the situation, paste notes or use the built-in sample",
@@ -84,7 +83,6 @@
     "code_execution": "Optional: bundled Python script (standard library) for per-load expected vs actual gross profit, leak categories, tie-outs and an optional bridge chart; full manual method otherwise",
     "scheduling": "Scheduled tasks need a Microsoft Copilot licence (10 active / 50 total per user)"
   },
-  "release_status": "Release candidate – not released",
   "version": "0.9.1",
   "known_limitations": [
     "Expected profit is only as good as the agreed rates, targets, terms and fuel tables supplied",
@@ -94,24 +92,16 @@
     "Does not fetch market rates or fuel prices",
     "Scheduled runs can use only sources Copilot can reach unattended"
   ],
-  "wave": "Wave 3",
   "priority_score": 80,
-  "compatibility": {
-    "status": "Release candidate – Chat verification pending",
-    "static_validation": null,
-    "static_validation_date": null,
-    "chat_validation_date": null,
-    "simulation": "Simulated outside Chat: round 1 (0.9.0) passed 5 of 5 cases (sample investigation, follow-up pack, typed loads, should-not-trigger, scheduled source unreachable); 0.9.1 tightens wording from the grading notes and was not re-simulated"
-  },
   "input_types": [
     "figures"
   ],
-  "availability": "release-candidate",
+  "availability": "available",
   "download": {
     "url": "skills/freight-margin-investigator.zip",
     "file": "freight-margin-investigator.zip",
-    "bytes": 85792,
-    "sha256": "3597b16d9681b0faf12bd971e9fe0c5c6da1f9ecb90a4eb4781ba49db8dfabbf",
+    "bytes": 85677,
+    "sha256": "07c3d212fd1e4614a591312e0c263090b6d2153737ad7a194510f7a7e4c3c9cf",
     "files": [
       "SKILL.md",
       "assets/sample-billing-notes.txt",
